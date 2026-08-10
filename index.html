@@ -6,12 +6,11 @@
 <title>HarmonyOS NPM 兼容包查询</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#f5f7fa;color:#333;min-height:100vh}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f5f7fa;color:#333;min-height:100vh}
 .container{max-width:960px;margin:0 auto;padding:40px 20px}
 .header{text-align:center;margin-bottom:32px}
 .header h1{font-size:28px;color:#1a1a2e;margin-bottom:8px}
 .header p{color:#666;font-size:14px}
-.header a{color:#4f46e5;text-decoration:none}
 .disclaimer{font-size:13px;color:#e65100;background:#fff3e0;padding:8px 12px;border-radius:6px;margin-top:12px;line-height:1.6}
 .disclaimer a{color:#e65100;font-weight:600}
 .stats-bar{display:flex;justify-content:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}
@@ -22,7 +21,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica N
 .letter-nav a{display:inline-block;padding:4px 10px;border-radius:4px;font-size:13px;text-decoration:none;color:#555;background:#fff;border:1px solid #e0e0e0;cursor:pointer;transition:all .15s}
 .letter-nav a:hover,.letter-nav a.active{background:#4f46e5;color:#fff;border-color:#4f46e5}
 .search-box{position:relative;margin-bottom:24px}
-.search-box input{width:100%;padding:14px 16px 14px 44px;font-size:16px;border:2px solid #e0e0e0;border-radius:8px;outline:none;transition:border-color .2s;background:#fff}
+.search-box input{width:100%;padding:14px 16px 14px 44px;font-size:16px;border:2px solid #e0e0e0;border-radius:8px;outline:none;background:#fff}
 .search-box input:focus{border-color:#4f46e5}
 .search-box .icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:18px;color:#999}
 .search-box .loading{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:14px;color:#999;display:none}
@@ -32,8 +31,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica N
 .result-table th{background:#f8f9fb;padding:12px 16px;text-align:left;font-size:13px;font-weight:600;color:#555;border-bottom:1px solid #eee;position:sticky;top:0}
 .result-table td{padding:10px 16px;border-bottom:1px solid #f0f0f0;font-size:14px}
 .result-table tr:hover{background:#fafbfc}
-.result-table .pkg-name{font-family:"SF Mono",Monaco,Consolas,monospace;color:#1a1a2e;font-weight:500}
-.result-table .pkg-version{font-family:"SF Mono",Monaco,Consolas,monospace;color:#059669}
+.pkg-name{font-family:monospace;color:#1a1a2e;font-weight:500}
+.pkg-version{font-family:monospace;color:#059669}
 .badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:500;background:#d1fae5;color:#065f46}
 .footer{text-align:center;margin-top:32px;font-size:12px;color:#aaa}
 .footer a{color:#4f46e5;text-decoration:none}
@@ -61,17 +60,187 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica N
   <div class="footer">数据来源：<a href="https://github.com/ohos-ports/ohos-compatible-packages" target="_blank">ohos-ports/ohos-compatible-packages</a><span id="lastUpdated"></span></div>
 </div>
 <script>
-const DATA_DIR='data';let indexData=null,fileCache={},currentLetter=null;
-async function loadIndex(){try{const r=await fetch(`${DATA_DIR}/index.json`);indexData=await r.json();renderStats();renderLetterNav();document.getElementById('lastUpdated').textContent=` · 更新日期：${indexData.last_updated}`;await loadLetter('a')}catch(e){console.error(e);document.getElementById('resultInfo').textContent='加载数据失败'}}
-function renderStats(){const t=indexData.total;document.getElementById('statsBar').innerHTML=`<div class="stat-card"><div class="num">${t.toLocaleString()}</div><div class="label">兼容包总数</div></div><div class="stat-card"><div class="num">${Object.keys(indexData.files).length}</div><div class="label">数据文件数</div></div><div class="stat-card"><div class="num">${indexData.last_updated}</div><div class="label">最后更新</div></div>`}
-function renderLetterNav(){let h='';for(const ch of'abcdefghijklmnopqrstuvwxyz0-9'){const f=ch+'.jsonl';const c=indexData.files[f]||0;if(c>0)h+=`<a data-letter="${ch}" onclick="loadLetter('${ch}')">${ch.toUpperCase()} <span style="font-size:10px;color:#999">(${c})</span></a>`}document.getElementById('letterNav').innerHTML=h}
-async function loadLetter(l){if(currentLetter===l&&fileCache[l+'.jsonl']){displayData(fileCache[l+'.jsonl'],`字母 ${l.toUpperCase()} 的包列表`);return}currentLetter=l;document.getElementById('searchInput').value='';document.querySelectorAll('.letter-nav a').forEach(a=>a.classList.remove('active'));const al=document.querySelector(`.letter-nav a[data-letter="${l}"]`);if(al)al.classList.add('active');document.getElementById('loading').classList.add('show');const d=await loadFile(l+'.jsonl');document.getElementById('loading').classList.remove('show');displayData(d,`字母 ${l.toUpperCase()} 的包列表（共 ${d.length} 个）`)}
-async function loadFile(fn){if(fileCache[fn])return fileCache[fn];try{const r=await fetch(`${DATA_DIR}/${fn}`);const t=await r.text();const d=t.trim().split('\n').filter(Boolean).map(l=>{try{return JSON.parse(l)}catch{return null}}).filter(Boolean);fileCache[fn]=d;return d}catch(e){console.error(e);return[]}}
-function displayData(data,info){const tb=document.getElementById('resultBody');const inf=document.getElementById('resultInfo');if(!data.length){tb.innerHTML='';inf.textContent='无数据';return}const disp=data.slice(0,500);const tooMany=data.length>500;tb.innerHTML=disp.map(p=>`<tr><td class="pkg-name">${esc(p.name)}</td><td class="pkg-version">${p.version||'—'}</td><td><span class="badge">✅ 兼容</span></td></tr>`).join('');inf.textContent=info+(tooMany?`（仅显示前 500 条，共 ${data.length} 条，请搜索缩小范围）`:'')}
-let st=null;
-async function doSearch(q){const ld=document.getElementById('loading');if(!q||q.trim().length===0){if(currentLetter)await loadLetter(currentLetter);return}ld.classList.add('show');q=q.trim();let fn;if(q.startsWith('@')){const c=q.slice(1).charAt(0).toLowerCase();fn=(c>='a'&&c<='z')?c+'.jsonl':'0-9.jsonl'}else{const c=q.charAt(0).toLowerCase();fn=(c>='a'&&c<='z')?c+'.jsonl':'0-9.jsonl'}document.querySelectorAll('.letter-nav a').forEach(a=>a.classList.remove('active'));currentLetter=fn.replace('.jsonl','');const d=await loadFile(fn);ld.classList.remove('show');const r=d.filter(p=>p.name.toLowerCase().includes(q.toLowerCase()));if(!r.length){document.getElementById('resultBody').innerHTML='';document.getElementById('resultInfo').textContent=`未找到 "${q}" 的匹配结果`;return}displayData(r,`搜索 "${q}" 找到 ${r.length} 个结果`)}
-function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
-document.getElementById('searchInput').addEventListener('input',function(e){clearTimeout(st);st=setTimeout(()=>doSearch(e.target.value),200)});
+var DATA_DIR = 'data';
+var indexData = null;
+var fileCache = {};
+var currentLetter = null;
+var searchTimer = null;
+
+function esc(s) {
+  var d = document.createElement('div');
+  d.textContent = s;
+  return d.innerHTML;
+}
+
+function getFileName(query) {
+  var firstChar;
+  if (query.charAt(0) === '@') {
+    firstChar = query.charAt(1).toLowerCase();
+  } else {
+    firstChar = query.charAt(0).toLowerCase();
+  }
+  if (firstChar >= 'a' && firstChar <= 'z') {
+    return firstChar + '.jsonl';
+  }
+  return '0-9.jsonl';
+}
+
+function displayData(data, infoText) {
+  var tbody = document.getElementById('resultBody');
+  var info = document.getElementById('resultInfo');
+  if (!data.length) {
+    tbody.innerHTML = '';
+    info.textContent = '无数据';
+    return;
+  }
+  var disp = data.slice(0, 500);
+  var tooMany = data.length > 500;
+  var html = '';
+  for (var i = 0; i < disp.length; i++) {
+    var p = disp[i];
+    html += '<tr><td class="pkg-name">' + esc(p.name) + '</td>';
+    html += '<td class="pkg-version">' + (p.version || '—') + '</td>';
+    html += '<td><span class="badge">✅ 兼容</span></td></tr>';
+  }
+  tbody.innerHTML = html;
+  var moreMsg = tooMany ? '（仅显示前 500 条，共 ' + data.length + ' 条，请搜索缩小范围）' : '';
+  info.textContent = infoText + moreMsg;
+}
+
+async function loadFile(fileName) {
+  if (fileCache[fileName]) return fileCache[fileName];
+  try {
+    var resp = await fetch(DATA_DIR + '/' + fileName);
+    var text = await resp.text();
+    var lines = text.trim().split('\n');
+    var data = [];
+    for (var i = 0; i < lines.length; i++) {
+      if (lines[i].trim()) {
+        try {
+          data.push(JSON.parse(lines[i]));
+        } catch(e) {}
+      }
+    }
+    fileCache[fileName] = data;
+    return data;
+  } catch(e) {
+    console.error('Failed to load:', fileName, e);
+    return [];
+  }
+}
+
+async function loadLetter(letter) {
+  if (currentLetter === letter && fileCache[letter + '.jsonl']) {
+    displayData(fileCache[letter + '.jsonl'], '字母 ' + letter.toUpperCase() + ' 的包列表');
+    return;
+  }
+  currentLetter = letter;
+  document.getElementById('searchInput').value = '';
+  var links = document.querySelectorAll('.letter-nav a');
+  for (var i = 0; i < links.length; i++) links[i].classList.remove('active');
+  var activeLink = document.querySelector('.letter-nav a[data-letter="' + letter + '"]');
+  if (activeLink) activeLink.classList.add('active');
+  
+  document.getElementById('loading').classList.add('show');
+  var data = await loadFile(letter + '.jsonl');
+  document.getElementById('loading').classList.remove('show');
+  displayData(data, '字母 ' + letter.toUpperCase() + ' 的包列表（共 ' + data.length + ' 个）');
+}
+
+async function doSearch(query) {
+  query = query.trim();
+  
+  // Empty: restore letter view
+  if (query.length === 0) {
+    if (currentLetter) await loadLetter(currentLetter);
+    return;
+  }
+  
+  document.getElementById('loading').classList.add('show');
+  
+  // Determine which file to load based on first char
+  var fileName = getFileName(query);
+  
+  // Clear nav active state
+  var links = document.querySelectorAll('.letter-nav a');
+  for (var i = 0; i < links.length; i++) links[i].classList.remove('active');
+  
+  var data = await loadFile(fileName);
+  document.getElementById('loading').classList.remove('show');
+  
+  // Filter
+  var q = query.toLowerCase();
+  var results = [];
+  for (var i = 0; i < data.length; i++) {
+    if (data[i].name.toLowerCase().indexOf(q) !== -1) {
+      results.push(data[i]);
+    }
+  }
+  
+  if (results.length === 0) {
+    document.getElementById('resultBody').innerHTML = '';
+    document.getElementById('resultInfo').textContent = '未找到 "' + query + '" 的匹配结果';
+    return;
+  }
+  
+  displayData(results, '搜索 "' + query + '" 找到 ' + results.length + ' 个结果');
+}
+
+function renderStats() {
+  var t = indexData.total;
+  document.getElementById('statsBar').innerHTML = 
+    '<div class="stat-card"><div class="num">' + t.toLocaleString() + '</div><div class="label">兼容包总数</div></div>' +
+    '<div class="stat-card"><div class="num">' + Object.keys(indexData.files).length + '</div><div class="label">数据文件数</div></div>' +
+    '<div class="stat-card"><div class="num">' + indexData.last_updated + '</div><div class="label">最后更新</div></div>';
+}
+
+function renderLetterNav() {
+  var letters = 'abcdefghijklmnopqrstuvwxyz0-9';
+  var html = '';
+  for (var i = 0; i < letters.length; i++) {
+    var ch = letters[i];
+    var fileName = ch + '.jsonl';
+    var count = indexData.files[fileName] || 0;
+    if (count > 0) {
+      html += '<a data-letter="' + ch + '" onclick="loadLetter(\'' + ch + '\')">' + 
+              ch.toUpperCase() + ' <span style="font-size:10px;color:#999">(' + count + ')</span></a>';
+    }
+  }
+  document.getElementById('letterNav').innerHTML = html;
+}
+
+async function loadIndex() {
+  try {
+    var resp = await fetch(DATA_DIR + '/index.json');
+    indexData = await resp.json();
+    renderStats();
+    renderLetterNav();
+    document.getElementById('lastUpdated').textContent = ' · 更新日期：' + indexData.last_updated;
+    await loadLetter('a');
+  } catch(e) {
+    console.error('Failed to load index:', e);
+    document.getElementById('resultInfo').textContent = '加载数据失败';
+  }
+}
+
+// Input event: search with debounce
+document.getElementById('searchInput').addEventListener('input', function(e) {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(function() {
+    doSearch(e.target.value);
+  }, 200);
+});
+
+// Enter key: search immediately
+document.getElementById('searchInput').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    clearTimeout(searchTimer);
+    doSearch(e.target.value);
+  }
+});
+
+// Init
 loadIndex();
 </script>
 </body>
