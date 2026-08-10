@@ -14,32 +14,32 @@
 
 | 字母 | 包数量 | 浏览表格 |
 |------|--------|---------|
-| A | 3,377 | [A](a.md) |
-| B | 1,927 | [B](b.md) |
-| C | 3,187 | [C](c.md) |
-| D | 1,454 | [D](d.md) |
-| E | 2,410 | [E](e.md) |
-| F | 1,479 | [F](f.md) |
-| G | 1,733 | [G](g.md) |
-| H | 1,018 | [H](h.md) |
-| I | 1,351 | [I](i.md) |
-| J | 1,163 | [J](j.md) |
-| K | 437 | [K](k.md) |
-| L | 1,781 | [L](l.md) |
-| M | 2,473 | [M](m.md) |
-| N | 2,172 | [N](n.md) |
-| O | 959 | [O](o.md) |
-| P | 2,954 | [P](p.md) |
-| Q | 157 | [Q](q.md) |
-| R | 4,184 | [R](r.md) |
-| S | 4,414 | [S](s.md) |
-| T | 5,559 | [T](t.md) |
-| U | 1,141 | [U](u.md) |
-| V | 1,417 | [V](v.md) |
-| W | 955 | [W](w.md) |
-| X | 210 | [X](x.md) |
-| Y | 194 | [Y](y.md) |
-| Z | 324 | [Z](z.md) |
+| A | 3,377 | [A](data/a.md) |
+| B | 1,927 | [B](data/b.md) |
+| C | 3,187 | [C](data/c.md) |
+| D | 1,454 | [D](data/d.md) |
+| E | 2,410 | [E](data/e.md) |
+| F | 1,479 | [F](data/f.md) |
+| G | 1,733 | [G](data/g.md) |
+| H | 1,018 | [H](data/h.md) |
+| I | 1,351 | [I](data/i.md) |
+| J | 1,163 | [J](data/j.md) |
+| K | 437 | [K](data/k.md) |
+| L | 1,781 | [L](data/l.md) |
+| M | 2,473 | [M](data/m.md) |
+| N | 2,172 | [N](data/n.md) |
+| O | 959 | [O](data/o.md) |
+| P | 2,954 | [P](data/p.md) |
+| Q | 157 | [Q](data/q.md) |
+| R | 4,184 | [R](data/r.md) |
+| S | 4,414 | [S](data/s.md) |
+| T | 5,559 | [T](data/t.md) |
+| U | 1,141 | [U](data/u.md) |
+| V | 1,417 | [V](data/v.md) |
+| W | 955 | [W](data/w.md) |
+| X | 210 | [X](data/x.md) |
+| Y | 194 | [Y](data/y.md) |
+| Z | 324 | [Z](data/z.md) |
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
 
