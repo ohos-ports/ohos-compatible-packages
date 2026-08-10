@@ -8,38 +8,38 @@
 
 ## 🔍 在线查询
 
-**搜索页**：https://ohos-ports.github.io/ohos-compatible-packages/（GitHub Pages，支持按包名搜索 + 按字母浏览）
+👉 **[点击打开搜索页](https://ohos-ports.github.io/ohos-compatible-packages/)**（支持按包名搜索 + 按字母浏览）
 
 **按字母浏览**（GitHub Markdown 表格）：
 
-| 字母 | 包数量 | 浏览表格 | 命令行查询 |
-|------|--------|---------|-----------|
-| A | 3,377 | [A](a.md) | `grep "" data/a.jsonl` |
-| B | 1,927 | [B](b.md) | `grep "" data/b.jsonl` |
-| C | 3,187 | [C](c.md) | `grep "" data/c.jsonl` |
-| D | 1,454 | [D](d.md) | `grep "" data/d.jsonl` |
-| E | 2,410 | [E](e.md) | `grep "" data/e.jsonl` |
-| F | 1,479 | [F](f.md) | `grep "" data/f.jsonl` |
-| G | 1,733 | [G](g.md) | `grep "" data/g.jsonl` |
-| H | 1,018 | [H](h.md) | `grep "" data/h.jsonl` |
-| I | 1,351 | [I](i.md) | `grep "" data/i.jsonl` |
-| J | 1,163 | [J](j.md) | `grep "" data/j.jsonl` |
-| K | 437 | [K](k.md) | `grep "" data/k.jsonl` |
-| L | 1,781 | [L](l.md) | `grep "" data/l.jsonl` |
-| M | 2,473 | [M](m.md) | `grep "" data/m.jsonl` |
-| N | 2,172 | [N](n.md) | `grep "" data/n.jsonl` |
-| O | 959 | [O](o.md) | `grep "" data/o.jsonl` |
-| P | 2,954 | [P](p.md) | `grep "" data/p.jsonl` |
-| Q | 157 | [Q](q.md) | `grep "" data/q.jsonl` |
-| R | 4,184 | [R](r.md) | `grep "" data/r.jsonl` |
-| S | 4,414 | [S](s.md) | `grep "" data/s.jsonl` |
-| T | 5,559 | [T](t.md) | `grep "" data/t.jsonl` |
-| U | 1,141 | [U](u.md) | `grep "" data/u.jsonl` |
-| V | 1,417 | [V](v.md) | `grep "" data/v.jsonl` |
-| W | 955 | [W](w.md) | `grep "" data/w.jsonl` |
-| X | 210 | [X](x.md) | `grep "" data/x.jsonl` |
-| Y | 194 | [Y](y.md) | `grep "" data/y.jsonl` |
-| Z | 324 | [Z](z.md) | `grep "" data/z.jsonl` |
+| 字母 | 包数量 | 浏览表格 |
+|------|--------|---------|
+| A | 3,377 | [A](a.md) |
+| B | 1,927 | [B](b.md) |
+| C | 3,187 | [C](c.md) |
+| D | 1,454 | [D](d.md) |
+| E | 2,410 | [E](e.md) |
+| F | 1,479 | [F](f.md) |
+| G | 1,733 | [G](g.md) |
+| H | 1,018 | [H](h.md) |
+| I | 1,351 | [I](i.md) |
+| J | 1,163 | [J](j.md) |
+| K | 437 | [K](k.md) |
+| L | 1,781 | [L](l.md) |
+| M | 2,473 | [M](m.md) |
+| N | 2,172 | [N](n.md) |
+| O | 959 | [O](o.md) |
+| P | 2,954 | [P](p.md) |
+| Q | 157 | [Q](q.md) |
+| R | 4,184 | [R](r.md) |
+| S | 4,414 | [S](s.md) |
+| T | 5,559 | [T](t.md) |
+| U | 1,141 | [U](u.md) |
+| V | 1,417 | [V](v.md) |
+| W | 955 | [W](w.md) |
+| X | 210 | [X](x.md) |
+| Y | 194 | [Y](y.md) |
+| Z | 324 | [Z](z.md) |
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
 
