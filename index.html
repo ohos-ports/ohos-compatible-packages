@@ -71,6 +71,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 </div>
 <script>
 var DATA_DIR = 'data';
+var CACHE_BUST = '?v=' + Date.now();
 var indexData = null;
 var fileCache = {};
 var currentLetter = null;
@@ -154,7 +155,7 @@ function changePage(delta) {
 async function loadFile(fileName) {
   if (fileCache[fileName]) return fileCache[fileName];
   try {
-    var resp = await fetch(DATA_DIR + '/' + fileName);
+    var resp = await fetch(DATA_DIR + '/' + fileName + CACHE_BUST);
     var text = await resp.text();
     var lines = text.trim().split('\n');
     var data = [];
@@ -287,13 +288,5 @@ document.getElementById('searchInput').addEventListener('keydown', function(e) {
 // Init
 loadIndex();
 </script>
-</body>
-</html>
-/ Init
-loadIndex();
-</script>
-</body>
-</html>
-script>
 </body>
 </html>
