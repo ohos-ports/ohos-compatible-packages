@@ -102,12 +102,15 @@ const packages = fs.readFileSync('data/l.jsonl', 'utf8')
 ```bash
 # 1. 更新 xlsx 源数据
 # 2. 运行生成脚本
-python3 gen_packages.py
+python3 gen_packages.py <xlsx文件路径>
 # 3. 提交
 git add -A && git commit -m "update: 新增 N 个验证通过的包"
 git push
 ```
 
 ## 许可证
+
+MIT
+�可证
 
 MIT
