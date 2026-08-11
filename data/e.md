@@ -1,2416 +1,2268 @@
-# 字母 E 开头的兼容包（2410 个）
+# 字母 E 开头的兼容包（2262 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `e-prime` | latest | ✅ |
-| `e2b` | latest | ✅ |
-| `@e2b/code-interpreter` | latest | ✅ |
-| `@e965/xlsx` | 0.20.3 | ✅ |
-| `each` | 2.7.2 | ✅ |
-| `each-async` | 2.0.0 | ✅ |
-| `each-parallel-async` | latest | ✅ |
-| `each-props` | latest | ✅ |
-| `each-series-async` | 1.0.1 | ✅ |
-| `eachr` | 7.4.0 | ✅ |
-| `earcut` | latest | ✅ |
-| `earlgrey-runtime` | 0.1.2 | ✅ |
-| `eas-build-cache-provider` | 21.0.0 | ✅ |
-| `eas-cli` | latest | ✅ |
-| `ease-component` | 1.0.0 | ✅ |
-| `@easepick/amp-plugin` | 1.2.1 | ✅ |
-| `@easepick/base-plugin` | 1.2.1 | ✅ |
-| `@easepick/bundle` | 1.2.1 | ✅ |
-| `@easepick/core` | 1.2.1 | ✅ |
-| `@easepick/datetime` | 1.2.1 | ✅ |
-| `@easepick/kbd-plugin` | 1.2.1 | ✅ |
-| `@easepick/lock-plugin` | 1.2.1 | ✅ |
-| `@easepick/preset-plugin` | 1.2.1 | ✅ |
-| `@easepick/range-plugin` | 1.2.1 | ✅ |
-| `@easepick/time-plugin` | 1.2.1 | ✅ |
-| `eases` | latest | ✅ |
-| `easings-css` | latest | ✅ |
-| `eastasianwidth` | latest | ✅ |
-| `easy-bem` | 1.1.1 | ✅ |
-| `easy-extender` | 2.3.4 | ✅ |
-| `easy-peasy` | latest | ✅ |
-| `easy-pie-chart` | 2.1.7 | ✅ |
-| `easy-soap-request` | latest | ✅ |
-| `easy-stack` | 1.0.1 | ✅ |
-| `easy-table` | latest | ✅ |
-| `easy-template-x` | 7.2.5 | ✅ |
-| `easy-transform-stream` | latest | ✅ |
-| `@easyai/cli` | 3.2.0 | ✅ |
-| `@easyops-cn/autoY.js` | latest | ✅ |
-| `@easyops-cn/docusaurus-search-local` | latest | ✅ |
-| `@easypost/api` | latest | ✅ |
-| `easyqrcodejs` | 4.6.2 | ✅ |
-| `eazy-logger` | 4.1.0 | ✅ |
-| `ebay-oauth-nodejs-client` | 1.2.2 | ✅ |
-| `@ebay/ebayui-core` | 16.11.0 | ✅ |
-| `@ebay/nice-modal-react` | 1.2.13 | ✅ |
-| `ebec` | 2.3.0 | ✅ |
-| `ebml` | 3.0.0 | ✅ |
-| `ebml-block` | 1.1.2 | ✅ |
-| `ebnf` | 1.9.1 | ✅ |
-| `ebnf-parser` | latest | ✅ |
-| `ebt-vue3` | 2.60.93 | ✅ |
-| `ec-key` | latest | ✅ |
-| `ecc-jsbn` | latest | ✅ |
-| `eccrypto` | 1.1.6 | ✅ |
-| `ecdsa-sig-formatter` | 1.0.11 | ✅ |
-| `echarts` | latest | ✅ |
-| `echarts-for-react` | latest | ✅ |
-| `echarts-gl` | latest | ✅ |
-| `echarts-nightly` | latest | ✅ |
-| `echarts-stat` | latest | ✅ |
-| `echarts-wordcloud` | latest | ✅ |
-| `echo-cli` | 2.0.0 | ✅ |
-| `@ecies/ciphers` | 0.2.6 | ✅ |
-| `eciesjs` | 0.5.0 | ✅ |
-| `eckey` | 1.0.2 | ✅ |
-| `eckles` | 1.4.1 | ✅ |
-| `eclint` | latest | ✅ |
-| `ecma-webpack-plugin` | 1.2.0 | ✅ |
-| `ecpair` | 3.0.1 | ✅ |
-| `ecstatic` | 4.1.4 | ✅ |
-| `ecurve` | 1.0.6 | ✅ |
-| `ed25519-hd-key` | latest | ✅ |
-| `ed25519-signature-2018-context` | 1.1.0 | ✅ |
-| `ed2curve` | 0.3.0 | ✅ |
-| `@eddeee888/gcg-server-config` | 0.5.0 | ✅ |
-| `@eddeee888/gcg-typescript-resolver-files` | latest | ✅ |
-| `@edge-csrf/nextjs` | latest | ✅ |
-| `edge-error` | latest | ✅ |
-| `edge-launcher` | latest | ✅ |
-| `edge-lexer` | latest | ✅ |
-| `edge-parser` | latest | ✅ |
-| `edge-paths` | 3.0.5 | ✅ |
-| `edge-runtime` | 4.0.1 | ✅ |
-| `@edge-runtime/cookies` | latest | ✅ |
-| `@edge-runtime/format` | 4.0.0 | ✅ |
-| `@edge-runtime/jest-environment` | latest | ✅ |
-| `@edge-runtime/node-utils` | 4.0.0 | ✅ |
-| `@edge-runtime/ponyfill` | 4.0.0 | ✅ |
-| `@edge-runtime/primitives` | 6.0.0 | ✅ |
-| `@edge-runtime/vm` | 5.0.0 | ✅ |
-| `edge.js` | latest | ✅ |
-| `edgedriver` | 6.3.0 | ✅ |
-| `@edgefirst-dev/data` | latest | ✅ |
-| `edgejs-parser` | 0.2.19 | ✅ |
-| `edges-to-adjacency-list` | latest | ✅ |
-| `@edgeware/node-types` | latest | ✅ |
-| `@edgio/apollo` | 7.5.0 | ✅ |
-| `@edgio/astro` | 7.13.13 | ✅ |
-| `@edgio/cli` | 7.13.13 | ✅ |
-| `@edgio/core` | 7.13.13 | ✅ |
-| `@edgio/devtools` | latest | ✅ |
-| `@edgio/express` | 7.5.0 | ✅ |
-| `@edgio/frontity` | 7.5.0 | ✅ |
-| `@edgio/gatsby` | 7.5.0 | ✅ |
-| `@edgio/hexo` | 7.5.0 | ✅ |
-| `@edgio/mkdocs` | 7.5.0 | ✅ |
-| `@edgio/next` | latest | ✅ |
-| `@edgio/nitropack` | 7.5.0 | ✅ |
-| `@edgio/nuxt` | 7.13.13 | ✅ |
-| `@edgio/nuxt-nitro` | 7.13.13 | ✅ |
-| `@edgio/prefetch` | latest | ✅ |
-| `@edgio/razzle` | 7.5.0 | ✅ |
-| `@edgio/react` | 7.13.13 | ✅ |
-| `@edgio/react-cra` | 7.13.13 | ✅ |
-| `@edgio/redwood` | 7.5.0 | ✅ |
-| `@edgio/sapper` | 7.5.0 | ✅ |
-| `@edgio/shopify-hydrogen` | 7.5.0 | ✅ |
-| `@edgio/spartacus` | 7.5.0 | ✅ |
-| `@edgio/starter` | 7.13.13 | ✅ |
-| `@edgio/svelte` | 7.13.13 | ✅ |
-| `@edgio/types` | 7.13.13 | ✅ |
-| `@edgio/vue` | 7.13.13 | ✅ |
-| `@edgio/vue-storefront` | 7.5.0 | ✅ |
-| `edit-json-file` | 1.8.1 | ✅ |
-| `editions` | 6.22.0 | ✅ |
-| `editor` | latest | ✅ |
-| `editorconfig` | latest | ✅ |
-| `editorconfig-checker` | 6.1.1 | ✅ |
-| `editorconfig-to-prettier` | 1.0.0 | ✅ |
-| `editorjs-drag-drop` | latest | ✅ |
-| `editorjs-html` | 4.0.5 | ✅ |
-| `editorjs-undo` | latest | ✅ |
-| `@editorjs/caret` | latest | ✅ |
-| `@editorjs/checklist` | latest | ✅ |
-| `@editorjs/code` | latest | ✅ |
-| `@editorjs/delimiter` | latest | ✅ |
-| `@editorjs/dom` | 1.1.0 | ✅ |
-| `@editorjs/editorjs` | 2.31.6 | ✅ |
-| `@editorjs/embed` | 2.8.0 | ✅ |
-| `@editorjs/header` | 2.8.9 | ✅ |
-| `@editorjs/helpers` | 1.2.2 | ✅ |
-| `@editorjs/image` | 2.10.3 | ✅ |
-| `@editorjs/inline-code` | latest | ✅ |
-| `@editorjs/link` | 2.6.2 | ✅ |
-| `@editorjs/list` | 2.0.9 | ✅ |
-| `@editorjs/marker` | 1.4.0 | ✅ |
-| `@editorjs/nested-list` | 1.4.3 | ✅ |
-| `@editorjs/paragraph` | 3.0.0 | ✅ |
-| `@editorjs/quote` | latest | ✅ |
-| `@editorjs/raw` | 2.5.1 | ✅ |
-| `@editorjs/simple-image` | 1.6.0 | ✅ |
-| `@editorjs/table` | latest | ✅ |
-| `@editorjs/underline` | 1.2.1 | ✅ |
-| `edn-data` | latest | ✅ |
-| `@edsdk/flmngr-ckeditor5` | 1.2.0 | ✅ |
-| `@edsdk/n1ed-react` | latest | ✅ |
-| `@edx/eslint-config` | 4.4.0 | ✅ |
-| `@edx/frontend-platform` | 8.7.1 | ✅ |
-| `@edx/paragon` | 21.5.6 | ✅ |
-| `ee-first` | latest | ✅ |
-| `effect` | latest | ✅ |
-| `@effect-aws/client-s3` | latest | ✅ |
-| `@effect-aws/client-scheduler` | 1.11.0 | ✅ |
-| `@effect-aws/client-sqs` | latest | ✅ |
-| `@effect-aws/commons` | latest | ✅ |
-| `@effect-aws/lambda` | 1.7.0 | ✅ |
-| `@effect-aws/powertools-logger` | 1.6.0 | ✅ |
-| `@effect-ts/core` | latest | ✅ |
-| `@effect-ts/otel` | latest | ✅ |
-| `@effect-ts/otel-exporter-trace-otlp-grpc` | 0.15.1 | ✅ |
-| `@effect-ts/otel-sdk-trace-node` | latest | ✅ |
-| `@effect-ts/system` | latest | ✅ |
-| `@effect/ai` | latest | ✅ |
-| `@effect/cli` | latest | ✅ |
-| `@effect/cluster` | 0.60.0 | ✅ |
-| `@effect/data` | 0.18.7 | ✅ |
-| `@effect/experimental` | 0.61.0 | ✅ |
-| `@effect/io` | 0.41.2 | ✅ |
-| `@effect/language-service` | 0.87.0 | ✅ |
-| `@effect/match` | 0.40.0 | ✅ |
-| `@effect/opentelemetry` | 0.64.0 | ✅ |
-| `@effect/platform` | 0.96.2 | ✅ |
-| `@effect/platform-browser` | latest | ✅ |
-| `@effect/platform-bun` | 0.90.0 | ✅ |
-| `@effect/platform-node` | latest | ✅ |
-| `@effect/platform-node-shared` | latest | ✅ |
-| `@effect/printer` | 0.49.0 | ✅ |
-| `@effect/printer-ansi` | 0.50.0 | ✅ |
-| `@effect/rpc` | 0.76.0 | ✅ |
-| `@effect/schema` | 0.75.5 | ✅ |
-| `@effect/sql` | 0.52.0 | ✅ |
-| `@effect/sql-drizzle` | 0.51.0 | ✅ |
-| `@effect/sql-libsql` | 0.42.0 | ✅ |
-| `@effect/sql-pg` | 0.52.1 | ✅ |
-| `@effect/sql-sqlite-node` | 0.53.0 | ✅ |
-| `@effect/typeclass` | 0.41.0 | ✅ |
-| `@effect/vitest` | 0.30.0 | ✅ |
-| `@effect/workflow` | 0.19.0 | ✅ |
-| `effection` | 4.0.3 | ✅ |
-| `effector` | 23.4.4 | ✅ |
-| `effector-react` | latest | ✅ |
-| `effector-storage` | 8.0.0 | ✅ |
-| `efrt` | 2.7.0 | ✅ |
-| `efrt-unpack` | 2.3.0 | ✅ |
-| `egg` | latest | ✅ |
-| `egg-bin` | latest | ✅ |
-| `egg-ci` | 2.2.0 | ✅ |
-| `egg-cluster` | 2.5.0 | ✅ |
-| `egg-cookies` | 2.10.1 | ✅ |
-| `egg-core` | latest | ✅ |
-| `egg-development` | 3.0.2 | ✅ |
-| `egg-errors` | latest | ✅ |
-| `egg-i18n` | 2.1.1 | ✅ |
-| `egg-jsonp` | 2.0.0 | ✅ |
-| `egg-logger` | latest | ✅ |
-| `egg-logrotator` | 3.2.0 | ✅ |
-| `egg-mock` | 5.15.2 | ✅ |
-| `egg-multipart` | 3.5.0 | ✅ |
-| `egg-onerror` | 2.4.0 | ✅ |
-| `egg-path-matching` | latest | ✅ |
-| `egg-schedule` | 4.0.1 | ✅ |
-| `egg-scripts` | 3.1.0 | ✅ |
-| `egg-security` | latest | ✅ |
-| `egg-session` | 3.3.0 | ✅ |
-| `egg-static` | 2.3.1 | ✅ |
-| `egg-ts-helper` | latest | ✅ |
-| `egg-utils` | latest | ✅ |
-| `egg-view` | 2.1.4 | ✅ |
-| `egg-watcher` | 3.1.1 | ✅ |
-| `@eggjs/ip` | 2.1.0 | ✅ |
-| `@eggjs/router` | latest | ✅ |
-| `@eggjs/utils` | 4.5.0-beta.2 | ✅ |
-| `@eggjs/yauzl` | latest | ✅ |
-| `@egjs/agent` | 2.4.4 | ✅ |
-| `@egjs/axes` | latest | ✅ |
-| `@egjs/children-differ` | 1.0.1 | ✅ |
-| `@egjs/component` | 3.0.5 | ✅ |
-| `@egjs/flicking` | latest | ✅ |
-| `@egjs/flicking-plugins` | 4.8.1 | ✅ |
-| `@egjs/hammerjs` | latest | ✅ |
-| `@egjs/imready` | latest | ✅ |
-| `@egjs/list-differ` | 1.0.1 | ✅ |
-| `@egjs/react-flicking` | 4.16.3 | ✅ |
-| `@egoist/tailwindcss-icons` | latest | ✅ |
-| `@egoist/vue-to-react` | latest | ✅ |
-| `egoroof-blowfish` | latest | ✅ |
-| `@eigenspace/framer-bundle-minifier` | 0.0.1930 | ✅ |
-| `eight-colors` | 1.3.3 | ✅ |
-| `ein-validator` | 1.0.1 | ✅ |
-| `eip1193-provider` | latest | ✅ |
-| `eip55` | 2.1.1 | ✅ |
-| `@eivifj/dot` | 1.0.3 | ✅ |
-| `eivindfjeldstad-dot` | 0.0.1 | ✅ |
-| `ejs` | latest | ✅ |
-| `ejs-compiled-loader` | 3.1.0 | ✅ |
-| `ejs-include-regex` | 1.0.0 | ✅ |
-| `ejs-lint` | latest | ✅ |
-| `ejs-loader` | 0.5.0 | ✅ |
-| `ejs-locals` | 1.0.2 | ✅ |
-| `ejs-webpack-loader` | 2.2.2 | ✅ |
-| `ejson` | 2.2.3 | ✅ |
-| `ekko-lightbox` | latest | ✅ |
-| `el-transition` | 0.0.7 | ✅ |
-| `elastic-apm-http-client` | latest | ✅ |
-| `elastic-apm-node` | latest | ✅ |
-| `elastic-builder` | 4.1.0 | ✅ |
-| `@elastic/apm-rum` | 5.17.5 | ✅ |
-| `@elastic/apm-rum-angular` | 3.0.12 | ✅ |
-| `@elastic/apm-rum-core` | 5.25.3 | ✅ |
-| `@elastic/apm-rum-react` | latest | ✅ |
-| `@elastic/apm-rum-vue` | 2.1.15 | ✅ |
-| `@elastic/app-search-javascript` | 8.13.0 | ✅ |
-| `@elastic/charts` | 71.9.0 | ✅ |
-| `@elastic/datemath` | 5.0.3 | ✅ |
-| `@elastic/ebt` | latest | ✅ |
-| `@elastic/ecs` | 9.4.0 | ✅ |
-| `@elastic/ecs-helpers` | 2.1.1 | ✅ |
-| `@elastic/ecs-pino-format` | latest | ✅ |
-| `@elastic/ecs-winston-format` | latest | ✅ |
-| `@elastic/elasticsearch` | 9.4.2 | ✅ |
-| `@elastic/elasticsearch-mock` | 2.1.0 | ✅ |
-| `@elastic/ems-client` | latest | ✅ |
-| `@elastic/eslint-plugin-eui` | 2.14.0 | ✅ |
-| `@elastic/eui` | 117.0.0 | ✅ |
-| `@elastic/eui-theme-borealis` | 8.0.0 | ✅ |
-| `@elastic/eui-theme-common` | 10.0.0 | ✅ |
-| `@elastic/filesaver` | 1.1.2 | ✅ |
-| `@elastic/good` | latest | ✅ |
-| `@elastic/kibana-d3-color` | 1.4.2 | ✅ |
-| `@elastic/makelogs` | latest | ✅ |
-| `@elastic/monaco-esql` | 4.14.0 | ✅ |
-| `@elastic/node-crypto` | latest | ✅ |
-| `@elastic/numeral` | 2.5.1 | ✅ |
-| `@elastic/opamp-client-node` | 0.5.0 | ✅ |
-| `@elastic/opentelemetry-instrumentation-openai` | 0.5.1 | ✅ |
-| `@elastic/opentelemetry-node` | 1.16.0 | ✅ |
-| `@elastic/prismjs-esql` | latest | ✅ |
-| `@elastic/react-search-ui` | 1.24.2 | ✅ |
-| `@elastic/react-search-ui-views` | 1.24.2 | ✅ |
-| `@elastic/request-converter` | 9.5.0 | ✅ |
-| `@elastic/request-crypto` | latest | ✅ |
-| `@elastic/search-ui` | 1.24.2 | ✅ |
-| `@elastic/search-ui-app-search-connector` | 1.24.1 | ✅ |
-| `@elastic/search-ui-engines-connector` | latest | ✅ |
-| `@elastic/transport` | 9.3.7 | ✅ |
-| `elasticdump` | 6.125.1 | ✅ |
-| `elasticlunr` | latest | ✅ |
-| `elasticsearch` | latest | ✅ |
-| `@electric-sql/client` | 1.5.24 | ✅ |
-| `@electric-sql/pglite` | 0.5.3 | ✅ |
-| `@electric-sql/pglite-socket` | 0.2.7 | ✅ |
-| `@electric-sql/pglite-tools` | latest | ✅ |
-| `electrodb` | latest | ✅ |
-| `electron-builder` | 26.15.3 | ✅ |
-| `electron-builder-notarize` | 1.5.2 | ✅ |
-| `electron-config` | 2.0.0 | ✅ |
-| `electron-download` | 4.1.1 | ✅ |
-| `electron-fetch` | latest | ✅ |
-| `@electron-forge/cli` | 7.11.2 | ✅ |
-| `@electron-forge/core` | 7.11.2 | ✅ |
-| `@electron-forge/core-utils` | 7.11.2 | ✅ |
-| `@electron-forge/maker-base` | 7.11.2 | ✅ |
-| `@electron-forge/maker-deb` | latest | ✅ |
-| `@electron-forge/maker-dmg` | 7.11.2 | ✅ |
-| `@electron-forge/maker-flatpak` | 7.11.2 | ✅ |
-| `@electron-forge/maker-rpm` | latest | ✅ |
-| `@electron-forge/maker-squirrel` | 7.11.2 | ✅ |
-| `@electron-forge/maker-zip` | 7.11.2 | ✅ |
-| `@electron-forge/plugin-auto-unpack-natives` | latest | ✅ |
-| `@electron-forge/plugin-base` | 7.11.2 | ✅ |
-| `@electron-forge/plugin-fuses` | 7.11.2 | ✅ |
-| `@electron-forge/plugin-vite` | 7.11.2 | ✅ |
-| `@electron-forge/plugin-webpack` | latest | ✅ |
-| `@electron-forge/publisher-base` | 7.11.2 | ✅ |
-| `@electron-forge/publisher-github` | latest | ✅ |
-| `@electron-forge/publisher-s3` | 7.11.2 | ✅ |
-| `@electron-forge/publisher-static` | 7.11.2 | ✅ |
-| `@electron-forge/shared-types` | latest | ✅ |
-| `@electron-forge/template-base` | 7.11.2 | ✅ |
-| `@electron-forge/template-vite` | 7.11.2 | ✅ |
-| `@electron-forge/template-vite-typescript` | 7.11.2 | ✅ |
-| `@electron-forge/template-webpack` | 7.11.2 | ✅ |
-| `@electron-forge/template-webpack-typescript` | 7.11.2 | ✅ |
-| `@electron-forge/tracer` | latest | ✅ |
-| `@electron-forge/web-multi-logger` | 7.11.2 | ✅ |
-| `electron-i18n` | latest | ✅ |
-| `electron-installer-common` | 0.10.4 | ✅ |
-| `electron-installer-debian` | latest | ✅ |
-| `electron-installer-dmg` | latest | ✅ |
-| `electron-installer-redhat` | latest | ✅ |
-| `electron-is-accelerator` | latest | ✅ |
-| `electron-is-dev` | latest | ✅ |
-| `electron-json-storage` | latest | ✅ |
-| `electron-localshortcut` | latest | ✅ |
-| `electron-log` | latest | ✅ |
-| `electron-mocha` | 13.1.0 | ✅ |
-| `electron-osx-sign` | 0.6.0 | ✅ |
-| `electron-packager` | 17.1.2 | ✅ |
-| `electron-packager-plugin-non-proprietary-codecs-ffmpeg` | 1.0.2 | ✅ |
-| `electron-playwright-helpers` | 2.1.0 | ✅ |
-| `electron-publish` | 26.15.3 | ✅ |
-| `electron-releases` | latest | ✅ |
-| `electron-remote-control` | 1.4.4346 | ✅ |
-| `electron-squirrel-startup` | latest | ✅ |
-| `electron-store` | latest | ✅ |
-| `electron-to-chromium` | latest | ✅ |
-| `@electron-toolkit/eslint-config-prettier` | 3.0.0 | ✅ |
-| `@electron-toolkit/eslint-config-ts` | 3.1.0 | ✅ |
-| `@electron-toolkit/preload` | 3.0.2 | ✅ |
-| `@electron-toolkit/tsconfig` | latest | ✅ |
-| `@electron-toolkit/utils` | latest | ✅ |
-| `electron-vite` | 5.0.0 | ✅ |
-| `electron-window-state` | 5.0.3 | ✅ |
-| `electron-wix-msi` | 5.1.3 | ✅ |
-| `@electron/asar` | 4.2.0 | ✅ |
-| `@electron/fuses` | 2.1.3 | ✅ |
-| `@electron/get` | latest | ✅ |
-| `@electron/node-gyp` | 10.2.0-electron.2 | ✅ |
-| `@electron/notarize` | 3.1.1 | ✅ |
-| `@electron/osx-sign` | 2.5.0 | ✅ |
-| `@electron/packager` | 20.0.4 | ✅ |
-| `@electron/rebuild` | 4.2.0 | ✅ |
-| `@electron/universal` | 3.0.6 | ✅ |
-| `@electron/windows-sign` | latest | ✅ |
-| `electronmon` | 2.0.4 | ✅ |
-| `elegant-spinner` | latest | ✅ |
-| `elem-dataset` | 2.0.0 | ✅ |
-| `element-class` | latest | ✅ |
-| `element-closest` | 3.0.2 | ✅ |
-| `element-closest-polyfill` | 1.0.7 | ✅ |
-| `element-internals-polyfill` | 3.0.2 | ✅ |
-| `element-matches` | latest | ✅ |
-| `element-plus` | latest | ✅ |
-| `@element-plus/icons-vue` | latest | ✅ |
-| `@element-plus/nuxt` | 1.1.5 | ✅ |
-| `element-remove` | latest | ✅ |
-| `element-resize-detector` | 1.2.4 | ✅ |
-| `element-resize-event` | 3.0.6 | ✅ |
-| `element-scroll-polyfill` | 1.0.1 | ✅ |
-| `element-size` | latest | ✅ |
-| `element-ui` | latest | ✅ |
-| `element-ui-qz` | 2.2.31 | ✅ |
-| `elementary-circuits-directed-graph` | latest | ✅ |
-| `elementtree` | 0.1.7 | ✅ |
-| `elevenlabs` | latest | ✅ |
-| `@elevenlabs/client` | 1.15.0 | ✅ |
-| `@elevenlabs/elevenlabs-js` | 2.58.0 | ✅ |
-| `@elevenlabs/n8n-nodes-elevenlabs` | 0.2.4 | ✅ |
-| `@elevenlabs/react` | latest | ✅ |
-| `@elevenlabs/types` | 0.17.1 | ✅ |
-| `elf-cam` | 0.1.1 | ✅ |
-| `elfy` | 1.0.0 | ✅ |
-| `@elgorditosalsero/react-gtm-hook` | latest | ✅ |
-| `@elizaos/core` | 2.0.0-alpha.77 | ✅ |
-| `elkjs` | 0.11.1 | ✅ |
-| `@elliemae/ds-legacy-portal` | 1.0.16 | ✅ |
-| `@elliemae/ds-legacy-props-helpers` | 1.0.17 | ✅ |
-| `@elliemae/ds-legacy-utilities` | 1.0.25 | ✅ |
-| `@elliemae/ds-shared` | 3.61.8 | ✅ |
-| `@elliemae/ds-system` | 3.61.8 | ✅ |
-| `@elliemae/pui-theme` | 2.13.0 | ✅ |
-| `ellipsize` | 0.7.0 | ✅ |
-| `elliptic` | 6.6.1 | ✅ |
-| `elm` | latest | ✅ |
-| `elm-hot` | 1.1.6 | ✅ |
-| `elm-review` | 2.13.5 | ✅ |
-| `elm-solve-deps-wasm` | 2.0.0 | ✅ |
-| `elm-test` | 0.19.2-0 | ✅ |
-| `elm-webpack-loader` | 8.0.0 | ✅ |
-| `elysia` | 1.4.29 | ✅ |
-| `@elysiajs/bearer` | 1.4.4 | ✅ |
-| `@elysiajs/cors` | latest | ✅ |
-| `@elysiajs/cron` | 1.4.2 | ✅ |
-| `@elysiajs/eden` | 1.4.9 | ✅ |
-| `@elysiajs/jwt` | 1.4.2 | ✅ |
-| `@elysiajs/node` | 1.4.5 | ✅ |
-| `@elysiajs/openapi` | 1.4.15 | ✅ |
-| `@elysiajs/opentelemetry` | latest | ✅ |
-| `@elysiajs/static` | latest | ✅ |
-| `@elysiajs/swagger` | latest | ✅ |
-| `email-addresses` | 5.0.0 | ✅ |
-| `email-comb` | latest | ✅ |
-| `email-misspelled` | 4.4.0 | ✅ |
-| `email-prop-type` | 3.0.1 | ✅ |
-| `email-providers` | latest | ✅ |
-| `email-regex` | latest | ✅ |
-| `email-reply-parser` | latest | ✅ |
-| `email-templates` | 13.0.1 | ✅ |
-| `email-validator` | 2.0.4 | ✅ |
-| `emailjs` | latest | ✅ |
-| `emailjs-addressparser` | latest | ✅ |
-| `emailjs-base64` | latest | ✅ |
-| `emailjs-com` | latest | ✅ |
-| `emailjs-mime-builder` | 2.0.5 | ✅ |
-| `emailjs-mime-codec` | latest | ✅ |
-| `emailjs-mime-types` | 2.1.0 | ✅ |
-| `@emailjs/browser` | 4.4.1 | ✅ |
-| `embed-video` | 2.0.4 | ✅ |
-| `@embedpdf/core` | 2.14.4 | ✅ |
-| `@embedpdf/engines` | 2.14.4 | ✅ |
-| `@embedpdf/models` | 2.14.4 | ✅ |
-| `@embedpdf/pdfium` | 2.14.4 | ✅ |
-| `@embedpdf/plugin-interaction-manager` | 2.14.4 | ✅ |
-| `@embedpdf/plugin-loader` | 1.5.0 | ✅ |
-| `@embedpdf/plugin-render` | 2.14.4 | ✅ |
-| `@embedpdf/plugin-scroll` | 2.14.4 | ✅ |
-| `@embedpdf/plugin-viewport` | 2.14.4 | ✅ |
-| `@embedpdf/plugin-zoom` | 2.14.4 | ✅ |
-| `ember-a11y-refocus` | 5.2.1 | ✅ |
-| `ember-a11y-testing` | 8.0.1 | ✅ |
-| `ember-ajax` | 5.1.2 | ✅ |
-| `ember-animated` | 2.3.0 | ✅ |
-| `ember-asset-loader` | 1.0.0 | ✅ |
-| `ember-assign-helper` | 0.5.0 | ✅ |
-| `ember-assign-polyfill` | 2.7.3 | ✅ |
-| `ember-async-data` | 2.0.1 | ✅ |
-| `ember-auto-import` | 2.13.1 | ✅ |
-| `ember-autofocus-modifier` | 8.0.0 | ✅ |
-| `ember-basic-dropdown` | 9.0.0 | ✅ |
-| `ember-bootstrap` | 6.7.0 | ✅ |
-| `ember-buffered-proxy` | 2.1.1 | ✅ |
-| `ember-cache-primitive-polyfill` | latest | ✅ |
-| `ember-cached-decorator-polyfill` | 1.0.2 | ✅ |
-| `ember-can` | 8.0.0 | ✅ |
-| `ember-changeset` | latest | ✅ |
-| `ember-cli` | 7.1.0 | ✅ |
-| `ember-cli-app-version` | 7.0.0 | ✅ |
-| `ember-cli-autoprefixer` | latest | ✅ |
-| `ember-cli-babel` | 8.3.1 | ✅ |
-| `ember-cli-babel-plugin-helpers` | 1.1.1 | ✅ |
-| `ember-cli-broccoli-sane-watcher` | 3.0.0 | ✅ |
-| `ember-cli-build-config-editor` | 0.5.1 | ✅ |
-| `ember-cli-cjs-transform` | 2.0.0 | ✅ |
-| `ember-cli-clean-css` | latest | ✅ |
-| `ember-cli-code-coverage` | latest | ✅ |
-| `ember-cli-content-security-policy` | 2.0.3 | ✅ |
-| `ember-cli-copy-dereference` | latest | ✅ |
-| `ember-cli-dependency-checker` | 3.3.3 | ✅ |
-| `ember-cli-dependency-lint` | 2.0.1 | ✅ |
-| `ember-cli-deploy` | latest | ✅ |
-| `ember-cli-deploy-build` | 3.0.0 | ✅ |
-| `ember-cli-deploy-display-revisions` | 3.0.0 | ✅ |
-| `ember-cli-deploy-gzip` | 3.0.0 | ✅ |
-| `ember-cli-deploy-plugin` | latest | ✅ |
-| `ember-cli-deploy-progress` | latest | ✅ |
-| `ember-cli-deploy-revision-data` | 3.0.0 | ✅ |
-| `ember-cli-deploy-s3` | 5.0.1 | ✅ |
-| `ember-cli-deploy-s3-index` | 4.0.3 | ✅ |
-| `ember-cli-deprecation-workflow` | latest | ✅ |
-| `ember-cli-dotenv` | 4.0.0 | ✅ |
-| `ember-cli-eslint` | 5.1.0 | ✅ |
-| `ember-cli-fastboot` | 4.1.5 | ✅ |
-| `ember-cli-flash` | latest | ✅ |
-| `ember-cli-get-component-path-option` | 1.0.0 | ✅ |
-| `ember-cli-get-dependency-depth` | 1.0.0 | ✅ |
-| `ember-cli-htmlbars` | 7.0.1 | ✅ |
-| `ember-cli-htmlbars-inline-precompile` | 3.0.2 | ✅ |
-| `ember-cli-import-polyfill` | 0.2.0 | ✅ |
-| `ember-cli-inject-live-reload` | 2.1.0 | ✅ |
-| `ember-cli-is-package-missing` | 1.0.0 | ✅ |
-| `ember-cli-legacy-blueprints` | 0.2.1 | ✅ |
-| `ember-cli-lodash-subset` | 2.0.1 | ✅ |
-| `ember-cli-mirage` | latest | ✅ |
-| `ember-cli-moment-shim` | latest | ✅ |
-| `ember-cli-node-assets` | 0.2.2 | ✅ |
-| `ember-cli-normalize-entity-name` | 1.0.0 | ✅ |
-| `ember-cli-page-object` | latest | ✅ |
-| `ember-cli-path-utils` | 1.0.0 | ✅ |
-| `ember-cli-postcss` | latest | ✅ |
-| `ember-cli-preprocess-registry` | 5.0.1 | ✅ |
-| `ember-cli-qunit` | latest | ✅ |
-| `ember-cli-release` | 1.0.0-beta.2 | ✅ |
-| `ember-cli-sass` | latest | ✅ |
-| `ember-cli-shims` | latest | ✅ |
-| `ember-cli-showdown` | 10.0.0 | ✅ |
-| `ember-cli-sri` | 2.1.1 | ✅ |
-| `ember-cli-string-helpers` | latest | ✅ |
-| `ember-cli-string-utils` | 1.1.0 | ✅ |
-| `ember-cli-template-lint` | 2.0.2 | ✅ |
-| `ember-cli-terser` | latest | ✅ |
-| `ember-cli-test-info` | 1.0.0 | ✅ |
-| `ember-cli-test-loader` | 3.1.0 | ✅ |
-| `ember-cli-typescript` | latest | ✅ |
-| `ember-cli-typescript-blueprint-polyfill` | latest | ✅ |
-| `ember-cli-typescript-blueprints` | 3.0.0 | ✅ |
-| `ember-cli-uglify` | latest | ✅ |
-| `ember-cli-valid-component-name` | latest | ✅ |
-| `ember-cli-version-checker` | 5.1.2 | ✅ |
-| `ember-click-outside` | 6.1.1 | ✅ |
-| `@ember-compat/tracked-built-ins` | 0.9.1 | ✅ |
-| `ember-compatibility-helpers` | 1.2.7 | ✅ |
-| `ember-concurrency` | 5.2.0 | ✅ |
-| `ember-concurrency-decorators` | 2.0.3 | ✅ |
-| `ember-cookies` | 1.3.0 | ✅ |
-| `ember-copy` | 2.0.1 | ✅ |
-| `ember-cp-validations` | latest | ✅ |
-| `ember-css-modules` | 3.0.0 | ✅ |
-| `ember-css-url` | 1.0.0 | ✅ |
-| `ember-curry-component` | 0.5.0 | ✅ |
-| `ember-data` | 5.8.2 | ✅ |
-| `ember-data-model-fragments` | 8.0.2 | ✅ |
-| `ember-data-resources` | 5.3.2 | ✅ |
-| `@ember-data/adapter` | latest | ✅ |
-| `@ember-data/canary-features` | latest | ✅ |
-| `@ember-data/debug` | latest | ✅ |
-| `@ember-data/graph` | latest | ✅ |
-| `@ember-data/json-api` | latest | ✅ |
-| `@ember-data/legacy-compat` | latest | ✅ |
-| `@ember-data/model` | latest | ✅ |
-| `@ember-data/private-build-infra` | 5.3.3 | ✅ |
-| `@ember-data/record-data` | latest | ✅ |
-| `@ember-data/request` | latest | ✅ |
-| `@ember-data/request-utils` | latest | ✅ |
-| `@ember-data/rfc395-data` | 0.0.4 | ✅ |
-| `@ember-data/serializer` | 5.8.2 | ✅ |
-| `@ember-data/store` | latest | ✅ |
-| `@ember-data/tracking` | latest | ✅ |
-| `ember-decorators` | 7.0.0 | ✅ |
-| `@ember-decorators/component` | 7.0.0 | ✅ |
-| `@ember-decorators/utils` | latest | ✅ |
-| `ember-destroyable-polyfill` | latest | ✅ |
-| `ember-disable-prototype-extensions` | 1.1.3 | ✅ |
-| `ember-element-helper` | 0.8.8 | ✅ |
-| `ember-engines` | 0.13.1 | ✅ |
-| `ember-eslint-parser` | 0.14.4 | ✅ |
-| `ember-event-helpers` | 0.1.1 | ✅ |
-| `ember-exam` | 10.1.0 | ✅ |
-| `ember-export-application-global` | latest | ✅ |
-| `ember-factory-for-polyfill` | latest | ✅ |
-| `ember-fetch` | 8.1.2 | ✅ |
-| `ember-file-upload` | 10.1.0 | ✅ |
-| `ember-focus-trap` | latest | ✅ |
-| `ember-functions-as-helper-polyfill` | latest | ✅ |
-| `ember-get-config` | 2.1.1 | ✅ |
-| `ember-getowner-polyfill` | latest | ✅ |
-| `ember-href-to` | 5.1.1 | ✅ |
-| `ember-in-element-polyfill` | latest | ✅ |
-| `ember-in-viewport` | latest | ✅ |
-| `ember-inflector` | 6.0.0 | ✅ |
-| `ember-inline-svg` | 1.0.1 | ✅ |
-| `ember-intl` | 8.4.0 | ✅ |
-| `@ember-intl/broccoli-cldr-data` | 3.1.1 | ✅ |
-| `@ember-intl/formatjs-extract-cldr-data` | 6.1.0 | ✅ |
-| `ember-keyboard` | latest | ✅ |
-| `ember-lifeline` | latest | ✅ |
-| `ember-link` | 3.5.0 | ✅ |
-| `ember-load-initializers` | 3.0.1 | ✅ |
-| `ember-lodash` | 4.19.5 | ✅ |
-| `ember-macro-helpers` | 4.2.2 | ✅ |
-| `ember-math-helpers` | latest | ✅ |
-| `ember-maybe-import-regenerator` | latest | ✅ |
-| `ember-maybe-in-element` | latest | ✅ |
-| `ember-mirage` | 0.4.3 | ✅ |
-| `ember-modal-dialog` | 5.0.0 | ✅ |
-| `ember-modifier` | 4.3.0 | ✅ |
-| `ember-modifier-manager-polyfill` | latest | ✅ |
-| `ember-modify-based-class-resource` | 1.1.2 | ✅ |
-| `ember-moment` | latest | ✅ |
-| `ember-named-blocks-polyfill` | 0.2.5 | ✅ |
-| `ember-native-dom-helpers` | 0.7.0 | ✅ |
-| `ember-on-helper` | 0.1.0 | ✅ |
-| `ember-one-way-controls` | latest | ✅ |
-| `ember-page-title` | latest | ✅ |
-| `ember-popper` | 0.11.3 | ✅ |
-| `ember-power-calendar` | latest | ✅ |
-| `ember-power-calendar-moment` | 1.0.2 | ✅ |
-| `ember-power-select` | 9.0.1 | ✅ |
-| `ember-qunit` | 9.1.0 | ✅ |
-| `ember-radio-button` | 2.0.1 | ✅ |
-| `ember-raf-scheduler` | 0.5.2 | ✅ |
-| `ember-ref-bucket` | 5.0.8 | ✅ |
-| `ember-render-helpers` | 3.0.2 | ✅ |
-| `ember-require-module` | 0.4.0 | ✅ |
-| `ember-resize-observer-service` | 1.1.0 | ✅ |
-| `ember-resolver` | 13.2.0 | ✅ |
-| `ember-resources` | latest | ✅ |
-| `ember-responsive` | 5.0.0 | ✅ |
-| `ember-rfc176-data` | 0.3.18 | ✅ |
-| `ember-route-action-helper` | 2.0.8 | ✅ |
-| `ember-route-template` | 1.0.3 | ✅ |
-| `ember-router-generator` | 2.0.0 | ✅ |
-| `ember-router-helpers` | 1.0.1 | ✅ |
-| `ember-runtime-enumerable-includes-polyfill` | latest | ✅ |
-| `ember-set-helper` | latest | ✅ |
-| `ember-simple-auth` | latest | ✅ |
-| `ember-sinon` | latest | ✅ |
-| `ember-sinon-qunit` | latest | ✅ |
-| `ember-sortable` | 5.3.4 | ✅ |
-| `ember-source` | 7.1.0 | ✅ |
-| `ember-source-channel-url` | 3.0.0 | ✅ |
-| `ember-stargate` | 1.0.2 | ✅ |
-| `ember-style-modifier` | 4.6.0 | ✅ |
-| `ember-svg-jar` | latest | ✅ |
-| `ember-template-compiler` | latest | ✅ |
-| `ember-template-imports` | 4.4.0 | ✅ |
-| `ember-template-lint` | 7.9.3 | ✅ |
-| `ember-template-lint-plugin-prettier` | 5.0.0 | ✅ |
-| `@ember-template-lint/todo-utils` | 11.0.0 | ✅ |
-| `ember-template-recast` | 6.1.5 | ✅ |
-| `ember-test-helpers` | 0.6.3 | ✅ |
-| `ember-test-selectors` | 7.1.0 | ✅ |
-| `ember-test-waiters` | latest | ✅ |
-| `ember-tether` | 3.1.1 | ✅ |
-| `ember-text-measurer` | 0.6.0 | ✅ |
-| `ember-this-fallback` | 0.4.0 | ✅ |
-| `@ember-tooling/blueprint-blueprint` | latest | ✅ |
-| `@ember-tooling/blueprint-model` | latest | ✅ |
-| `@ember-tooling/classic-build-addon-blueprint` | latest | ✅ |
-| `@ember-tooling/classic-build-app-blueprint` | 7.1.0 | ✅ |
-| `ember-tooltips` | 4.0.0 | ✅ |
-| `ember-tracked-storage-polyfill` | 1.0.1 | ✅ |
-| `ember-truth-helpers` | 5.0.0 | ✅ |
-| `ember-try` | 4.0.0 | ✅ |
-| `ember-try-config` | 4.0.0 | ✅ |
-| `ember-uuid` | 2.1.0 | ✅ |
-| `ember-validators` | 5.0.0 | ✅ |
-| `ember-weakmap` | 3.3.2 | ✅ |
-| `ember-window-mock` | latest | ✅ |
-| `ember-wormhole` | latest | ✅ |
-| `@ember/app-blueprint` | latest | ✅ |
-| `@ember/edition-utils` | 1.2.0 | ✅ |
-| `@ember/jquery` | latest | ✅ |
-| `@ember/legacy-built-in-components` | 0.5.0 | ✅ |
-| `@ember/optional-features` | 3.0.0 | ✅ |
-| `@ember/ordered-set` | latest | ✅ |
-| `@ember/render-modifiers` | 4.0.0 | ✅ |
-| `@ember/string` | 4.0.1 | ✅ |
-| `@ember/test-helpers` | 5.4.3 | ✅ |
-| `@ember/test-waiters` | 4.1.2 | ✅ |
-| `embla-carousel` | latest | ✅ |
-| `embla-carousel-auto-height` | 8.6.0 | ✅ |
-| `embla-carousel-auto-scroll` | 8.6.0 | ✅ |
-| `embla-carousel-autoplay` | 8.6.0 | ✅ |
-| `embla-carousel-class-names` | 8.6.0 | ✅ |
-| `embla-carousel-fade` | latest | ✅ |
-| `embla-carousel-react` | latest | ✅ |
-| `embla-carousel-reactive-utils` | latest | ✅ |
-| `embla-carousel-svelte` | latest | ✅ |
-| `embla-carousel-vue` | 8.6.0 | ✅ |
-| `embla-carousel-wheel-gestures` | 8.1.0 | ✅ |
-| `emblor` | 1.4.8 | ✅ |
-| `@embroider/addon-dev` | 8.3.1 | ✅ |
-| `@embroider/addon-shim` | 1.10.3 | ✅ |
-| `@embroider/babel-loader-9` | latest | ✅ |
-| `@embroider/compat` | 4.1.21 | ✅ |
-| `@embroider/core` | 4.6.2 | ✅ |
-| `@embroider/hbs-loader` | latest | ✅ |
-| `@embroider/macros` | 1.20.5 | ✅ |
-| `@embroider/reverse-exports` | 0.2.0 | ✅ |
-| `@embroider/router` | latest | ✅ |
-| `@embroider/shared-internals` | latest | ✅ |
-| `@embroider/test-setup` | 4.0.0 | ✅ |
-| `@embroider/util` | 1.13.5 | ✅ |
-| `@embroider/vite` | 1.7.8 | ✅ |
-| `@embroider/webpack` | latest | ✅ |
-| `eme-encryption-scheme-polyfill` | 2.2.3 | ✅ |
-| `emery` | 1.4.4 | ✅ |
-| `emit-function` | latest | ✅ |
-| `emits` | 3.0.0 | ✅ |
-| `emitter` | 0.0.5 | ✅ |
-| `emitter-component` | 2.0.0 | ✅ |
-| `emitter-listener` | latest | ✅ |
-| `emitter-mixin` | 0.0.3 | ✅ |
-| `emitter-steward` | latest | ✅ |
-| `emittery` | latest | ✅ |
-| `eml-parse-js` | 1.2.0-beta.1 | ✅ |
-| `emmet` | latest | ✅ |
-| `@emmetio/abbreviation` | 2.3.3 | ✅ |
-| `@emmetio/css-abbreviation` | latest | ✅ |
-| `@emmetio/css-parser` | latest | ✅ |
-| `@emmetio/extract-abbreviation` | latest | ✅ |
-| `@emmetio/html-matcher` | latest | ✅ |
-| `@emmetio/math-expression` | 1.0.5 | ✅ |
-| `@emmetio/scanner` | 1.0.4 | ✅ |
-| `@emmetio/stream-reader` | latest | ✅ |
-| `@emmetio/stream-reader-utils` | latest | ✅ |
-| `emnapi` | 1.11.2 | ✅ |
-| `@emnapi/core` | latest | ✅ |
-| `@emnapi/runtime` | latest | ✅ |
-| `@emnapi/wasi-threads` | latest | ✅ |
-| `emoji-data-css` | latest | ✅ |
-| `emoji-datasource` | 16.0.0 | ✅ |
-| `emoji-datasource-apple` | latest | ✅ |
-| `emoji-datasource-google` | 16.0.0 | ✅ |
-| `emoji-flags` | latest | ✅ |
-| `emoji-js` | latest | ✅ |
-| `emoji-mart` | 5.6.0 | ✅ |
-| `emoji-mart-lite` | 0.6.1 | ✅ |
-| `emoji-mart-vue-fast` | latest | ✅ |
-| `@emoji-mart/data` | 1.2.1 | ✅ |
-| `@emoji-mart/react` | latest | ✅ |
-| `emoji-name-map` | latest | ✅ |
-| `emoji-picker-element` | 1.29.1 | ✅ |
-| `emoji-picker-react` | 4.19.1 | ✅ |
-| `emoji-regex` | latest | ✅ |
-| `emoji-regex-xs` | latest | ✅ |
-| `emoji-strip` | 1.0.1 | ✅ |
-| `emoji-toolkit` | 10.0.0 | ✅ |
-| `emoji-unicode` | 2.0.2 | ✅ |
-| `emojibase` | latest | ✅ |
-| `emojibase-data` | 17.0.0 | ✅ |
-| `emojibase-regex` | latest | ✅ |
-| `emojic` | latest | ✅ |
-| `emojilib` | latest | ✅ |
-| `emojione` | 4.5.0 | ✅ |
-| `emojis-list` | latest | ✅ |
-| `emoticon` | 4.1.0 | ✅ |
-| `emotion` | 11.0.0 | ✅ |
-| `emotion-normalize` | latest | ✅ |
-| `emotion-reset` | 3.0.1 | ✅ |
-| `emotion-rgba` | 0.0.12 | ✅ |
-| `emotion-server` | latest | ✅ |
-| `emotion-theming` | 11.0.0 | ✅ |
-| `@emotion/babel-plugin` | latest | ✅ |
-| `@emotion/babel-plugin-jsx-pragmatic` | 0.3.0 | ✅ |
-| `@emotion/babel-preset-css-prop` | 11.12.0 | ✅ |
-| `@emotion/babel-utils` | 0.6.10 | ✅ |
-| `@emotion/cache` | latest | ✅ |
-| `@emotion/core` | latest | ✅ |
-| `@emotion/css` | latest | ✅ |
-| `@emotion/css-prettifier` | latest | ✅ |
-| `@emotion/eslint-plugin` | 11.12.0 | ✅ |
-| `@emotion/hash` | latest | ✅ |
-| `@emotion/is-prop-valid` | latest | ✅ |
-| `@emotion/jest` | latest | ✅ |
-| `@emotion/memoize` | latest | ✅ |
-| `@emotion/native` | latest | ✅ |
-| `@emotion/primitives-core` | 11.13.2 | ✅ |
-| `@emotion/provider` | 0.11.2 | ✅ |
-| `@emotion/react` | 11.14.0 | ✅ |
-| `@emotion/serialize` | latest | ✅ |
-| `@emotion/server` | 11.11.0 | ✅ |
-| `@emotion/sheet` | latest | ✅ |
-| `@emotion/styled` | 11.14.1 | ✅ |
-| `@emotion/styled-base` | 11.0.0 | ✅ |
-| `@emotion/stylis` | latest | ✅ |
-| `@emotion/unitless` | latest | ✅ |
-| `@emotion/use-insertion-effect-with-fallbacks` | latest | ✅ |
-| `@emotion/utils` | latest | ✅ |
-| `@emotion/weak-memoize` | latest | ✅ |
-| `empathic` | latest | ✅ |
-| `emphasize` | 7.0.0 | ✅ |
-| `@empiricalrun/llm` | latest | ✅ |
-| `empower` | 1.3.1 | ✅ |
-| `empower-assert` | 2.0.0 | ✅ |
-| `empower-core` | latest | ✅ |
-| `empty` | latest | ✅ |
-| `empty-dir` | latest | ✅ |
-| `empty-module` | latest | ✅ |
-| `empty-npm-package` | 1.0.0 | ✅ |
-| `emscripten-wasm-loader` | 3.0.3 | ✅ |
-| `@emurgo/cardano-serialization-lib-browser` | 15.0.3 | ✅ |
-| `@emurgo/cardano-serialization-lib-nodejs` | 15.0.3 | ✅ |
-| `@emurgo/cip14-js` | 3.0.1 | ✅ |
-| `en-inflectors` | 1.0.12 | ✅ |
-| `en-route` | latest | ✅ |
-| `en-stemmer` | 1.0.3 | ✅ |
-| `enable` | latest | ✅ |
-| `enabled` | latest | ✅ |
-| `@enact/core` | latest | ✅ |
-| `@enact/i18n` | 5.5.2 | ✅ |
-| `@enact/webos` | latest | ✅ |
-| `enc-utils` | 3.0.0 | ✅ |
-| `encodable` | latest | ✅ |
-| `@encodable/color` | latest | ✅ |
-| `@encodable/format` | latest | ✅ |
-| `@encodable/registry` | latest | ✅ |
-| `encode-registry` | latest | ✅ |
-| `encode-utf8` | latest | ✅ |
-| `encode32` | 1.1.0 | ✅ |
-| `encodeurl` | latest | ✅ |
-| `encoding` | latest | ✅ |
-| `encoding-down` | latest | ✅ |
-| `encoding-japanese` | latest | ✅ |
-| `encoding-negotiator` | latest | ✅ |
-| `encoding-sniffer` | latest | ✅ |
-| `encodr` | 1.4.1 | ✅ |
-| `encore.dev` | 1.57.13 | ✅ |
-| `encrypt-storage` | latest | ✅ |
-| `encrypted-attr` | 1.1.0 | ✅ |
-| `end-of-stream` | latest | ✅ |
-| `end-or-error` | latest | ✅ |
-| `end-stream` | latest | ✅ |
-| `end-with` | 1.0.2 | ✅ |
-| `@endemolshinegroup/cosmiconfig-typescript-loader` | 3.0.2 | ✅ |
-| `endent` | latest | ✅ |
-| `endian-reader` | 0.3.0 | ✅ |
-| `endian-toggle` | 0.0.0 | ✅ |
-| `@endo/base64` | 1.1.1 | ✅ |
-| `@endo/cache-map` | latest | ✅ |
-| `@endo/captp` | latest | ✅ |
-| `@endo/cjs-module-analyzer` | 1.0.11 | ✅ |
-| `@endo/common` | latest | ✅ |
-| `@endo/compartment-mapper` | 2.3.0 | ✅ |
-| `@endo/env-options` | 1.1.11 | ✅ |
-| `@endo/errors` | latest | ✅ |
-| `@endo/eventual-send` | latest | ✅ |
-| `@endo/exo` | latest | ✅ |
-| `@endo/far` | 1.1.14 | ✅ |
-| `@endo/immutable-arraybuffer` | 1.1.2 | ✅ |
-| `@endo/import-bundle` | latest | ✅ |
-| `@endo/init` | latest | ✅ |
-| `@endo/lockdown` | 1.0.19 | ✅ |
-| `@endo/marshal` | latest | ✅ |
-| `@endo/module-source` | latest | ✅ |
-| `@endo/nat` | latest | ✅ |
-| `@endo/pass-style` | latest | ✅ |
-| `@endo/path-compare` | latest | ✅ |
-| `@endo/patterns` | latest | ✅ |
-| `@endo/promise-kit` | latest | ✅ |
-| `@endo/stream` | 1.3.1 | ✅ |
-| `@endo/trampoline` | latest | ✅ |
-| `@endo/where` | latest | ✅ |
-| `@endo/zip` | latest | ✅ |
-| `endpoint` | 0.4.5 | ✅ |
-| `endpoint-utils` | latest | ✅ |
-| `ends-with` | 1.0.1 | ✅ |
-| `@energycap/energycap-sdk-angular` | 8.2607.200-ECAP-34623-Watts-Reporting-Formatting-20260722-1855 | ✅ |
-| `enforce-unique` | latest | ✅ |
-| `engine` | latest | ✅ |
-| `engine-base` | latest | ✅ |
-| `engine-cache` | latest | ✅ |
-| `engine-utils` | latest | ✅ |
-| `engine.io` | latest | ✅ |
-| `engine.io-client` | 6.6.6 | ✅ |
-| `engine.io-parser` | 5.2.3 | ✅ |
-| `enhance-visitors` | 1.0.0 | ✅ |
-| `enhanced-resolve` | latest | ✅ |
-| `@eniblock/contracts` | 1.2.0 | ✅ |
-| `enigma.js` | latest | ✅ |
-| `enjoi` | 9.0.1 | ✅ |
-| `@enonic/fnv-plus` | latest | ✅ |
-| `@enovaui/core-tokens` | 3.4.0 | ✅ |
-| `@enovaui/webos-tokens` | 3.4.0 | ✅ |
-| `enqueue` | 1.0.2 | ✅ |
-| `enquire-js` | 0.2.1 | ✅ |
-| `enquire.js` | 2.1.6 | ✅ |
-| `enquirer` | 2.4.1 | ✅ |
-| `@ensdomains/address-encoder` | latest | ✅ |
-| `@ensdomains/content-hash` | latest | ✅ |
-| `@ensdomains/ens` | latest | ✅ |
-| `@ensdomains/ensjs` | latest | ✅ |
-| `@ensdomains/resolver` | 0.3.1 | ✅ |
-| `ensure-array` | latest | ✅ |
-| `ensure-error` | 5.0.0 | ✅ |
-| `ensure-posix-path` | 1.1.1 | ✅ |
-| `ensure-type` | 1.5.1 | ✅ |
-| `ent` | latest | ✅ |
-| `ent-framework` | latest | ✅ |
-| `entities` | latest | ✅ |
-| `entrijs` | latest | ✅ |
-| `enum` | latest | ✅ |
-| `enum-values` | 1.2.1 | ✅ |
-| `enumerate-devices` | 1.1.1 | ✅ |
-| `enumify` | latest | ✅ |
-| `env` | 0.0.2 | ✅ |
-| `env-ci` | latest | ✅ |
-| `env-cmd` | 11.0.0 | ✅ |
-| `env-dot-prop` | 3.0.0 | ✅ |
-| `env-editor` | latest | ✅ |
-| `env-paths` | latest | ✅ |
-| `env-schema` | 7.0.0 | ✅ |
-| `env-string` | latest | ✅ |
-| `env-var` | latest | ✅ |
-| `env-variable` | 0.0.6 | ✅ |
-| `envalid` | latest | ✅ |
-| `envar` | 2.0.0 | ✅ |
-| `envconf` | 1.1.0 | ✅ |
-| `@envelop/apollo-server-errors` | 9.1.1 | ✅ |
-| `@envelop/core` | latest | ✅ |
-| `@envelop/depth-limit` | latest | ✅ |
-| `@envelop/disable-introspection` | 9.1.1 | ✅ |
-| `@envelop/extended-validation` | latest | ✅ |
-| `@envelop/filter-operation-type` | 9.1.1 | ✅ |
-| `@envelop/generic-auth` | latest | ✅ |
-| `@envelop/graphql-jit` | 11.1.1 | ✅ |
-| `@envelop/graphql-modules` | 9.1.1 | ✅ |
-| `@envelop/instrumentation` | latest | ✅ |
-| `@envelop/instruments` | 1.0.0 | ✅ |
-| `@envelop/on-resolve` | 7.1.1 | ✅ |
-| `@envelop/opentelemetry` | latest | ✅ |
-| `@envelop/parser-cache` | latest | ✅ |
-| `@envelop/prometheus` | latest | ✅ |
-| `@envelop/rate-limiter` | latest | ✅ |
-| `@envelop/response-cache` | latest | ✅ |
-| `@envelop/sentry` | 15.1.1 | ✅ |
-| `@envelop/statsd` | 8.1.1 | ✅ |
-| `@envelop/types` | latest | ✅ |
-| `@envelop/validation-cache` | 10.1.1 | ✅ |
-| `envfile` | 7.1.0 | ✅ |
-| `envify` | 4.1.0 | ✅ |
-| `envinfo` | latest | ✅ |
-| `environment` | 1.1.0 | ✅ |
-| `envix` | latest | ✅ |
-| `envsafe` | 2.0.3 | ✅ |
-| `envsub` | latest | ✅ |
-| `enzyme` | latest | ✅ |
-| `enzyme-adapter-react-15` | 1.4.4 | ✅ |
-| `enzyme-adapter-react-16` | 1.15.8 | ✅ |
-| `enzyme-adapter-utils` | 1.14.2 | ✅ |
-| `enzyme-matchers` | 7.1.2 | ✅ |
-| `enzyme-react-intl` | 2.0.6 | ✅ |
-| `enzyme-shallow-equal` | latest | ✅ |
-| `enzyme-to-json` | 3.6.2 | ✅ |
-| `eol` | latest | ✅ |
-| `eonasdan-bootstrap-datetimepicker` | 4.17.49 | ✅ |
-| `@eonasdan/tempus-dominus` | 6.10.4 | ✅ |
-| `eosjs` | 22.1.0 | ✅ |
-| `eosjs-ecc` | 4.0.7 | ✅ |
-| `ep_author_neat2` | 2.0.56 | ✅ |
-| `ep_markdown` | 12.0.23 | ✅ |
-| `epic-spinners` | 2.0.0 | ✅ |
-| `@epic-web/cachified` | latest | ✅ |
-| `@epic-web/client-hints` | 1.3.9 | ✅ |
-| `@epic-web/invariant` | latest | ✅ |
-| `@epic-web/remember` | latest | ✅ |
-| `@epic-web/totp` | 4.0.1 | ✅ |
-| `epipebomb` | 1.0.0 | ✅ |
-| `@eppo/buffer` | latest | ✅ |
-| `@eppo/js-client-sdk` | 3.18.0 | ✅ |
-| `@eppo/js-client-sdk-common` | 5.0.0 | ✅ |
-| `@eppo/node-server-sdk` | latest | ✅ |
-| `epub2` | 3.0.2 | ✅ |
-| `epubjs` | 0.3.93 | ✅ |
-| `equal-length` | 1.0.1 | ✅ |
-| `equals` | 1.0.5 | ✅ |
-| `equation-parser` | 1.0.0 | ✅ |
-| `equation-resolver` | 1.0.0 | ✅ |
-| `@equilab/definitions` | 1.4.18 | ✅ |
-| `@equinor/eds-core-react` | 2.6.1 | ✅ |
-| `@equinor/eds-icons` | 1.5.1 | ✅ |
-| `@equinor/eds-tokens` | 2.3.1 | ✅ |
-| `@equinor/eds-utils` | 2.2.1 | ✅ |
-| `equivalent-key-map` | latest | ✅ |
-| `erb` | 1.3.3 | ✅ |
-| `@ericblade/quagga2` | latest | ✅ |
-| `@ericcornelissen/bash-parser` | latest | ✅ |
-| `err` | 2.1.13 | ✅ |
-| `err-code` | latest | ✅ |
-| `errlop` | 8.5.0 | ✅ |
-| `errno` | latest | ✅ |
-| `error` | latest | ✅ |
-| `error-callsites` | latest | ✅ |
-| `error-cause` | latest | ✅ |
-| `error-causes` | latest | ✅ |
-| `error-ex` | latest | ✅ |
-| `error-inject` | 1.0.0 | ✅ |
-| `error-kid` | latest | ✅ |
-| `error-overlay-webpack-plugin` | latest | ✅ |
-| `error-polyfill` | 0.1.3 | ✅ |
-| `error-stack-parser` | latest | ✅ |
-| `error-stack-parser-es` | latest | ✅ |
-| `error-symbol` | 0.1.0 | ✅ |
-| `errorhandler` | latest | ✅ |
-| `errors` | 0.3.0 | ✅ |
-| `errorstacks` | 2.4.2 | ✅ |
-| `errs` | latest | ✅ |
-| `errto` | 0.2.1 | ✅ |
-| `errx` | 0.1.0 | ✅ |
-| `ert` | 1.0.1 | ✅ |
-| `eruda` | latest | ✅ |
-| `es-abstract` | latest | ✅ |
-| `es-aggregate-error` | latest | ✅ |
-| `es-array-method-boxes-properly` | latest | ✅ |
-| `es-check` | 9.6.4 | ✅ |
-| `es-class` | 2.1.1 | ✅ |
-| `es-content-type` | 0.1.0 | ✅ |
-| `es-cookie` | 1.5.0 | ✅ |
-| `es-define-property` | latest | ✅ |
-| `es-errors` | latest | ✅ |
-| `es-escape-html` | 0.1.1 | ✅ |
-| `es-fresh` | 0.0.11 | ✅ |
-| `es-get-iterator` | 1.1.3 | ✅ |
-| `es-hangul` | 2.4.0 | ✅ |
-| `es-html-parser` | 0.3.1 | ✅ |
-| `es-iterator-helpers` | latest | ✅ |
-| `@es-joy/jsdoccomment` | latest | ✅ |
-| `@es-joy/resolve.exports` | 1.2.0 | ✅ |
-| `es-lookup-scope` | latest | ✅ |
-| `es-main` | latest | ✅ |
-| `es-map` | latest | ✅ |
-| `es-mime-types` | 0.1.4 | ✅ |
-| `es-module-lexer` | 2.3.1 | ✅ |
-| `es-module-shims` | latest | ✅ |
-| `es-object-atoms` | latest | ✅ |
-| `es-set` | latest | ✅ |
-| `es-set-tostringtag` | latest | ✅ |
-| `es-shim-unscopables` | latest | ✅ |
-| `es-to-primitive` | latest | ✅ |
-| `es-toolkit` | latest | ✅ |
-| `es-value-fixtures` | 1.7.1 | ✅ |
-| `es-vary` | 0.1.2 | ✅ |
-| `es2015-i18n-tag` | 1.6.1 | ✅ |
-| `es3ify` | 0.2.2 | ✅ |
-| `es5-ext` | latest | ✅ |
-| `es5-imcompatible-versions` | 0.1.90 | ✅ |
-| `es5-shim` | 4.6.7 | ✅ |
-| `es6-collections` | latest | ✅ |
-| `es6-denodeify` | 0.1.5 | ✅ |
-| `es6-error` | latest | ✅ |
-| `es6-iterator` | latest | ✅ |
-| `es6-map` | latest | ✅ |
-| `es6-mapify` | 1.2.0 | ✅ |
-| `es6-object-assign` | latest | ✅ |
-| `es6-promise` | latest | ✅ |
-| `es6-promise-plugin` | latest | ✅ |
-| `es6-promise-polyfill` | latest | ✅ |
-| `es6-promise-pool` | 2.5.0 | ✅ |
-| `es6-promisify` | latest | ✅ |
-| `es6-set` | latest | ✅ |
-| `es6-shim` | latest | ✅ |
-| `es6-symbol` | latest | ✅ |
-| `es6-template-regex` | 1.0.0 | ✅ |
-| `es6-template-strings` | latest | ✅ |
-| `es6-templates` | latest | ✅ |
-| `es6-weak-map` | latest | ✅ |
-| `es6template` | 1.0.5 | ✅ |
-| `es7-object-polyfill` | 1.0.1 | ✅ |
-| `es7-shim` | latest | ✅ |
-| `esanimate` | 2.0.0 | ✅ |
-| `esast-util-from-estree` | 2.0.0 | ✅ |
-| `esast-util-from-js` | 2.0.1 | ✅ |
-| `esbuild` | 0.28.1 | ✅ |
-| `esbuild-android-64` | 0.15.18 | ✅ |
-| `esbuild-android-arm64` | 0.15.18 | ✅ |
-| `esbuild-code-inspector-plugin` | 1.0.5 | ✅ |
-| `esbuild-copy-static-files` | 0.1.0 | ✅ |
-| `esbuild-css-modules-plugin` | 3.1.5 | ✅ |
-| `esbuild-freebsd-arm64` | 0.15.18 | ✅ |
-| `esbuild-jest` | 0.5.0 | ✅ |
-| `@esbuild-kit/core-utils` | latest | ✅ |
-| `@esbuild-kit/esm-loader` | latest | ✅ |
-| `esbuild-linux-64` | 0.15.18 | ✅ |
-| `esbuild-linux-arm` | 0.15.18 | ✅ |
-| `esbuild-linux-arm64` | 0.15.18 | ✅ |
-| `esbuild-linux-ppc64le` | 0.15.18 | ✅ |
-| `esbuild-linux-riscv64` | 0.15.18 | ✅ |
-| `esbuild-loader` | 4.5.0 | ✅ |
-| `esbuild-netbsd-64` | 0.15.18 | ✅ |
-| `esbuild-node-externals` | 1.23.1 | ✅ |
-| `esbuild-node-tsc` | 2.0.5 | ✅ |
-| `esbuild-openbsd-64` | 0.15.18 | ✅ |
-| `esbuild-plugin-alias` | 0.2.1 | ✅ |
-| `esbuild-plugin-babel` | latest | ✅ |
-| `esbuild-plugin-browserslist` | 4.0.0 | ✅ |
-| `esbuild-plugin-clean` | 1.0.1 | ✅ |
-| `esbuild-plugin-copy` | 2.1.1 | ✅ |
-| `esbuild-plugin-d.ts` | 2.0.1 | ✅ |
-| `esbuild-plugin-es5` | 2.1.1 | ✅ |
-| `esbuild-plugin-external-global` | 1.0.1 | ✅ |
-| `esbuild-plugin-ignore` | 1.1.1 | ✅ |
-| `esbuild-plugin-import-glob` | latest | ✅ |
-| `esbuild-plugin-import-pattern` | 0.1.0 | ✅ |
-| `esbuild-plugin-less` | latest | ✅ |
-| `esbuild-plugin-lodash` | 1.2.0 | ✅ |
-| `esbuild-plugin-manifest` | 1.0.5 | ✅ |
-| `esbuild-plugin-pino` | 2.3.3 | ✅ |
-| `esbuild-plugin-polyfill-node` | latest | ✅ |
-| `esbuild-plugin-react-virtualized` | latest | ✅ |
-| `esbuild-plugin-replace` | latest | ✅ |
-| `esbuild-plugin-solid` | latest | ✅ |
-| `esbuild-plugin-stimulus` | latest | ✅ |
-| `esbuild-plugin-svgr` | 3.1.1 | ✅ |
-| `esbuild-plugin-tailwindcss` | 2.2.0 | ✅ |
-| `esbuild-plugin-text-replace` | latest | ✅ |
-| `esbuild-plugin-tsc` | 0.6.0 | ✅ |
-| `esbuild-plugin-umd-wrapper` | 3.0.0 | ✅ |
-| `esbuild-plugin-vue3` | latest | ✅ |
-| `esbuild-plugin-wasm` | latest | ✅ |
-| `esbuild-plugins-node-modules-polyfill` | latest | ✅ |
-| `@esbuild-plugins/node-globals-polyfill` | 0.2.3 | ✅ |
-| `@esbuild-plugins/node-modules-polyfill` | 0.2.2 | ✅ |
-| `@esbuild-plugins/node-resolve` | 0.2.2 | ✅ |
-| `@esbuild-plugins/tsconfig-paths` | latest | ✅ |
-| `esbuild-postcss` | 0.0.4 | ✅ |
-| `esbuild-rails` | latest | ✅ |
-| `esbuild-register` | latest | ✅ |
-| `esbuild-runner` | 2.2.2 | ✅ |
-| `esbuild-sass-plugin` | 3.7.0 | ✅ |
-| `esbuild-style-plugin` | 1.6.3 | ✅ |
-| `esbuild-sunos-64` | 0.15.18 | ✅ |
-| `esbuild-svelte` | latest | ✅ |
-| `esbuild-visualizer` | 0.7.0 | ✅ |
-| `esbuild-wasm` | 0.28.1 | ✅ |
-| `esbuild-windows-arm64` | 0.15.18 | ✅ |
-| `@esbuild/android-arm` | 0.28.1 | ✅ |
-| `@esbuild/android-arm64` | 0.28.1 | ✅ |
-| `@esbuild/freebsd-arm64` | 0.28.1 | ✅ |
-| `@esbuild/freebsd-x64` | 0.28.1 | ✅ |
-| `@esbuild/linux-arm64` | 0.28.1 | ✅ |
-| `@esbuild/linux-mips64el` | 0.28.1 | ✅ |
-| `@esbuild/linux-riscv64` | 0.28.1 | ✅ |
-| `@esbuild/linux-x64` | 0.28.1 | ✅ |
-| `@esbuild/netbsd-arm64` | 0.28.1 | ✅ |
-| `@esbuild/netbsd-x64` | 0.28.1 | ✅ |
-| `@esbuild/openbsd-x64` | 0.28.1 | ✅ |
-| `@esbuild/openharmony-arm64` | 0.28.1 | ✅ |
-| `@esbuild/sunos-x64` | 0.28.1 | ✅ |
-| `escalade` | latest | ✅ |
-| `escallmatch` | 1.5.0 | ✅ |
-| `escape-carriage` | 1.3.1 | ✅ |
-| `escape-goat` | 4.0.0 | ✅ |
-| `escape-html` | latest | ✅ |
-| `escape-latex` | 1.2.0 | ✅ |
-| `escape-quotes` | 1.0.2 | ✅ |
-| `escape-regexp` | 0.0.1 | ✅ |
-| `escape-regexp-component` | 1.0.2 | ✅ |
-| `escape-sql-string` | 1.2.2 | ✅ |
-| `escape-string-applescript` | latest | ✅ |
-| `escape-string-regexp` | latest | ✅ |
-| `escape-unicode` | 0.3.0 | ✅ |
-| `@escape.tech/graphql-armor` | 3.2.0 | ✅ |
-| `@escape.tech/graphql-armor-block-field-suggestions` | 3.0.1 | ✅ |
-| `@escape.tech/graphql-armor-cost-limit` | 2.4.3 | ✅ |
-| `@escape.tech/graphql-armor-max-aliases` | 2.6.2 | ✅ |
-| `@escape.tech/graphql-armor-max-depth` | 2.4.2 | ✅ |
-| `@escape.tech/graphql-armor-max-directives` | 2.3.1 | ✅ |
-| `@escape.tech/graphql-armor-max-tokens` | 2.5.1 | ✅ |
-| `@escape.tech/graphql-armor-types` | 0.7.0 | ✅ |
-| `escaya` | 0.0.61 | ✅ |
-| `escodegen` | latest | ✅ |
-| `escodegen-wallaby` | latest | ✅ |
-| `escomplex` | 2.0.0-alpha | ✅ |
-| `escomplex-plugin-metrics-module` | 0.1.0 | ✅ |
-| `escomplex-plugin-metrics-project` | 0.1.0 | ✅ |
-| `escomplex-plugin-syntax-babylon` | latest | ✅ |
-| `escomplex-plugin-syntax-estree` | 0.1.0 | ✅ |
-| `escope` | 4.0.0 | ✅ |
-| `esdoc` | 1.1.0 | ✅ |
-| `esdoc-accessor-plugin` | latest | ✅ |
-| `esdoc-brand-plugin` | latest | ✅ |
-| `esdoc-coverage-plugin` | latest | ✅ |
-| `esdoc-ecmascript-proposal-plugin` | latest | ✅ |
-| `esdoc-external-ecmascript-plugin` | latest | ✅ |
-| `esdoc-integrate-manual-plugin` | latest | ✅ |
-| `esdoc-integrate-test-plugin` | latest | ✅ |
-| `esdoc-lint-plugin` | latest | ✅ |
-| `esdoc-publish-html-plugin` | latest | ✅ |
-| `esdoc-standard-plugin` | latest | ✅ |
-| `esdoc-type-inference-plugin` | latest | ✅ |
-| `esdoc-undocumented-identifier-plugin` | latest | ✅ |
-| `esdoc-unexported-identifier-plugin` | latest | ✅ |
-| `esformatter` | 0.11.3 | ✅ |
-| `esformatter-eol-last` | 1.0.0 | ✅ |
-| `esformatter-ignore` | latest | ✅ |
-| `esformatter-jsx` | 8.0.1 | ✅ |
-| `esformatter-literal-notation` | 1.0.1 | ✅ |
-| `esformatter-parser` | 1.0.0 | ✅ |
-| `esformatter-quotes` | latest | ✅ |
-| `esformatter-semicolon-first` | 1.2.0 | ✅ |
-| `esformatter-spaced-lined-comment` | 2.0.1 | ✅ |
-| `@esfx/cancelable` | latest | ✅ |
-| `@esfx/canceltoken` | latest | ✅ |
-| `@esfx/disposable` | latest | ✅ |
-| `@eshaz/web-worker` | 1.2.2 | ✅ |
-| `esinstall` | 1.1.7 | ✅ |
-| `eslint` | 10.8.0 | ✅ |
-| `eslint-ast-utils` | latest | ✅ |
-| `eslint-barrel-file-utils` | 0.0.15 | ✅ |
-| `eslint-barrel-file-utils-linux-x64-gnu` | 0.0.15 | ✅ |
-| `eslint-barrel-file-utils-linux-x64-musl` | 0.0.15 | ✅ |
-| `eslint-cli` | 1.1.1 | ✅ |
-| `@eslint-community/eslint-plugin-eslint-comments` | 4.7.2 | ✅ |
-| `@eslint-community/eslint-utils` | 4.10.1 | ✅ |
-| `@eslint-community/regexpp` | 4.12.2 | ✅ |
-| `eslint-compat-utils` | latest | ✅ |
-| `eslint-config-airbnb` | 19.0.4 | ✅ |
-| `eslint-config-airbnb-base` | 15.0.0 | ✅ |
-| `eslint-config-airbnb-extended` | latest | ✅ |
-| `eslint-config-airbnb-typescript` | latest | ✅ |
-| `eslint-config-airbnb-typescript-prettier` | 5.0.0 | ✅ |
-| `eslint-config-alloy` | 5.1.2 | ✅ |
-| `eslint-config-atomic` | 2.2.0 | ✅ |
-| `eslint-config-biome` | 2.1.3 | ✅ |
-| `eslint-config-brightspace` | 4.0.0 | ✅ |
-| `eslint-config-canonical` | 47.4.2 | ✅ |
-| `eslint-config-ckeditor5` | 18.0.0 | ✅ |
-| `eslint-config-custom` | 0.0.0 | ✅ |
-| `eslint-config-defaults` | 9.0.0 | ✅ |
-| `eslint-config-egg` | latest | ✅ |
-| `eslint-config-es5` | 0.5.0 | ✅ |
-| `eslint-config-eslint` | latest | ✅ |
-| `eslint-config-esnext` | 4.1.0 | ✅ |
-| `eslint-config-expensify` | latest | ✅ |
-| `eslint-config-expo` | latest | ✅ |
-| `eslint-config-facile` | 1.1.0 | ✅ |
-| `eslint-config-fbjs` | 4.0.0 | ✅ |
-| `eslint-config-flat-gitignore` | 2.3.0 | ✅ |
-| `eslint-config-google` | 0.14.0 | ✅ |
-| `eslint-config-gulp` | 6.0.0 | ✅ |
-| `eslint-config-hapi` | 12.0.0 | ✅ |
-| `eslint-config-import` | 0.13.0 | ✅ |
-| `eslint-config-important-stuff` | latest | ✅ |
-| `eslint-config-innovorder-v2` | 2.2892.9 | ✅ |
-| `eslint-config-kentcdodds` | latest | ✅ |
-| `eslint-config-loopback` | 14.0.0 | ✅ |
-| `eslint-config-love` | 154.0.0 | ✅ |
-| `eslint-config-mantine` | 4.0.3 | ✅ |
-| `eslint-config-moxy` | 9.1.1 | ✅ |
-| `eslint-config-niieani` | 1.2.10 | ✅ |
-| `eslint-config-node` | 4.1.0 | ✅ |
-| `eslint-config-nodebb` | 2.0.3 | ✅ |
-| `eslint-config-oclif` | latest | ✅ |
-| `eslint-config-oclif-typescript` | latest | ✅ |
-| `eslint-config-preact` | latest | ✅ |
-| `eslint-config-prettier-standard` | 4.0.1 | ✅ |
-| `eslint-config-problems` | 10.0.1 | ✅ |
-| `eslint-config-react` | latest | ✅ |
-| `eslint-config-react-app` | latest | ✅ |
-| `eslint-config-react-important-stuff` | 3.0.0 | ✅ |
-| `eslint-config-react-native` | 4.1.0 | ✅ |
-| `eslint-config-recommended` | 4.1.0 | ✅ |
-| `eslint-config-riot` | latest | ✅ |
-| `eslint-config-salesforce` | latest | ✅ |
-| `eslint-config-salesforce-license` | latest | ✅ |
-| `eslint-config-salesforce-typescript` | latest | ✅ |
-| `eslint-config-sanity` | 7.1.4 | ✅ |
-| `eslint-config-screwdriver` | 8.0.0 | ✅ |
-| `eslint-config-seek` | 15.0.6 | ✅ |
-| `eslint-config-semistandard` | 17.0.0 | ✅ |
-| `eslint-config-sheriff` | 31.4.0 | ✅ |
-| `eslint-config-skuba` | 9.2.0 | ✅ |
-| `eslint-config-standard` | 17.1.0 | ✅ |
-| `eslint-config-standard-jsx` | 11.0.0 | ✅ |
-| `eslint-config-standard-react` | 13.0.0 | ✅ |
-| `eslint-config-standard-with-typescript` | 43.0.1 | ✅ |
-| `eslint-config-strongloop` | latest | ✅ |
-| `eslint-config-stylelint` | 27.0.0 | ✅ |
-| `eslint-config-ts-important-stuff` | 1.1.0 | ✅ |
-| `eslint-config-ts-react-important-stuff` | latest | ✅ |
-| `eslint-config-turbo` | 2.10.3 | ✅ |
-| `eslint-config-twilio` | 2.0.0 | ✅ |
-| `eslint-config-twilio-base` | 2.0.0 | ✅ |
-| `eslint-config-typescript` | 3.0.0 | ✅ |
-| `eslint-config-universe` | 16.0.0 | ✅ |
-| `eslint-config-unjs` | 0.6.2 | ✅ |
-| `eslint-config-uphold` | 7.0.0 | ✅ |
-| `eslint-config-vmss` | 1.0.12 | ✅ |
-| `eslint-config-vtex` | 15.1.0 | ✅ |
-| `eslint-config-vuetify` | 4.7.2 | ✅ |
-| `eslint-config-wesbos` | latest | ✅ |
-| `eslint-config-wikimedia` | 0.32.4 | ✅ |
-| `eslint-config-xo` | 0.57.0 | ✅ |
-| `eslint-config-xo-react` | 0.31.0 | ✅ |
-| `eslint-config-xo-space` | latest | ✅ |
-| `eslint-config-xo-typescript` | 11.0.0 | ✅ |
-| `eslint-define-config` | 2.1.0 | ✅ |
-| `eslint-detailed-reporter` | 0.9.0 | ✅ |
-| `eslint-doc-generator` | latest | ✅ |
-| `eslint-etc` | latest | ✅ |
-| `eslint-filtered-fix` | 0.3.0 | ✅ |
-| `eslint-find-rules` | 5.0.0 | ✅ |
-| `eslint-fix-utils` | 0.4.3 | ✅ |
-| `eslint-flat-config-utils` | 3.2.0 | ✅ |
-| `eslint-formatter-autolinkable-stylish` | latest | ✅ |
-| `eslint-formatter-checkstyle` | latest | ✅ |
-| `eslint-formatter-codeclimate` | 2.0.1 | ✅ |
-| `eslint-formatter-codeframe` | 7.32.2 | ✅ |
-| `eslint-formatter-compact` | latest | ✅ |
-| `eslint-formatter-friendly` | 7.0.0 | ✅ |
-| `eslint-formatter-gha` | 2.0.1 | ✅ |
-| `eslint-formatter-json` | 9.0.1 | ✅ |
-| `eslint-formatter-junit` | latest | ✅ |
-| `eslint-formatter-kakoune` | latest | ✅ |
-| `eslint-formatter-mo` | 2.4.1 | ✅ |
-| `eslint-formatter-multiple` | 2.0.0 | ✅ |
-| `eslint-formatter-pretty` | 7.1.0 | ✅ |
-| `eslint-formatter-rdjson` | 1.0.6 | ✅ |
-| `eslint-formatter-stylish` | latest | ✅ |
-| `eslint-formatter-summary` | 2.0.2 | ✅ |
-| `eslint-formatter-summary-chart` | 0.3.0 | ✅ |
-| `eslint-formatter-table` | latest | ✅ |
-| `eslint-formatter-teamcity` | 2.0.1 | ✅ |
-| `eslint-formatter-unix` | latest | ✅ |
-| `eslint-formatter-visualstudio` | 9.0.1 | ✅ |
-| `eslint-formatting-reporter` | 0.0.0 | ✅ |
-| `eslint-friendly-formatter` | 4.0.1 | ✅ |
-| `eslint-html-reporter` | 0.7.4 | ✅ |
-| `eslint-import-context` | latest | ✅ |
-| `eslint-import-resolver-alias` | 1.1.2 | ✅ |
-| `eslint-import-resolver-babel-module` | 5.3.2 | ✅ |
-| `eslint-import-resolver-custom-alias` | 1.3.2 | ✅ |
-| `eslint-import-resolver-exports` | latest | ✅ |
-| `eslint-import-resolver-jest` | latest | ✅ |
-| `eslint-import-resolver-next` | 0.6.0 | ✅ |
-| `eslint-import-resolver-node` | latest | ✅ |
-| `eslint-import-resolver-vite` | 2.2.0 | ✅ |
-| `eslint-import-resolver-webpack` | 0.13.11 | ✅ |
-| `eslint-interactive` | 14.0.0 | ✅ |
-| `eslint-json-compat-utils` | 0.2.3 | ✅ |
-| `eslint-linter-browserify` | latest | ✅ |
-| `eslint-loader` | 4.0.2 | ✅ |
-| `eslint-mdx` | latest | ✅ |
-| `eslint-merge-processors` | 2.0.0 | ✅ |
-| `eslint-module-utils` | latest | ✅ |
-| `eslint-nibble` | 9.1.1 | ✅ |
-| `eslint-no-restricted` | latest | ✅ |
-| `eslint-output` | latest | ✅ |
-| `eslint-parser-plain` | 0.1.1 | ✅ |
-| `eslint-plugin` | 1.0.1 | ✅ |
-| `eslint-plugin-angular` | latest | ✅ |
-| `eslint-plugin-antfu` | 3.2.3 | ✅ |
-| `eslint-plugin-anti-trojan-source` | 1.1.7 | ✅ |
-| `eslint-plugin-array-func` | latest | ✅ |
-| `eslint-plugin-arrow-return-style` | 1.3.1 | ✅ |
-| `eslint-plugin-astro` | 3.0.1 | ✅ |
-| `eslint-plugin-autofix` | latest | ✅ |
-| `eslint-plugin-ava` | latest | ✅ |
-| `eslint-plugin-babel` | 5.3.1 | ✅ |
-| `eslint-plugin-ban` | 2.0.0 | ✅ |
-| `eslint-plugin-barrel-files` | 3.0.1 | ✅ |
-| `eslint-plugin-baseui` | 13.0.0 | ✅ |
-| `eslint-plugin-better-mutation` | 2.1.0 | ✅ |
-| `eslint-plugin-better-styled-components` | 1.1.2 | ✅ |
-| `eslint-plugin-better-tailwindcss` | 4.6.1 | ✅ |
-| `eslint-plugin-boundaries` | 7.0.2 | ✅ |
-| `eslint-plugin-canonical` | 5.1.3 | ✅ |
-| `eslint-plugin-case-police` | 2.2.1 | ✅ |
-| `eslint-plugin-cdk` | 1.8.0 | ✅ |
-| `eslint-plugin-chai-expect` | 4.1.0 | ✅ |
-| `eslint-plugin-chai-friendly` | latest | ✅ |
-| `eslint-plugin-check-file` | latest | ✅ |
-| `eslint-plugin-ckeditor5-rules` | 17.1.1 | ✅ |
-| `eslint-plugin-clsx` | 0.1.0 | ✅ |
-| `eslint-plugin-codeceptjs` | 1.3.0 | ✅ |
-| `eslint-plugin-codegen` | 0.34.1 | ✅ |
-| `eslint-plugin-coffee` | 0.1.15 | ✅ |
-| `eslint-plugin-command` | latest | ✅ |
-| `eslint-plugin-comment-length` | 2.3.1 | ✅ |
-| `eslint-plugin-communist-spelling` | 1.0.0 | ✅ |
-| `eslint-plugin-compat` | 7.0.2 | ✅ |
-| `eslint-plugin-consistent-default-export-name` | 0.0.15 | ✅ |
-| `eslint-plugin-css` | latest | ✅ |
-| `eslint-plugin-css-modules` | 2.12.0 | ✅ |
-| `eslint-plugin-cucumber` | latest | ✅ |
-| `eslint-plugin-cypress` | latest | ✅ |
-| `eslint-plugin-de-morgan` | 2.1.3 | ✅ |
-| `eslint-plugin-decorator-position` | 6.1.1 | ✅ |
-| `eslint-plugin-depend` | 1.5.0 | ✅ |
-| `eslint-plugin-deprecate` | latest | ✅ |
-| `eslint-plugin-deprecation` | 3.0.0 | ✅ |
-| `eslint-plugin-detox` | latest | ✅ |
-| `eslint-plugin-diff` | 2.1.7 | ✅ |
-| `eslint-plugin-disable` | 2.0.3 | ✅ |
-| `eslint-plugin-disable-autofix` | 6.1.1 | ✅ |
-| `eslint-plugin-drizzle` | latest | ✅ |
-| `eslint-plugin-editorconfig` | latest | ✅ |
-| `eslint-plugin-effector` | 0.19.0 | ✅ |
-| `eslint-plugin-eggache` | 2.0.0 | ✅ |
-| `eslint-plugin-ember` | 13.4.1 | ✅ |
-| `eslint-plugin-emotion` | latest | ✅ |
-| `eslint-plugin-es` | latest | ✅ |
-| `eslint-plugin-es-x` | latest | ✅ |
-| `eslint-plugin-es5` | latest | ✅ |
-| `eslint-plugin-escompat` | 3.11.4 | ✅ |
-| `eslint-plugin-eslint-comments` | latest | ✅ |
-| `eslint-plugin-eslint-plugin` | 7.5.0 | ✅ |
-| `eslint-plugin-etc` | 2.0.3 | ✅ |
-| `eslint-plugin-expect-type` | 0.6.2 | ✅ |
-| `eslint-plugin-expo` | 1.1.0 | ✅ |
-| `eslint-plugin-ext` | 0.1.0 | ✅ |
-| `eslint-plugin-extra-rules` | 0.8.1 | ✅ |
-| `eslint-plugin-file-progress` | 4.0.0 | ✅ |
-| `eslint-plugin-filename-rules` | 1.3.1 | ✅ |
-| `eslint-plugin-filenames` | 1.3.2 | ✅ |
-| `eslint-plugin-filenames-simple` | latest | ✅ |
-| `eslint-plugin-flowtype` | latest | ✅ |
-| `eslint-plugin-folders` | latest | ✅ |
-| `eslint-plugin-format` | 2.0.1 | ✅ |
-| `eslint-plugin-formatjs` | latest | ✅ |
-| `eslint-plugin-fp` | 2.3.0 | ✅ |
-| `eslint-plugin-fp-ts` | latest | ✅ |
-| `eslint-plugin-fsecond` | 1.5.0 | ✅ |
-| `eslint-plugin-ft-flow` | 3.0.11 | ✅ |
-| `eslint-plugin-function-name` | 2.0.5 | ✅ |
-| `eslint-plugin-functional` | 10.0.0 | ✅ |
-| `eslint-plugin-github` | 6.1.1 | ✅ |
-| `eslint-plugin-googleappsscript` | 1.0.5 | ✅ |
-| `eslint-plugin-graphql` | 4.0.0 | ✅ |
-| `eslint-plugin-hapi` | 4.1.0 | ✅ |
-| `eslint-plugin-header` | latest | ✅ |
-| `eslint-plugin-headers` | 1.3.4 | ✅ |
-| `eslint-plugin-hexagonal-architecture` | 1.0.3 | ✅ |
-| `eslint-plugin-hooks` | 0.4.3 | ✅ |
-| `eslint-plugin-html` | 8.1.4 | ✅ |
-| `eslint-plugin-hydrogen` | 0.12.5 | ✅ |
-| `eslint-plugin-i` | 2.29.1 | ✅ |
-| `eslint-plugin-i18n` | 2.4.0 | ✅ |
-| `eslint-plugin-i18n-json` | 4.0.1 | ✅ |
-| `eslint-plugin-i18n-text` | 1.0.1 | ✅ |
-| `eslint-plugin-i18next` | latest | ✅ |
-| `eslint-plugin-immutable` | 1.0.0 | ✅ |
-| `eslint-plugin-import` | 2.32.0 | ✅ |
-| `eslint-plugin-import-access` | latest | ✅ |
-| `eslint-plugin-import-alias` | latest | ✅ |
-| `eslint-plugin-import-exports-imports-resolver` | 1.0.1 | ✅ |
-| `eslint-plugin-import-helpers` | latest | ✅ |
-| `eslint-plugin-import-lite` | latest | ✅ |
-| `eslint-plugin-import-newlines` | latest | ✅ |
-| `eslint-plugin-import-path` | 0.0.2 | ✅ |
-| `eslint-plugin-import-quotes` | 0.0.1 | ✅ |
-| `eslint-plugin-import-x` | 4.17.1 | ✅ |
-| `eslint-plugin-import-zod` | 1.2.1 | ✅ |
-| `eslint-plugin-inclusive-language` | latest | ✅ |
-| `eslint-plugin-index` | 1.1.7 | ✅ |
-| `eslint-plugin-jam3` | latest | ✅ |
-| `eslint-plugin-jasmine` | 4.2.2 | ✅ |
-| `eslint-plugin-jest` | 29.16.0 | ✅ |
-| `eslint-plugin-jest-dom` | 5.5.0 | ✅ |
-| `eslint-plugin-jest-extended` | 3.0.1 | ✅ |
-| `eslint-plugin-jest-formatting` | 3.1.0 | ✅ |
-| `eslint-plugin-jest-playwright` | latest | ✅ |
-| `eslint-plugin-jquery` | 1.5.1 | ✅ |
-| `eslint-plugin-jsdoc` | 63.3.2 | ✅ |
-| `eslint-plugin-json` | 4.0.1 | ✅ |
-| `eslint-plugin-json-es` | 1.6.0 | ✅ |
-| `eslint-plugin-json-files` | latest | ✅ |
-| `eslint-plugin-json-format` | 2.0.1 | ✅ |
-| `eslint-plugin-json-schema-validator` | 6.3.0 | ✅ |
-| `eslint-plugin-json5` | 0.1.4 | ✅ |
-| `eslint-plugin-jsonc` | 3.2.0 | ✅ |
-| `eslint-plugin-jsx` | latest | ✅ |
-| `eslint-plugin-jsx-a11y` | latest | ✅ |
-| `eslint-plugin-jsx-control-statements` | 3.0.0 | ✅ |
-| `eslint-plugin-jsx-expressions` | latest | ✅ |
-| `eslint-plugin-jsx-no-leaked-values` | 0.1.24 | ✅ |
-| `eslint-plugin-license-header` | 0.9.0 | ✅ |
-| `eslint-plugin-lingui` | 0.14.0 | ✅ |
-| `eslint-plugin-lit` | 2.3.1 | ✅ |
-| `eslint-plugin-lit-a11y` | 5.1.1 | ✅ |
-| `eslint-plugin-local` | 6.0.0 | ✅ |
-| `eslint-plugin-local-rules` | 3.0.2 | ✅ |
-| `eslint-plugin-lodash` | 8.0.0 | ✅ |
-| `eslint-plugin-lodash-f` | 7.6.0 | ✅ |
-| `eslint-plugin-lodash-fp` | 2.2.0-a1 | ✅ |
-| `eslint-plugin-markdown` | 5.1.0 | ✅ |
-| `eslint-plugin-max-params-no-constructor` | latest | ✅ |
-| `eslint-plugin-md` | 1.0.19 | ✅ |
-| `eslint-plugin-mdx` | latest | ✅ |
-| `eslint-plugin-mediawiki` | 0.8.3 | ✅ |
-| `eslint-plugin-meteor` | 7.3.0 | ✅ |
-| `eslint-plugin-minecraft-linting` | latest | ✅ |
-| `eslint-plugin-mobx` | latest | ✅ |
-| `eslint-plugin-mocha` | 11.3.0 | ✅ |
-| `eslint-plugin-mocha-no-only` | latest | ✅ |
-| `eslint-plugin-module-resolver` | 1.5.0 | ✅ |
-| `eslint-plugin-modules-newline` | latest | ✅ |
-| `eslint-plugin-modules-newlines` | 0.0.7 | ✅ |
-| `eslint-plugin-moment-timezone` | 0.0.13 | ✅ |
-| `eslint-plugin-monorepo` | 0.3.2 | ✅ |
-| `eslint-plugin-monorepo-cop` | 1.0.2 | ✅ |
-| `eslint-plugin-mui-path-imports` | latest | ✅ |
-| `eslint-plugin-n` | 18.2.2 | ✅ |
-| `eslint-plugin-n8n-local-rules` | 1.0.0 | ✅ |
-| `eslint-plugin-n8n-nodes-base` | 1.16.7 | ✅ |
-| `eslint-plugin-nestjs` | 1.2.3 | ✅ |
-| `eslint-plugin-neverthrow` | latest | ✅ |
-| `eslint-plugin-newline-destructuring` | 1.2.2 | ✅ |
-| `eslint-plugin-next-on-pages` | 1.13.16 | ✅ |
-| `eslint-plugin-ngrx` | 2.1.4 | ✅ |
-| `eslint-plugin-no-async-foreach` | 0.1.1 | ✅ |
-| `eslint-plugin-no-autofix` | latest | ✅ |
-| `eslint-plugin-no-await-in-promise` | latest | ✅ |
-| `eslint-plugin-no-barrel-files` | 1.3.1 | ✅ |
-| `eslint-plugin-no-catch-all` | latest | ✅ |
-| `eslint-plugin-no-constructor-bind` | 2.0.4 | ✅ |
-| `eslint-plugin-no-explicit-type-exports` | 0.12.1 | ✅ |
-| `eslint-plugin-no-floating-promise` | 2.0.0 | ✅ |
-| `eslint-plugin-no-for-of-loops` | 1.0.1 | ✅ |
-| `eslint-plugin-no-inline-styles` | 1.0.5 | ✅ |
-| `eslint-plugin-no-instanceof` | 1.0.1 | ✅ |
-| `eslint-plugin-no-jquery` | latest | ✅ |
-| `eslint-plugin-no-lookahead-lookbehind-regexp` | latest | ✅ |
-| `eslint-plugin-no-loops` | 0.4.0 | ✅ |
-| `eslint-plugin-no-null` | 1.0.2 | ✅ |
-| `eslint-plugin-no-only-tests` | latest | ✅ |
-| `eslint-plugin-no-relative-import-paths` | 1.6.1 | ✅ |
-| `eslint-plugin-no-require-lodash` | latest | ✅ |
-| `eslint-plugin-no-secrets` | 2.3.3 | ✅ |
-| `eslint-plugin-no-skip-tests` | 1.1.0 | ✅ |
-| `eslint-plugin-no-smart-quotes` | 2.0.1 | ✅ |
-| `eslint-plugin-no-snapshot-testing` | latest | ✅ |
-| `eslint-plugin-no-type-assertion` | latest | ✅ |
-| `eslint-plugin-no-unsanitized` | latest | ✅ |
-| `eslint-plugin-no-use-extend-native` | 0.7.3 | ✅ |
-| `eslint-plugin-no-wildcard-postmessage` | 0.2.0 | ✅ |
-| `eslint-plugin-node` | 11.1.0 | ✅ |
-| `eslint-plugin-node-dependencies` | 2.2.0 | ✅ |
-| `eslint-plugin-node-import` | 1.2.0 | ✅ |
-| `eslint-plugin-notice` | 1.0.0 | ✅ |
-| `eslint-plugin-nuxt` | 4.0.0 | ✅ |
-| `eslint-plugin-objects` | 1.1.1 | ✅ |
-| `eslint-plugin-office-addins` | 4.0.10 | ✅ |
-| `eslint-plugin-only-error` | latest | ✅ |
-| `eslint-plugin-only-warn` | 1.2.1 | ✅ |
-| `eslint-plugin-optimize-regex` | 1.2.1 | ✅ |
-| `eslint-plugin-oxlint` | 1.73.0 | ✅ |
-| `eslint-plugin-package-json` | 1.6.0 | ✅ |
-| `eslint-plugin-package-json-dependencies` | 1.0.20 | ✅ |
-| `eslint-plugin-path` | latest | ✅ |
-| `eslint-plugin-path-alias` | 2.1.0 | ✅ |
-| `eslint-plugin-paths` | 1.1.0 | ✅ |
-| `eslint-plugin-perfectionist` | 5.9.1 | ✅ |
-| `eslint-plugin-pinia` | 0.4.2 | ✅ |
-| `eslint-plugin-playwright` | latest | ✅ |
-| `eslint-plugin-pnpm` | latest | ✅ |
-| `eslint-plugin-postcss-modules` | 2.0.0 | ✅ |
-| `eslint-plugin-prefer-arrow` | 1.2.3 | ✅ |
-| `eslint-plugin-prefer-arrow-functions` | 3.10.1 | ✅ |
-| `eslint-plugin-prefer-let` | latest | ✅ |
-| `eslint-plugin-prefer-object-spread` | 1.2.1 | ✅ |
-| `eslint-plugin-prettier` | 5.5.6 | ✅ |
-| `eslint-plugin-prettier-vue` | latest | ✅ |
-| `eslint-plugin-primer-react` | 9.1.0 | ✅ |
-| `eslint-plugin-progress` | 0.0.1 | ✅ |
-| `eslint-plugin-project-structure` | 3.14.3 | ✅ |
-| `eslint-plugin-promise` | 7.3.0 | ✅ |
-| `eslint-plugin-pug` | 1.2.7 | ✅ |
-| `eslint-plugin-qunit` | 8.2.6 | ✅ |
-| `eslint-plugin-qwik` | 1.20.0 | ✅ |
-| `eslint-plugin-ramda` | 2.5.1 | ✅ |
-| `eslint-plugin-react` | 7.37.5 | ✅ |
-| `eslint-plugin-react-app` | 6.2.2 | ✅ |
-| `eslint-plugin-react-camel-case` | 1.1.2 | ✅ |
-| `eslint-plugin-react-compiler` | 19.1.0-rc.2 | ✅ |
-| `eslint-plugin-react-debug` | latest | ✅ |
-| `eslint-plugin-react-dom` | 5.18.0 | ✅ |
-| `eslint-plugin-react-google-translate` | latest | ✅ |
-| `eslint-plugin-react-hook-form` | 0.3.1 | ✅ |
-| `eslint-plugin-react-hooks-addons` | 0.5.1 | ✅ |
-| `eslint-plugin-react-hooks-extra` | 2.13.0 | ✅ |
-| `eslint-plugin-react-memo` | 0.0.3 | ✅ |
-| `eslint-plugin-react-naming-convention` | latest | ✅ |
-| `eslint-plugin-react-native` | 5.0.0 | ✅ |
-| `eslint-plugin-react-native-a11y` | 3.5.1 | ✅ |
-| `eslint-plugin-react-native-globals` | 0.1.2 | ✅ |
-| `eslint-plugin-react-perf` | 3.3.3 | ✅ |
-| `eslint-plugin-react-prefer-function-component` | 5.0.0 | ✅ |
-| `eslint-plugin-react-query` | 1.3.0 | ✅ |
-| `eslint-plugin-react-redux` | latest | ✅ |
-| `eslint-plugin-react-refresh` | 0.5.3 | ✅ |
-| `eslint-plugin-react-server-components` | 1.2.0 | ✅ |
-| `eslint-plugin-react-web-api` | latest | ✅ |
-| `eslint-plugin-react-x` | 5.18.0 | ✅ |
-| `eslint-plugin-react-you-might-not-need-an-effect` | 1.0.1 | ✅ |
-| `eslint-plugin-readable-tailwind` | 3.0.0 | ✅ |
-| `eslint-plugin-redos` | latest | ✅ |
-| `eslint-plugin-redundant-undefined` | latest | ✅ |
-| `eslint-plugin-redux-saga` | 1.3.2 | ✅ |
-| `eslint-plugin-regex` | 1.10.0 | ✅ |
-| `eslint-plugin-regexp` | 3.1.1 | ✅ |
-| `eslint-plugin-relay` | 2.0.0 | ✅ |
-| `eslint-plugin-remeda` | 2.2.0 | ✅ |
-| `eslint-plugin-require-explicit-generics` | 1.0.0 | ✅ |
-| `eslint-plugin-require-extensions` | 0.1.3 | ✅ |
-| `eslint-plugin-require-in-package` | 1.0.3 | ✅ |
-| `eslint-plugin-require-path-exists` | 1.1.9 | ✅ |
-| `eslint-plugin-restrict-imports` | 0.0.3 | ✅ |
-| `eslint-plugin-risxss` | latest | ✅ |
-| `eslint-plugin-rulesdir` | 0.2.2 | ✅ |
-| `eslint-plugin-rxjs` | 5.0.3 | ✅ |
-| `eslint-plugin-rxjs-angular` | 2.0.1 | ✅ |
-| `eslint-plugin-rxjs-angular-x` | 1.0.1 | ✅ |
-| `eslint-plugin-rxjs-x` | latest | ✅ |
-| `eslint-plugin-scanjs-rules` | 0.2.1 | ✅ |
-| `eslint-plugin-security` | 4.0.1 | ✅ |
-| `eslint-plugin-security-node` | latest | ✅ |
-| `eslint-plugin-sf-plugin` | 1.20.33 | ✅ |
-| `eslint-plugin-simple-import-sort` | latest | ✅ |
-| `eslint-plugin-smarthr` | 6.23.0 | ✅ |
-| `eslint-plugin-solid` | 0.14.5 | ✅ |
-| `eslint-plugin-sonar` | 0.14.2 | ✅ |
-| `eslint-plugin-sonarjs` | 4.1.0 | ✅ |
-| `eslint-plugin-sort` | 4.0.0 | ✅ |
-| `eslint-plugin-sort-annotation` | latest | ✅ |
-| `eslint-plugin-sort-class-members` | latest | ✅ |
-| `eslint-plugin-sort-destructure-keys` | 3.0.0 | ✅ |
-| `eslint-plugin-sort-export-all` | 2.1.0 | ✅ |
-| `eslint-plugin-sort-exports` | latest | ✅ |
-| `eslint-plugin-sort-imports-es6-autofix` | 0.6.0 | ✅ |
-| `eslint-plugin-sort-imports-requires` | 2.1.0 | ✅ |
-| `eslint-plugin-sort-keys` | latest | ✅ |
-| `eslint-plugin-sort-keys-fix` | latest | ✅ |
-| `eslint-plugin-sort-keys-plus` | 1.4.0 | ✅ |
-| `eslint-plugin-sort-requires` | 2.1.0 | ✅ |
-| `eslint-plugin-spellcheck` | 0.0.20 | ✅ |
-| `eslint-plugin-sql` | latest | ✅ |
-| `eslint-plugin-sql-template` | 3.2.0 | ✅ |
-| `eslint-plugin-ssr-friendly` | latest | ✅ |
-| `eslint-plugin-standard` | 5.0.0 | ✅ |
-| `eslint-plugin-storybook` | latest | ✅ |
-| `eslint-plugin-strict-dependencies` | latest | ✅ |
-| `eslint-plugin-strict-null-checks` | 0.1.3 | ✅ |
-| `eslint-plugin-styled-components-a11y` | 2.2.1 | ✅ |
-| `eslint-plugin-svelte` | 3.20.0 | ✅ |
-| `eslint-plugin-svelte3` | latest | ✅ |
-| `eslint-plugin-svg-jsx` | latest | ✅ |
-| `eslint-plugin-switch-case` | 4.0.0 | ✅ |
-| `eslint-plugin-tailwindcss` | 4.0.6 | ✅ |
-| `eslint-plugin-testcafe` | 0.2.1 | ✅ |
-| `eslint-plugin-testing-library` | latest | ✅ |
-| `eslint-plugin-todo-plz` | latest | ✅ |
-| `eslint-plugin-toml` | latest | ✅ |
-| `eslint-plugin-tree-shaking` | latest | ✅ |
-| `eslint-plugin-tsc` | 2.0.0 | ✅ |
-| `eslint-plugin-tsdoc` | 0.5.2 | ✅ |
-| `eslint-plugin-tss-unused-classes` | 1.0.4 | ✅ |
-| `eslint-plugin-ttag` | 1.1.0 | ✅ |
-| `eslint-plugin-turbo` | 2.10.2 | ✅ |
-| `eslint-plugin-typescript` | latest | ✅ |
-| `eslint-plugin-typescript-enum` | latest | ✅ |
-| `eslint-plugin-typescript-sort-keys` | 3.3.0 | ✅ |
-| `eslint-plugin-unused-imports` | latest | ✅ |
-| `eslint-plugin-use-effect-no-deps` | 1.1.2 | ✅ |
-| `eslint-plugin-validate-jsx-nesting` | 0.1.1 | ✅ |
-| `eslint-plugin-valtio` | 0.8.0 | ✅ |
-| `eslint-plugin-vitest` | 0.5.4 | ✅ |
-| `eslint-plugin-vitest-globals` | 1.6.1 | ✅ |
-| `eslint-plugin-vue` | latest | ✅ |
-| `eslint-plugin-vue-libs` | 4.0.0 | ✅ |
-| `eslint-plugin-vue-pug` | 0.6.2 | ✅ |
-| `eslint-plugin-vue-scoped-css` | latest | ✅ |
-| `eslint-plugin-vuejs-accessibility` | latest | ✅ |
-| `eslint-plugin-vuetify` | 2.7.2 | ✅ |
-| `eslint-plugin-wc` | 3.1.0 | ✅ |
-| `eslint-plugin-wdio` | 9.29.1 | ✅ |
-| `eslint-plugin-workspaces` | 0.12.1 | ✅ |
-| `eslint-plugin-xo` | 1.0.0 | ✅ |
-| `eslint-plugin-xss` | latest | ✅ |
-| `eslint-plugin-yaml` | 1.1.3 | ✅ |
-| `eslint-plugin-yml` | 3.6.0 | ✅ |
-| `eslint-plugin-you-dont-need-lodash-underscore` | 6.14.0 | ✅ |
-| `eslint-plugin-you-dont-need-momentjs` | 1.6.0 | ✅ |
-| `eslint-plugin-zod` | 4.8.0 | ✅ |
-| `eslint-processor-vue-blocks` | 2.0.0 | ✅ |
-| `@eslint-react/ast` | 5.12.0 | ✅ |
-| `@eslint-react/core` | 5.12.0 | ✅ |
-| `@eslint-react/eff` | 2.13.0 | ✅ |
-| `@eslint-react/eslint-plugin` | latest | ✅ |
-| `@eslint-react/jsx` | 5.14.10 | ✅ |
-| `@eslint-react/kit` | latest | ✅ |
-| `@eslint-react/shared` | 5.12.0 | ✅ |
-| `@eslint-react/tools` | latest | ✅ |
-| `@eslint-react/types` | latest | ✅ |
-| `@eslint-react/var` | 5.12.0 | ✅ |
-| `eslint-release` | 3.3.0 | ✅ |
-| `eslint-restricted-globals` | 0.2.0 | ✅ |
-| `eslint-rspack-plugin` | 5.0.1 | ✅ |
-| `eslint-rule-composer` | latest | ✅ |
-| `eslint-rule-docs` | latest | ✅ |
-| `eslint-rule-documentation` | 1.0.23 | ✅ |
-| `eslint-rule-extender` | latest | ✅ |
-| `eslint-scope` | 9.1.2 | ✅ |
-| `eslint-seatbelt` | latest | ✅ |
-| `eslint-snapshot-test` | latest | ✅ |
-| `eslint-stats` | 1.0.1 | ✅ |
-| `@eslint-stylistic/metadata` | 5.10.0 | ✅ |
-| `eslint-summary` | 1.0.0 | ✅ |
-| `eslint-template-visitor` | 2.3.2 | ✅ |
-| `eslint-traverse` | latest | ✅ |
-| `eslint-type-tracer` | 0.5.2 | ✅ |
-| `eslint-typegen` | latest | ✅ |
-| `@eslint-types/import` | 2.29.1 | ✅ |
-| `@eslint-types/typescript-eslint` | latest | ✅ |
-| `eslint-unicorn` | 55.0.0 | ✅ |
-| `eslint-utils` | latest | ✅ |
-| `eslint-visitor-keys` | 5.0.1 | ✅ |
-| `eslint-vitest-rule-tester` | latest | ✅ |
-| `eslint-watch` | 8.0.0 | ✅ |
-| `eslint-webpack-plugin` | latest | ✅ |
-| `@eslint/compat` | 2.1.0 | ✅ |
-| `@eslint/config-array` | latest | ✅ |
-| `@eslint/config-helpers` | latest | ✅ |
-| `@eslint/config-inspector` | latest | ✅ |
-| `@eslint/core` | latest | ✅ |
-| `@eslint/create-config` | 2.0.0 | ✅ |
-| `@eslint/css` | 1.4.0 | ✅ |
-| `@eslint/css-tree` | 4.0.4 | ✅ |
-| `@eslint/eslintrc` | 3.3.6 | ✅ |
-| `@eslint/js` | 10.0.1 | ✅ |
-| `@eslint/json` | 2.0.1 | ✅ |
-| `@eslint/markdown` | 8.0.3 | ✅ |
-| `@eslint/migrate-config` | latest | ✅ |
-| `@eslint/object-schema` | latest | ✅ |
-| `@eslint/plugin-kit` | latest | ✅ |
-| `eslint_d` | latest | ✅ |
-| `eslump` | 3.0.0 | ✅ |
-| `esm` | 3.2.25 | ✅ |
-| `@esm-bundle/chai` | latest | ✅ |
-| `esm-env` | 1.2.2 | ✅ |
-| `esm-import-transformer` | 3.0.5 | ✅ |
-| `esm-resolve` | 1.0.11 | ✅ |
-| `esm-seedrandom` | 3.0.5-esm.2 | ✅ |
-| `esm-utils` | 4.4.2 | ✅ |
-| `esm-wallaby` | 3.2.35 | ✅ |
-| `@esm2cjs/execa` | 6.1.1-cjs.1 | ✅ |
-| `@esm2cjs/human-signals` | 5.0.0 | ✅ |
-| `@esm2cjs/is-stream` | 3.0.0 | ✅ |
-| `@esm2cjs/mimic-fn` | 4.0.0 | ✅ |
-| `@esm2cjs/npm-run-path` | 5.1.1-cjs.0 | ✅ |
-| `@esm2cjs/onetime` | 6.0.1-cjs.0 | ✅ |
-| `@esm2cjs/p-queue` | 7.3.0 | ✅ |
-| `@esm2cjs/p-timeout` | 6.1.2 | ✅ |
-| `@esm2cjs/path-key` | 4.0.0 | ✅ |
-| `@esm2cjs/strip-final-newline` | 3.0.1-cjs.0 | ✅ |
-| `esmangle` | 1.0.1 | ✅ |
-| `esmangle-evaluator` | 1.0.1 | ✅ |
-| `esmock` | 2.7.6 | ✅ |
-| `esmoduleserve` | 0.3.3 | ✅ |
-| `esnext` | 3.3.1 | ✅ |
-| `esniff` | latest | ✅ |
-| `esno` | latest | ✅ |
-| `@esotericsoftware/spine-core` | latest | ✅ |
-| `@esotericsoftware/spine-pixi-v8` | 4.3.10 | ✅ |
-| `@esotericsoftware/spine-player` | 4.3.10 | ✅ |
-| `@esotericsoftware/spine-webgl` | 4.3.10 | ✅ |
-| `esotope-hammerhead` | 0.6.9 | ✅ |
-| `espower` | 2.1.2 | ✅ |
-| `espower-loader` | 1.2.2 | ✅ |
-| `espower-location-detector` | latest | ✅ |
-| `espower-source` | 2.3.0 | ✅ |
-| `espree` | latest | ✅ |
-| `esprima` | latest | ✅ |
-| `esprima-extract-comments` | 1.1.0 | ✅ |
-| `esprima-fb` | 15001.1001.0-dev-harmony-fb | ✅ |
-| `esprima-harmony-jscs` | 1.1.0-bin | ✅ |
-| `esprima-next` | 6.0.3 | ✅ |
-| `esprint` | 3.6.0 | ✅ |
-| `espurify` | 3.2.0 | ✅ |
-| `esquery` | latest | ✅ |
-| `esrap` | 2.2.13 | ✅ |
-| `esrecurse` | latest | ✅ |
-| `esrefactor` | latest | ✅ |
-| `esrever` | 0.2.0 | ✅ |
-| `esri-leaflet` | latest | ✅ |
-| `esri-leaflet-geocoder` | 3.1.7 | ✅ |
-| `esri-leaflet-vector` | 4.3.2 | ✅ |
-| `esri-loader` | 3.7.0 | ✅ |
-| `@esri/arcgis-html-sanitizer` | 4.1.0 | ✅ |
-| `@esri/arcgis-rest-fetch` | 4.10.3 | ✅ |
-| `@esri/arcgis-rest-form-data` | 4.10.3 | ✅ |
-| `@esri/arcgis-rest-portal` | 4.10.3 | ✅ |
-| `@esri/arcgis-rest-request` | 4.10.3 | ✅ |
-| `@esri/calcite-colors` | 6.1.0 | ✅ |
-| `@esri/calcite-components` | 5.1.2 | ✅ |
-| `@esri/calcite-ui-icons` | 4.5.0 | ✅ |
-| `esrun` | 3.2.30 | ✅ |
-| `essentials` | 1.2.0 | ✅ |
-| `@essentials/memoize-one` | 1.1.0 | ✅ |
-| `@essentials/one-key-map` | 1.2.0 | ✅ |
-| `@essentials/raf` | 1.2.0 | ✅ |
-| `@essentials/request-timeout` | 1.3.0 | ✅ |
-| `esshorten` | 1.1.1 | ✅ |
-| `estemplate` | 0.5.1 | ✅ |
-| `estimo` | 3.0.5 | ✅ |
-| `estraverse` | latest | ✅ |
-| `estraverse-fb` | 1.3.2 | ✅ |
-| `estree-is-function` | latest | ✅ |
-| `estree-is-identifier` | 1.0.0 | ✅ |
-| `estree-is-member-expression` | 1.0.0 | ✅ |
-| `estree-is-require` | 1.0.0 | ✅ |
-| `estree-to-babel` | 12.0.1 | ✅ |
-| `estree-toolkit` | latest | ✅ |
-| `estree-util-attach-comments` | latest | ✅ |
-| `estree-util-build-jsx` | latest | ✅ |
-| `estree-util-is-identifier-name` | latest | ✅ |
-| `estree-util-scope` | 1.0.0 | ✅ |
-| `estree-util-to-js` | latest | ✅ |
-| `estree-util-value-to-estree` | 3.5.0 | ✅ |
-| `estree-util-visit` | latest | ✅ |
-| `estree-walker` | latest | ✅ |
-| `@estruyf/github-actions-reporter` | 1.12.0 | ✅ |
-| `esutils` | latest | ✅ |
-| `eta` | 4.6.0 | ✅ |
-| `etag` | latest | ✅ |
-| `etcd3` | 1.1.2 | ✅ |
-| `@etchteam/storybook-addon-status` | latest | ✅ |
-| `eth-block-tracker` | 8.1.0 | ✅ |
-| `eth-chainlist` | latest | ✅ |
-| `eth-crypto` | 4.1.0 | ✅ |
-| `eth-eip712-util-browser` | latest | ✅ |
-| `eth-ens-namehash` | 2.0.8 | ✅ |
-| `eth-gas-reporter` | 0.2.27 | ✅ |
-| `eth-json-rpc-errors` | latest | ✅ |
-| `eth-json-rpc-filters` | latest | ✅ |
-| `eth-json-rpc-infura` | latest | ✅ |
-| `eth-json-rpc-middleware` | 9.0.1 | ✅ |
-| `eth-lattice-keyring` | latest | ✅ |
-| `eth-lib` | 0.1.29 | ✅ |
-| `eth-method-registry` | 4.0.0 | ✅ |
-| `@eth-optimism/contracts` | 0.6.0 | ✅ |
-| `@eth-optimism/core-utils` | 0.13.2 | ✅ |
-| `@eth-optimism/sdk` | latest | ✅ |
-| `eth-phishing-detect` | latest | ✅ |
-| `eth-query` | latest | ✅ |
-| `eth-rpc-errors` | 4.0.3 | ✅ |
-| `eth-sig-util` | 3.0.1 | ✅ |
-| `eth-tx-summary` | latest | ✅ |
-| `eth-url-parser` | latest | ✅ |
-| `ethashjs` | latest | ✅ |
-| `@ethereum-attestation-service/eas-contracts` | 1.9.0 | ✅ |
-| `ethereum-blockies-base64` | 1.0.2 | ✅ |
-| `ethereum-bloom-filters` | 1.2.0 | ✅ |
-| `ethereum-common` | 0.2.1 | ✅ |
-| `ethereum-cryptography` | 3.2.0 | ✅ |
-| `ethereum-ens` | 0.8.0 | ✅ |
-| `ethereum-ens-network-map` | latest | ✅ |
-| `ethereum-multicall` | 2.26.0 | ✅ |
-| `ethereum-protocol` | 1.0.1 | ✅ |
-| `ethereum-provider` | 0.7.7 | ✅ |
-| `ethereum-types` | 3.7.1 | ✅ |
-| `ethereum-waffle` | 4.0.10 | ✅ |
-| `@ethereum-waffle/chai` | 4.0.10 | ✅ |
-| `@ethereum-waffle/compiler` | 4.0.3 | ✅ |
-| `@ethereum-waffle/ens` | 4.0.3 | ✅ |
-| `@ethereum-waffle/mock-contract` | 4.0.4 | ✅ |
-| `@ethereum-waffle/provider` | 4.0.5 | ✅ |
-| `ethereumjs-abi` | latest | ✅ |
-| `ethereumjs-account` | 3.0.0 | ✅ |
-| `ethereumjs-block` | 2.2.2 | ✅ |
-| `ethereumjs-blockchain` | latest | ✅ |
-| `ethereumjs-common` | 1.5.2 | ✅ |
-| `ethereumjs-tx` | latest | ✅ |
-| `ethereumjs-util` | 7.1.5 | ✅ |
-| `ethereumjs-vm` | 4.2.0 | ✅ |
-| `ethereumjs-wallet` | 1.0.2 | ✅ |
-| `@ethereumjs/block` | latest | ✅ |
-| `@ethereumjs/blockchain` | 10.1.2 | ✅ |
-| `@ethereumjs/common` | 10.1.2 | ✅ |
-| `@ethereumjs/ethash` | latest | ✅ |
-| `@ethereumjs/evm` | 10.1.2 | ✅ |
-| `@ethereumjs/rlp` | latest | ✅ |
-| `@ethereumjs/statemanager` | 10.1.2 | ✅ |
-| `@ethereumjs/trie` | latest | ✅ |
-| `@ethereumjs/tx` | 10.1.2 | ✅ |
-| `@ethereumjs/util` | latest | ✅ |
-| `@ethereumjs/vm` | 10.1.2 | ✅ |
-| `@etherisc/gif-next` | 3.0.0-beta.1 | ✅ |
-| `ethers` | latest | ✅ |
-| `ethers-multicall-provider` | latest | ✅ |
-| `@ethersproject/abstract-provider` | 5.8.0 | ✅ |
-| `@ethersproject/abstract-signer` | 5.8.0 | ✅ |
-| `@ethersproject/address` | 5.8.0 | ✅ |
-| `@ethersproject/basex` | 5.8.0 | ✅ |
-| `@ethersproject/bignumber` | 5.8.0 | ✅ |
-| `@ethersproject/bytes` | 5.8.0 | ✅ |
-| `@ethersproject/constants` | 5.8.0 | ✅ |
-| `@ethersproject/contracts` | 5.8.0 | ✅ |
-| `@ethersproject/experimental` | latest | ✅ |
-| `@ethersproject/hash` | 5.8.0 | ✅ |
-| `@ethersproject/hdnode` | 5.8.0 | ✅ |
-| `@ethersproject/json-wallets` | 5.8.0 | ✅ |
-| `@ethersproject/keccak256` | 5.8.0 | ✅ |
-| `@ethersproject/logger` | 5.8.0 | ✅ |
-| `@ethersproject/networks` | 5.8.0 | ✅ |
-| `@ethersproject/pbkdf2` | 5.8.0 | ✅ |
-| `@ethersproject/properties` | 5.8.0 | ✅ |
-| `@ethersproject/providers` | 5.8.0 | ✅ |
-| `@ethersproject/random` | 5.8.0 | ✅ |
-| `@ethersproject/rlp` | 5.8.0 | ✅ |
-| `@ethersproject/sha2` | 5.8.0 | ✅ |
-| `@ethersproject/shims` | latest | ✅ |
-| `@ethersproject/solidity` | 5.8.0 | ✅ |
-| `@ethersproject/strings` | 5.8.0 | ✅ |
-| `@ethersproject/transactions` | 5.8.0 | ✅ |
-| `@ethersproject/units` | 5.8.0 | ✅ |
-| `@ethersproject/wallet` | 5.8.0 | ✅ |
-| `@ethersproject/web` | 5.8.0 | ✅ |
-| `@ethersproject/wordlists` | 5.8.0 | ✅ |
-| `ethjs-abi` | 0.2.1 | ✅ |
-| `ethjs-contract` | 0.2.3 | ✅ |
-| `ethjs-ens` | latest | ✅ |
-| `ethjs-filter` | 0.1.8 | ✅ |
-| `ethjs-format` | 0.2.7 | ✅ |
-| `ethjs-provider-http` | 0.1.6 | ✅ |
-| `ethjs-query` | 0.3.8 | ✅ |
-| `ethjs-rpc` | 0.2.0 | ✅ |
-| `ethjs-schema` | 0.2.1 | ✅ |
-| `ethjs-unit` | 0.1.6 | ✅ |
-| `ethjs-util` | 0.1.6 | ✅ |
-| `@eui/base` | 21.4.0 | ✅ |
-| `@eui/cli` | latest | ✅ |
-| `@eui/components` | 21.3.3 | ✅ |
-| `@eui/core` | latest | ✅ |
-| `@eui/deps-base` | 21.3.3 | ✅ |
-| `@eui/styles` | latest | ✅ |
-| `@eui/tools` | 6.21.135 | ✅ |
-| `ev-emitter` | latest | ✅ |
-| `ev-store` | 7.0.0 | ✅ |
-| `eva-icons` | 1.1.3 | ✅ |
-| `eval` | 0.1.8 | ✅ |
-| `eval-estree-expression` | 4.0.0 | ✅ |
-| `evalite` | 0.19.0 | ✅ |
-| `evalmd` | latest | ✅ |
-| `evaluate-value` | 2.0.0 | ✅ |
-| `evaporate` | latest | ✅ |
-| `eve` | 0.24.4 | ✅ |
-| `eve-raphael` | 0.5.0 | ✅ |
-| `event-as-promise` | 2.0.1 | ✅ |
-| `event-emitter` | latest | ✅ |
-| `event-hooks-webpack-plugin` | 3.1.0 | ✅ |
-| `event-iterator` | 2.0.0 | ✅ |
-| `event-lite` | 1.0.0 | ✅ |
-| `event-loop-lag` | latest | ✅ |
-| `event-loop-spinner` | 2.3.3 | ✅ |
-| `event-loop-stats` | latest | ✅ |
-| `event-pubsub` | 5.0.3 | ✅ |
-| `event-reduce-js` | 6.0.0 | ✅ |
-| `event-source-plus` | 0.1.15 | ✅ |
-| `event-source-polyfill` | latest | ✅ |
-| `event-target-polyfill` | latest | ✅ |
-| `event-target-shim` | latest | ✅ |
-| `event-to-promise` | 0.8.0 | ✅ |
-| `eventemitter-asyncresource` | 1.0.0 | ✅ |
-| `eventemitter2` | 6.4.9 | ✅ |
-| `eventemitter3` | latest | ✅ |
-| `eventid` | latest | ✅ |
-| `eventie` | 1.0.6 | ✅ |
-| `eventlistener` | latest | ✅ |
-| `eventlistener-polyfill` | 1.0.5 | ✅ |
-| `eventproxy` | 1.0.0 | ✅ |
-| `events` | latest | ✅ |
-| `events-intercept` | 2.0.0 | ✅ |
-| `events-listener` | 1.1.0 | ✅ |
-| `events-okam` | latest | ✅ |
-| `events-polyfill` | 2.1.2 | ✅ |
-| `events-to-array` | 2.0.3 | ✅ |
-| `events-universal` | latest | ✅ |
-| `eventsource` | latest | ✅ |
-| `eventsource-client` | latest | ✅ |
-| `eventsource-parser` | latest | ✅ |
-| `eventsource-polyfill` | 0.9.6 | ✅ |
-| `eventsourcemock` | 2.0.0 | ✅ |
-| `evergreen-ui` | 7.1.9 | ✅ |
-| `everything.js` | 1.0.3 | ✅ |
-| `@evidence-dev/core-components` | 5.4.2 | ✅ |
-| `@evidence-dev/csv` | 1.0.16 | ✅ |
-| `@evidence-dev/databricks` | 1.0.10 | ✅ |
-| `@evidence-dev/db-commons` | 1.1.1 | ✅ |
-| `@evidence-dev/duckdb` | 2.0.1 | ✅ |
-| `@evidence-dev/evidence` | 40.1.8 | ✅ |
-| `@evidence-dev/icons` | 1.0.2 | ✅ |
-| `@evidence-dev/motherduck` | 1.0.6 | ✅ |
-| `@evidence-dev/mssql` | 1.1.4 | ✅ |
-| `@evidence-dev/mysql` | 1.1.6 | ✅ |
-| `@evidence-dev/postgres` | 1.0.10 | ✅ |
-| `@evidence-dev/preprocess` | 6.0.7 | ✅ |
-| `@evidence-dev/sdk` | 4.0.2 | ✅ |
-| `@evidence-dev/snowflake` | 1.2.4 | ✅ |
-| `@evidence-dev/source-javascript` | 0.0.3 | ✅ |
-| `@evidence-dev/sqlite` | 2.0.9 | ✅ |
-| `@evidence-dev/tailwind` | 3.1.4 | ✅ |
-| `@evidence-dev/telemetry` | 2.1.3 | ✅ |
-| `@evidence-dev/universal-sql` | 3.0.1 | ✅ |
-| `@evilmartians/lefthook` | 2.0.11 | ✅ |
-| `evnty` | 5.4.49 | ✅ |
-| `@evocateur/libnpmaccess` | 3.1.2 | ✅ |
-| `@evocateur/libnpmpublish` | 1.2.2 | ✅ |
-| `@evocateur/npm-registry-fetch` | 4.0.0 | ✅ |
-| `@evocateur/pacote` | 9.6.5 | ✅ |
-| `evolution-manager` | latest | ✅ |
-| `evp_bytestokey` | latest | ✅ |
-| `evt` | 2.5.9 | ✅ |
-| `evtd` | latest | ✅ |
-| `ewma` | 2.0.1 | ✅ |
-| `@ewoudenberg/difflib` | latest | ✅ |
-| `@exa-ai/cache-manager` | 5.5.1-clone | ✅ |
-| `exa-js` | 2.16.0 | ✅ |
-| `@exa-labs/prom-client` | 15.1.3 | ✅ |
-| `exact-mirror` | 1.2.2 | ✅ |
-| `exact-trie` | 1.0.13 | ✅ |
-| `@excalidraw/laser-pointer` | latest | ✅ |
-| `@excalidraw/markdown-to-text` | 0.1.2 | ✅ |
-| `@excalidraw/mermaid-to-excalidraw` | 2.2.2 | ✅ |
-| `@excalidraw/random-username` | 1.2.0 | ✅ |
-| `excel-date-to-js` | 1.1.5 | ✅ |
-| `excel-export` | latest | ✅ |
-| `excel-formula-tokenizer` | 3.0.0 | ✅ |
-| `excel4node` | 1.8.2 | ✅ |
-| `except` | 0.1.3 | ✅ |
-| `exception-formatter` | 2.1.2 | ✅ |
-| `exec-async` | latest | ✅ |
-| `exec-buffer` | 3.2.0 | ✅ |
-| `exec-file-sync` | 3.0.0 | ✅ |
-| `exec-limiter` | latest | ✅ |
-| `exec-promise` | 0.7.0 | ✅ |
-| `exec-series` | latest | ✅ |
-| `exec-sh` | latest | ✅ |
-| `execa` | latest | ✅ |
-| `execall` | latest | ✅ |
-| `execspawn` | 1.0.1 | ✅ |
-| `execSync` | 1.0.2 | ✅ |
-| `executable` | latest | ✅ |
-| `@executeautomation/database-server` | 1.1.0 | ✅ |
-| `execution-time` | latest | ✅ |
-| `executioner` | latest | ✅ |
-| `exegesis` | 4.3.0 | ✅ |
-| `exegesis-express` | 4.0.0 | ✅ |
-| `exenv` | latest | ✅ |
-| `exenv-es6` | 1.1.1 | ✅ |
-| `exeunt` | latest | ✅ |
-| `exif` | 0.6.0 | ✅ |
-| `exif-component` | 1.0.1 | ✅ |
-| `exif-js` | latest | ✅ |
-| `exif-parser` | 0.1.12 | ✅ |
-| `exif-reader` | latest | ✅ |
-| `exifr` | latest | ✅ |
-| `exifreader` | 4.41.3 | ✅ |
-| `exiftool-vendored` | latest | ✅ |
-| `exiftool-vendored.pl` | latest | ✅ |
-| `exiftool.exe` | 10.53.0 | ✅ |
-| `exiftool.pl` | latest | ✅ |
-| `exists-stat` | latest | ✅ |
-| `exists-sync` | 0.1.0 | ✅ |
-| `exit` | latest | ✅ |
-| `exit-code` | latest | ✅ |
-| `exit-hook` | latest | ✅ |
-| `exit-intent-popup` | latest | ✅ |
-| `exit-on-epipe` | 1.0.1 | ✅ |
-| `exit-x` | latest | ✅ |
-| `@exodus/basic-utils` | 5.2.0 | ✅ |
-| `@exodus/bitcoin-wallet-standard-features` | 0.0.1 | ✅ |
-| `@exodus/patch-broken-hermes-typed-arrays` | 1.0.0-alpha.1 | ✅ |
-| `@exodus/schemasafe` | latest | ✅ |
-| `exorcist` | 2.0.0 | ✅ |
-| `expand-args` | latest | ✅ |
-| `expand-braces` | latest | ✅ |
-| `expand-brackets` | latest | ✅ |
-| `expand-home-dir` | 0.0.3 | ✅ |
-| `expand-object` | latest | ✅ |
-| `expand-pkg` | latest | ✅ |
-| `expand-range` | latest | ✅ |
-| `expand-reflinks` | 0.2.1 | ✅ |
-| `expand-template` | latest | ✅ |
-| `expand-tilde` | latest | ✅ |
-| `expand-year` | 1.0.0 | ✅ |
-| `expect` | latest | ✅ |
-| `expect-ct` | 1.0.0 | ✅ |
-| `expect-more` | latest | ✅ |
-| `expect-more-jest` | latest | ✅ |
-| `expect-playwright` | latest | ✅ |
-| `expect-puppeteer` | latest | ✅ |
-| `expect-type` | latest | ✅ |
-| `expect-webdriverio` | 5.7.0 | ✅ |
-| `expect.js` | 0.3.1 | ✅ |
-| `expected-node-version` | 1.0.2 | ✅ |
-| `expensify-common` | latest | ✅ |
-| `@expensify/react-native-live-markdown` | 0.1.332 | ✅ |
-| `expirable-storage` | 1.0.0 | ✅ |
-| `expiry-js` | latest | ✅ |
-| `expiry-map` | 2.0.0 | ✅ |
-| `explain-error` | 1.0.4 | ✅ |
-| `expo-2d-context` | latest | ✅ |
-| `expo-apple-authentication` | 57.0.0 | ✅ |
-| `expo-application` | 57.0.2 | ✅ |
-| `expo-asset` | 57.0.6 | ✅ |
-| `expo-asset-utils` | 3.0.0 | ✅ |
-| `expo-atlas` | latest | ✅ |
-| `expo-auth-session` | latest | ✅ |
-| `expo-background-fetch` | 57.0.2 | ✅ |
-| `expo-background-task` | 57.0.6 | ✅ |
-| `expo-barcode-scanner` | latest | ✅ |
-| `expo-battery` | 57.0.1 | ✅ |
-| `expo-build-properties` | 57.0.3 | ✅ |
-| `expo-calendar` | 57.0.0 | ✅ |
-| `expo-cellular` | 57.0.1 | ✅ |
-| `expo-checkbox` | latest | ✅ |
-| `expo-cli` | latest | ✅ |
-| `expo-clipboard` | latest | ✅ |
-| `expo-constants` | 57.0.6 | ✅ |
-| `expo-contacts` | latest | ✅ |
-| `expo-crypto` | 57.0.0 | ✅ |
-| `expo-datadog` | 57.0.0 | ✅ |
-| `expo-dev-menu` | 57.0.7 | ✅ |
-| `expo-dev-menu-interface` | 57.0.0 | ✅ |
-| `expo-doctor` | 1.20.1 | ✅ |
-| `expo-eas-client` | 57.0.1 | ✅ |
-| `expo-error-recovery` | latest | ✅ |
-| `expo-file-system` | 57.0.1 | ✅ |
-| `expo-glass-effect` | 57.0.1 | ✅ |
-| `@expo-google-fonts/inter` | 0.4.2 | ✅ |
-| `@expo-google-fonts/montserrat` | 0.4.2 | ✅ |
-| `@expo-google-fonts/open-sans` | 0.4.2 | ✅ |
-| `@expo-google-fonts/poppins` | 0.4.1 | ✅ |
-| `@expo-google-fonts/roboto` | 0.4.3 | ✅ |
-| `@expo-google-fonts/space-grotesk` | 0.4.1 | ✅ |
-| `expo-gradle-ext-vars` | 0.1.3 | ✅ |
-| `expo-image` | 57.0.1 | ✅ |
-| `expo-image-loader` | 57.0.0 | ✅ |
-| `expo-image-manipulator` | 57.0.5 | ✅ |
-| `expo-insights` | 57.0.4 | ✅ |
-| `expo-intent-launcher` | latest | ✅ |
-| `expo-json-utils` | 57.0.0 | ✅ |
-| `expo-keep-awake` | 57.0.1 | ✅ |
-| `expo-linear-gradient` | 57.0.0 | ✅ |
-| `expo-localization` | latest | ✅ |
-| `expo-location` | latest | ✅ |
-| `expo-mail-composer` | 57.0.1 | ✅ |
-| `expo-manifests` | 57.0.0 | ✅ |
-| `expo-module-scripts` | latest | ✅ |
-| `expo-modules-autolinking` | latest | ✅ |
-| `expo-navigation-bar` | 57.0.1 | ✅ |
-| `expo-network` | 57.0.0 | ✅ |
-| `expo-permissions` | 14.4.0 | ✅ |
-| `expo-print` | latest | ✅ |
-| `expo-pwa` | 0.0.127 | ✅ |
-| `expo-quick-actions` | 6.0.2 | ✅ |
-| `expo-random` | 14.0.1 | ✅ |
-| `expo-screen-capture` | 57.0.0 | ✅ |
-| `expo-screen-orientation` | 57.0.1 | ✅ |
-| `expo-sensors` | 57.0.1 | ✅ |
-| `expo-server` | 57.0.0 | ✅ |
-| `expo-server-sdk` | 6.1.0 | ✅ |
-| `expo-sms` | latest | ✅ |
-| `expo-speech` | 57.0.1 | ✅ |
-| `expo-speech-recognition` | 56.0.1 | ✅ |
-| `expo-splash-screen` | 57.0.2 | ✅ |
-| `expo-standard-web-crypto` | latest | ✅ |
-| `expo-store-review` | 57.0.0 | ✅ |
-| `expo-task-manager` | 57.0.6 | ✅ |
-| `expo-template-bare-minimum` | 57.0.6 | ✅ |
-| `expo-template-blank` | 57.0.10 | ✅ |
-| `expo-template-blank-typescript` | 57.0.8 | ✅ |
-| `expo-template-default` | latest | ✅ |
-| `expo-three` | 8.0.0 | ✅ |
-| `expo-tracking-transparency` | 57.0.0 | ✅ |
-| `expo-updates-interface` | 57.0.0 | ✅ |
-| `@expo/apple-utils` | latest | ✅ |
-| `@expo/babel-preset-cli` | 0.3.1 | ✅ |
-| `@expo/browser-polyfill` | latest | ✅ |
-| `@expo/build-tools` | 21.1.0 | ✅ |
-| `@expo/bunyan` | 4.0.1 | ✅ |
-| `@expo/cli` | latest | ✅ |
-| `@expo/code-signing-certificates` | latest | ✅ |
-| `@expo/commander` | 5.0.0 | ✅ |
-| `@expo/config` | latest | ✅ |
-| `@expo/config-plugins` | latest | ✅ |
-| `@expo/config-types` | latest | ✅ |
-| `@expo/configure-splash-screen` | 0.6.0 | ✅ |
-| `@expo/dev-server` | 0.5.5 | ✅ |
-| `@expo/devcert` | 1.2.1 | ✅ |
-| `@expo/devtools` | 57.0.1 | ✅ |
-| `@expo/downloader` | 21.0.0 | ✅ |
-| `@expo/eas-build-job` | 20.5.1 | ✅ |
-| `@expo/eas-json` | latest | ✅ |
-| `@expo/env` | latest | ✅ |
-| `@expo/fingerprint` | latest | ✅ |
-| `@expo/html-elements` | latest | ✅ |
-| `@expo/image-utils` | latest | ✅ |
-| `@expo/json-file` | latest | ✅ |
-| `@expo/logger` | latest | ✅ |
-| `@expo/match-media` | 0.4.0 | ✅ |
-| `@expo/mcp-tunnel` | 0.2.4 | ✅ |
-| `@expo/metro` | 55.1.1 | ✅ |
-| `@expo/metro-config` | latest | ✅ |
-| `@expo/metro-runtime` | 57.0.3 | ✅ |
-| `@expo/multipart-body-parser` | latest | ✅ |
-| `@expo/next-adapter` | latest | ✅ |
-| `@expo/ngrok` | 4.1.3 | ✅ |
-| `@expo/ngrok-bin` | 2.3.42 | ✅ |
-| `@expo/ngrok-bin-darwin-arm64` | latest | ✅ |
-| `@expo/ngrok-bin-linux-arm` | 2.3.42 | ✅ |
-| `@expo/ngrok-bin-linux-arm64` | latest | ✅ |
-| `@expo/ngrok-bin-linux-ia32` | latest | ✅ |
-| `@expo/ngrok-bin-sunos-x64` | 2.3.42 | ✅ |
-| `@expo/npm-proofread` | latest | ✅ |
-| `@expo/osascript` | latest | ✅ |
-| `@expo/package-manager` | latest | ✅ |
-| `@expo/pkcs12` | latest | ✅ |
-| `@expo/plist` | latest | ✅ |
-| `@expo/plugin-help` | 5.1.23 | ✅ |
-| `@expo/plugin-warn-if-update-available` | latest | ✅ |
-| `@expo/prebuild-config` | 57.0.8 | ✅ |
-| `@expo/react-native-action-sheet` | 4.1.1 | ✅ |
-| `@expo/repack-app` | 0.7.2 | ✅ |
-| `@expo/results` | latest | ✅ |
-| `@expo/rudder-sdk-node` | 1.1.1 | ✅ |
-| `@expo/schema-utils` | 57.0.1 | ✅ |
-| `@expo/schemer` | latest | ✅ |
-| `@expo/sdk-runtime-versions` | latest | ✅ |
-| `@expo/server` | 0.7.5 | ✅ |
-| `@expo/spawn-async` | latest | ✅ |
-| `@expo/steps` | latest | ✅ |
-| `@expo/styleguide-native` | 9.0.13 | ✅ |
-| `@expo/template-file` | 21.0.2 | ✅ |
-| `@expo/timeago.js` | 1.0.0 | ✅ |
-| `@expo/turtle-spawn` | 21.0.0 | ✅ |
-| `@expo/vector-icons` | latest | ✅ |
-| `@expo/webpack-config` | 19.0.1 | ✅ |
-| `@expo/websql` | 1.0.1 | ✅ |
-| `@expo/ws-tunnel` | 2.0.0 | ✅ |
-| `@expo/xcpretty` | latest | ✅ |
-| `exponential-backoff` | latest | ✅ |
-| `export-dirs` | latest | ✅ |
-| `export-files` | 3.0.2 | ✅ |
-| `export-from-json` | latest | ✅ |
-| `export-to-csv` | 1.4.0 | ✅ |
-| `exports-loader` | latest | ✅ |
-| `expose-gc` | 1.0.0 | ✅ |
-| `expose-loader` | 5.0.1 | ✅ |
-| `exposify` | latest | ✅ |
-| `expr-eval` | 2.0.2 | ✅ |
-| `expr-eval-fork` | latest | ✅ |
-| `express` | latest | ✅ |
-| `express-actuator` | 1.8.4 | ✅ |
-| `express-async-errors` | 3.1.1 | ✅ |
-| `express-async-handler` | 1.2.0 | ✅ |
-| `express-basic-auth` | 1.2.1 | ✅ |
-| `express-bearer-token` | 3.0.0 | ✅ |
-| `express-brute` | 1.0.1 | ✅ |
-| `express-cache-on-demand` | 1.0.4 | ✅ |
-| `express-correlation-id` | latest | ✅ |
-| `express-csp-header` | 6.3.1 | ✅ |
-| `express-device` | 0.4.2 | ✅ |
-| `express-domain-middleware` | 0.1.0 | ✅ |
-| `express-ejs-layouts` | latest | ✅ |
-| `express-favicon` | 2.0.4 | ✅ |
-| `express-fileupload` | 1.5.2 | ✅ |
-| `express-flash` | latest | ✅ |
-| `express-form-data` | 3.0.1 | ✅ |
-| `express-formidable` | latest | ✅ |
-| `express-graphql` | latest | ✅ |
-| `express-handlebars` | latest | ✅ |
-| `express-hbs` | 3.0.0 | ✅ |
-| `express-healthcheck` | latest | ✅ |
-| `express-http-context` | 2.0.1 | ✅ |
-| `express-http-proxy` | 2.1.2 | ✅ |
-| `express-intercept` | 1.3.2 | ✅ |
-| `express-interceptor` | 1.2.0 | ✅ |
-| `express-intlayer` | latest | ✅ |
-| `express-ipfilter` | latest | ✅ |
-| `express-joi-validation` | 6.1.0 | ✅ |
-| `express-joi-validations` | 0.1.0 | ✅ |
-| `express-jsdoc-swagger` | 1.8.0 | ✅ |
-| `express-json-validator-middleware` | latest | ✅ |
-| `express-jwt` | 8.5.1 | ✅ |
-| `express-jwt-authz` | latest | ✅ |
-| `express-jwt-permissions` | 1.3.7 | ✅ |
-| `express-limiter` | 1.6.1 | ✅ |
-| `express-list-endpoints` | 7.1.1 | ✅ |
-| `express-list-routes` | 1.3.2 | ✅ |
-| `express-logging` | 1.1.1 | ✅ |
-| `express-mongo-sanitize` | 2.2.0 | ✅ |
-| `express-mung` | 0.5.1 | ✅ |
-| `express-mysql-session` | latest | ✅ |
-| `express-normalize-query-params-middleware` | latest | ✅ |
-| `express-oas-generator` | 1.0.48 | ✅ |
-| `express-oauth2-jwt-bearer` | 1.9.1 | ✅ |
-| `express-openapi` | 12.1.3 | ✅ |
-| `express-openapi-validate` | 0.6.1 | ✅ |
-| `express-openapi-validator` | latest | ✅ |
-| `express-openid-connect` | 3.2.0 | ✅ |
-| `express-partial-response` | latest | ✅ |
-| `express-partials` | latest | ✅ |
-| `express-pino-logger` | latest | ✅ |
-| `express-prom-bundle` | 8.0.0 | ✅ |
-| `express-prometheus-middleware` | latest | ✅ |
-| `express-promise-router` | 4.1.1 | ✅ |
-| `express-query-boolean` | 2.0.0 | ✅ |
-| `express-query-parser` | 1.3.3 | ✅ |
-| `express-rate-limit` | latest | ✅ |
-| `express-request-id` | 3.0.0 | ✅ |
-| `express-request-proxy` | 2.2.2 | ✅ |
-| `express-requests-logger` | 4.0.3 | ✅ |
-| `express-robots-txt` | latest | ✅ |
-| `express-serve-static-core` | latest | ✅ |
-| `express-session` | 1.19.0 | ✅ |
-| `express-slow-down` | 3.1.0 | ✅ |
-| `express-sslify` | latest | ✅ |
-| `express-state` | latest | ✅ |
-| `express-static-gzip` | 3.0.1 | ✅ |
-| `express-status-monitor` | 1.3.4 | ✅ |
-| `express-timeout-handler` | 2.2.2 | ✅ |
-| `express-unless` | 2.1.3 | ✅ |
-| `express-urlrewrite` | 2.0.3 | ✅ |
-| `express-useragent` | 2.2.1 | ✅ |
-| `express-validation` | 4.1.1 | ✅ |
-| `express-validator` | 7.3.2 | ✅ |
-| `express-winston` | latest | ✅ |
-| `express-ws` | 5.0.2 | ✅ |
-| `express-xml-bodyparser` | 0.4.1 | ✅ |
-| `express-xss-sanitizer` | latest | ✅ |
-| `express-zod-api` | 28.7.5 | ✅ |
-| `expression-eval` | 5.0.1 | ✅ |
-| `expressive-code` | 0.44.0 | ✅ |
-| `@expressive-code/core` | 0.44.0 | ✅ |
-| `@expressive-code/plugin-collapsible-sections` | latest | ✅ |
-| `@expressive-code/plugin-frames` | 0.44.0 | ✅ |
-| `@expressive-code/plugin-line-numbers` | latest | ✅ |
-| `@expressive-code/plugin-shiki` | 0.44.0 | ✅ |
-| `@expressive-code/plugin-text-markers` | 0.44.0 | ✅ |
-| `@expressots/adapter-express` | 4.0.0 | ✅ |
-| `@expressots/core` | 3.0.0 | ✅ |
-| `@expressots/shared` | latest | ✅ |
-| `exsolve` | latest | ✅ |
-| `ext` | latest | ✅ |
-| `ext-list` | latest | ✅ |
-| `ext-name` | latest | ✅ |
-| `ext2fs` | 4.2.5 | ✅ |
-| `extend` | latest | ✅ |
-| `extend-ai` | 1.16.0 | ✅ |
-| `extend-object` | 1.0.0 | ✅ |
-| `extend-shallow` | latest | ✅ |
-| `extend.js` | 0.0.2 | ✅ |
-| `extend2` | latest | ✅ |
-| `extendable-error` | 0.1.7 | ✅ |
-| `extendable-media-recorder-wav-encoder` | 7.0.140 | ✅ |
-| `extendable-media-recorder-wav-encoder-broker` | latest | ✅ |
-| `extendable-media-recorder-wav-encoder-worker` | 8.0.123 | ✅ |
-| `extended-eventsource` | latest | ✅ |
-| `extended-proptypes` | 1.3.0 | ✅ |
-| `extender` | latest | ✅ |
-| `extendible` | latest | ✅ |
-| `extendr` | 7.10.0 | ✅ |
-| `extends-classes` | 1.0.5 | ✅ |
-| `extension-port-stream` | 5.0.3 | ✅ |
-| `extensionless` | latest | ✅ |
-| `external-editor` | latest | ✅ |
-| `external-remotes-plugin` | 1.0.0 | ✅ |
-| `external-svg-loader` | 1.7.1 | ✅ |
-| `externality` | 1.0.2 | ✅ |
-| `extglob` | latest | ✅ |
-| `extra-bigint` | 1.2.1 | ✅ |
-| `@extra-number/significant-digits` | 2.0.27 | ✅ |
-| `extra-watch-webpack-plugin` | latest | ✅ |
-| `extract-colors` | 4.2.1 | ✅ |
-| `extract-comments` | 1.1.0 | ✅ |
-| `extract-css` | 3.0.2 | ✅ |
-| `extract-css-chunks-webpack-plugin` | 4.10.0 | ✅ |
-| `extract-domain` | 5.0.2 | ✅ |
-| `extract-email-address` | 3.2.0 | ✅ |
-| `extract-files` | latest | ✅ |
-| `extract-first-json` | 2.0.2 | ✅ |
-| `extract-from-css` | 0.4.4 | ✅ |
-| `extract-frustum-planes` | latest | ✅ |
-| `extract-loader` | latest | ✅ |
-| `extract-opts` | 5.9.0 | ✅ |
-| `extract-path` | 2.0.0 | ✅ |
-| `extract-pg-schema` | latest | ✅ |
-| `extract-react-intl-messages` | 5.0.0 | ✅ |
-| `extract-stack` | 3.0.0 | ✅ |
-| `extract-text-webpack-plugin` | latest | ✅ |
-| `extract-zip` | latest | ✅ |
-| `extracted-loader` | latest | ✅ |
-| `extrareqp2` | 1.0.0 | ✅ |
-| `extrude-polyline` | latest | ✅ |
-| `extsprintf` | latest | ✅ |
-| `eyes` | latest | ✅ |
-| `ezcrypto` | 0.0.3 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `e-prime` | latest |
+| `e2b` | latest |
+| `@e2b/code-interpreter` | latest |
+| `@e965/xlsx` | 0.20.3 |
+| `each` | 2.7.2 |
+| `each-async` | 2.0.0 |
+| `each-parallel-async` | latest |
+| `each-props` | latest |
+| `each-series-async` | 1.0.1 |
+| `eachr` | 7.4.0 |
+| `earcut` | latest |
+| `earlgrey-runtime` | 0.1.2 |
+| `eas-build-cache-provider` | 21.0.0 |
+| `eas-cli` | latest |
+| `ease-component` | 1.0.0 |
+| `@easepick/amp-plugin` | 1.2.1 |
+| `@easepick/base-plugin` | 1.2.1 |
+| `@easepick/bundle` | 1.2.1 |
+| `@easepick/core` | 1.2.1 |
+| `@easepick/datetime` | 1.2.1 |
+| `@easepick/kbd-plugin` | 1.2.1 |
+| `@easepick/lock-plugin` | 1.2.1 |
+| `@easepick/preset-plugin` | 1.2.1 |
+| `@easepick/range-plugin` | 1.2.1 |
+| `@easepick/time-plugin` | 1.2.1 |
+| `eases` | latest |
+| `easings-css` | latest |
+| `eastasianwidth` | latest |
+| `easy-bem` | 1.1.1 |
+| `easy-extender` | 2.3.4 |
+| `easy-peasy` | latest |
+| `easy-pie-chart` | 2.1.7 |
+| `easy-soap-request` | latest |
+| `easy-stack` | 1.0.1 |
+| `easy-table` | latest |
+| `easy-template-x` | 7.2.5 |
+| `easy-transform-stream` | latest |
+| `@easyai/cli` | 3.2.0 |
+| `@easyops-cn/autoY.js` | latest |
+| `@easyops-cn/docusaurus-search-local` | latest |
+| `@easypost/api` | latest |
+| `easyqrcodejs` | 4.6.2 |
+| `eazy-logger` | 4.1.0 |
+| `@ebay/ebayui-core` | 16.11.0 |
+| `@ebay/nice-modal-react` | 1.2.13 |
+| `ebec` | 2.3.0 |
+| `ebml` | 3.0.0 |
+| `ebml-block` | 1.1.2 |
+| `ebnf` | 1.9.1 |
+| `ebnf-parser` | latest |
+| `ebt-vue3` | 2.60.93 |
+| `ec-key` | latest |
+| `ecc-jsbn` | latest |
+| `ecdsa-sig-formatter` | 1.0.11 |
+| `echarts` | latest |
+| `echarts-for-react` | latest |
+| `echarts-gl` | latest |
+| `echarts-nightly` | latest |
+| `echarts-stat` | latest |
+| `echarts-wordcloud` | latest |
+| `echo-cli` | 2.0.0 |
+| `@ecies/ciphers` | 0.2.6 |
+| `eciesjs` | 0.5.0 |
+| `eckey` | 1.0.2 |
+| `eckles` | 1.4.1 |
+| `eclint` | latest |
+| `ecma-webpack-plugin` | 1.2.0 |
+| `ecpair` | 3.0.1 |
+| `ecstatic` | 4.1.4 |
+| `ecurve` | 1.0.6 |
+| `ed25519-hd-key` | latest |
+| `ed25519-signature-2018-context` | 1.1.0 |
+| `ed2curve` | 0.3.0 |
+| `@eddeee888/gcg-server-config` | 0.5.0 |
+| `@eddeee888/gcg-typescript-resolver-files` | latest |
+| `@edge-csrf/nextjs` | latest |
+| `edge-error` | latest |
+| `edge-launcher` | latest |
+| `edge-lexer` | latest |
+| `edge-parser` | latest |
+| `edge-runtime` | 4.0.1 |
+| `@edge-runtime/cookies` | latest |
+| `@edge-runtime/format` | 4.0.0 |
+| `@edge-runtime/jest-environment` | latest |
+| `@edge-runtime/node-utils` | 4.0.0 |
+| `@edge-runtime/ponyfill` | 4.0.0 |
+| `@edge-runtime/primitives` | 6.0.0 |
+| `@edge-runtime/vm` | 5.0.0 |
+| `edge.js` | latest |
+| `edgedriver` | 6.3.0 |
+| `@edgefirst-dev/data` | latest |
+| `edgejs-parser` | 0.2.19 |
+| `edges-to-adjacency-list` | latest |
+| `@edgeware/node-types` | latest |
+| `@edgio/apollo` | 7.5.0 |
+| `@edgio/astro` | 7.13.13 |
+| `@edgio/core` | 7.13.13 |
+| `@edgio/devtools` | latest |
+| `@edgio/express` | 7.5.0 |
+| `@edgio/frontity` | 7.5.0 |
+| `@edgio/gatsby` | 7.5.0 |
+| `@edgio/hexo` | 7.5.0 |
+| `@edgio/mkdocs` | 7.5.0 |
+| `@edgio/next` | latest |
+| `@edgio/nitropack` | 7.5.0 |
+| `@edgio/nuxt` | 7.13.13 |
+| `@edgio/nuxt-nitro` | 7.13.13 |
+| `@edgio/prefetch` | latest |
+| `@edgio/razzle` | 7.5.0 |
+| `@edgio/react` | 7.13.13 |
+| `@edgio/react-cra` | 7.13.13 |
+| `@edgio/redwood` | 7.5.0 |
+| `@edgio/sapper` | 7.5.0 |
+| `@edgio/shopify-hydrogen` | 7.5.0 |
+| `@edgio/starter` | 7.13.13 |
+| `@edgio/svelte` | 7.13.13 |
+| `@edgio/types` | 7.13.13 |
+| `@edgio/vue` | 7.13.13 |
+| `@edgio/vue-storefront` | 7.5.0 |
+| `edit-json-file` | 1.8.1 |
+| `editions` | 6.22.0 |
+| `editor` | latest |
+| `editorconfig` | latest |
+| `editorconfig-to-prettier` | 1.0.0 |
+| `editorjs-drag-drop` | latest |
+| `editorjs-html` | 4.0.5 |
+| `editorjs-undo` | latest |
+| `@editorjs/caret` | latest |
+| `@editorjs/checklist` | latest |
+| `@editorjs/code` | latest |
+| `@editorjs/delimiter` | latest |
+| `@editorjs/dom` | 1.1.0 |
+| `@editorjs/editorjs` | 2.31.6 |
+| `@editorjs/embed` | 2.8.0 |
+| `@editorjs/header` | 2.8.9 |
+| `@editorjs/helpers` | 1.2.2 |
+| `@editorjs/image` | 2.10.3 |
+| `@editorjs/inline-code` | latest |
+| `@editorjs/link` | 2.6.2 |
+| `@editorjs/list` | 2.0.9 |
+| `@editorjs/marker` | 1.4.0 |
+| `@editorjs/nested-list` | 1.4.3 |
+| `@editorjs/quote` | latest |
+| `@editorjs/raw` | 2.5.1 |
+| `@editorjs/simple-image` | 1.6.0 |
+| `@editorjs/table` | latest |
+| `@editorjs/underline` | 1.2.1 |
+| `edn-data` | latest |
+| `@edsdk/n1ed-react` | latest |
+| `@edx/eslint-config` | 4.4.0 |
+| `@edx/frontend-platform` | 8.7.1 |
+| `@edx/paragon` | 21.5.6 |
+| `ee-first` | latest |
+| `effect` | latest |
+| `@effect-aws/client-s3` | latest |
+| `@effect-aws/client-sqs` | latest |
+| `@effect-aws/commons` | latest |
+| `@effect-aws/lambda` | 1.7.0 |
+| `@effect-aws/powertools-logger` | 1.6.0 |
+| `@effect-ts/core` | latest |
+| `@effect-ts/otel` | latest |
+| `@effect-ts/otel-exporter-trace-otlp-grpc` | 0.15.1 |
+| `@effect-ts/otel-sdk-trace-node` | latest |
+| `@effect-ts/system` | latest |
+| `@effect/ai` | latest |
+| `@effect/cli` | latest |
+| `@effect/cluster` | 0.60.0 |
+| `@effect/data` | 0.18.7 |
+| `@effect/experimental` | 0.61.0 |
+| `@effect/io` | 0.41.2 |
+| `@effect/language-service` | 0.87.0 |
+| `@effect/match` | 0.40.0 |
+| `@effect/opentelemetry` | 0.64.0 |
+| `@effect/platform` | 0.96.2 |
+| `@effect/platform-browser` | latest |
+| `@effect/platform-bun` | 0.90.0 |
+| `@effect/platform-node` | latest |
+| `@effect/platform-node-shared` | latest |
+| `@effect/printer` | 0.49.0 |
+| `@effect/printer-ansi` | 0.50.0 |
+| `@effect/rpc` | 0.76.0 |
+| `@effect/schema` | 0.75.5 |
+| `@effect/sql` | 0.52.0 |
+| `@effect/sql-drizzle` | 0.51.0 |
+| `@effect/typeclass` | 0.41.0 |
+| `@effect/vitest` | 0.30.0 |
+| `@effect/workflow` | 0.19.0 |
+| `effection` | 4.0.3 |
+| `effector` | 23.4.4 |
+| `effector-react` | latest |
+| `effector-storage` | 8.0.0 |
+| `efrt` | 2.7.0 |
+| `efrt-unpack` | 2.3.0 |
+| `egg` | latest |
+| `egg-bin` | latest |
+| `egg-ci` | 2.2.0 |
+| `egg-cluster` | 2.5.0 |
+| `egg-core` | latest |
+| `egg-development` | 3.0.2 |
+| `egg-errors` | latest |
+| `egg-i18n` | 2.1.1 |
+| `egg-jsonp` | 2.0.0 |
+| `egg-logger` | latest |
+| `egg-logrotator` | 3.2.0 |
+| `egg-mock` | 5.15.2 |
+| `egg-path-matching` | latest |
+| `egg-scripts` | 3.1.0 |
+| `egg-security` | latest |
+| `egg-session` | 3.3.0 |
+| `egg-ts-helper` | latest |
+| `egg-utils` | latest |
+| `egg-view` | 2.1.4 |
+| `egg-watcher` | 3.1.1 |
+| `@eggjs/ip` | 2.1.0 |
+| `@eggjs/router` | latest |
+| `@eggjs/utils` | 4.5.0-beta.2 |
+| `@eggjs/yauzl` | latest |
+| `@egjs/agent` | 2.4.4 |
+| `@egjs/axes` | latest |
+| `@egjs/children-differ` | 1.0.1 |
+| `@egjs/component` | 3.0.5 |
+| `@egjs/flicking` | latest |
+| `@egjs/flicking-plugins` | 4.8.1 |
+| `@egjs/hammerjs` | latest |
+| `@egjs/imready` | latest |
+| `@egjs/list-differ` | 1.0.1 |
+| `@egjs/react-flicking` | 4.16.3 |
+| `@egoist/tailwindcss-icons` | latest |
+| `@egoist/vue-to-react` | latest |
+| `egoroof-blowfish` | latest |
+| `@eigenspace/framer-bundle-minifier` | 0.0.1930 |
+| `eight-colors` | 1.3.3 |
+| `ein-validator` | 1.0.1 |
+| `eip1193-provider` | latest |
+| `eip55` | 2.1.1 |
+| `@eivifj/dot` | 1.0.3 |
+| `ejs` | latest |
+| `ejs-compiled-loader` | 3.1.0 |
+| `ejs-include-regex` | 1.0.0 |
+| `ejs-lint` | latest |
+| `ejs-loader` | 0.5.0 |
+| `ejs-locals` | 1.0.2 |
+| `ejs-webpack-loader` | 2.2.2 |
+| `ejson` | 2.2.3 |
+| `ekko-lightbox` | latest |
+| `el-transition` | 0.0.7 |
+| `elastic-apm-http-client` | latest |
+| `elastic-apm-node` | latest |
+| `elastic-builder` | 4.1.0 |
+| `@elastic/apm-rum` | 5.17.5 |
+| `@elastic/apm-rum-angular` | 3.0.12 |
+| `@elastic/apm-rum-core` | 5.25.3 |
+| `@elastic/apm-rum-react` | latest |
+| `@elastic/apm-rum-vue` | 2.1.15 |
+| `@elastic/app-search-javascript` | 8.13.0 |
+| `@elastic/charts` | 71.9.0 |
+| `@elastic/datemath` | 5.0.3 |
+| `@elastic/ebt` | latest |
+| `@elastic/ecs` | 9.4.0 |
+| `@elastic/ecs-helpers` | 2.1.1 |
+| `@elastic/ecs-pino-format` | latest |
+| `@elastic/ecs-winston-format` | latest |
+| `@elastic/elasticsearch` | 9.4.2 |
+| `@elastic/elasticsearch-mock` | 2.1.0 |
+| `@elastic/ems-client` | latest |
+| `@elastic/eslint-plugin-eui` | 2.14.0 |
+| `@elastic/eui` | 117.0.0 |
+| `@elastic/eui-theme-borealis` | 8.0.0 |
+| `@elastic/eui-theme-common` | 10.0.0 |
+| `@elastic/good` | latest |
+| `@elastic/kibana-d3-color` | 1.4.2 |
+| `@elastic/makelogs` | latest |
+| `@elastic/monaco-esql` | 4.14.0 |
+| `@elastic/node-crypto` | latest |
+| `@elastic/numeral` | 2.5.1 |
+| `@elastic/opamp-client-node` | 0.5.0 |
+| `@elastic/opentelemetry-instrumentation-openai` | 0.5.1 |
+| `@elastic/opentelemetry-node` | 1.16.0 |
+| `@elastic/prismjs-esql` | latest |
+| `@elastic/react-search-ui` | 1.24.2 |
+| `@elastic/react-search-ui-views` | 1.24.2 |
+| `@elastic/request-converter` | 9.5.0 |
+| `@elastic/request-crypto` | latest |
+| `@elastic/search-ui` | 1.24.2 |
+| `@elastic/search-ui-app-search-connector` | 1.24.1 |
+| `@elastic/search-ui-engines-connector` | latest |
+| `@elastic/transport` | 9.3.7 |
+| `elasticdump` | 6.125.1 |
+| `elasticlunr` | latest |
+| `elasticsearch` | latest |
+| `@electric-sql/client` | 1.5.24 |
+| `@electric-sql/pglite` | 0.5.3 |
+| `@electric-sql/pglite-socket` | 0.2.7 |
+| `@electric-sql/pglite-tools` | latest |
+| `electrodb` | latest |
+| `electron-builder` | 26.15.3 |
+| `electron-builder-notarize` | 1.5.2 |
+| `electron-config` | 2.0.0 |
+| `electron-download` | 4.1.1 |
+| `electron-fetch` | latest |
+| `@electron-forge/cli` | 7.11.2 |
+| `@electron-forge/core` | 7.11.2 |
+| `@electron-forge/core-utils` | 7.11.2 |
+| `@electron-forge/maker-base` | 7.11.2 |
+| `@electron-forge/maker-deb` | latest |
+| `@electron-forge/maker-dmg` | 7.11.2 |
+| `@electron-forge/maker-flatpak` | 7.11.2 |
+| `@electron-forge/maker-rpm` | latest |
+| `@electron-forge/maker-squirrel` | 7.11.2 |
+| `@electron-forge/maker-zip` | 7.11.2 |
+| `@electron-forge/plugin-auto-unpack-natives` | latest |
+| `@electron-forge/plugin-base` | 7.11.2 |
+| `@electron-forge/plugin-fuses` | 7.11.2 |
+| `@electron-forge/plugin-vite` | 7.11.2 |
+| `@electron-forge/plugin-webpack` | latest |
+| `@electron-forge/publisher-base` | 7.11.2 |
+| `@electron-forge/publisher-github` | latest |
+| `@electron-forge/publisher-s3` | 7.11.2 |
+| `@electron-forge/publisher-static` | 7.11.2 |
+| `@electron-forge/shared-types` | latest |
+| `@electron-forge/template-base` | 7.11.2 |
+| `@electron-forge/template-vite` | 7.11.2 |
+| `@electron-forge/template-vite-typescript` | 7.11.2 |
+| `@electron-forge/template-webpack` | 7.11.2 |
+| `@electron-forge/template-webpack-typescript` | 7.11.2 |
+| `@electron-forge/tracer` | latest |
+| `@electron-forge/web-multi-logger` | 7.11.2 |
+| `electron-i18n` | latest |
+| `electron-installer-common` | 0.10.4 |
+| `electron-installer-debian` | latest |
+| `electron-installer-dmg` | latest |
+| `electron-installer-redhat` | latest |
+| `electron-is-accelerator` | latest |
+| `electron-is-dev` | latest |
+| `electron-json-storage` | latest |
+| `electron-localshortcut` | latest |
+| `electron-log` | latest |
+| `electron-osx-sign` | 0.6.0 |
+| `electron-packager` | 17.1.2 |
+| `electron-packager-plugin-non-proprietary-codecs-ffmpeg` | 1.0.2 |
+| `electron-playwright-helpers` | 2.1.0 |
+| `electron-publish` | 26.15.3 |
+| `electron-releases` | latest |
+| `electron-remote-control` | 1.4.4346 |
+| `electron-squirrel-startup` | latest |
+| `electron-store` | latest |
+| `electron-to-chromium` | latest |
+| `@electron-toolkit/eslint-config-prettier` | 3.0.0 |
+| `@electron-toolkit/preload` | 3.0.2 |
+| `@electron-toolkit/tsconfig` | latest |
+| `@electron-toolkit/utils` | latest |
+| `electron-window-state` | 5.0.3 |
+| `electron-wix-msi` | 5.1.3 |
+| `@electron/asar` | 4.2.0 |
+| `@electron/fuses` | 2.1.3 |
+| `@electron/get` | latest |
+| `@electron/node-gyp` | 10.2.0-electron.2 |
+| `@electron/notarize` | 3.1.1 |
+| `@electron/osx-sign` | 2.5.0 |
+| `@electron/universal` | 3.0.6 |
+| `@electron/windows-sign` | latest |
+| `electronmon` | 2.0.4 |
+| `elegant-spinner` | latest |
+| `elem-dataset` | 2.0.0 |
+| `element-class` | latest |
+| `element-closest` | 3.0.2 |
+| `element-closest-polyfill` | 1.0.7 |
+| `element-internals-polyfill` | 3.0.2 |
+| `element-matches` | latest |
+| `element-plus` | latest |
+| `@element-plus/icons-vue` | latest |
+| `@element-plus/nuxt` | 1.1.5 |
+| `element-remove` | latest |
+| `element-resize-detector` | 1.2.4 |
+| `element-resize-event` | 3.0.6 |
+| `element-scroll-polyfill` | 1.0.1 |
+| `element-size` | latest |
+| `element-ui` | latest |
+| `elementary-circuits-directed-graph` | latest |
+| `elementtree` | 0.1.7 |
+| `elevenlabs` | latest |
+| `@elevenlabs/client` | 1.15.0 |
+| `@elevenlabs/elevenlabs-js` | 2.58.0 |
+| `@elevenlabs/n8n-nodes-elevenlabs` | 0.2.4 |
+| `@elevenlabs/react` | latest |
+| `@elevenlabs/types` | 0.17.1 |
+| `elfy` | 1.0.0 |
+| `@elgorditosalsero/react-gtm-hook` | latest |
+| `@elizaos/core` | 2.0.0-alpha.77 |
+| `elkjs` | 0.11.1 |
+| `@elliemae/ds-legacy-portal` | 1.0.16 |
+| `@elliemae/ds-legacy-props-helpers` | 1.0.17 |
+| `@elliemae/ds-legacy-utilities` | 1.0.25 |
+| `@elliemae/ds-shared` | 3.61.8 |
+| `@elliemae/ds-system` | 3.61.8 |
+| `@elliemae/pui-theme` | 2.13.0 |
+| `ellipsize` | 0.7.0 |
+| `elliptic` | 6.6.1 |
+| `elm` | latest |
+| `elm-hot` | 1.1.6 |
+| `elm-review` | 2.13.5 |
+| `elm-test` | 0.19.2-0 |
+| `elysia` | 1.4.29 |
+| `@elysiajs/bearer` | 1.4.4 |
+| `@elysiajs/cors` | latest |
+| `@elysiajs/cron` | 1.4.2 |
+| `@elysiajs/eden` | 1.4.9 |
+| `@elysiajs/jwt` | 1.4.2 |
+| `@elysiajs/node` | 1.4.5 |
+| `@elysiajs/openapi` | 1.4.15 |
+| `@elysiajs/opentelemetry` | latest |
+| `@elysiajs/static` | latest |
+| `@elysiajs/swagger` | latest |
+| `email-addresses` | 5.0.0 |
+| `email-comb` | latest |
+| `email-misspelled` | 4.4.0 |
+| `email-prop-type` | 3.0.1 |
+| `email-providers` | latest |
+| `email-regex` | latest |
+| `email-reply-parser` | latest |
+| `email-templates` | 13.0.1 |
+| `email-validator` | 2.0.4 |
+| `emailjs` | latest |
+| `emailjs-addressparser` | latest |
+| `emailjs-base64` | latest |
+| `emailjs-com` | latest |
+| `emailjs-mime-builder` | 2.0.5 |
+| `emailjs-mime-codec` | latest |
+| `emailjs-mime-types` | 2.1.0 |
+| `@emailjs/browser` | 4.4.1 |
+| `@embedpdf/core` | 2.14.4 |
+| `@embedpdf/engines` | 2.14.4 |
+| `@embedpdf/models` | 2.14.4 |
+| `@embedpdf/plugin-interaction-manager` | 2.14.4 |
+| `@embedpdf/plugin-loader` | 1.5.0 |
+| `@embedpdf/plugin-render` | 2.14.4 |
+| `@embedpdf/plugin-scroll` | 2.14.4 |
+| `@embedpdf/plugin-viewport` | 2.14.4 |
+| `@embedpdf/plugin-zoom` | 2.14.4 |
+| `ember-ajax` | 5.1.2 |
+| `ember-animated` | 2.3.0 |
+| `ember-asset-loader` | 1.0.0 |
+| `ember-assign-helper` | 0.5.0 |
+| `ember-async-data` | 2.0.1 |
+| `ember-auto-import` | 2.13.1 |
+| `ember-bootstrap` | 6.7.0 |
+| `ember-buffered-proxy` | 2.1.1 |
+| `ember-cache-primitive-polyfill` | latest |
+| `ember-cached-decorator-polyfill` | 1.0.2 |
+| `ember-can` | 8.0.0 |
+| `ember-changeset` | latest |
+| `ember-cli` | 7.1.0 |
+| `ember-cli-app-version` | 7.0.0 |
+| `ember-cli-autoprefixer` | latest |
+| `ember-cli-babel` | 8.3.1 |
+| `ember-cli-babel-plugin-helpers` | 1.1.1 |
+| `ember-cli-broccoli-sane-watcher` | 3.0.0 |
+| `ember-cli-build-config-editor` | 0.5.1 |
+| `ember-cli-cjs-transform` | 2.0.0 |
+| `ember-cli-clean-css` | latest |
+| `ember-cli-code-coverage` | latest |
+| `ember-cli-content-security-policy` | 2.0.3 |
+| `ember-cli-copy-dereference` | latest |
+| `ember-cli-dependency-checker` | 3.3.3 |
+| `ember-cli-dependency-lint` | 2.0.1 |
+| `ember-cli-deploy` | latest |
+| `ember-cli-deploy-display-revisions` | 3.0.0 |
+| `ember-cli-deploy-gzip` | 3.0.0 |
+| `ember-cli-deploy-plugin` | latest |
+| `ember-cli-deploy-progress` | latest |
+| `ember-cli-deploy-revision-data` | 3.0.0 |
+| `ember-cli-deploy-s3` | 5.0.1 |
+| `ember-cli-deploy-s3-index` | 4.0.3 |
+| `ember-cli-deprecation-workflow` | latest |
+| `ember-cli-dotenv` | 4.0.0 |
+| `ember-cli-eslint` | 5.1.0 |
+| `ember-cli-fastboot` | 4.1.5 |
+| `ember-cli-flash` | latest |
+| `ember-cli-get-component-path-option` | 1.0.0 |
+| `ember-cli-get-dependency-depth` | 1.0.0 |
+| `ember-cli-htmlbars` | 7.0.1 |
+| `ember-cli-htmlbars-inline-precompile` | 3.0.2 |
+| `ember-cli-inject-live-reload` | 2.1.0 |
+| `ember-cli-is-package-missing` | 1.0.0 |
+| `ember-cli-legacy-blueprints` | 0.2.1 |
+| `ember-cli-lodash-subset` | 2.0.1 |
+| `ember-cli-mirage` | latest |
+| `ember-cli-moment-shim` | latest |
+| `ember-cli-node-assets` | 0.2.2 |
+| `ember-cli-normalize-entity-name` | 1.0.0 |
+| `ember-cli-page-object` | latest |
+| `ember-cli-path-utils` | 1.0.0 |
+| `ember-cli-postcss` | latest |
+| `ember-cli-preprocess-registry` | 5.0.1 |
+| `ember-cli-qunit` | latest |
+| `ember-cli-release` | 1.0.0-beta.2 |
+| `ember-cli-sass` | latest |
+| `ember-cli-shims` | latest |
+| `ember-cli-showdown` | 10.0.0 |
+| `ember-cli-sri` | 2.1.1 |
+| `ember-cli-string-helpers` | latest |
+| `ember-cli-string-utils` | 1.1.0 |
+| `ember-cli-template-lint` | 2.0.2 |
+| `ember-cli-terser` | latest |
+| `ember-cli-test-info` | 1.0.0 |
+| `ember-cli-test-loader` | 3.1.0 |
+| `ember-cli-typescript` | latest |
+| `ember-cli-typescript-blueprint-polyfill` | latest |
+| `ember-cli-uglify` | latest |
+| `ember-cli-valid-component-name` | latest |
+| `ember-cli-version-checker` | 5.1.2 |
+| `ember-click-outside` | 6.1.1 |
+| `ember-compatibility-helpers` | 1.2.7 |
+| `ember-concurrency` | 5.2.0 |
+| `ember-concurrency-decorators` | 2.0.3 |
+| `ember-cookies` | 1.3.0 |
+| `ember-cp-validations` | latest |
+| `ember-css-modules` | 3.0.0 |
+| `ember-css-url` | 1.0.0 |
+| `ember-data` | 5.8.2 |
+| `ember-data-model-fragments` | 8.0.2 |
+| `@ember-data/adapter` | latest |
+| `@ember-data/canary-features` | latest |
+| `@ember-data/debug` | latest |
+| `@ember-data/graph` | latest |
+| `@ember-data/json-api` | latest |
+| `@ember-data/legacy-compat` | latest |
+| `@ember-data/model` | latest |
+| `@ember-data/private-build-infra` | 5.3.3 |
+| `@ember-data/record-data` | latest |
+| `@ember-data/request` | latest |
+| `@ember-data/request-utils` | latest |
+| `@ember-data/rfc395-data` | 0.0.4 |
+| `@ember-data/store` | latest |
+| `@ember-data/tracking` | latest |
+| `ember-decorators` | 7.0.0 |
+| `@ember-decorators/component` | 7.0.0 |
+| `@ember-decorators/utils` | latest |
+| `ember-destroyable-polyfill` | latest |
+| `ember-disable-prototype-extensions` | 1.1.3 |
+| `ember-element-helper` | 0.8.8 |
+| `ember-engines` | 0.13.1 |
+| `ember-event-helpers` | 0.1.1 |
+| `ember-exam` | 10.1.0 |
+| `ember-export-application-global` | latest |
+| `ember-factory-for-polyfill` | latest |
+| `ember-fetch` | 8.1.2 |
+| `ember-focus-trap` | latest |
+| `ember-functions-as-helper-polyfill` | latest |
+| `ember-get-config` | 2.1.1 |
+| `ember-getowner-polyfill` | latest |
+| `ember-href-to` | 5.1.1 |
+| `ember-in-element-polyfill` | latest |
+| `ember-in-viewport` | latest |
+| `ember-inflector` | 6.0.0 |
+| `ember-inline-svg` | 1.0.1 |
+| `@ember-intl/broccoli-cldr-data` | 3.1.1 |
+| `@ember-intl/formatjs-extract-cldr-data` | 6.1.0 |
+| `ember-keyboard` | latest |
+| `ember-lifeline` | latest |
+| `ember-load-initializers` | 3.0.1 |
+| `ember-lodash` | 4.19.5 |
+| `ember-macro-helpers` | 4.2.2 |
+| `ember-math-helpers` | latest |
+| `ember-maybe-import-regenerator` | latest |
+| `ember-maybe-in-element` | latest |
+| `ember-mirage` | 0.4.3 |
+| `ember-modifier-manager-polyfill` | latest |
+| `ember-moment` | latest |
+| `ember-named-blocks-polyfill` | 0.2.5 |
+| `ember-native-dom-helpers` | 0.7.0 |
+| `ember-on-helper` | 0.1.0 |
+| `ember-one-way-controls` | latest |
+| `ember-page-title` | latest |
+| `ember-popper` | 0.11.3 |
+| `ember-power-calendar` | latest |
+| `ember-power-calendar-moment` | 1.0.2 |
+| `ember-power-select` | 9.0.1 |
+| `ember-qunit` | 9.1.0 |
+| `ember-radio-button` | 2.0.1 |
+| `ember-raf-scheduler` | 0.5.2 |
+| `ember-ref-bucket` | 5.0.8 |
+| `ember-render-helpers` | 3.0.2 |
+| `ember-require-module` | 0.4.0 |
+| `ember-resize-observer-service` | 1.1.0 |
+| `ember-resolver` | 13.2.0 |
+| `ember-resources` | latest |
+| `ember-responsive` | 5.0.0 |
+| `ember-rfc176-data` | 0.3.18 |
+| `ember-route-action-helper` | 2.0.8 |
+| `ember-route-template` | 1.0.3 |
+| `ember-router-generator` | 2.0.0 |
+| `ember-runtime-enumerable-includes-polyfill` | latest |
+| `ember-set-helper` | latest |
+| `ember-simple-auth` | latest |
+| `ember-sinon` | latest |
+| `ember-sinon-qunit` | latest |
+| `ember-source` | 7.1.0 |
+| `ember-source-channel-url` | 3.0.0 |
+| `ember-stargate` | 1.0.2 |
+| `ember-style-modifier` | 4.6.0 |
+| `ember-svg-jar` | latest |
+| `ember-template-compiler` | latest |
+| `ember-template-imports` | 4.4.0 |
+| `ember-template-lint` | 7.9.3 |
+| `ember-template-lint-plugin-prettier` | 5.0.0 |
+| `@ember-template-lint/todo-utils` | 11.0.0 |
+| `ember-template-recast` | 6.1.5 |
+| `ember-test-helpers` | 0.6.3 |
+| `ember-test-selectors` | 7.1.0 |
+| `ember-test-waiters` | latest |
+| `ember-tether` | 3.1.1 |
+| `ember-text-measurer` | 0.6.0 |
+| `ember-this-fallback` | 0.4.0 |
+| `@ember-tooling/blueprint-blueprint` | latest |
+| `@ember-tooling/blueprint-model` | latest |
+| `@ember-tooling/classic-build-addon-blueprint` | latest |
+| `@ember-tooling/classic-build-app-blueprint` | 7.1.0 |
+| `ember-tooltips` | 4.0.0 |
+| `ember-tracked-storage-polyfill` | 1.0.1 |
+| `ember-truth-helpers` | 5.0.0 |
+| `ember-try` | 4.0.0 |
+| `ember-try-config` | 4.0.0 |
+| `ember-uuid` | 2.1.0 |
+| `ember-weakmap` | 3.3.2 |
+| `ember-window-mock` | latest |
+| `ember-wormhole` | latest |
+| `@ember/app-blueprint` | latest |
+| `@ember/edition-utils` | 1.2.0 |
+| `@ember/jquery` | latest |
+| `@ember/legacy-built-in-components` | 0.5.0 |
+| `@ember/optional-features` | 3.0.0 |
+| `@ember/ordered-set` | latest |
+| `@ember/render-modifiers` | 4.0.0 |
+| `@ember/string` | 4.0.1 |
+| `@ember/test-helpers` | 5.4.3 |
+| `@ember/test-waiters` | 4.1.2 |
+| `embla-carousel` | latest |
+| `embla-carousel-auto-height` | 8.6.0 |
+| `embla-carousel-auto-scroll` | 8.6.0 |
+| `embla-carousel-autoplay` | 8.6.0 |
+| `embla-carousel-class-names` | 8.6.0 |
+| `embla-carousel-fade` | latest |
+| `embla-carousel-react` | latest |
+| `embla-carousel-reactive-utils` | latest |
+| `embla-carousel-svelte` | latest |
+| `embla-carousel-vue` | 8.6.0 |
+| `embla-carousel-wheel-gestures` | 8.1.0 |
+| `emblor` | 1.4.8 |
+| `@embroider/addon-dev` | 8.3.1 |
+| `@embroider/addon-shim` | 1.10.3 |
+| `@embroider/babel-loader-9` | latest |
+| `@embroider/compat` | 4.1.21 |
+| `@embroider/core` | 4.6.2 |
+| `@embroider/hbs-loader` | latest |
+| `@embroider/macros` | 1.20.5 |
+| `@embroider/reverse-exports` | 0.2.0 |
+| `@embroider/router` | latest |
+| `@embroider/shared-internals` | latest |
+| `@embroider/test-setup` | 4.0.0 |
+| `@embroider/util` | 1.13.5 |
+| `@embroider/webpack` | latest |
+| `eme-encryption-scheme-polyfill` | 2.2.3 |
+| `emery` | 1.4.4 |
+| `emit-function` | latest |
+| `emits` | 3.0.0 |
+| `emitter` | 0.0.5 |
+| `emitter-component` | 2.0.0 |
+| `emitter-listener` | latest |
+| `emitter-mixin` | 0.0.3 |
+| `emitter-steward` | latest |
+| `emittery` | latest |
+| `eml-parse-js` | 1.2.0-beta.1 |
+| `emmet` | latest |
+| `@emmetio/abbreviation` | 2.3.3 |
+| `@emmetio/css-abbreviation` | latest |
+| `@emmetio/css-parser` | latest |
+| `@emmetio/extract-abbreviation` | latest |
+| `@emmetio/html-matcher` | latest |
+| `@emmetio/math-expression` | 1.0.5 |
+| `@emmetio/scanner` | 1.0.4 |
+| `@emmetio/stream-reader` | latest |
+| `@emmetio/stream-reader-utils` | latest |
+| `emnapi` | 1.11.2 |
+| `@emnapi/core` | latest |
+| `@emnapi/runtime` | latest |
+| `@emnapi/wasi-threads` | latest |
+| `emoji-data-css` | latest |
+| `emoji-datasource` | 16.0.0 |
+| `emoji-datasource-apple` | latest |
+| `emoji-datasource-google` | 16.0.0 |
+| `emoji-flags` | latest |
+| `emoji-js` | latest |
+| `emoji-mart` | 5.6.0 |
+| `emoji-mart-lite` | 0.6.1 |
+| `emoji-mart-vue-fast` | latest |
+| `@emoji-mart/data` | 1.2.1 |
+| `@emoji-mart/react` | latest |
+| `emoji-name-map` | latest |
+| `emoji-picker-react` | 4.19.1 |
+| `emoji-regex` | latest |
+| `emoji-regex-xs` | latest |
+| `emoji-strip` | 1.0.1 |
+| `emoji-toolkit` | 10.0.0 |
+| `emoji-unicode` | 2.0.2 |
+| `emojibase` | latest |
+| `emojibase-data` | 17.0.0 |
+| `emojibase-regex` | latest |
+| `emojic` | latest |
+| `emojilib` | latest |
+| `emojione` | 4.5.0 |
+| `emojis-list` | latest |
+| `emoticon` | 4.1.0 |
+| `emotion` | 11.0.0 |
+| `emotion-normalize` | latest |
+| `emotion-reset` | 3.0.1 |
+| `emotion-rgba` | 0.0.12 |
+| `emotion-server` | latest |
+| `emotion-theming` | 11.0.0 |
+| `@emotion/babel-plugin` | latest |
+| `@emotion/babel-plugin-jsx-pragmatic` | 0.3.0 |
+| `@emotion/babel-preset-css-prop` | 11.12.0 |
+| `@emotion/babel-utils` | 0.6.10 |
+| `@emotion/cache` | latest |
+| `@emotion/core` | latest |
+| `@emotion/css` | latest |
+| `@emotion/css-prettifier` | latest |
+| `@emotion/eslint-plugin` | 11.12.0 |
+| `@emotion/hash` | latest |
+| `@emotion/is-prop-valid` | latest |
+| `@emotion/jest` | latest |
+| `@emotion/memoize` | latest |
+| `@emotion/native` | latest |
+| `@emotion/primitives-core` | 11.13.2 |
+| `@emotion/provider` | 0.11.2 |
+| `@emotion/react` | 11.14.0 |
+| `@emotion/serialize` | latest |
+| `@emotion/server` | 11.11.0 |
+| `@emotion/sheet` | latest |
+| `@emotion/styled` | 11.14.1 |
+| `@emotion/styled-base` | 11.0.0 |
+| `@emotion/stylis` | latest |
+| `@emotion/unitless` | latest |
+| `@emotion/use-insertion-effect-with-fallbacks` | latest |
+| `@emotion/utils` | latest |
+| `@emotion/weak-memoize` | latest |
+| `empathic` | latest |
+| `emphasize` | 7.0.0 |
+| `@empiricalrun/llm` | latest |
+| `empower` | 1.3.1 |
+| `empower-assert` | 2.0.0 |
+| `empower-core` | latest |
+| `empty` | latest |
+| `empty-dir` | latest |
+| `empty-module` | latest |
+| `empty-npm-package` | 1.0.0 |
+| `emscripten-wasm-loader` | 3.0.3 |
+| `@emurgo/cip14-js` | 3.0.1 |
+| `en-inflectors` | 1.0.12 |
+| `en-route` | latest |
+| `en-stemmer` | 1.0.3 |
+| `enable` | latest |
+| `enabled` | latest |
+| `@enact/core` | latest |
+| `@enact/webos` | latest |
+| `enc-utils` | 3.0.0 |
+| `encodable` | latest |
+| `@encodable/color` | latest |
+| `@encodable/format` | latest |
+| `@encodable/registry` | latest |
+| `encode-registry` | latest |
+| `encode-utf8` | latest |
+| `encode32` | 1.1.0 |
+| `encodeurl` | latest |
+| `encoding` | latest |
+| `encoding-down` | latest |
+| `encoding-japanese` | latest |
+| `encoding-negotiator` | latest |
+| `encoding-sniffer` | latest |
+| `encodr` | 1.4.1 |
+| `encrypt-storage` | latest |
+| `encrypted-attr` | 1.1.0 |
+| `end-of-stream` | latest |
+| `end-or-error` | latest |
+| `end-stream` | latest |
+| `end-with` | 1.0.2 |
+| `@endemolshinegroup/cosmiconfig-typescript-loader` | 3.0.2 |
+| `endent` | latest |
+| `endian-reader` | 0.3.0 |
+| `endian-toggle` | 0.0.0 |
+| `@endo/base64` | 1.1.1 |
+| `@endo/cache-map` | latest |
+| `@endo/captp` | latest |
+| `@endo/cjs-module-analyzer` | 1.0.11 |
+| `@endo/common` | latest |
+| `@endo/compartment-mapper` | 2.3.0 |
+| `@endo/env-options` | 1.1.11 |
+| `@endo/errors` | latest |
+| `@endo/eventual-send` | latest |
+| `@endo/exo` | latest |
+| `@endo/far` | 1.1.14 |
+| `@endo/immutable-arraybuffer` | 1.1.2 |
+| `@endo/import-bundle` | latest |
+| `@endo/init` | latest |
+| `@endo/lockdown` | 1.0.19 |
+| `@endo/marshal` | latest |
+| `@endo/module-source` | latest |
+| `@endo/nat` | latest |
+| `@endo/pass-style` | latest |
+| `@endo/path-compare` | latest |
+| `@endo/patterns` | latest |
+| `@endo/promise-kit` | latest |
+| `@endo/stream` | 1.3.1 |
+| `@endo/trampoline` | latest |
+| `@endo/where` | latest |
+| `@endo/zip` | latest |
+| `endpoint` | 0.4.5 |
+| `endpoint-utils` | latest |
+| `ends-with` | 1.0.1 |
+| `@energycap/energycap-sdk-angular` | 8.2607.200-ECAP-34623-Watts-Reporting-Formatting-20260722-1855 |
+| `enforce-unique` | latest |
+| `engine` | latest |
+| `engine-base` | latest |
+| `engine-cache` | latest |
+| `engine-utils` | latest |
+| `engine.io` | latest |
+| `engine.io-client` | 6.6.6 |
+| `engine.io-parser` | 5.2.3 |
+| `enhance-visitors` | 1.0.0 |
+| `enhanced-resolve` | latest |
+| `@eniblock/contracts` | 1.2.0 |
+| `enigma.js` | latest |
+| `enjoi` | 9.0.1 |
+| `@enonic/fnv-plus` | latest |
+| `@enovaui/core-tokens` | 3.4.0 |
+| `@enovaui/webos-tokens` | 3.4.0 |
+| `enqueue` | 1.0.2 |
+| `enquire-js` | 0.2.1 |
+| `enquire.js` | 2.1.6 |
+| `enquirer` | 2.4.1 |
+| `@ensdomains/address-encoder` | latest |
+| `@ensdomains/content-hash` | latest |
+| `@ensdomains/ens` | latest |
+| `@ensdomains/ensjs` | latest |
+| `ensure-array` | latest |
+| `ensure-error` | 5.0.0 |
+| `ensure-posix-path` | 1.1.1 |
+| `ensure-type` | 1.5.1 |
+| `ent` | latest |
+| `ent-framework` | latest |
+| `entities` | latest |
+| `entrijs` | latest |
+| `enum` | latest |
+| `enum-values` | 1.2.1 |
+| `enumerate-devices` | 1.1.1 |
+| `enumify` | latest |
+| `env` | 0.0.2 |
+| `env-ci` | latest |
+| `env-cmd` | 11.0.0 |
+| `env-dot-prop` | 3.0.0 |
+| `env-editor` | latest |
+| `env-paths` | latest |
+| `env-schema` | 7.0.0 |
+| `env-string` | latest |
+| `env-var` | latest |
+| `env-variable` | 0.0.6 |
+| `envalid` | latest |
+| `envar` | 2.0.0 |
+| `envconf` | 1.1.0 |
+| `@envelop/apollo-server-errors` | 9.1.1 |
+| `@envelop/core` | latest |
+| `@envelop/depth-limit` | latest |
+| `@envelop/disable-introspection` | 9.1.1 |
+| `@envelop/extended-validation` | latest |
+| `@envelop/filter-operation-type` | 9.1.1 |
+| `@envelop/generic-auth` | latest |
+| `@envelop/graphql-jit` | 11.1.1 |
+| `@envelop/graphql-modules` | 9.1.1 |
+| `@envelop/instrumentation` | latest |
+| `@envelop/instruments` | 1.0.0 |
+| `@envelop/on-resolve` | 7.1.1 |
+| `@envelop/opentelemetry` | latest |
+| `@envelop/parser-cache` | latest |
+| `@envelop/prometheus` | latest |
+| `@envelop/rate-limiter` | latest |
+| `@envelop/response-cache` | latest |
+| `@envelop/sentry` | 15.1.1 |
+| `@envelop/statsd` | 8.1.1 |
+| `@envelop/types` | latest |
+| `@envelop/validation-cache` | 10.1.1 |
+| `envfile` | 7.1.0 |
+| `envify` | 4.1.0 |
+| `envinfo` | latest |
+| `environment` | 1.1.0 |
+| `envix` | latest |
+| `envsafe` | 2.0.3 |
+| `envsub` | latest |
+| `enzyme` | latest |
+| `enzyme-adapter-react-15` | 1.4.4 |
+| `enzyme-adapter-react-16` | 1.15.8 |
+| `enzyme-adapter-utils` | 1.14.2 |
+| `enzyme-matchers` | 7.1.2 |
+| `enzyme-react-intl` | 2.0.6 |
+| `enzyme-shallow-equal` | latest |
+| `enzyme-to-json` | 3.6.2 |
+| `eol` | latest |
+| `@eonasdan/tempus-dominus` | 6.10.4 |
+| `eosjs` | 22.1.0 |
+| `eosjs-ecc` | 4.0.7 |
+| `ep_author_neat2` | 2.0.56 |
+| `epic-spinners` | 2.0.0 |
+| `@epic-web/cachified` | latest |
+| `@epic-web/client-hints` | 1.3.9 |
+| `@epic-web/invariant` | latest |
+| `@epic-web/remember` | latest |
+| `@epic-web/totp` | 4.0.1 |
+| `epipebomb` | 1.0.0 |
+| `@eppo/buffer` | latest |
+| `@eppo/js-client-sdk` | 3.18.0 |
+| `@eppo/js-client-sdk-common` | 5.0.0 |
+| `@eppo/node-server-sdk` | latest |
+| `epub2` | 3.0.2 |
+| `epubjs` | 0.3.93 |
+| `equal-length` | 1.0.1 |
+| `equals` | 1.0.5 |
+| `equation-parser` | 1.0.0 |
+| `equation-resolver` | 1.0.0 |
+| `@equinor/eds-core-react` | 2.6.1 |
+| `@equinor/eds-icons` | 1.5.1 |
+| `@equinor/eds-tokens` | 2.3.1 |
+| `@equinor/eds-utils` | 2.2.1 |
+| `equivalent-key-map` | latest |
+| `erb` | 1.3.3 |
+| `@ericblade/quagga2` | latest |
+| `@ericcornelissen/bash-parser` | latest |
+| `err-code` | latest |
+| `errlop` | 8.5.0 |
+| `errno` | latest |
+| `error` | latest |
+| `error-callsites` | latest |
+| `error-cause` | latest |
+| `error-causes` | latest |
+| `error-ex` | latest |
+| `error-inject` | 1.0.0 |
+| `error-kid` | latest |
+| `error-overlay-webpack-plugin` | latest |
+| `error-polyfill` | 0.1.3 |
+| `error-stack-parser` | latest |
+| `error-stack-parser-es` | latest |
+| `error-symbol` | 0.1.0 |
+| `errorhandler` | latest |
+| `errors` | 0.3.0 |
+| `errorstacks` | 2.4.2 |
+| `errs` | latest |
+| `errto` | 0.2.1 |
+| `errx` | 0.1.0 |
+| `ert` | 1.0.1 |
+| `eruda` | latest |
+| `es-abstract` | latest |
+| `es-aggregate-error` | latest |
+| `es-array-method-boxes-properly` | latest |
+| `es-check` | 9.6.4 |
+| `es-class` | 2.1.1 |
+| `es-content-type` | 0.1.0 |
+| `es-cookie` | 1.5.0 |
+| `es-define-property` | latest |
+| `es-errors` | latest |
+| `es-escape-html` | 0.1.1 |
+| `es-fresh` | 0.0.11 |
+| `es-get-iterator` | 1.1.3 |
+| `es-hangul` | 2.4.0 |
+| `es-html-parser` | 0.3.1 |
+| `es-iterator-helpers` | latest |
+| `@es-joy/jsdoccomment` | latest |
+| `@es-joy/resolve.exports` | 1.2.0 |
+| `es-lookup-scope` | latest |
+| `es-main` | latest |
+| `es-map` | latest |
+| `es-mime-types` | 0.1.4 |
+| `es-module-lexer` | 2.3.1 |
+| `es-module-shims` | latest |
+| `es-object-atoms` | latest |
+| `es-set` | latest |
+| `es-set-tostringtag` | latest |
+| `es-shim-unscopables` | latest |
+| `es-to-primitive` | latest |
+| `es-toolkit` | latest |
+| `es-value-fixtures` | 1.7.1 |
+| `es-vary` | 0.1.2 |
+| `es2015-i18n-tag` | 1.6.1 |
+| `es3ify` | 0.2.2 |
+| `es5-ext` | latest |
+| `es5-imcompatible-versions` | 0.1.90 |
+| `es5-shim` | 4.6.7 |
+| `es6-collections` | latest |
+| `es6-denodeify` | 0.1.5 |
+| `es6-error` | latest |
+| `es6-iterator` | latest |
+| `es6-map` | latest |
+| `es6-mapify` | 1.2.0 |
+| `es6-object-assign` | latest |
+| `es6-promise` | latest |
+| `es6-promise-plugin` | latest |
+| `es6-promise-polyfill` | latest |
+| `es6-promise-pool` | 2.5.0 |
+| `es6-promisify` | latest |
+| `es6-set` | latest |
+| `es6-shim` | latest |
+| `es6-symbol` | latest |
+| `es6-template-regex` | 1.0.0 |
+| `es6-template-strings` | latest |
+| `es6-templates` | latest |
+| `es6-weak-map` | latest |
+| `es6template` | 1.0.5 |
+| `es7-object-polyfill` | 1.0.1 |
+| `es7-shim` | latest |
+| `esanimate` | 2.0.0 |
+| `esast-util-from-estree` | 2.0.0 |
+| `esast-util-from-js` | 2.0.1 |
+| `esbuild` | 0.28.1 |
+| `esbuild-code-inspector-plugin` | 1.0.5 |
+| `esbuild-copy-static-files` | 0.1.0 |
+| `esbuild-jest` | 0.5.0 |
+| `@esbuild-kit/core-utils` | latest |
+| `@esbuild-kit/esm-loader` | latest |
+| `esbuild-linux-arm` | 0.15.18 |
+| `esbuild-linux-arm64` | 0.15.18 |
+| `esbuild-loader` | 4.5.0 |
+| `esbuild-node-externals` | 1.23.1 |
+| `esbuild-node-tsc` | 2.0.5 |
+| `esbuild-plugin-alias` | 0.2.1 |
+| `esbuild-plugin-babel` | latest |
+| `esbuild-plugin-browserslist` | 4.0.0 |
+| `esbuild-plugin-clean` | 1.0.1 |
+| `esbuild-plugin-copy` | 2.1.1 |
+| `esbuild-plugin-d.ts` | 2.0.1 |
+| `esbuild-plugin-external-global` | 1.0.1 |
+| `esbuild-plugin-import-glob` | latest |
+| `esbuild-plugin-import-pattern` | 0.1.0 |
+| `esbuild-plugin-less` | latest |
+| `esbuild-plugin-lodash` | 1.2.0 |
+| `esbuild-plugin-manifest` | 1.0.5 |
+| `esbuild-plugin-pino` | 2.3.3 |
+| `esbuild-plugin-polyfill-node` | latest |
+| `esbuild-plugin-react-virtualized` | latest |
+| `esbuild-plugin-replace` | latest |
+| `esbuild-plugin-solid` | latest |
+| `esbuild-plugin-stimulus` | latest |
+| `esbuild-plugin-svgr` | 3.1.1 |
+| `esbuild-plugin-tailwindcss` | 2.2.0 |
+| `esbuild-plugin-text-replace` | latest |
+| `esbuild-plugin-tsc` | 0.6.0 |
+| `esbuild-plugin-umd-wrapper` | 3.0.0 |
+| `esbuild-plugin-vue3` | latest |
+| `esbuild-plugin-wasm` | latest |
+| `esbuild-plugins-node-modules-polyfill` | latest |
+| `@esbuild-plugins/node-globals-polyfill` | 0.2.3 |
+| `@esbuild-plugins/node-modules-polyfill` | 0.2.2 |
+| `@esbuild-plugins/node-resolve` | 0.2.2 |
+| `@esbuild-plugins/tsconfig-paths` | latest |
+| `esbuild-postcss` | 0.0.4 |
+| `esbuild-rails` | latest |
+| `esbuild-register` | latest |
+| `esbuild-sass-plugin` | 3.7.0 |
+| `esbuild-style-plugin` | 1.6.3 |
+| `esbuild-svelte` | latest |
+| `esbuild-visualizer` | 0.7.0 |
+| `@esbuild/openharmony-arm64` | 0.28.1 |
+| `escalade` | latest |
+| `escallmatch` | 1.5.0 |
+| `escape-carriage` | 1.3.1 |
+| `escape-goat` | 4.0.0 |
+| `escape-html` | latest |
+| `escape-latex` | 1.2.0 |
+| `escape-quotes` | 1.0.2 |
+| `escape-regexp` | 0.0.1 |
+| `escape-regexp-component` | 1.0.2 |
+| `escape-sql-string` | 1.2.2 |
+| `escape-string-applescript` | latest |
+| `escape-string-regexp` | latest |
+| `escape-unicode` | 0.3.0 |
+| `@escape.tech/graphql-armor` | 3.2.0 |
+| `@escape.tech/graphql-armor-block-field-suggestions` | 3.0.1 |
+| `@escape.tech/graphql-armor-cost-limit` | 2.4.3 |
+| `@escape.tech/graphql-armor-max-aliases` | 2.6.2 |
+| `@escape.tech/graphql-armor-max-depth` | 2.4.2 |
+| `@escape.tech/graphql-armor-max-directives` | 2.3.1 |
+| `@escape.tech/graphql-armor-max-tokens` | 2.5.1 |
+| `@escape.tech/graphql-armor-types` | 0.7.0 |
+| `escaya` | 0.0.61 |
+| `escodegen` | latest |
+| `escodegen-wallaby` | latest |
+| `escomplex` | 2.0.0-alpha |
+| `escomplex-plugin-syntax-babylon` | latest |
+| `escope` | 4.0.0 |
+| `esdoc` | 1.1.0 |
+| `esdoc-accessor-plugin` | latest |
+| `esdoc-brand-plugin` | latest |
+| `esdoc-coverage-plugin` | latest |
+| `esdoc-ecmascript-proposal-plugin` | latest |
+| `esdoc-external-ecmascript-plugin` | latest |
+| `esdoc-integrate-manual-plugin` | latest |
+| `esdoc-integrate-test-plugin` | latest |
+| `esdoc-lint-plugin` | latest |
+| `esdoc-publish-html-plugin` | latest |
+| `esdoc-standard-plugin` | latest |
+| `esdoc-type-inference-plugin` | latest |
+| `esdoc-undocumented-identifier-plugin` | latest |
+| `esdoc-unexported-identifier-plugin` | latest |
+| `esformatter` | 0.11.3 |
+| `esformatter-eol-last` | 1.0.0 |
+| `esformatter-ignore` | latest |
+| `esformatter-jsx` | 8.0.1 |
+| `esformatter-literal-notation` | 1.0.1 |
+| `esformatter-parser` | 1.0.0 |
+| `esformatter-quotes` | latest |
+| `esformatter-semicolon-first` | 1.2.0 |
+| `esformatter-spaced-lined-comment` | 2.0.1 |
+| `@esfx/cancelable` | latest |
+| `@esfx/canceltoken` | latest |
+| `@esfx/disposable` | latest |
+| `@eshaz/web-worker` | 1.2.2 |
+| `esinstall` | 1.1.7 |
+| `eslint` | 10.8.0 |
+| `eslint-ast-utils` | latest |
+| `eslint-cli` | 1.1.1 |
+| `@eslint-community/eslint-plugin-eslint-comments` | 4.7.2 |
+| `@eslint-community/eslint-utils` | 4.10.1 |
+| `@eslint-community/regexpp` | 4.12.2 |
+| `eslint-compat-utils` | latest |
+| `eslint-config-airbnb` | 19.0.4 |
+| `eslint-config-airbnb-base` | 15.0.0 |
+| `eslint-config-airbnb-extended` | latest |
+| `eslint-config-airbnb-typescript` | latest |
+| `eslint-config-airbnb-typescript-prettier` | 5.0.0 |
+| `eslint-config-alloy` | 5.1.2 |
+| `eslint-config-atomic` | 2.2.0 |
+| `eslint-config-biome` | 2.1.3 |
+| `eslint-config-brightspace` | 4.0.0 |
+| `eslint-config-canonical` | 47.4.2 |
+| `eslint-config-ckeditor5` | 18.0.0 |
+| `eslint-config-custom` | 0.0.0 |
+| `eslint-config-defaults` | 9.0.0 |
+| `eslint-config-egg` | latest |
+| `eslint-config-es5` | 0.5.0 |
+| `eslint-config-eslint` | latest |
+| `eslint-config-esnext` | 4.1.0 |
+| `eslint-config-expensify` | latest |
+| `eslint-config-expo` | latest |
+| `eslint-config-fbjs` | 4.0.0 |
+| `eslint-config-flat-gitignore` | 2.3.0 |
+| `eslint-config-google` | 0.14.0 |
+| `eslint-config-gulp` | 6.0.0 |
+| `eslint-config-hapi` | 12.0.0 |
+| `eslint-config-import` | 0.13.0 |
+| `eslint-config-important-stuff` | latest |
+| `eslint-config-innovorder-v2` | 2.2892.9 |
+| `eslint-config-kentcdodds` | latest |
+| `eslint-config-loopback` | 14.0.0 |
+| `eslint-config-love` | 154.0.0 |
+| `eslint-config-mantine` | 4.0.3 |
+| `eslint-config-moxy` | 9.1.1 |
+| `eslint-config-niieani` | 1.2.10 |
+| `eslint-config-node` | 4.1.0 |
+| `eslint-config-nodebb` | 2.0.3 |
+| `eslint-config-oclif` | latest |
+| `eslint-config-oclif-typescript` | latest |
+| `eslint-config-preact` | latest |
+| `eslint-config-prettier-standard` | 4.0.1 |
+| `eslint-config-problems` | 10.0.1 |
+| `eslint-config-react` | latest |
+| `eslint-config-react-app` | latest |
+| `eslint-config-react-important-stuff` | 3.0.0 |
+| `eslint-config-react-native` | 4.1.0 |
+| `eslint-config-recommended` | 4.1.0 |
+| `eslint-config-riot` | latest |
+| `eslint-config-salesforce` | latest |
+| `eslint-config-salesforce-license` | latest |
+| `eslint-config-salesforce-typescript` | latest |
+| `eslint-config-sanity` | 7.1.4 |
+| `eslint-config-screwdriver` | 8.0.0 |
+| `eslint-config-semistandard` | 17.0.0 |
+| `eslint-config-sheriff` | 31.4.0 |
+| `eslint-config-standard` | 17.1.0 |
+| `eslint-config-standard-jsx` | 11.0.0 |
+| `eslint-config-standard-react` | 13.0.0 |
+| `eslint-config-standard-with-typescript` | 43.0.1 |
+| `eslint-config-strongloop` | latest |
+| `eslint-config-stylelint` | 27.0.0 |
+| `eslint-config-ts-important-stuff` | 1.1.0 |
+| `eslint-config-ts-react-important-stuff` | latest |
+| `eslint-config-turbo` | 2.10.3 |
+| `eslint-config-twilio` | 2.0.0 |
+| `eslint-config-twilio-base` | 2.0.0 |
+| `eslint-config-typescript` | 3.0.0 |
+| `eslint-config-universe` | 16.0.0 |
+| `eslint-config-unjs` | 0.6.2 |
+| `eslint-config-uphold` | 7.0.0 |
+| `eslint-config-vmss` | 1.0.12 |
+| `eslint-config-vtex` | 15.1.0 |
+| `eslint-config-vuetify` | 4.7.2 |
+| `eslint-config-wesbos` | latest |
+| `eslint-config-wikimedia` | 0.32.4 |
+| `eslint-config-xo` | 0.57.0 |
+| `eslint-config-xo-react` | 0.31.0 |
+| `eslint-config-xo-space` | latest |
+| `eslint-config-xo-typescript` | 11.0.0 |
+| `eslint-define-config` | 2.1.0 |
+| `eslint-detailed-reporter` | 0.9.0 |
+| `eslint-doc-generator` | latest |
+| `eslint-etc` | latest |
+| `eslint-filtered-fix` | 0.3.0 |
+| `eslint-find-rules` | 5.0.0 |
+| `eslint-fix-utils` | 0.4.3 |
+| `eslint-flat-config-utils` | 3.2.0 |
+| `eslint-formatter-autolinkable-stylish` | latest |
+| `eslint-formatter-checkstyle` | latest |
+| `eslint-formatter-codeclimate` | 2.0.1 |
+| `eslint-formatter-codeframe` | 7.32.2 |
+| `eslint-formatter-compact` | latest |
+| `eslint-formatter-friendly` | 7.0.0 |
+| `eslint-formatter-gha` | 2.0.1 |
+| `eslint-formatter-json` | 9.0.1 |
+| `eslint-formatter-junit` | latest |
+| `eslint-formatter-kakoune` | latest |
+| `eslint-formatter-mo` | 2.4.1 |
+| `eslint-formatter-multiple` | 2.0.0 |
+| `eslint-formatter-pretty` | 7.1.0 |
+| `eslint-formatter-rdjson` | 1.0.6 |
+| `eslint-formatter-stylish` | latest |
+| `eslint-formatter-summary` | 2.0.2 |
+| `eslint-formatter-summary-chart` | 0.3.0 |
+| `eslint-formatter-table` | latest |
+| `eslint-formatter-unix` | latest |
+| `eslint-formatter-visualstudio` | 9.0.1 |
+| `eslint-formatting-reporter` | 0.0.0 |
+| `eslint-friendly-formatter` | 4.0.1 |
+| `eslint-html-reporter` | 0.7.4 |
+| `eslint-import-context` | latest |
+| `eslint-import-resolver-alias` | 1.1.2 |
+| `eslint-import-resolver-babel-module` | 5.3.2 |
+| `eslint-import-resolver-custom-alias` | 1.3.2 |
+| `eslint-import-resolver-exports` | latest |
+| `eslint-import-resolver-jest` | latest |
+| `eslint-import-resolver-next` | 0.6.0 |
+| `eslint-import-resolver-node` | latest |
+| `eslint-import-resolver-vite` | 2.2.0 |
+| `eslint-import-resolver-webpack` | 0.13.11 |
+| `eslint-interactive` | 14.0.0 |
+| `eslint-json-compat-utils` | 0.2.3 |
+| `eslint-linter-browserify` | latest |
+| `eslint-loader` | 4.0.2 |
+| `eslint-mdx` | latest |
+| `eslint-merge-processors` | 2.0.0 |
+| `eslint-module-utils` | latest |
+| `eslint-no-restricted` | latest |
+| `eslint-output` | latest |
+| `eslint-parser-plain` | 0.1.1 |
+| `eslint-plugin` | 1.0.1 |
+| `eslint-plugin-angular` | latest |
+| `eslint-plugin-antfu` | 3.2.3 |
+| `eslint-plugin-anti-trojan-source` | 1.1.7 |
+| `eslint-plugin-array-func` | latest |
+| `eslint-plugin-arrow-return-style` | 1.3.1 |
+| `eslint-plugin-autofix` | latest |
+| `eslint-plugin-ava` | latest |
+| `eslint-plugin-babel` | 5.3.1 |
+| `eslint-plugin-ban` | 2.0.0 |
+| `eslint-plugin-baseui` | 13.0.0 |
+| `eslint-plugin-better-mutation` | 2.1.0 |
+| `eslint-plugin-better-styled-components` | 1.1.2 |
+| `eslint-plugin-better-tailwindcss` | 4.6.1 |
+| `eslint-plugin-boundaries` | 7.0.2 |
+| `eslint-plugin-canonical` | 5.1.3 |
+| `eslint-plugin-case-police` | 2.2.1 |
+| `eslint-plugin-cdk` | 1.8.0 |
+| `eslint-plugin-chai-expect` | 4.1.0 |
+| `eslint-plugin-chai-friendly` | latest |
+| `eslint-plugin-check-file` | latest |
+| `eslint-plugin-ckeditor5-rules` | 17.1.1 |
+| `eslint-plugin-clsx` | 0.1.0 |
+| `eslint-plugin-codeceptjs` | 1.3.0 |
+| `eslint-plugin-codegen` | 0.34.1 |
+| `eslint-plugin-coffee` | 0.1.15 |
+| `eslint-plugin-command` | latest |
+| `eslint-plugin-comment-length` | 2.3.1 |
+| `eslint-plugin-communist-spelling` | 1.0.0 |
+| `eslint-plugin-compat` | 7.0.2 |
+| `eslint-plugin-consistent-default-export-name` | 0.0.15 |
+| `eslint-plugin-css` | latest |
+| `eslint-plugin-css-modules` | 2.12.0 |
+| `eslint-plugin-cucumber` | latest |
+| `eslint-plugin-cypress` | latest |
+| `eslint-plugin-de-morgan` | 2.1.3 |
+| `eslint-plugin-decorator-position` | 6.1.1 |
+| `eslint-plugin-depend` | 1.5.0 |
+| `eslint-plugin-deprecate` | latest |
+| `eslint-plugin-deprecation` | 3.0.0 |
+| `eslint-plugin-detox` | latest |
+| `eslint-plugin-diff` | 2.1.7 |
+| `eslint-plugin-disable-autofix` | 6.1.1 |
+| `eslint-plugin-drizzle` | latest |
+| `eslint-plugin-editorconfig` | latest |
+| `eslint-plugin-effector` | 0.19.0 |
+| `eslint-plugin-eggache` | 2.0.0 |
+| `eslint-plugin-ember` | 13.4.1 |
+| `eslint-plugin-emotion` | latest |
+| `eslint-plugin-es` | latest |
+| `eslint-plugin-es-x` | latest |
+| `eslint-plugin-es5` | latest |
+| `eslint-plugin-escompat` | 3.11.4 |
+| `eslint-plugin-eslint-comments` | latest |
+| `eslint-plugin-eslint-plugin` | 7.5.0 |
+| `eslint-plugin-etc` | 2.0.3 |
+| `eslint-plugin-expect-type` | 0.6.2 |
+| `eslint-plugin-expo` | 1.1.0 |
+| `eslint-plugin-ext` | 0.1.0 |
+| `eslint-plugin-extra-rules` | 0.8.1 |
+| `eslint-plugin-file-progress` | 4.0.0 |
+| `eslint-plugin-filename-rules` | 1.3.1 |
+| `eslint-plugin-filenames` | 1.3.2 |
+| `eslint-plugin-filenames-simple` | latest |
+| `eslint-plugin-flowtype` | latest |
+| `eslint-plugin-folders` | latest |
+| `eslint-plugin-format` | 2.0.1 |
+| `eslint-plugin-formatjs` | latest |
+| `eslint-plugin-fp` | 2.3.0 |
+| `eslint-plugin-fp-ts` | latest |
+| `eslint-plugin-fsecond` | 1.5.0 |
+| `eslint-plugin-ft-flow` | 3.0.11 |
+| `eslint-plugin-function-name` | 2.0.5 |
+| `eslint-plugin-functional` | 10.0.0 |
+| `eslint-plugin-github` | 6.1.1 |
+| `eslint-plugin-googleappsscript` | 1.0.5 |
+| `eslint-plugin-graphql` | 4.0.0 |
+| `eslint-plugin-hapi` | 4.1.0 |
+| `eslint-plugin-header` | latest |
+| `eslint-plugin-headers` | 1.3.4 |
+| `eslint-plugin-hexagonal-architecture` | 1.0.3 |
+| `eslint-plugin-hooks` | 0.4.3 |
+| `eslint-plugin-html` | 8.1.4 |
+| `eslint-plugin-hydrogen` | 0.12.5 |
+| `eslint-plugin-i` | 2.29.1 |
+| `eslint-plugin-i18n` | 2.4.0 |
+| `eslint-plugin-i18n-text` | 1.0.1 |
+| `eslint-plugin-i18next` | latest |
+| `eslint-plugin-immutable` | 1.0.0 |
+| `eslint-plugin-import` | 2.32.0 |
+| `eslint-plugin-import-access` | latest |
+| `eslint-plugin-import-alias` | latest |
+| `eslint-plugin-import-exports-imports-resolver` | 1.0.1 |
+| `eslint-plugin-import-helpers` | latest |
+| `eslint-plugin-import-lite` | latest |
+| `eslint-plugin-import-newlines` | latest |
+| `eslint-plugin-import-path` | 0.0.2 |
+| `eslint-plugin-import-quotes` | 0.0.1 |
+| `eslint-plugin-import-x` | 4.17.1 |
+| `eslint-plugin-import-zod` | 1.2.1 |
+| `eslint-plugin-inclusive-language` | latest |
+| `eslint-plugin-index` | 1.1.7 |
+| `eslint-plugin-jam3` | latest |
+| `eslint-plugin-jasmine` | 4.2.2 |
+| `eslint-plugin-jest` | 29.16.0 |
+| `eslint-plugin-jest-dom` | 5.5.0 |
+| `eslint-plugin-jest-extended` | 3.0.1 |
+| `eslint-plugin-jest-formatting` | 3.1.0 |
+| `eslint-plugin-jest-playwright` | latest |
+| `eslint-plugin-jquery` | 1.5.1 |
+| `eslint-plugin-jsdoc` | 63.3.2 |
+| `eslint-plugin-json` | 4.0.1 |
+| `eslint-plugin-json-es` | 1.6.0 |
+| `eslint-plugin-json-files` | latest |
+| `eslint-plugin-json-format` | 2.0.1 |
+| `eslint-plugin-json-schema-validator` | 6.3.0 |
+| `eslint-plugin-json5` | 0.1.4 |
+| `eslint-plugin-jsonc` | 3.2.0 |
+| `eslint-plugin-jsx` | latest |
+| `eslint-plugin-jsx-a11y` | latest |
+| `eslint-plugin-jsx-control-statements` | 3.0.0 |
+| `eslint-plugin-jsx-expressions` | latest |
+| `eslint-plugin-jsx-no-leaked-values` | 0.1.24 |
+| `eslint-plugin-license-header` | 0.9.0 |
+| `eslint-plugin-lingui` | 0.14.0 |
+| `eslint-plugin-lit` | 2.3.1 |
+| `eslint-plugin-local` | 6.0.0 |
+| `eslint-plugin-local-rules` | 3.0.2 |
+| `eslint-plugin-lodash` | 8.0.0 |
+| `eslint-plugin-lodash-f` | 7.6.0 |
+| `eslint-plugin-lodash-fp` | 2.2.0-a1 |
+| `eslint-plugin-markdown` | 5.1.0 |
+| `eslint-plugin-max-params-no-constructor` | latest |
+| `eslint-plugin-md` | 1.0.19 |
+| `eslint-plugin-mdx` | latest |
+| `eslint-plugin-mediawiki` | 0.8.3 |
+| `eslint-plugin-meteor` | 7.3.0 |
+| `eslint-plugin-minecraft-linting` | latest |
+| `eslint-plugin-mobx` | latest |
+| `eslint-plugin-mocha` | 11.3.0 |
+| `eslint-plugin-mocha-no-only` | latest |
+| `eslint-plugin-module-resolver` | 1.5.0 |
+| `eslint-plugin-modules-newline` | latest |
+| `eslint-plugin-moment-timezone` | 0.0.13 |
+| `eslint-plugin-monorepo` | 0.3.2 |
+| `eslint-plugin-monorepo-cop` | 1.0.2 |
+| `eslint-plugin-mui-path-imports` | latest |
+| `eslint-plugin-n` | 18.2.2 |
+| `eslint-plugin-n8n-local-rules` | 1.0.0 |
+| `eslint-plugin-n8n-nodes-base` | 1.16.7 |
+| `eslint-plugin-nestjs` | 1.2.3 |
+| `eslint-plugin-neverthrow` | latest |
+| `eslint-plugin-newline-destructuring` | 1.2.2 |
+| `eslint-plugin-next-on-pages` | 1.13.16 |
+| `eslint-plugin-ngrx` | 2.1.4 |
+| `eslint-plugin-no-async-foreach` | 0.1.1 |
+| `eslint-plugin-no-autofix` | latest |
+| `eslint-plugin-no-await-in-promise` | latest |
+| `eslint-plugin-no-barrel-files` | 1.3.1 |
+| `eslint-plugin-no-catch-all` | latest |
+| `eslint-plugin-no-constructor-bind` | 2.0.4 |
+| `eslint-plugin-no-explicit-type-exports` | 0.12.1 |
+| `eslint-plugin-no-floating-promise` | 2.0.0 |
+| `eslint-plugin-no-for-of-loops` | 1.0.1 |
+| `eslint-plugin-no-inline-styles` | 1.0.5 |
+| `eslint-plugin-no-instanceof` | 1.0.1 |
+| `eslint-plugin-no-jquery` | latest |
+| `eslint-plugin-no-lookahead-lookbehind-regexp` | latest |
+| `eslint-plugin-no-loops` | 0.4.0 |
+| `eslint-plugin-no-null` | 1.0.2 |
+| `eslint-plugin-no-only-tests` | latest |
+| `eslint-plugin-no-relative-import-paths` | 1.6.1 |
+| `eslint-plugin-no-require-lodash` | latest |
+| `eslint-plugin-no-secrets` | 2.3.3 |
+| `eslint-plugin-no-skip-tests` | 1.1.0 |
+| `eslint-plugin-no-smart-quotes` | 2.0.1 |
+| `eslint-plugin-no-snapshot-testing` | latest |
+| `eslint-plugin-no-type-assertion` | latest |
+| `eslint-plugin-no-unsanitized` | latest |
+| `eslint-plugin-no-use-extend-native` | 0.7.3 |
+| `eslint-plugin-no-wildcard-postmessage` | 0.2.0 |
+| `eslint-plugin-node` | 11.1.0 |
+| `eslint-plugin-node-dependencies` | 2.2.0 |
+| `eslint-plugin-node-import` | 1.2.0 |
+| `eslint-plugin-notice` | 1.0.0 |
+| `eslint-plugin-nuxt` | 4.0.0 |
+| `eslint-plugin-objects` | 1.1.1 |
+| `eslint-plugin-office-addins` | 4.0.10 |
+| `eslint-plugin-only-error` | latest |
+| `eslint-plugin-only-warn` | 1.2.1 |
+| `eslint-plugin-optimize-regex` | 1.2.1 |
+| `eslint-plugin-oxlint` | 1.73.0 |
+| `eslint-plugin-package-json` | 1.6.0 |
+| `eslint-plugin-package-json-dependencies` | 1.0.20 |
+| `eslint-plugin-path` | latest |
+| `eslint-plugin-path-alias` | 2.1.0 |
+| `eslint-plugin-paths` | 1.1.0 |
+| `eslint-plugin-perfectionist` | 5.9.1 |
+| `eslint-plugin-pinia` | 0.4.2 |
+| `eslint-plugin-playwright` | latest |
+| `eslint-plugin-pnpm` | latest |
+| `eslint-plugin-postcss-modules` | 2.0.0 |
+| `eslint-plugin-prefer-arrow` | 1.2.3 |
+| `eslint-plugin-prefer-arrow-functions` | 3.10.1 |
+| `eslint-plugin-prefer-let` | latest |
+| `eslint-plugin-prefer-object-spread` | 1.2.1 |
+| `eslint-plugin-prettier` | 5.5.6 |
+| `eslint-plugin-prettier-vue` | latest |
+| `eslint-plugin-primer-react` | 9.1.0 |
+| `eslint-plugin-progress` | 0.0.1 |
+| `eslint-plugin-project-structure` | 3.14.3 |
+| `eslint-plugin-promise` | 7.3.0 |
+| `eslint-plugin-pug` | 1.2.7 |
+| `eslint-plugin-qunit` | 8.2.6 |
+| `eslint-plugin-qwik` | 1.20.0 |
+| `eslint-plugin-ramda` | 2.5.1 |
+| `eslint-plugin-react` | 7.37.5 |
+| `eslint-plugin-react-camel-case` | 1.1.2 |
+| `eslint-plugin-react-compiler` | 19.1.0-rc.2 |
+| `eslint-plugin-react-debug` | latest |
+| `eslint-plugin-react-dom` | 5.18.0 |
+| `eslint-plugin-react-google-translate` | latest |
+| `eslint-plugin-react-hook-form` | 0.3.1 |
+| `eslint-plugin-react-hooks-addons` | 0.5.1 |
+| `eslint-plugin-react-hooks-extra` | 2.13.0 |
+| `eslint-plugin-react-naming-convention` | latest |
+| `eslint-plugin-react-native` | 5.0.0 |
+| `eslint-plugin-react-native-a11y` | 3.5.1 |
+| `eslint-plugin-react-native-globals` | 0.1.2 |
+| `eslint-plugin-react-perf` | 3.3.3 |
+| `eslint-plugin-react-prefer-function-component` | 5.0.0 |
+| `eslint-plugin-react-query` | 1.3.0 |
+| `eslint-plugin-react-redux` | latest |
+| `eslint-plugin-react-refresh` | 0.5.3 |
+| `eslint-plugin-react-server-components` | 1.2.0 |
+| `eslint-plugin-react-web-api` | latest |
+| `eslint-plugin-react-x` | 5.18.0 |
+| `eslint-plugin-react-you-might-not-need-an-effect` | 1.0.1 |
+| `eslint-plugin-readable-tailwind` | 3.0.0 |
+| `eslint-plugin-redos` | latest |
+| `eslint-plugin-redundant-undefined` | latest |
+| `eslint-plugin-redux-saga` | 1.3.2 |
+| `eslint-plugin-regex` | 1.10.0 |
+| `eslint-plugin-regexp` | 3.1.1 |
+| `eslint-plugin-relay` | 2.0.0 |
+| `eslint-plugin-remeda` | 2.2.0 |
+| `eslint-plugin-require-explicit-generics` | 1.0.0 |
+| `eslint-plugin-require-extensions` | 0.1.3 |
+| `eslint-plugin-require-in-package` | 1.0.3 |
+| `eslint-plugin-require-path-exists` | 1.1.9 |
+| `eslint-plugin-restrict-imports` | 0.0.3 |
+| `eslint-plugin-risxss` | latest |
+| `eslint-plugin-rulesdir` | 0.2.2 |
+| `eslint-plugin-rxjs` | 5.0.3 |
+| `eslint-plugin-rxjs-angular` | 2.0.1 |
+| `eslint-plugin-rxjs-angular-x` | 1.0.1 |
+| `eslint-plugin-rxjs-x` | latest |
+| `eslint-plugin-scanjs-rules` | 0.2.1 |
+| `eslint-plugin-security` | 4.0.1 |
+| `eslint-plugin-security-node` | latest |
+| `eslint-plugin-sf-plugin` | 1.20.33 |
+| `eslint-plugin-simple-import-sort` | latest |
+| `eslint-plugin-smarthr` | 6.23.0 |
+| `eslint-plugin-solid` | 0.14.5 |
+| `eslint-plugin-sonar` | 0.14.2 |
+| `eslint-plugin-sonarjs` | 4.1.0 |
+| `eslint-plugin-sort` | 4.0.0 |
+| `eslint-plugin-sort-annotation` | latest |
+| `eslint-plugin-sort-class-members` | latest |
+| `eslint-plugin-sort-destructure-keys` | 3.0.0 |
+| `eslint-plugin-sort-export-all` | 2.1.0 |
+| `eslint-plugin-sort-exports` | latest |
+| `eslint-plugin-sort-imports-es6-autofix` | 0.6.0 |
+| `eslint-plugin-sort-imports-requires` | 2.1.0 |
+| `eslint-plugin-sort-keys` | latest |
+| `eslint-plugin-sort-keys-fix` | latest |
+| `eslint-plugin-sort-keys-plus` | 1.4.0 |
+| `eslint-plugin-sort-requires` | 2.1.0 |
+| `eslint-plugin-spellcheck` | 0.0.20 |
+| `eslint-plugin-sql` | latest |
+| `eslint-plugin-sql-template` | 3.2.0 |
+| `eslint-plugin-ssr-friendly` | latest |
+| `eslint-plugin-standard` | 5.0.0 |
+| `eslint-plugin-storybook` | latest |
+| `eslint-plugin-strict-dependencies` | latest |
+| `eslint-plugin-strict-null-checks` | 0.1.3 |
+| `eslint-plugin-styled-components-a11y` | 2.2.1 |
+| `eslint-plugin-svelte` | 3.20.0 |
+| `eslint-plugin-svelte3` | latest |
+| `eslint-plugin-svg-jsx` | latest |
+| `eslint-plugin-switch-case` | 4.0.0 |
+| `eslint-plugin-tailwindcss` | 4.0.6 |
+| `eslint-plugin-testcafe` | 0.2.1 |
+| `eslint-plugin-testing-library` | latest |
+| `eslint-plugin-todo-plz` | latest |
+| `eslint-plugin-toml` | latest |
+| `eslint-plugin-tree-shaking` | latest |
+| `eslint-plugin-tsc` | 2.0.0 |
+| `eslint-plugin-tsdoc` | 0.5.2 |
+| `eslint-plugin-tss-unused-classes` | 1.0.4 |
+| `eslint-plugin-ttag` | 1.1.0 |
+| `eslint-plugin-turbo` | 2.10.2 |
+| `eslint-plugin-typescript` | latest |
+| `eslint-plugin-typescript-enum` | latest |
+| `eslint-plugin-typescript-sort-keys` | 3.3.0 |
+| `eslint-plugin-unused-imports` | latest |
+| `eslint-plugin-use-effect-no-deps` | 1.1.2 |
+| `eslint-plugin-validate-jsx-nesting` | 0.1.1 |
+| `eslint-plugin-valtio` | 0.8.0 |
+| `eslint-plugin-vitest` | 0.5.4 |
+| `eslint-plugin-vitest-globals` | 1.6.1 |
+| `eslint-plugin-vue` | latest |
+| `eslint-plugin-vue-libs` | 4.0.0 |
+| `eslint-plugin-vue-pug` | 0.6.2 |
+| `eslint-plugin-vue-scoped-css` | latest |
+| `eslint-plugin-vuejs-accessibility` | latest |
+| `eslint-plugin-vuetify` | 2.7.2 |
+| `eslint-plugin-wc` | 3.1.0 |
+| `eslint-plugin-wdio` | 9.29.1 |
+| `eslint-plugin-workspaces` | 0.12.1 |
+| `eslint-plugin-xo` | 1.0.0 |
+| `eslint-plugin-xss` | latest |
+| `eslint-plugin-yaml` | 1.1.3 |
+| `eslint-plugin-yml` | 3.6.0 |
+| `eslint-plugin-you-dont-need-lodash-underscore` | 6.14.0 |
+| `eslint-plugin-you-dont-need-momentjs` | 1.6.0 |
+| `eslint-plugin-zod` | 4.8.0 |
+| `eslint-processor-vue-blocks` | 2.0.0 |
+| `@eslint-react/ast` | 5.12.0 |
+| `@eslint-react/core` | 5.12.0 |
+| `@eslint-react/eff` | 2.13.0 |
+| `@eslint-react/eslint-plugin` | latest |
+| `@eslint-react/jsx` | 5.14.10 |
+| `@eslint-react/kit` | latest |
+| `@eslint-react/shared` | 5.12.0 |
+| `@eslint-react/tools` | latest |
+| `@eslint-react/types` | latest |
+| `@eslint-react/var` | 5.12.0 |
+| `eslint-release` | 3.3.0 |
+| `eslint-restricted-globals` | 0.2.0 |
+| `eslint-rspack-plugin` | 5.0.1 |
+| `eslint-rule-composer` | latest |
+| `eslint-rule-docs` | latest |
+| `eslint-rule-documentation` | 1.0.23 |
+| `eslint-rule-extender` | latest |
+| `eslint-scope` | 9.1.2 |
+| `eslint-seatbelt` | latest |
+| `eslint-snapshot-test` | latest |
+| `@eslint-stylistic/metadata` | 5.10.0 |
+| `eslint-summary` | 1.0.0 |
+| `eslint-template-visitor` | 2.3.2 |
+| `eslint-traverse` | latest |
+| `eslint-type-tracer` | 0.5.2 |
+| `eslint-typegen` | latest |
+| `@eslint-types/import` | 2.29.1 |
+| `@eslint-types/typescript-eslint` | latest |
+| `eslint-unicorn` | 55.0.0 |
+| `eslint-utils` | latest |
+| `eslint-visitor-keys` | 5.0.1 |
+| `eslint-vitest-rule-tester` | latest |
+| `eslint-watch` | 8.0.0 |
+| `eslint-webpack-plugin` | latest |
+| `@eslint/compat` | 2.1.0 |
+| `@eslint/config-array` | latest |
+| `@eslint/config-helpers` | latest |
+| `@eslint/config-inspector` | latest |
+| `@eslint/core` | latest |
+| `@eslint/create-config` | 2.0.0 |
+| `@eslint/css` | 1.4.0 |
+| `@eslint/css-tree` | 4.0.4 |
+| `@eslint/eslintrc` | 3.3.6 |
+| `@eslint/js` | 10.0.1 |
+| `@eslint/json` | 2.0.1 |
+| `@eslint/markdown` | 8.0.3 |
+| `@eslint/migrate-config` | latest |
+| `@eslint/object-schema` | latest |
+| `@eslint/plugin-kit` | latest |
+| `eslint_d` | latest |
+| `eslump` | 3.0.0 |
+| `esm` | 3.2.25 |
+| `@esm-bundle/chai` | latest |
+| `esm-env` | 1.2.2 |
+| `esm-import-transformer` | 3.0.5 |
+| `esm-resolve` | 1.0.11 |
+| `esm-seedrandom` | 3.0.5-esm.2 |
+| `esm-utils` | 4.4.2 |
+| `esm-wallaby` | 3.2.35 |
+| `@esm2cjs/execa` | 6.1.1-cjs.1 |
+| `@esm2cjs/human-signals` | 5.0.0 |
+| `@esm2cjs/is-stream` | 3.0.0 |
+| `@esm2cjs/mimic-fn` | 4.0.0 |
+| `@esm2cjs/npm-run-path` | 5.1.1-cjs.0 |
+| `@esm2cjs/onetime` | 6.0.1-cjs.0 |
+| `@esm2cjs/p-queue` | 7.3.0 |
+| `@esm2cjs/p-timeout` | 6.1.2 |
+| `@esm2cjs/path-key` | 4.0.0 |
+| `@esm2cjs/strip-final-newline` | 3.0.1-cjs.0 |
+| `esmangle` | 1.0.1 |
+| `esmangle-evaluator` | 1.0.1 |
+| `esmock` | 2.7.6 |
+| `esmoduleserve` | 0.3.3 |
+| `esnext` | 3.3.1 |
+| `esniff` | latest |
+| `esno` | latest |
+| `@esotericsoftware/spine-core` | latest |
+| `@esotericsoftware/spine-pixi-v8` | 4.3.10 |
+| `@esotericsoftware/spine-player` | 4.3.10 |
+| `@esotericsoftware/spine-webgl` | 4.3.10 |
+| `esotope-hammerhead` | 0.6.9 |
+| `espower` | 2.1.2 |
+| `espower-loader` | 1.2.2 |
+| `espower-location-detector` | latest |
+| `espower-source` | 2.3.0 |
+| `espree` | latest |
+| `esprima` | latest |
+| `esprima-extract-comments` | 1.1.0 |
+| `esprima-fb` | 15001.1001.0-dev-harmony-fb |
+| `esprima-harmony-jscs` | 1.1.0-bin |
+| `esprima-next` | 6.0.3 |
+| `esprint` | 3.6.0 |
+| `espurify` | 3.2.0 |
+| `esquery` | latest |
+| `esrap` | 2.2.13 |
+| `esrecurse` | latest |
+| `esrefactor` | latest |
+| `esrever` | 0.2.0 |
+| `esri-leaflet` | latest |
+| `esri-leaflet-vector` | 4.3.2 |
+| `esri-loader` | 3.7.0 |
+| `@esri/arcgis-html-sanitizer` | 4.1.0 |
+| `@esri/arcgis-rest-fetch` | 4.10.3 |
+| `@esri/arcgis-rest-form-data` | 4.10.3 |
+| `@esri/arcgis-rest-portal` | 4.10.3 |
+| `@esri/arcgis-rest-request` | 4.10.3 |
+| `@esri/calcite-colors` | 6.1.0 |
+| `@esri/calcite-components` | 5.1.2 |
+| `@esri/calcite-ui-icons` | 4.5.0 |
+| `esrun` | 3.2.30 |
+| `essentials` | 1.2.0 |
+| `@essentials/memoize-one` | 1.1.0 |
+| `@essentials/one-key-map` | 1.2.0 |
+| `@essentials/request-timeout` | 1.3.0 |
+| `esshorten` | 1.1.1 |
+| `estemplate` | 0.5.1 |
+| `estimo` | 3.0.5 |
+| `estraverse` | latest |
+| `estraverse-fb` | 1.3.2 |
+| `estree-is-function` | latest |
+| `estree-is-identifier` | 1.0.0 |
+| `estree-is-member-expression` | 1.0.0 |
+| `estree-is-require` | 1.0.0 |
+| `estree-to-babel` | 12.0.1 |
+| `estree-toolkit` | latest |
+| `estree-util-attach-comments` | latest |
+| `estree-util-build-jsx` | latest |
+| `estree-util-is-identifier-name` | latest |
+| `estree-util-scope` | 1.0.0 |
+| `estree-util-to-js` | latest |
+| `estree-util-value-to-estree` | 3.5.0 |
+| `estree-util-visit` | latest |
+| `estree-walker` | latest |
+| `@estruyf/github-actions-reporter` | 1.12.0 |
+| `esutils` | latest |
+| `eta` | 4.6.0 |
+| `etag` | latest |
+| `etcd3` | 1.1.2 |
+| `@etchteam/storybook-addon-status` | latest |
+| `eth-block-tracker` | 8.1.0 |
+| `eth-chainlist` | latest |
+| `eth-crypto` | 4.1.0 |
+| `eth-eip712-util-browser` | latest |
+| `eth-ens-namehash` | 2.0.8 |
+| `eth-gas-reporter` | 0.2.27 |
+| `eth-json-rpc-errors` | latest |
+| `eth-json-rpc-filters` | latest |
+| `eth-json-rpc-infura` | latest |
+| `eth-json-rpc-middleware` | 9.0.1 |
+| `eth-lattice-keyring` | latest |
+| `eth-lib` | 0.1.29 |
+| `eth-method-registry` | 4.0.0 |
+| `@eth-optimism/contracts` | 0.6.0 |
+| `@eth-optimism/core-utils` | 0.13.2 |
+| `@eth-optimism/sdk` | latest |
+| `eth-phishing-detect` | latest |
+| `eth-query` | latest |
+| `eth-rpc-errors` | 4.0.3 |
+| `eth-sig-util` | 3.0.1 |
+| `eth-tx-summary` | latest |
+| `eth-url-parser` | latest |
+| `ethashjs` | latest |
+| `@ethereum-attestation-service/eas-contracts` | 1.9.0 |
+| `ethereum-blockies-base64` | 1.0.2 |
+| `ethereum-bloom-filters` | 1.2.0 |
+| `ethereum-common` | 0.2.1 |
+| `ethereum-cryptography` | 3.2.0 |
+| `ethereum-ens` | 0.8.0 |
+| `ethereum-ens-network-map` | latest |
+| `ethereum-multicall` | 2.26.0 |
+| `ethereum-protocol` | 1.0.1 |
+| `ethereum-provider` | 0.7.7 |
+| `ethereum-types` | 3.7.1 |
+| `ethereum-waffle` | 4.0.10 |
+| `@ethereum-waffle/chai` | 4.0.10 |
+| `@ethereum-waffle/compiler` | 4.0.3 |
+| `@ethereum-waffle/ens` | 4.0.3 |
+| `@ethereum-waffle/mock-contract` | 4.0.4 |
+| `@ethereum-waffle/provider` | 4.0.5 |
+| `ethereumjs-abi` | latest |
+| `ethereumjs-account` | 3.0.0 |
+| `ethereumjs-block` | 2.2.2 |
+| `ethereumjs-blockchain` | latest |
+| `ethereumjs-common` | 1.5.2 |
+| `ethereumjs-tx` | latest |
+| `ethereumjs-util` | 7.1.5 |
+| `ethereumjs-vm` | 4.2.0 |
+| `ethereumjs-wallet` | 1.0.2 |
+| `@ethereumjs/block` | latest |
+| `@ethereumjs/blockchain` | 10.1.2 |
+| `@ethereumjs/common` | 10.1.2 |
+| `@ethereumjs/ethash` | latest |
+| `@ethereumjs/evm` | 10.1.2 |
+| `@ethereumjs/rlp` | latest |
+| `@ethereumjs/statemanager` | 10.1.2 |
+| `@ethereumjs/trie` | latest |
+| `@ethereumjs/tx` | 10.1.2 |
+| `@ethereumjs/util` | latest |
+| `@ethereumjs/vm` | 10.1.2 |
+| `ethers` | latest |
+| `ethers-multicall-provider` | latest |
+| `@ethersproject/abstract-provider` | 5.8.0 |
+| `@ethersproject/abstract-signer` | 5.8.0 |
+| `@ethersproject/address` | 5.8.0 |
+| `@ethersproject/basex` | 5.8.0 |
+| `@ethersproject/bignumber` | 5.8.0 |
+| `@ethersproject/bytes` | 5.8.0 |
+| `@ethersproject/constants` | 5.8.0 |
+| `@ethersproject/contracts` | 5.8.0 |
+| `@ethersproject/experimental` | latest |
+| `@ethersproject/hash` | 5.8.0 |
+| `@ethersproject/hdnode` | 5.8.0 |
+| `@ethersproject/json-wallets` | 5.8.0 |
+| `@ethersproject/keccak256` | 5.8.0 |
+| `@ethersproject/logger` | 5.8.0 |
+| `@ethersproject/networks` | 5.8.0 |
+| `@ethersproject/pbkdf2` | 5.8.0 |
+| `@ethersproject/properties` | 5.8.0 |
+| `@ethersproject/providers` | 5.8.0 |
+| `@ethersproject/random` | 5.8.0 |
+| `@ethersproject/rlp` | 5.8.0 |
+| `@ethersproject/sha2` | 5.8.0 |
+| `@ethersproject/shims` | latest |
+| `@ethersproject/solidity` | 5.8.0 |
+| `@ethersproject/strings` | 5.8.0 |
+| `@ethersproject/transactions` | 5.8.0 |
+| `@ethersproject/units` | 5.8.0 |
+| `@ethersproject/wallet` | 5.8.0 |
+| `@ethersproject/web` | 5.8.0 |
+| `@ethersproject/wordlists` | 5.8.0 |
+| `ethjs-abi` | 0.2.1 |
+| `ethjs-contract` | 0.2.3 |
+| `ethjs-ens` | latest |
+| `ethjs-filter` | 0.1.8 |
+| `ethjs-format` | 0.2.7 |
+| `ethjs-provider-http` | 0.1.6 |
+| `ethjs-rpc` | 0.2.0 |
+| `ethjs-schema` | 0.2.1 |
+| `ethjs-unit` | 0.1.6 |
+| `ethjs-util` | 0.1.6 |
+| `@eui/cli` | latest |
+| `@eui/components` | 21.3.3 |
+| `@eui/core` | latest |
+| `@eui/deps-base` | 21.3.3 |
+| `@eui/styles` | latest |
+| `@eui/tools` | 6.21.135 |
+| `ev-emitter` | latest |
+| `ev-store` | 7.0.0 |
+| `eva-icons` | 1.1.3 |
+| `eval` | 0.1.8 |
+| `eval-estree-expression` | 4.0.0 |
+| `evalite` | 0.19.0 |
+| `evalmd` | latest |
+| `evaluate-value` | 2.0.0 |
+| `evaporate` | latest |
+| `eve` | 0.24.4 |
+| `eve-raphael` | 0.5.0 |
+| `event-as-promise` | 2.0.1 |
+| `event-emitter` | latest |
+| `event-hooks-webpack-plugin` | 3.1.0 |
+| `event-iterator` | 2.0.0 |
+| `event-lite` | 1.0.0 |
+| `event-loop-lag` | latest |
+| `event-loop-spinner` | 2.3.3 |
+| `event-loop-stats` | latest |
+| `event-pubsub` | 5.0.3 |
+| `event-reduce-js` | 6.0.0 |
+| `event-source-plus` | 0.1.15 |
+| `event-source-polyfill` | latest |
+| `event-target-polyfill` | latest |
+| `event-target-shim` | latest |
+| `event-to-promise` | 0.8.0 |
+| `eventemitter-asyncresource` | 1.0.0 |
+| `eventemitter2` | 6.4.9 |
+| `eventemitter3` | latest |
+| `eventid` | latest |
+| `eventie` | 1.0.6 |
+| `eventlistener` | latest |
+| `eventlistener-polyfill` | 1.0.5 |
+| `eventproxy` | 1.0.0 |
+| `events` | latest |
+| `events-intercept` | 2.0.0 |
+| `events-listener` | 1.1.0 |
+| `events-okam` | latest |
+| `events-polyfill` | 2.1.2 |
+| `events-to-array` | 2.0.3 |
+| `events-universal` | latest |
+| `eventsource` | latest |
+| `eventsource-client` | latest |
+| `eventsource-parser` | latest |
+| `eventsource-polyfill` | 0.9.6 |
+| `eventsourcemock` | 2.0.0 |
+| `evergreen-ui` | 7.1.9 |
+| `everything.js` | 1.0.3 |
+| `@evidence-dev/core-components` | 5.4.2 |
+| `@evidence-dev/databricks` | 1.0.10 |
+| `@evidence-dev/db-commons` | 1.1.1 |
+| `@evidence-dev/duckdb` | 2.0.1 |
+| `@evidence-dev/evidence` | 40.1.8 |
+| `@evidence-dev/icons` | 1.0.2 |
+| `@evidence-dev/mssql` | 1.1.4 |
+| `@evidence-dev/mysql` | 1.1.6 |
+| `@evidence-dev/postgres` | 1.0.10 |
+| `@evidence-dev/preprocess` | 6.0.7 |
+| `@evidence-dev/sdk` | 4.0.2 |
+| `@evidence-dev/snowflake` | 1.2.4 |
+| `@evidence-dev/source-javascript` | 0.0.3 |
+| `@evidence-dev/sqlite` | 2.0.9 |
+| `@evidence-dev/tailwind` | 3.1.4 |
+| `@evidence-dev/telemetry` | 2.1.3 |
+| `@evidence-dev/universal-sql` | 3.0.1 |
+| `evnty` | 5.4.49 |
+| `@evocateur/libnpmaccess` | 3.1.2 |
+| `@evocateur/libnpmpublish` | 1.2.2 |
+| `@evocateur/npm-registry-fetch` | 4.0.0 |
+| `@evocateur/pacote` | 9.6.5 |
+| `evolution-manager` | latest |
+| `evp_bytestokey` | latest |
+| `evt` | 2.5.9 |
+| `evtd` | latest |
+| `ewma` | 2.0.1 |
+| `@ewoudenberg/difflib` | latest |
+| `@exa-ai/cache-manager` | 5.5.1-clone |
+| `exa-js` | 2.16.0 |
+| `@exa-labs/prom-client` | 15.1.3 |
+| `exact-mirror` | 1.2.2 |
+| `exact-trie` | 1.0.13 |
+| `@excalidraw/laser-pointer` | latest |
+| `@excalidraw/markdown-to-text` | 0.1.2 |
+| `@excalidraw/mermaid-to-excalidraw` | 2.2.2 |
+| `excel-date-to-js` | 1.1.5 |
+| `excel-export` | latest |
+| `excel-formula-tokenizer` | 3.0.0 |
+| `excel4node` | 1.8.2 |
+| `except` | 0.1.3 |
+| `exception-formatter` | 2.1.2 |
+| `exec-async` | latest |
+| `exec-buffer` | 3.2.0 |
+| `exec-file-sync` | 3.0.0 |
+| `exec-limiter` | latest |
+| `exec-promise` | 0.7.0 |
+| `exec-series` | latest |
+| `exec-sh` | latest |
+| `execa` | latest |
+| `execall` | latest |
+| `execspawn` | 1.0.1 |
+| `execSync` | 1.0.2 |
+| `executable` | latest |
+| `@executeautomation/database-server` | 1.1.0 |
+| `execution-time` | latest |
+| `executioner` | latest |
+| `exegesis` | 4.3.0 |
+| `exegesis-express` | 4.0.0 |
+| `exenv` | latest |
+| `exenv-es6` | 1.1.1 |
+| `exeunt` | latest |
+| `exif` | 0.6.0 |
+| `exif-component` | 1.0.1 |
+| `exif-js` | latest |
+| `exif-parser` | 0.1.12 |
+| `exif-reader` | latest |
+| `exifr` | latest |
+| `exifreader` | 4.41.3 |
+| `exiftool-vendored` | latest |
+| `exiftool-vendored.pl` | latest |
+| `exiftool.exe` | 10.53.0 |
+| `exiftool.pl` | latest |
+| `exists-stat` | latest |
+| `exists-sync` | 0.1.0 |
+| `exit` | latest |
+| `exit-code` | latest |
+| `exit-hook` | latest |
+| `exit-intent-popup` | latest |
+| `exit-on-epipe` | 1.0.1 |
+| `exit-x` | latest |
+| `@exodus/basic-utils` | 5.2.0 |
+| `@exodus/bitcoin-wallet-standard-features` | 0.0.1 |
+| `@exodus/patch-broken-hermes-typed-arrays` | 1.0.0-alpha.1 |
+| `@exodus/schemasafe` | latest |
+| `exorcist` | 2.0.0 |
+| `expand-args` | latest |
+| `expand-braces` | latest |
+| `expand-brackets` | latest |
+| `expand-home-dir` | 0.0.3 |
+| `expand-object` | latest |
+| `expand-pkg` | latest |
+| `expand-range` | latest |
+| `expand-reflinks` | 0.2.1 |
+| `expand-template` | latest |
+| `expand-tilde` | latest |
+| `expand-year` | 1.0.0 |
+| `expect` | latest |
+| `expect-ct` | 1.0.0 |
+| `expect-more` | latest |
+| `expect-more-jest` | latest |
+| `expect-playwright` | latest |
+| `expect-puppeteer` | latest |
+| `expect-type` | latest |
+| `expect-webdriverio` | 5.7.0 |
+| `expect.js` | 0.3.1 |
+| `expected-node-version` | 1.0.2 |
+| `expensify-common` | latest |
+| `@expensify/react-native-live-markdown` | 0.1.332 |
+| `expirable-storage` | 1.0.0 |
+| `expiry-js` | latest |
+| `expiry-map` | 2.0.0 |
+| `explain-error` | 1.0.4 |
+| `expo-2d-context` | latest |
+| `expo-apple-authentication` | 57.0.0 |
+| `expo-asset-utils` | 3.0.0 |
+| `expo-atlas` | latest |
+| `expo-auth-session` | latest |
+| `expo-barcode-scanner` | latest |
+| `expo-build-properties` | 57.0.3 |
+| `expo-cellular` | 57.0.1 |
+| `expo-checkbox` | latest |
+| `expo-cli` | latest |
+| `expo-clipboard` | latest |
+| `expo-constants` | 57.0.6 |
+| `expo-contacts` | latest |
+| `expo-crypto` | 57.0.0 |
+| `expo-datadog` | 57.0.0 |
+| `expo-dev-menu-interface` | 57.0.0 |
+| `expo-doctor` | 1.20.1 |
+| `expo-error-recovery` | latest |
+| `expo-glass-effect` | 57.0.1 |
+| `@expo-google-fonts/inter` | 0.4.2 |
+| `@expo-google-fonts/montserrat` | 0.4.2 |
+| `@expo-google-fonts/open-sans` | 0.4.2 |
+| `@expo-google-fonts/poppins` | 0.4.1 |
+| `@expo-google-fonts/roboto` | 0.4.3 |
+| `@expo-google-fonts/space-grotesk` | 0.4.1 |
+| `expo-gradle-ext-vars` | 0.1.3 |
+| `expo-image` | 57.0.1 |
+| `expo-image-loader` | 57.0.0 |
+| `expo-insights` | 57.0.4 |
+| `expo-intent-launcher` | latest |
+| `expo-json-utils` | 57.0.0 |
+| `expo-linear-gradient` | 57.0.0 |
+| `expo-localization` | latest |
+| `expo-location` | latest |
+| `expo-mail-composer` | 57.0.1 |
+| `expo-manifests` | 57.0.0 |
+| `expo-module-scripts` | latest |
+| `expo-modules-autolinking` | latest |
+| `expo-navigation-bar` | 57.0.1 |
+| `expo-network` | 57.0.0 |
+| `expo-permissions` | 14.4.0 |
+| `expo-print` | latest |
+| `expo-pwa` | 0.0.127 |
+| `expo-quick-actions` | 6.0.2 |
+| `expo-random` | 14.0.1 |
+| `expo-screen-capture` | 57.0.0 |
+| `expo-sensors` | 57.0.1 |
+| `expo-server` | 57.0.0 |
+| `expo-server-sdk` | 6.1.0 |
+| `expo-sms` | latest |
+| `expo-splash-screen` | 57.0.2 |
+| `expo-standard-web-crypto` | latest |
+| `expo-store-review` | 57.0.0 |
+| `expo-template-bare-minimum` | 57.0.6 |
+| `expo-template-blank` | 57.0.10 |
+| `expo-template-blank-typescript` | 57.0.8 |
+| `expo-template-default` | latest |
+| `expo-three` | 8.0.0 |
+| `expo-tracking-transparency` | 57.0.0 |
+| `expo-updates-interface` | 57.0.0 |
+| `@expo/apple-utils` | latest |
+| `@expo/babel-preset-cli` | 0.3.1 |
+| `@expo/browser-polyfill` | latest |
+| `@expo/bunyan` | 4.0.1 |
+| `@expo/cli` | latest |
+| `@expo/code-signing-certificates` | latest |
+| `@expo/commander` | 5.0.0 |
+| `@expo/config` | latest |
+| `@expo/config-plugins` | latest |
+| `@expo/config-types` | latest |
+| `@expo/configure-splash-screen` | 0.6.0 |
+| `@expo/dev-server` | 0.5.5 |
+| `@expo/downloader` | 21.0.0 |
+| `@expo/eas-build-job` | 20.5.1 |
+| `@expo/eas-json` | latest |
+| `@expo/env` | latest |
+| `@expo/fingerprint` | latest |
+| `@expo/html-elements` | latest |
+| `@expo/image-utils` | latest |
+| `@expo/json-file` | latest |
+| `@expo/logger` | latest |
+| `@expo/match-media` | 0.4.0 |
+| `@expo/mcp-tunnel` | 0.2.4 |
+| `@expo/metro` | 55.1.1 |
+| `@expo/metro-config` | latest |
+| `@expo/metro-runtime` | 57.0.3 |
+| `@expo/multipart-body-parser` | latest |
+| `@expo/next-adapter` | latest |
+| `@expo/ngrok` | 4.1.3 |
+| `@expo/ngrok-bin-darwin-arm64` | latest |
+| `@expo/ngrok-bin-linux-arm64` | latest |
+| `@expo/ngrok-bin-linux-ia32` | latest |
+| `@expo/npm-proofread` | latest |
+| `@expo/osascript` | latest |
+| `@expo/package-manager` | latest |
+| `@expo/pkcs12` | latest |
+| `@expo/plist` | latest |
+| `@expo/plugin-help` | 5.1.23 |
+| `@expo/plugin-warn-if-update-available` | latest |
+| `@expo/prebuild-config` | 57.0.8 |
+| `@expo/react-native-action-sheet` | 4.1.1 |
+| `@expo/repack-app` | 0.7.2 |
+| `@expo/results` | latest |
+| `@expo/rudder-sdk-node` | 1.1.1 |
+| `@expo/schema-utils` | 57.0.1 |
+| `@expo/schemer` | latest |
+| `@expo/sdk-runtime-versions` | latest |
+| `@expo/server` | 0.7.5 |
+| `@expo/spawn-async` | latest |
+| `@expo/steps` | latest |
+| `@expo/styleguide-native` | 9.0.13 |
+| `@expo/template-file` | 21.0.2 |
+| `@expo/timeago.js` | 1.0.0 |
+| `@expo/turtle-spawn` | 21.0.0 |
+| `@expo/vector-icons` | latest |
+| `@expo/webpack-config` | 19.0.1 |
+| `@expo/ws-tunnel` | 2.0.0 |
+| `@expo/xcpretty` | latest |
+| `exponential-backoff` | latest |
+| `export-dirs` | latest |
+| `export-files` | 3.0.2 |
+| `export-from-json` | latest |
+| `export-to-csv` | 1.4.0 |
+| `exports-loader` | latest |
+| `expose-gc` | 1.0.0 |
+| `expose-loader` | 5.0.1 |
+| `exposify` | latest |
+| `expr-eval` | 2.0.2 |
+| `expr-eval-fork` | latest |
+| `express` | latest |
+| `express-actuator` | 1.8.4 |
+| `express-async-errors` | 3.1.1 |
+| `express-async-handler` | 1.2.0 |
+| `express-basic-auth` | 1.2.1 |
+| `express-bearer-token` | 3.0.0 |
+| `express-brute` | 1.0.1 |
+| `express-cache-on-demand` | 1.0.4 |
+| `express-correlation-id` | latest |
+| `express-csp-header` | 6.3.1 |
+| `express-domain-middleware` | 0.1.0 |
+| `express-ejs-layouts` | latest |
+| `express-favicon` | 2.0.4 |
+| `express-fileupload` | 1.5.2 |
+| `express-flash` | latest |
+| `express-form-data` | 3.0.1 |
+| `express-formidable` | latest |
+| `express-graphql` | latest |
+| `express-handlebars` | latest |
+| `express-hbs` | 3.0.0 |
+| `express-healthcheck` | latest |
+| `express-http-context` | 2.0.1 |
+| `express-http-proxy` | 2.1.2 |
+| `express-intercept` | 1.3.2 |
+| `express-interceptor` | 1.2.0 |
+| `express-intlayer` | latest |
+| `express-ipfilter` | latest |
+| `express-joi-validation` | 6.1.0 |
+| `express-joi-validations` | 0.1.0 |
+| `express-jsdoc-swagger` | 1.8.0 |
+| `express-json-validator-middleware` | latest |
+| `express-jwt` | 8.5.1 |
+| `express-jwt-authz` | latest |
+| `express-jwt-permissions` | 1.3.7 |
+| `express-limiter` | 1.6.1 |
+| `express-list-endpoints` | 7.1.1 |
+| `express-list-routes` | 1.3.2 |
+| `express-logging` | 1.1.1 |
+| `express-mongo-sanitize` | 2.2.0 |
+| `express-mung` | 0.5.1 |
+| `express-mysql-session` | latest |
+| `express-normalize-query-params-middleware` | latest |
+| `express-oauth2-jwt-bearer` | 1.9.1 |
+| `express-openapi` | 12.1.3 |
+| `express-openapi-validate` | 0.6.1 |
+| `express-openapi-validator` | latest |
+| `express-openid-connect` | 3.2.0 |
+| `express-partial-response` | latest |
+| `express-partials` | latest |
+| `express-pino-logger` | latest |
+| `express-prom-bundle` | 8.0.0 |
+| `express-prometheus-middleware` | latest |
+| `express-promise-router` | 4.1.1 |
+| `express-query-boolean` | 2.0.0 |
+| `express-query-parser` | 1.3.3 |
+| `express-rate-limit` | latest |
+| `express-request-id` | 3.0.0 |
+| `express-requests-logger` | 4.0.3 |
+| `express-robots-txt` | latest |
+| `express-serve-static-core` | latest |
+| `express-session` | 1.19.0 |
+| `express-slow-down` | 3.1.0 |
+| `express-sslify` | latest |
+| `express-state` | latest |
+| `express-static-gzip` | 3.0.1 |
+| `express-status-monitor` | 1.3.4 |
+| `express-unless` | 2.1.3 |
+| `express-urlrewrite` | 2.0.3 |
+| `express-useragent` | 2.2.1 |
+| `express-validation` | 4.1.1 |
+| `express-validator` | 7.3.2 |
+| `express-winston` | latest |
+| `express-ws` | 5.0.2 |
+| `express-xml-bodyparser` | 0.4.1 |
+| `express-xss-sanitizer` | latest |
+| `express-zod-api` | 28.7.5 |
+| `expression-eval` | 5.0.1 |
+| `expressive-code` | 0.44.0 |
+| `@expressive-code/core` | 0.44.0 |
+| `@expressive-code/plugin-collapsible-sections` | latest |
+| `@expressive-code/plugin-frames` | 0.44.0 |
+| `@expressive-code/plugin-line-numbers` | latest |
+| `@expressive-code/plugin-shiki` | 0.44.0 |
+| `@expressive-code/plugin-text-markers` | 0.44.0 |
+| `@expressots/adapter-express` | 4.0.0 |
+| `@expressots/core` | 3.0.0 |
+| `@expressots/shared` | latest |
+| `exsolve` | latest |
+| `ext` | latest |
+| `ext-list` | latest |
+| `ext-name` | latest |
+| `ext2fs` | 4.2.5 |
+| `extend` | latest |
+| `extend-ai` | 1.16.0 |
+| `extend-object` | 1.0.0 |
+| `extend-shallow` | latest |
+| `extend.js` | 0.0.2 |
+| `extend2` | latest |
+| `extendable-error` | 0.1.7 |
+| `extendable-media-recorder-wav-encoder-broker` | latest |
+| `extendable-media-recorder-wav-encoder-worker` | 8.0.123 |
+| `extended-eventsource` | latest |
+| `extended-proptypes` | 1.3.0 |
+| `extender` | latest |
+| `extendible` | latest |
+| `extendr` | 7.10.0 |
+| `extends-classes` | 1.0.5 |
+| `extension-port-stream` | 5.0.3 |
+| `extensionless` | latest |
+| `external-editor` | latest |
+| `external-remotes-plugin` | 1.0.0 |
+| `external-svg-loader` | 1.7.1 |
+| `externality` | 1.0.2 |
+| `extglob` | latest |
+| `extra-bigint` | 1.2.1 |
+| `@extra-number/significant-digits` | 2.0.27 |
+| `extra-watch-webpack-plugin` | latest |
+| `extract-colors` | 4.2.1 |
+| `extract-comments` | 1.1.0 |
+| `extract-css` | 3.0.2 |
+| `extract-css-chunks-webpack-plugin` | 4.10.0 |
+| `extract-domain` | 5.0.2 |
+| `extract-email-address` | 3.2.0 |
+| `extract-files` | latest |
+| `extract-first-json` | 2.0.2 |
+| `extract-from-css` | 0.4.4 |
+| `extract-frustum-planes` | latest |
+| `extract-loader` | latest |
+| `extract-opts` | 5.9.0 |
+| `extract-path` | 2.0.0 |
+| `extract-pg-schema` | latest |
+| `extract-react-intl-messages` | 5.0.0 |
+| `extract-stack` | 3.0.0 |
+| `extract-text-webpack-plugin` | latest |
+| `extract-zip` | latest |
+| `extracted-loader` | latest |
+| `extrareqp2` | 1.0.0 |
+| `extrude-polyline` | latest |
+| `extsprintf` | latest |
+| `eyes` | latest |

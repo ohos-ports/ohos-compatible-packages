@@ -1,216 +1,203 @@
-# 字母 X 开头的兼容包（210 个）
+# 字母 X 开头的兼容包（197 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `x-address-codec` | 0.7.2 | ✅ |
-| `x-default-browser` | 0.5.2 | ✅ |
-| `x-editable` | 1.5.1 | ✅ |
-| `x-img-diff-js` | 0.3.5 | ✅ |
-| `x-is-array` | 0.1.0 | ✅ |
-| `x-is-function` | 1.0.4 | ✅ |
-| `x-is-string` | 0.1.0 | ✅ |
-| `x-path` | 0.0.2 | ✅ |
-| `@x-ray/core` | 0.3.0 | ✅ |
-| `x-xss-protection` | latest | ✅ |
-| `x256` | 0.0.2 | ✅ |
-| `x2js` | latest | ✅ |
-| `x402` | latest | ✅ |
-| `@xarc/run` | 2.3.0 | ✅ |
-| `xast-util-to-xml` | 4.0.0 | ✅ |
-| `xastscript` | 4.0.0 | ✅ |
-| `@xata.io/cli` | latest | ✅ |
-| `@xata.io/client` | 0.30.1 | ✅ |
-| `@xata.io/codegen` | 0.30.1 | ✅ |
-| `@xata.io/importer` | 1.1.6 | ✅ |
-| `@xata.io/plugin-client-cache` | 0.1.49 | ✅ |
-| `@xboxreplay/errors` | 0.1.0 | ✅ |
-| `@xboxreplay/xboxlive-auth` | 5.1.0 | ✅ |
-| `xbytes` | 1.9.1 | ✅ |
-| `xcase` | 2.0.1 | ✅ |
-| `xcode` | latest | ✅ |
-| `xcparse` | 0.0.3 | ✅ |
-| `xdate` | 0.8.3 | ✅ |
-| `xdg-app-paths` | 8.3.0 | ✅ |
-| `xdg-basedir` | latest | ✅ |
-| `xdg-default-browser` | 2.1.0 | ✅ |
-| `xdg-portable` | 10.6.0 | ✅ |
-| `xdg-trashdir` | 3.1.0 | ✅ |
-| `xdim` | latest | ✅ |
-| `xdl` | 60.0.12 | ✅ |
-| `xdm` | latest | ✅ |
-| `@xdn/angular` | 2.53.6 | ✅ |
-| `@xdn/apollo` | 2.53.6 | ✅ |
-| `@xdn/cli` | latest | ✅ |
-| `@xdn/core` | 2.53.6 | ✅ |
-| `@xdn/devtools` | 2.53.6 | ✅ |
-| `@xdn/gatsby` | 2.53.6 | ✅ |
-| `@xdn/prefetch` | latest | ✅ |
-| `@xdn/react` | latest | ✅ |
-| `@xdn/sapper` | 2.53.6 | ✅ |
-| `@xdn/svelte` | 2.53.6 | ✅ |
-| `xe-utils` | latest | ✅ |
-| `xendit-node` | 7.0.0 | ✅ |
-| `xero-node` | 19.0.0 | ✅ |
-| `xfs` | 0.2.6 | ✅ |
-| `@xhmikosr/archive-type` | latest | ✅ |
-| `@xhmikosr/bin-check` | 8.2.2 | ✅ |
-| `@xhmikosr/bin-wrapper` | 14.4.0 | ✅ |
-| `@xhmikosr/decompress` | latest | ✅ |
-| `@xhmikosr/decompress-tar` | latest | ✅ |
-| `@xhmikosr/decompress-tarbz2` | 9.0.2 | ✅ |
-| `@xhmikosr/decompress-targz` | latest | ✅ |
-| `@xhmikosr/decompress-unzip` | latest | ✅ |
-| `@xhmikosr/downloader` | 16.3.0 | ✅ |
-| `@xhmikosr/os-filter-obj` | 4.1.0 | ✅ |
-| `xhr` | 2.6.0 | ✅ |
-| `xhr-mock` | 2.5.1 | ✅ |
-| `xhr-mocklet` | 1.2.3 | ✅ |
-| `xhr-request` | 1.1.0 | ✅ |
-| `xhr-request-promise` | 0.1.3 | ✅ |
-| `xhr-send` | 1.0.0 | ✅ |
-| `xhr2` | 0.2.1 | ✅ |
-| `xhr2-cookies` | 1.1.0 | ✅ |
-| `@xiechao/codemirror-lang-handlebars` | latest | ✅ |
-| `xior` | 0.8.3 | ✅ |
-| `xirr` | latest | ✅ |
-| `xliff` | 6.4.0 | ✅ |
-| `xlsjs` | latest | ✅ |
-| `xlsx` | latest | ✅ |
-| `xlsx-calc` | latest | ✅ |
-| `xlsx-js-style` | 1.2.0 | ✅ |
-| `xlsx-populate` | 1.21.0 | ✅ |
-| `xlsx-republish` | 0.20.3 | ✅ |
-| `xlsx-style` | latest | ✅ |
-| `xlsx-ugnis` | latest | ✅ |
-| `xml` | latest | ✅ |
-| `xml-beautifier` | 0.5.0 | ✅ |
-| `xml-but-prettier` | latest | ✅ |
-| `xml-char-classes` | 3.0.0 | ✅ |
-| `xml-crypto` | latest | ✅ |
-| `xml-encryption` | 5.0.0 | ✅ |
-| `xml-escape` | latest | ✅ |
-| `xml-formatter` | 3.7.0 | ✅ |
-| `xml-js` | latest | ✅ |
-| `xml-js-builder` | 1.0.3 | ✅ |
-| `xml-lexer` | 0.2.2 | ✅ |
-| `xml-loader` | 1.2.1 | ✅ |
-| `xml-nodes` | 0.1.5 | ✅ |
-| `xml-parse-from-string` | 1.0.1 | ✅ |
-| `xml-parser` | latest | ✅ |
-| `xml-parser-xo` | 4.1.6 | ✅ |
-| `xml-reader` | 2.4.3 | ✅ |
-| `xml-stream` | latest | ✅ |
-| `xml-to-json-stream` | 1.1.0 | ✅ |
-| `@xml-tools/ast` | 5.0.5 | ✅ |
-| `@xml-tools/common` | 0.1.6 | ✅ |
-| `@xml-tools/parser` | 1.0.11 | ✅ |
-| `xml-utils` | 1.10.2 | ✅ |
-| `xml-writer` | 1.7.0 | ✅ |
-| `xml2js` | latest | ✅ |
-| `xml2js-parser` | 1.1.1 | ✅ |
-| `xml2js-xpath` | 0.13.0 | ✅ |
-| `xml2json` | 0.12.0 | ✅ |
-| `xmlbuilder` | latest | ✅ |
-| `xmlbuilder2` | latest | ✅ |
-| `xmlchars` | 2.2.0 | ✅ |
-| `xmlcreate` | latest | ✅ |
-| `xmldoc` | latest | ✅ |
-| `xmldom` | 0.6.0 | ✅ |
-| `xmldom-alpha` | 0.1.28 | ✅ |
-| `xmldom-qsa` | latest | ✅ |
-| `xmldom-sfdx-encoding` | 0.1.30 | ✅ |
-| `xmldom-sre` | 0.9.0-beta.7 | ✅ |
-| `@xmldom/is-dom-node` | 1.0.1 | ✅ |
-| `@xmldom/xmldom` | 0.9.10 | ✅ |
-| `xmlhttprequest` | 1.8.0 | ✅ |
-| `xmlhttprequest-ssl` | 4.0.0 | ✅ |
-| `xmlhttprequest-ts` | 1.0.1 | ✅ |
-| `xmllint-jsparser` | 0.0.6 | ✅ |
-| `xmllint-wasm` | 5.2.0 | ✅ |
-| `xmlrpc` | 1.3.2 | ✅ |
-| `xmlserializer` | 0.6.1 | ✅ |
-| `@xmpp/jid` | 0.14.0 | ✅ |
-| `@xmpp/streamparser` | 0.0.6 | ✅ |
-| `@xmpp/xml` | 0.14.0 | ✅ |
-| `@xn-sakina/rml-linux-x64-gnu` | 2.8.0 | ✅ |
-| `@xn-sakina/rml-linux-x64-musl` | 2.8.0 | ✅ |
-| `xnft` | 1.0.0 | ✅ |
-| `xng-breadcrumb` | 15.0.0 | ✅ |
-| `xo-init` | latest | ✅ |
-| `xoauth2` | 1.2.0 | ✅ |
-| `@xobotyi/scrollbar-width` | latest | ✅ |
-| `xorshift` | 1.2.0 | ✅ |
-| `xpath` | latest | ✅ |
-| `xpath-builder` | 0.0.7 | ✅ |
-| `xpath-ts` | 1.3.13 | ✅ |
-| `xpath.js` | 1.1.0 | ✅ |
-| `xpipe` | 1.0.8 | ✅ |
-| `@xprofiler/node-pre-gyp` | latest | ✅ |
-| `@xray-app/playwright-junit-reporter` | 0.13.0 | ✅ |
-| `xregexp` | latest | ✅ |
-| `xrpl` | latest | ✅ |
-| `xrpl-secret-numbers` | 0.3.5 | ✅ |
-| `@xrplf/isomorphic` | 1.0.2 | ✅ |
-| `@xrplf/secret-numbers` | 3.0.0 | ✅ |
-| `xsalsa20` | 1.2.0 | ✅ |
-| `xsd-schema-validator` | 0.11.0 | ✅ |
-| `xsh` | 0.4.6 | ✅ |
-| `xslt-processor` | latest | ✅ |
-| `xslt3` | 2.7.0 | ✅ |
-| `xspattern` | latest | ✅ |
-| `xss` | 1.0.15 | ✅ |
-| `xss-clean` | latest | ✅ |
-| `xss-filters` | 1.2.7 | ✅ |
-| `xsschema` | latest | ✅ |
-| `xstate` | latest | ✅ |
-| `@xstate/cli` | 0.5.17 | ✅ |
-| `@xstate/fsm` | latest | ✅ |
-| `@xstate/graph` | latest | ✅ |
-| `@xstate/immer` | latest | ✅ |
-| `@xstate/inspect` | 0.8.0 | ✅ |
-| `@xstate/machine-extractor` | 0.16.0 | ✅ |
-| `@xstate/react` | 6.1.0 | ✅ |
-| `@xstate/store` | latest | ✅ |
-| `@xstate/test` | 0.5.1 | ✅ |
-| `@xstate/tools-shared` | 4.1.0 | ✅ |
-| `@xstate/vue` | latest | ✅ |
-| `xstream` | 11.14.0 | ✅ |
-| `@xstyled/core` | latest | ✅ |
-| `@xstyled/styled-components` | latest | ✅ |
-| `@xstyled/system` | latest | ✅ |
-| `@xstyled/util` | latest | ✅ |
-| `xtend` | latest | ✅ |
-| `xterm-addon-attach` | 0.9.0 | ✅ |
-| `xterm-addon-fit` | 0.8.0 | ✅ |
-| `xterm-addon-serialize` | 0.11.0 | ✅ |
-| `xterm-addon-web-links` | latest | ✅ |
-| `xterm-addon-webgl` | latest | ✅ |
-| `@xterm/addon-attach` | latest | ✅ |
-| `@xterm/addon-canvas` | latest | ✅ |
-| `@xterm/addon-clipboard` | latest | ✅ |
-| `@xterm/addon-fit` | latest | ✅ |
-| `@xterm/addon-image` | latest | ✅ |
-| `@xterm/addon-ligatures` | latest | ✅ |
-| `@xterm/addon-progress` | latest | ✅ |
-| `@xterm/addon-search` | 0.16.0 | ✅ |
-| `@xterm/addon-unicode11` | latest | ✅ |
-| `@xterm/addon-web-links` | latest | ✅ |
-| `@xterm/headless` | 6.0.0 | ✅ |
-| `@xterm/xterm` | 6.0.0 | ✅ |
-| `xtraverse` | latest | ✅ |
-| `@xtuc/ieee754` | latest | ✅ |
-| `@xtuc/long` | latest | ✅ |
-| `@xuda.io/xuda-worker-bundle` | 1.4.11 | ✅ |
-| `xunit-file` | 2.0.1 | ✅ |
-| `xunit-viewer` | 10.6.1 | ✅ |
-| `xvfb` | 0.4.0 | ✅ |
-| `xvfb-maybe` | latest | ✅ |
-| `xxhash-addon` | 2.1.0 | ✅ |
-| `xxhash-wasm` | 1.1.0 | ✅ |
-| `xxhashjs` | latest | ✅ |
-| `xycolors` | latest | ✅ |
-| `@xyflow/react` | 12.11.1 | ✅ |
-| `@xyflow/svelte` | 1.6.2 | ✅ |
-| `@xyflow/system` | 0.0.78 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `x-address-codec` | 0.7.2 |
+| `x-default-browser` | 0.5.2 |
+| `x-is-array` | 0.1.0 |
+| `x-is-function` | 1.0.4 |
+| `x-is-string` | 0.1.0 |
+| `@x-ray/core` | 0.3.0 |
+| `x-xss-protection` | latest |
+| `x256` | 0.0.2 |
+| `x2js` | latest |
+| `x402` | latest |
+| `@xarc/run` | 2.3.0 |
+| `xast-util-to-xml` | 4.0.0 |
+| `xastscript` | 4.0.0 |
+| `@xata.io/cli` | latest |
+| `@xata.io/client` | 0.30.1 |
+| `@xata.io/codegen` | 0.30.1 |
+| `@xata.io/importer` | 1.1.6 |
+| `@xata.io/plugin-client-cache` | 0.1.49 |
+| `@xboxreplay/errors` | 0.1.0 |
+| `@xboxreplay/xboxlive-auth` | 5.1.0 |
+| `xbytes` | 1.9.1 |
+| `xcase` | 2.0.1 |
+| `xcode` | latest |
+| `xcparse` | 0.0.3 |
+| `xdate` | 0.8.3 |
+| `xdg-app-paths` | 8.3.0 |
+| `xdg-basedir` | latest |
+| `xdg-default-browser` | 2.1.0 |
+| `xdg-portable` | 10.6.0 |
+| `xdim` | latest |
+| `xdl` | 60.0.12 |
+| `xdm` | latest |
+| `@xdn/angular` | 2.53.6 |
+| `@xdn/apollo` | 2.53.6 |
+| `@xdn/cli` | latest |
+| `@xdn/core` | 2.53.6 |
+| `@xdn/devtools` | 2.53.6 |
+| `@xdn/gatsby` | 2.53.6 |
+| `@xdn/prefetch` | latest |
+| `@xdn/react` | latest |
+| `@xdn/sapper` | 2.53.6 |
+| `xe-utils` | latest |
+| `xendit-node` | 7.0.0 |
+| `xero-node` | 19.0.0 |
+| `xfs` | 0.2.6 |
+| `@xhmikosr/archive-type` | latest |
+| `@xhmikosr/bin-check` | 8.2.2 |
+| `@xhmikosr/bin-wrapper` | 14.4.0 |
+| `@xhmikosr/decompress` | latest |
+| `@xhmikosr/decompress-tar` | latest |
+| `@xhmikosr/decompress-tarbz2` | 9.0.2 |
+| `@xhmikosr/decompress-targz` | latest |
+| `@xhmikosr/decompress-unzip` | latest |
+| `@xhmikosr/downloader` | 16.3.0 |
+| `@xhmikosr/os-filter-obj` | 4.1.0 |
+| `xhr` | 2.6.0 |
+| `xhr-mock` | 2.5.1 |
+| `xhr-mocklet` | 1.2.3 |
+| `xhr-request` | 1.1.0 |
+| `xhr-request-promise` | 0.1.3 |
+| `xhr-send` | 1.0.0 |
+| `xhr2` | 0.2.1 |
+| `xhr2-cookies` | 1.1.0 |
+| `@xiechao/codemirror-lang-handlebars` | latest |
+| `xior` | 0.8.3 |
+| `xirr` | latest |
+| `xliff` | 6.4.0 |
+| `xlsjs` | latest |
+| `xlsx` | latest |
+| `xlsx-calc` | latest |
+| `xlsx-js-style` | 1.2.0 |
+| `xlsx-populate` | 1.21.0 |
+| `xlsx-republish` | 0.20.3 |
+| `xlsx-style` | latest |
+| `xlsx-ugnis` | latest |
+| `xml` | latest |
+| `xml-beautifier` | 0.5.0 |
+| `xml-but-prettier` | latest |
+| `xml-char-classes` | 3.0.0 |
+| `xml-crypto` | latest |
+| `xml-encryption` | 5.0.0 |
+| `xml-escape` | latest |
+| `xml-formatter` | 3.7.0 |
+| `xml-js` | latest |
+| `xml-js-builder` | 1.0.3 |
+| `xml-lexer` | 0.2.2 |
+| `xml-loader` | 1.2.1 |
+| `xml-nodes` | 0.1.5 |
+| `xml-parser` | latest |
+| `xml-parser-xo` | 4.1.6 |
+| `xml-reader` | 2.4.3 |
+| `xml-stream` | latest |
+| `xml-to-json-stream` | 1.1.0 |
+| `@xml-tools/ast` | 5.0.5 |
+| `@xml-tools/common` | 0.1.6 |
+| `@xml-tools/parser` | 1.0.11 |
+| `xml-utils` | 1.10.2 |
+| `xml2js` | latest |
+| `xml2js-parser` | 1.1.1 |
+| `xml2js-xpath` | 0.13.0 |
+| `xmlbuilder` | latest |
+| `xmlbuilder2` | latest |
+| `xmlchars` | 2.2.0 |
+| `xmlcreate` | latest |
+| `xmldoc` | latest |
+| `xmldom` | 0.6.0 |
+| `xmldom-alpha` | 0.1.28 |
+| `xmldom-qsa` | latest |
+| `xmldom-sfdx-encoding` | 0.1.30 |
+| `xmldom-sre` | 0.9.0-beta.7 |
+| `@xmldom/is-dom-node` | 1.0.1 |
+| `@xmldom/xmldom` | 0.9.10 |
+| `xmlhttprequest` | 1.8.0 |
+| `xmlhttprequest-ssl` | 4.0.0 |
+| `xmlhttprequest-ts` | 1.0.1 |
+| `xmllint-jsparser` | 0.0.6 |
+| `xmlrpc` | 1.3.2 |
+| `xmlserializer` | 0.6.1 |
+| `@xmpp/jid` | 0.14.0 |
+| `@xmpp/streamparser` | 0.0.6 |
+| `@xmpp/xml` | 0.14.0 |
+| `xng-breadcrumb` | 15.0.0 |
+| `xo-init` | latest |
+| `xoauth2` | 1.2.0 |
+| `@xobotyi/scrollbar-width` | latest |
+| `xorshift` | 1.2.0 |
+| `xpath` | latest |
+| `xpath-builder` | 0.0.7 |
+| `xpath-ts` | 1.3.13 |
+| `xpath.js` | 1.1.0 |
+| `xpipe` | 1.0.8 |
+| `@xprofiler/node-pre-gyp` | latest |
+| `@xray-app/playwright-junit-reporter` | 0.13.0 |
+| `xregexp` | latest |
+| `xrpl` | latest |
+| `xrpl-secret-numbers` | 0.3.5 |
+| `@xrplf/isomorphic` | 1.0.2 |
+| `@xrplf/secret-numbers` | 3.0.0 |
+| `xsalsa20` | 1.2.0 |
+| `xsd-schema-validator` | 0.11.0 |
+| `xsh` | 0.4.6 |
+| `xslt-processor` | latest |
+| `xslt3` | 2.7.0 |
+| `xspattern` | latest |
+| `xss` | 1.0.15 |
+| `xss-clean` | latest |
+| `xss-filters` | 1.2.7 |
+| `xsschema` | latest |
+| `xstate` | latest |
+| `@xstate/cli` | 0.5.17 |
+| `@xstate/fsm` | latest |
+| `@xstate/graph` | latest |
+| `@xstate/immer` | latest |
+| `@xstate/inspect` | 0.8.0 |
+| `@xstate/machine-extractor` | 0.16.0 |
+| `@xstate/react` | 6.1.0 |
+| `@xstate/store` | latest |
+| `@xstate/test` | 0.5.1 |
+| `@xstate/tools-shared` | 4.1.0 |
+| `@xstate/vue` | latest |
+| `xstream` | 11.14.0 |
+| `@xstyled/core` | latest |
+| `@xstyled/styled-components` | latest |
+| `@xstyled/system` | latest |
+| `@xstyled/util` | latest |
+| `xtend` | latest |
+| `xterm-addon-attach` | 0.9.0 |
+| `xterm-addon-fit` | 0.8.0 |
+| `xterm-addon-serialize` | 0.11.0 |
+| `xterm-addon-web-links` | latest |
+| `xterm-addon-webgl` | latest |
+| `@xterm/addon-attach` | latest |
+| `@xterm/addon-canvas` | latest |
+| `@xterm/addon-clipboard` | latest |
+| `@xterm/addon-fit` | latest |
+| `@xterm/addon-image` | latest |
+| `@xterm/addon-ligatures` | latest |
+| `@xterm/addon-progress` | latest |
+| `@xterm/addon-search` | 0.16.0 |
+| `@xterm/addon-unicode11` | latest |
+| `@xterm/addon-web-links` | latest |
+| `@xterm/headless` | 6.0.0 |
+| `@xterm/xterm` | 6.0.0 |
+| `xtraverse` | latest |
+| `@xtuc/ieee754` | latest |
+| `@xtuc/long` | latest |
+| `xunit-file` | 2.0.1 |
+| `xunit-viewer` | 10.6.1 |
+| `xvfb` | 0.4.0 |
+| `xvfb-maybe` | latest |
+| `xxhash-addon` | 2.1.0 |
+| `xxhash-wasm` | 1.1.0 |
+| `xxhashjs` | latest |
+| `xycolors` | latest |
+| `@xyflow/react` | 12.11.1 |
+| `@xyflow/svelte` | 1.6.2 |
+| `@xyflow/system` | 0.0.78 |

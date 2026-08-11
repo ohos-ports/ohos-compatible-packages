@@ -1,3383 +1,3242 @@
-# 字母 A 开头的兼容包（3377 个）
+# 字母 A 开头的兼容包（3236 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `a` | 4.0.8 | ✅ |
-| `a-big-triangle` | latest | ✅ |
-| `a-calc` | 3.0.0 | ✅ |
-| `a-sync-waterfall` | 1.0.1 | ✅ |
-| `a11y-dialog` | 8.1.5 | ✅ |
-| `a11y-focus-store` | 1.0.0 | ✅ |
-| `a11y-status` | latest | ✅ |
-| `@a11y/focus-trap` | 1.0.5 | ✅ |
-| `@a2a-js/sdk` | 1.0.1 | ✅ |
-| `a5-js` | 0.9.0 | ✅ |
-| `@aa-sdk/core` | 4.88.4 | ✅ |
-| `@aaronhayes/react-use-hubspot-form` | 2.1.2 | ✅ |
-| `@aaroon/workbox-rspack-plugin` | latest | ✅ |
-| `@aashutoshrathi/word-wrap` | latest | ✅ |
-| `ab-downloader` | 1.0.2 | ✅ |
-| `abab` | 2.0.6 | ✅ |
-| `@abacritt/angularx-social-login` | 2.6.0 | ✅ |
-| `abbrev` | latest | ✅ |
-| `abcq` | 1.0.2 | ✅ |
-| `abi-wan-kanabi` | latest | ✅ |
-| `abitype` | latest | ✅ |
-| `ably` | 2.24.0 | ✅ |
-| `@ably/msgpack-js` | 0.4.1 | ✅ |
-| `abort-controller` | latest | ✅ |
-| `abort-controller-es5` | 2.0.1 | ✅ |
-| `abort-controller-x` | 0.5.0 | ✅ |
-| `abort-error` | 1.0.2 | ✅ |
-| `abortable-iterator` | 5.1.0 | ✅ |
-| `@abp/core` | 10.5.0 | ✅ |
-| `@abp/utils` | 10.5.0 | ✅ |
-| `@abraham/reflection` | latest | ✅ |
-| `abs` | latest | ✅ |
-| `abs-svg-path` | 0.1.1 | ✅ |
-| `@absinthe/socket` | latest | ✅ |
-| `absolute` | 0.0.1 | ✅ |
-| `absolute-path` | latest | ✅ |
-| `absolute-version` | 2.0.0 | ✅ |
-| `abstract-cache` | 1.0.1 | ✅ |
-| `@abstract-foundation/agw-client` | 1.12.3 | ✅ |
-| `abstract-level` | 3.1.1 | ✅ |
-| `abstract-leveldown` | latest | ✅ |
-| `abstract-logging` | latest | ✅ |
-| `abstract-syntax-tree` | latest | ✅ |
-| `abstractionkit` | 0.4.1 | ✅ |
-| `@abtasty/pulsar-common-ui` | 2.153.0 | ✅ |
-| `@acala-network/type-definitions` | latest | ✅ |
-| `accept` | 3.1.3 | ✅ |
-| `accept-language` | 3.0.20 | ✅ |
-| `accept-language-parser` | 1.5.0 | ✅ |
-| `accepts` | latest | ✅ |
-| `access-control` | 1.0.1 | ✅ |
-| `accesscontrol` | 3.0.0 | ✅ |
-| `accessibility-checker` | 4.0.29 | ✅ |
-| `accessibility-developer-tools` | 2.12.0 | ✅ |
-| `accessible-nprogress` | 2.1.2 | ✅ |
-| `accessor-fn` | 1.5.3 | ✅ |
-| `accessory` | latest | ✅ |
-| `accord` | latest | ✅ |
-| `@account-abstraction/contracts` | latest | ✅ |
-| `@account-kit/infra` | 4.88.4 | ✅ |
-| `@account-kit/logging` | 4.88.4 | ✅ |
-| `@account-kit/signer` | 4.88.4 | ✅ |
-| `@account-kit/smart-contracts` | 4.88.4 | ✅ |
-| `@accounter/client` | 0.0.12 | ✅ |
-| `@accounter/server` | 0.1.0 | ✅ |
-| `accounting` | 0.4.1 | ✅ |
-| `accounting-js` | latest | ✅ |
-| `ace-builds` | 1.44.0 | ✅ |
-| `ace-code` | 1.44.0 | ✅ |
-| `@acemir/cssom` | 0.9.31 | ✅ |
-| `@achingbrain/nat-port-mapper` | 4.0.5 | ✅ |
-| `@achingbrain/node-fetch` | 2.6.7 | ✅ |
-| `@achingbrain/semantic-release-github` | 0.0.2 | ✅ |
-| `@achingbrain/ssdp` | 4.2.4 | ✅ |
-| `@achrinza/event-pubsub` | 5.0.11 | ✅ |
-| `@achrinza/node-ipc` | 9.2.10 | ✅ |
-| `@achrinza/strong-type` | latest | ✅ |
-| `acme` | 3.0.3 | ✅ |
-| `acme-client` | latest | ✅ |
-| `acme-dns-01-cli` | 3.0.7 | ✅ |
-| `acme-v2` | 3.0.3 | ✅ |
-| `acorn` | latest | ✅ |
-| `acorn-bigint` | 1.0.0 | ✅ |
-| `acorn-class-fields` | 1.0.0 | ✅ |
-| `acorn-dynamic-import` | 4.0.0 | ✅ |
-| `acorn-es7-plugin` | 1.1.7 | ✅ |
-| `acorn-globals` | 7.0.1 | ✅ |
-| `acorn-hammerhead` | 0.6.3 | ✅ |
-| `acorn-import-assertions` | latest | ✅ |
-| `acorn-import-attributes` | latest | ✅ |
-| `acorn-import-meta` | 1.1.0 | ✅ |
-| `acorn-import-phases` | latest | ✅ |
-| `acorn-jsx` | 5.3.2 | ✅ |
-| `acorn-jsx-walk` | 2.0.0 | ✅ |
-| `acorn-loose` | 8.5.2 | ✅ |
-| `acorn-node` | latest | ✅ |
-| `acorn-numeric-separator` | latest | ✅ |
-| `acorn-object-spread` | latest | ✅ |
-| `acorn-private-class-elements` | 1.0.0 | ✅ |
-| `acorn-private-methods` | 1.0.0 | ✅ |
-| `acorn-stage3` | 4.0.0 | ✅ |
-| `acorn-static-class-features` | 1.0.0 | ✅ |
-| `acorn-to-esprima` | latest | ✅ |
-| `acorn-typescript` | 1.4.13 | ✅ |
-| `acorn-walk` | latest | ✅ |
-| `acorn5-object-spread` | 5.1.2 | ✅ |
-| `acquerello` | 4.0.3 | ✅ |
-| `acrcloud` | latest | ✅ |
-| `@action-validator/cli` | 0.6.0 | ✅ |
-| `@action-validator/core` | 0.6.0 | ✅ |
-| `actioncable` | 5.2.8-1 | ✅ |
-| `actioncable-vue` | 3.1.2 | ✅ |
-| `actions` | 1.3.0 | ✅ |
-| `actions-toolkit` | 6.0.1 | ✅ |
-| `@actions/artifact` | 6.2.1 | ✅ |
-| `@actions/cache` | 6.2.0 | ✅ |
-| `@actions/core` | latest | ✅ |
-| `@actions/exec` | latest | ✅ |
-| `@actions/github` | latest | ✅ |
-| `@actions/glob` | 0.7.0 | ✅ |
-| `@actions/http-client` | latest | ✅ |
-| `@actions/io` | latest | ✅ |
-| `@actions/tool-cache` | 4.0.0 | ✅ |
-| `active-inflector` | 0.1.0 | ✅ |
-| `active-model-adapter` | 5.0.0 | ✅ |
-| `active-x-obfuscator` | latest | ✅ |
-| `@activeadmin/activeadmin` | latest | ✅ |
-| `activedirectory` | 0.7.2 | ✅ |
-| `activedirectory2` | 2.2.0 | ✅ |
-| `@activepieces/piece-google-drive` | 0.7.10 | ✅ |
-| `@activepieces/piece-slack` | 0.17.3 | ✅ |
-| `@activepieces/pieces-common` | latest | ✅ |
-| `@activepieces/pieces-framework` | 0.32.0 | ✅ |
-| `@activepieces/shared` | 0.96.2 | ✅ |
-| `activestorage` | latest | ✅ |
-| `activity-detector` | 3.0.0 | ✅ |
-| `@acuminous/bitsyntax` | 0.1.2 | ✅ |
-| `@acuris/aws-es-connection` | 2.3.0 | ✅ |
-| `@ada-support/embed-types` | 1.9.5 | ✅ |
-| `adal-angular` | latest | ✅ |
-| `adal-node` | 0.2.4 | ✅ |
-| `@adaline/anthropic` | 1.14.1 | ✅ |
-| `@adaline/azure` | 1.11.1 | ✅ |
-| `@adaline/gateway` | latest | ✅ |
-| `@adaline/google` | 1.18.1 | ✅ |
-| `@adaline/groq` | 1.12.1 | ✅ |
-| `@adaline/open-router` | 1.11.5 | ✅ |
-| `@adaline/openai` | 1.22.5 | ✅ |
-| `@adaline/provider` | 1.10.5 | ✅ |
-| `@adaline/together-ai` | 1.10.6 | ✅ |
-| `@adaline/types` | 1.15.1 | ✅ |
-| `@adaline/vertex` | 1.15.1 | ✅ |
-| `@adalo/constants` | 0.10.0 | ✅ |
-| `@adaptabletools/adaptable` | latest | ✅ |
-| `@adaptabletools/adaptable-angular-aggrid` | 23.0.11 | ✅ |
-| `@adaptabletools/adaptable-react-aggrid` | 23.0.14 | ✅ |
-| `adaptive-bezier-curve` | latest | ✅ |
-| `adaptive-expressions` | latest | ✅ |
-| `adaptive-quadratic-curve` | latest | ✅ |
-| `adaptivecards` | 3.0.6 | ✅ |
-| `adaptivecards-templating` | latest | ✅ |
-| `adbkit` | 2.11.1 | ✅ |
-| `adbkit-apkreader` | 3.2.0 | ✅ |
-| `adbkit-logcat` | 2.0.1 | ✅ |
-| `adbkit-monkey` | 1.0.1 | ✅ |
-| `adblock-detect-react` | 1.3.1 | ✅ |
-| `add` | 2.0.9 | ✅ |
-| `add-asset-html-webpack-plugin` | latest | ✅ |
-| `add-dom-event-listener` | 1.1.0 | ✅ |
-| `add-event-listener` | 1.0.0 | ✅ |
-| `add-filename-increment` | 1.0.0 | ✅ |
-| `add-line-numbers` | latest | ✅ |
-| `add-matchers` | 0.6.2 | ✅ |
-| `add-px-to-style` | latest | ✅ |
-| `add-stream` | latest | ✅ |
-| `add-to-calendar-button` | 2.15.0 | ✅ |
-| `add-to-calendar-button-react` | latest | ✅ |
-| `add-variable-declarations` | 6.0.42 | ✅ |
-| `addons-linter` | latest | ✅ |
-| `addons-moz-compare` | 1.3.0 | ✅ |
-| `addons-scanner-utils` | latest | ✅ |
-| `addr-to-ip-port` | 2.0.0 | ✅ |
-| `address` | latest | ✅ |
-| `address-rfc2821` | 2.2.1 | ✅ |
-| `address-rfc2822` | 2.2.4 | ✅ |
-| `addresser` | 1.1.20 | ✅ |
-| `addressparser` | 1.0.1 | ✅ |
-| `adf-to-md` | 1.2.1 | ✅ |
-| `@adguard/dnr-rulesets` | 3.2.20251213130044 | ✅ |
-| `@adiwajshing/keyed-db` | 0.2.4 | ✅ |
-| `adjust-sourcemap-loader` | latest | ✅ |
-| `@adjustcom/adjust-web-sdk` | 5.8.3 | ✅ |
-| `adler-32` | 1.3.1 | ✅ |
-| `adm-zip` | latest | ✅ |
-| `admin-lte` | latest | ✅ |
-| `adminjs` | latest | ✅ |
-| `@adminjs/design-system` | latest | ✅ |
-| `@adminjs/express` | 6.1.1 | ✅ |
-| `@adminjs/nestjs` | 7.0.0 | ✅ |
-| `@adobe/adobe-client-data-layer` | 3.0.1 | ✅ |
-| `@adobe/aem-headless-client-js` | 4.0.0 | ✅ |
-| `@adobe/aem-react-editable-components` | 2.1.1 | ✅ |
-| `@adobe/aem-spa-component-mapping` | 1.1.1 | ✅ |
-| `@adobe/aem-spa-page-model-manager` | 1.5.0 | ✅ |
-| `@adobe/aio-lib-core-config` | latest | ✅ |
-| `@adobe/aio-lib-core-errors` | latest | ✅ |
-| `@adobe/aio-lib-core-logging` | latest | ✅ |
-| `@adobe/aio-lib-core-networking` | 5.1.0 | ✅ |
-| `@adobe/aio-lib-core-tvm` | 4.0.3 | ✅ |
-| `@adobe/aio-lib-env` | 3.0.1 | ✅ |
-| `@adobe/aio-lib-ims` | 8.1.2 | ✅ |
-| `@adobe/aio-lib-state` | 5.3.1 | ✅ |
-| `@adobe/css-tools` | latest | ✅ |
-| `@adobe/fetch` | 4.3.0 | ✅ |
-| `@adobe/helix-log` | 7.0.0 | ✅ |
-| `@adobe/helix-shared-utils` | 3.0.2 | ✅ |
-| `@adobe/jsonschema2md` | 8.0.11 | ✅ |
-| `@adobe/lit-mobx` | 2.2.2 | ✅ |
-| `@adobe/mdast-util-gridtables` | 4.0.19 | ✅ |
-| `@adobe/node-fetch-retry` | 2.2.0 | ✅ |
-| `@adobe/pdfservices-node-sdk` | latest | ✅ |
-| `@adobe/react-native-aepcore` | 7.0.0 | ✅ |
-| `@adobe/react-native-aepedge` | 7.0.0 | ✅ |
-| `@adobe/react-native-aepedgeidentity` | 7.0.0 | ✅ |
-| `@adobe/react-native-aepoptimize` | 7.2.0 | ✅ |
-| `@adobe/react-native-aepuserprofile` | 7.0.0 | ✅ |
-| `@adobe/react-spectrum` | 3.47.2 | ✅ |
-| `@adobe/react-spectrum-ui` | latest | ✅ |
-| `@adobe/react-spectrum-workflow` | latest | ✅ |
-| `@adobe/spectrum-css-workflow-icons` | 5.0.0 | ✅ |
-| `adonis-preset-ts` | 2.1.0 | ✅ |
-| `@adonisjs/ace` | 14.1.0 | ✅ |
-| `@adonisjs/application` | 9.0.1 | ✅ |
-| `@adonisjs/assembler` | latest | ✅ |
-| `@adonisjs/auth` | latest | ✅ |
-| `@adonisjs/bodyparser` | 11.0.4 | ✅ |
-| `@adonisjs/bouncer` | 4.0.0 | ✅ |
-| `@adonisjs/config` | latest | ✅ |
-| `@adonisjs/core` | 7.3.5 | ✅ |
-| `@adonisjs/cors` | latest | ✅ |
-| `@adonisjs/drive` | latest | ✅ |
-| `@adonisjs/encryption` | latest | ✅ |
-| `@adonisjs/env` | 7.0.0 | ✅ |
-| `@adonisjs/eslint-config` | latest | ✅ |
-| `@adonisjs/eslint-plugin` | latest | ✅ |
-| `@adonisjs/events` | latest | ✅ |
-| `@adonisjs/fold` | 11.0.0 | ✅ |
-| `@adonisjs/generic-exceptions` | 3.0.1 | ✅ |
-| `@adonisjs/hash` | 10.1.0 | ✅ |
-| `@adonisjs/health` | latest | ✅ |
-| `@adonisjs/http-server` | latest | ✅ |
-| `@adonisjs/ioc-transformer` | 2.3.4 | ✅ |
-| `@adonisjs/logger` | latest | ✅ |
-| `@adonisjs/lucid` | latest | ✅ |
-| `@adonisjs/mail` | 10.4.0 | ✅ |
-| `@adonisjs/presets` | latest | ✅ |
-| `@adonisjs/prettier-config` | 1.5.0 | ✅ |
-| `@adonisjs/profiler` | 6.0.9 | ✅ |
-| `@adonisjs/redis` | 10.0.0 | ✅ |
-| `@adonisjs/repl` | latest | ✅ |
-| `@adonisjs/require-ts` | 2.0.13 | ✅ |
-| `@adonisjs/session` | latest | ✅ |
-| `@adonisjs/shield` | 9.0.0 | ✅ |
-| `@adonisjs/sink` | 5.4.3 | ✅ |
-| `@adonisjs/static` | 2.0.1 | ✅ |
-| `@adonisjs/tsconfig` | latest | ✅ |
-| `@adonisjs/validator` | 13.0.2 | ✅ |
-| `adr-tools` | 2.0.4 | ✅ |
-| `@adraffy/ens-normalize` | 1.11.1 | ✅ |
-| `@aduh95/viz.js` | 3.7.0 | ✅ |
-| `advanced-cropper` | 0.17.1 | ✅ |
-| `adverb-where` | latest | ✅ |
-| `@adyen/adyen-web` | latest | ✅ |
-| `@adyen/api-library` | 31.0.0 | ✅ |
-| `@adyen/bento-design-tokens` | latest | ✅ |
-| `adze` | 2.3.0 | ✅ |
-| `ae-cvss-calculator` | 1.0.13 | ✅ |
-| `aedes` | 1.1.1 | ✅ |
-| `aedes-packet` | 4.0.1 | ✅ |
-| `aedes-persistence` | 10.3.1 | ✅ |
-| `aegir` | 48.1.2 | ✅ |
-| `@aelesia/commons` | 0.5.0 | ✅ |
-| `aem-clientlib-generator` | latest | ✅ |
-| `aemsync` | 5.2.4 | ✅ |
-| `aes-decrypter` | 4.0.2 | ✅ |
-| `aes-js` | latest | ✅ |
-| `aes256` | 1.1.0 | ✅ |
-| `@aesoper/normal-utils` | 0.1.5 | ✅ |
-| `@af-utils/scrollend-polyfill` | 0.0.14 | ✅ |
-| `affine-hull` | latest | ✅ |
-| `afinn-165` | 2.0.2 | ✅ |
-| `afinn-165-financialmarketnews` | 3.0.0 | ✅ |
-| `aframe` | latest | ✅ |
-| `aframe-extras` | latest | ✅ |
-| `aframe-forcegraph-component` | latest | ✅ |
-| `after` | 0.8.2 | ✅ |
-| `after-all-results` | latest | ✅ |
-| `afterframe` | latest | ✅ |
-| `aftership` | 8.1.0 | ✅ |
-| `ag-auth` | latest | ✅ |
-| `ag-channel` | 5.0.0 | ✅ |
-| `ag-charts-angular` | latest | ✅ |
-| `ag-charts-community` | 14.0.0 | ✅ |
-| `ag-charts-core` | latest | ✅ |
-| `ag-charts-enterprise` | latest | ✅ |
-| `ag-charts-locale` | 14.0.0 | ✅ |
-| `ag-charts-react` | 14.0.0 | ✅ |
-| `ag-charts-types` | 14.0.0 | ✅ |
-| `ag-grid` | 18.1.2 | ✅ |
-| `ag-grid-angular` | 36.0.1 | ✅ |
-| `ag-grid-community` | 36.0.0 | ✅ |
-| `@ag-grid-community/all-modules` | 27.3.0 | ✅ |
-| `@ag-grid-community/angular` | 32.3.9 | ✅ |
-| `@ag-grid-community/client-side-row-model` | 32.3.9 | ✅ |
-| `@ag-grid-community/core` | latest | ✅ |
-| `@ag-grid-community/csv-export` | 32.3.9 | ✅ |
-| `@ag-grid-community/infinite-row-model` | 32.3.9 | ✅ |
-| `@ag-grid-community/locale` | 36.0.0 | ✅ |
-| `@ag-grid-community/react` | 32.3.9 | ✅ |
-| `@ag-grid-community/styles` | 32.3.9 | ✅ |
-| `@ag-grid-community/theming` | 32.3.9 | ✅ |
-| `ag-grid-enterprise` | 36.0.1 | ✅ |
-| `@ag-grid-enterprise/all-modules` | 27.3.0 | ✅ |
-| `@ag-grid-enterprise/charts` | latest | ✅ |
-| `@ag-grid-enterprise/clipboard` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/column-tool-panel` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/core` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/excel-export` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/filter-tool-panel` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/master-detail` | latest | ✅ |
-| `@ag-grid-enterprise/menu` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/multi-filter` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/range-selection` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/rich-select` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/row-grouping` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/server-side-row-model` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/set-filter` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/side-bar` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/sparklines` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/status-bar` | 32.3.9 | ✅ |
-| `@ag-grid-enterprise/viewport-row-model` | latest | ✅ |
-| `ag-grid-react` | 36.0.0 | ✅ |
-| `ag-grid-vue` | 31.3.4 | ✅ |
-| `ag-grid-vue3` | 36.0.0 | ✅ |
-| `@ag-media/react-pdf-table` | 2.0.3 | ✅ |
-| `ag-psd` | latest | ✅ |
-| `ag-request` | 1.1.0 | ✅ |
-| `ag-simple-broker` | latest | ✅ |
-| `@ag-ui/client` | latest | ✅ |
-| `@ag-ui/core` | 0.0.57 | ✅ |
-| `@ag-ui/encoder` | latest | ✅ |
-| `@ag-ui/langgraph` | latest | ✅ |
-| `@ag-ui/proto` | latest | ✅ |
-| `agenda` | 6.2.5 | ✅ |
-| `agendash` | 8.2.3 | ✅ |
-| `agent-base` | latest | ✅ |
-| `@agent-infra/logger` | 0.0.1 | ✅ |
-| `@agent-infra/mcp-server-browser` | 1.2.29 | ✅ |
-| `agent-phin` | 1.0.4 | ✅ |
-| `@agentclientprotocol/sdk` | latest | ✅ |
-| `agentkeepalive` | latest | ✅ |
-| `aggregate-error` | latest | ✅ |
-| `aggregation` | latest | ✅ |
-| `@agm/core` | latest | ✅ |
-| `@agnai/sentencepiece-js` | 1.1.1 | ✅ |
-| `@agnai/web-tokenizers` | 0.1.6-pre3 | ✅ |
-| `agora-access-token` | 2.0.4 | ✅ |
-| `@agora-js/media` | 4.24.6 | ✅ |
-| `@agora-js/report` | 4.24.6 | ✅ |
-| `@agora-js/shared` | 4.24.6 | ✅ |
-| `agora-rtc-react` | latest | ✅ |
-| `agora-rte-extension` | 1.2.4 | ✅ |
-| `agora-rtm-sdk` | latest | ✅ |
-| `agora-token` | 2.0.5 | ✅ |
-| `@agoric/assert` | 0.6.1-u16.0 | ✅ |
-| `@agoric/base-zone` | latest | ✅ |
-| `@agoric/cosmic-proto` | 0.5.0 | ✅ |
-| `@agoric/deploy-script-support` | 0.11.0 | ✅ |
-| `@agoric/ertp` | 0.17.0 | ✅ |
-| `@agoric/governance` | 0.11.0 | ✅ |
-| `@agoric/import-manager` | 0.3.12 | ✅ |
-| `@agoric/inter-protocol` | 0.17.0 | ✅ |
-| `@agoric/internal` | latest | ✅ |
-| `@agoric/notifier` | 0.7.0 | ✅ |
-| `@agoric/pegasus` | 0.8.0 | ✅ |
-| `@agoric/same-structure` | 0.2.8-u14.0 | ✅ |
-| `@agoric/sparse-ints` | 0.2.4-u23.0 | ✅ |
-| `@agoric/spawner` | 0.6.9 | ✅ |
-| `@agoric/store` | latest | ✅ |
-| `@agoric/swingset-liveslots` | latest | ✅ |
-| `@agoric/swingset-vat` | 0.33.0 | ✅ |
-| `@agoric/time` | 0.4.0 | ✅ |
-| `@agoric/vat-data` | 0.6.0 | ✅ |
-| `@agoric/wallet` | 0.19.0 | ✅ |
-| `@agoric/wallet-backend` | 0.15.0 | ✅ |
-| `@agoric/wallet-ui` | 0.5.2 | ✅ |
-| `@agoric/xsnap` | 0.15.0 | ✅ |
-| `@agoric/xsnap-lockdown` | 0.14.1 | ✅ |
-| `@agoric/zoe` | 0.27.0 | ✅ |
-| `ahocorasick` | 1.0.2 | ✅ |
-| `ahooks` | latest | ✅ |
-| `ahooks-v3-count` | latest | ✅ |
-| `@ahooksjs/use-request` | latest | ✅ |
-| `@ahooksjs/use-url-state` | 3.5.1 | ✅ |
-| `ahoy.js` | latest | ✅ |
-| `@ahrippl/shared-components-test` | latest | ✅ |
-| `@ahryman40k/ts-fhir-types` | 4.0.39 | ✅ |
-| `ai` | 7.0.41 | ✅ |
-| `ai-fallback` | 3.0.0 | ✅ |
-| `ai-sdk-provider-codex-cli` | 2.1.1 | ✅ |
-| `ai-sdk-provider-gemini-cli` | 2.0.1 | ✅ |
-| `@ai-sdk-tools/devtools` | 1.2.0 | ✅ |
-| `@ai-sdk/amazon-bedrock` | 5.0.17 | ✅ |
-| `@ai-sdk/azure` | 4.0.11 | ✅ |
-| `@ai-sdk/cerebras` | latest | ✅ |
-| `@ai-sdk/cohere` | latest | ✅ |
-| `@ai-sdk/deepinfra` | 3.0.11 | ✅ |
-| `@ai-sdk/deepseek` | 3.0.9 | ✅ |
-| `@ai-sdk/elevenlabs` | 3.0.12 | ✅ |
-| `@ai-sdk/fal` | 3.0.11 | ✅ |
-| `@ai-sdk/fireworks` | latest | ✅ |
-| `@ai-sdk/gateway` | latest | ✅ |
-| `@ai-sdk/google` | 4.0.27 | ✅ |
-| `@ai-sdk/google-vertex` | 5.0.18 | ✅ |
-| `@ai-sdk/groq` | 4.0.10 | ✅ |
-| `@ai-sdk/mistral` | 4.0.10 | ✅ |
-| `@ai-sdk/openai` | 4.0.23 | ✅ |
-| `@ai-sdk/openai-compatible` | 3.0.6 | ✅ |
-| `@ai-sdk/perplexity` | 4.0.10 | ✅ |
-| `@ai-sdk/provider` | latest | ✅ |
-| `@ai-sdk/provider-utils` | latest | ✅ |
-| `@ai-sdk/react` | 4.0.45 | ✅ |
-| `@ai-sdk/replicate` | latest | ✅ |
-| `@ai-sdk/rsc` | latest | ✅ |
-| `@ai-sdk/solid` | 1.2.13 | ✅ |
-| `@ai-sdk/svelte` | latest | ✅ |
-| `@ai-sdk/togetherai` | latest | ✅ |
-| `@ai-sdk/ui-utils` | 1.2.11 | ✅ |
-| `@ai-sdk/vercel` | 3.0.11 | ✅ |
-| `@ai-sdk/vue` | latest | ✅ |
-| `@ai-sdk/xai` | 4.0.10 | ✅ |
-| `@ai-zen/node-fetch-event-source` | latest | ✅ |
-| `aigle` | latest | ✅ |
-| `aigle-core` | latest | ✅ |
-| `@aikidosec/safe-chain` | 1.5.12 | ✅ |
-| `air-datepicker` | 3.6.0 | ✅ |
-| `airbnb` | 0.0.2 | ✅ |
-| `airbnb-js-shims` | 2.2.1 | ✅ |
-| `airbnb-prop-types` | 2.16.0 | ✅ |
-| `@airbrake/browser` | latest | ✅ |
-| `@airbrake/node` | 2.1.9 | ✅ |
-| `airtable` | 0.12.2 | ✅ |
-| `@airtable/blocks` | latest | ✅ |
-| `@airtable/blocks-cli` | latest | ✅ |
-| `@airtable/blocks-testing` | 0.0.6 | ✅ |
-| `@airtable/blocks-webpack-bundler` | 1.1.1 | ✅ |
-| `@airtable/eslint-plugin-blocks` | latest | ✅ |
-| `airtap` | 5.0.0 | ✅ |
-| `@airtop/core` | 0.0.1 | ✅ |
-| `@airtop/sdk` | 0.1.47 | ✅ |
-| `@airwallex/airtracker` | 3.2.0 | ✅ |
-| `@airwallex/components-sdk` | latest | ✅ |
-| `@aivenio/tsc-output-parser` | latest | ✅ |
-| `aiware-js` | 0.0.0 | ✅ |
-| `ajax-request` | 1.2.3 | ✅ |
-| `ajv` | latest | ✅ |
-| `ajv-cli` | 5.0.0 | ✅ |
-| `ajv-cmd` | 0.13.3 | ✅ |
-| `ajv-draft-04` | latest | ✅ |
-| `ajv-errors` | latest | ✅ |
-| `ajv-formats` | latest | ✅ |
-| `ajv-formats-draft2019` | latest | ✅ |
-| `ajv-ftl-i18n` | 0.3.0 | ✅ |
-| `ajv-i18n` | 4.2.0 | ✅ |
-| `ajv-keywords` | latest | ✅ |
-| `ajv-merge-patch` | 5.0.1 | ✅ |
-| `ajv-oai` | 1.2.1 | ✅ |
-| `ajv-pack` | 0.3.1 | ✅ |
-| `akamai-edgegrid` | 4.0.4 | ✅ |
-| `@akashrajpurohit/snowflake-id` | 2.0.0 | ✅ |
-| `akeyless` | 5.0.26 | ✅ |
-| `akismet-api` | 6.0.0 | ✅ |
-| `@aklinker1/rollup-plugin-visualizer` | 5.12.0 | ✅ |
-| `@akryum/tinypool` | latest | ✅ |
-| `@akryum/winattr` | latest | ✅ |
-| `@alaskaairux/icons` | 5.24.0 | ✅ |
-| `alasql` | 4.17.3 | ✅ |
-| `alawmulaw` | 6.0.0 | ✅ |
-| `alcalzone-shared` | latest | ✅ |
-| `@alcalzone/ansi-tokenize` | 0.3.0 | ✅ |
-| `@alcalzone/jsonl-db` | 4.0.2 | ✅ |
-| `@alcalzone/pak` | 0.12.0 | ✅ |
-| `@alcalzone/proper-lockfile` | 4.1.3-0 | ✅ |
-| `@alcalzone/release-script` | 5.2.1 | ✅ |
-| `@alcalzone/release-script-core` | 5.2.0 | ✅ |
-| `@alcalzone/release-script-plugin-changelog` | 5.2.1 | ✅ |
-| `@alcalzone/release-script-plugin-exec` | 5.2.0 | ✅ |
-| `@alcalzone/release-script-plugin-git` | 5.2.0 | ✅ |
-| `@alcalzone/release-script-plugin-package` | 5.2.0 | ✅ |
-| `@alcalzone/release-script-plugin-version` | 5.2.0 | ✅ |
-| `alce` | latest | ✅ |
-| `alchemy` | latest | ✅ |
-| `alchemy-sdk` | 3.6.5 | ✅ |
-| `alea` | 1.0.1 | ✅ |
-| `@alenaksu/json-viewer` | latest | ✅ |
-| `@alephium/web3` | 3.0.4 | ✅ |
-| `alertifyjs` | 1.14.0 | ✅ |
-| `alex` | latest | ✅ |
-| `@alex_neo/jest-expect-message` | 1.0.5 | ✅ |
-| `@alex_neo/playwright-azure-reporter` | latest | ✅ |
-| `@alexandernanberg/react-pdf-renderer` | 4.0.0-canary-5 | ✅ |
-| `@alexlafroscia/yaml-merge` | 4.1.0 | ✅ |
-| `@alfalab/core-components` | 50.22.0 | ✅ |
-| `@alfalab/icons` | 3.483.0 | ✅ |
-| `@alfresco/adf-cli` | latest | ✅ |
-| `@alfresco/adf-content-services` | latest | ✅ |
-| `@alfresco/adf-extensions` | 8.5.0 | ✅ |
-| `@alfresco/adf-insights` | latest | ✅ |
-| `@alfresco/adf-process-services-cloud` | latest | ✅ |
-| `@alfresco/adf-testing` | 7.0.0-alpha.6 | ✅ |
-| `@alfresco/js-api` | 9.5.0 | ✅ |
-| `alge` | latest | ✅ |
-| `algo-msgpack-with-bigint` | 2.1.1 | ✅ |
-| `@algolia/abtesting` | 1.21.1 | ✅ |
-| `@algolia/autocomplete-core` | 1.19.9 | ✅ |
-| `@algolia/autocomplete-js` | 1.19.9 | ✅ |
-| `@algolia/autocomplete-plugin-algolia-insights` | 1.19.9 | ✅ |
-| `@algolia/autocomplete-preset-algolia` | 1.19.9 | ✅ |
-| `@algolia/autocomplete-shared` | 1.19.9 | ✅ |
-| `@algolia/autocomplete-theme-classic` | 1.19.9 | ✅ |
-| `@algolia/autoY-plugin-query-suggestions` | latest | ✅ |
-| `@algolia/autoY-plugin-recent-searches` | latest | ✅ |
-| `@algolia/cache-browser-local-storage` | 4.26.0 | ✅ |
-| `@algolia/cache-common` | 4.26.0 | ✅ |
-| `@algolia/cache-in-memory` | 4.26.0 | ✅ |
-| `@algolia/client-abtesting` | latest | ✅ |
-| `@algolia/client-account` | 4.26.0 | ✅ |
-| `@algolia/client-analytics` | latest | ✅ |
-| `@algolia/client-common` | latest | ✅ |
-| `@algolia/client-insights` | latest | ✅ |
-| `@algolia/client-personalization` | 5.56.0 | ✅ |
-| `@algolia/client-query-suggestions` | latest | ✅ |
-| `@algolia/client-recommendation` | 4.26.0 | ✅ |
-| `@algolia/client-search` | 5.56.0 | ✅ |
-| `@algolia/events` | 4.0.1 | ✅ |
-| `@algolia/ingestion` | latest | ✅ |
-| `@algolia/logger-common` | 4.26.0 | ✅ |
-| `@algolia/logger-console` | 5.55.1 | ✅ |
-| `@algolia/monitoring` | latest | ✅ |
-| `@algolia/recommend` | latest | ✅ |
-| `@algolia/recommend-core` | 1.16.0 | ✅ |
-| `@algolia/recommend-react` | 1.16.0 | ✅ |
-| `@algolia/recommend-vdom` | 1.16.0 | ✅ |
-| `@algolia/requester-browser-xhr` | latest | ✅ |
-| `@algolia/requester-common` | 4.26.0 | ✅ |
-| `@algolia/requester-fetch` | latest | ✅ |
-| `@algolia/requester-node-http` | latest | ✅ |
-| `@algolia/transporter` | 4.26.0 | ✅ |
-| `@algolia/ui-components-highlight-vdom` | latest | ✅ |
-| `@algolia/ui-components-shared` | latest | ✅ |
-| `algoliasearch` | 5.56.0 | ✅ |
-| `algoliasearch-helper` | 3.29.1 | ✅ |
-| `algosdk` | 3.6.0 | ✅ |
-| `@ali-hm/angular-tree-component` | 22.0.6 | ✅ |
-| `ali-oss` | latest | ✅ |
-| `alias-hq` | latest | ✅ |
-| `aliasify` | 2.1.0 | ✅ |
-| `@alicloud/alfa-react` | 2.0.9 | ✅ |
-| `@alicloud/credentials` | 2.4.5 | ✅ |
-| `@alicloud/darabonba-encode-util` | 0.0.2 | ✅ |
-| `@alicloud/endpoint-util` | 0.0.2 | ✅ |
-| `@alicloud/gateway-spi` | 0.0.8 | ✅ |
-| `@alicloud/openapi-client` | 0.4.15 | ✅ |
-| `@alicloud/openapi-util` | 0.3.3 | ✅ |
-| `@alicloud/pop-core` | 1.8.0 | ✅ |
-| `@alicloud/tea-typescript` | 1.8.0 | ✅ |
-| `@alicloud/tea-util` | 1.4.11 | ✅ |
-| `@alicloud/tea-xml` | 0.0.3 | ✅ |
-| `@aliemir/dom-to-fiber-utils` | 0.5.1 | ✅ |
-| `alien-signals` | latest | ✅ |
-| `@alifd/next` | 1.27.34 | ✅ |
-| `align-spaces` | 3.0.0 | ✅ |
-| `align-text` | latest | ✅ |
-| `@alita/babel-transform-jsx-class` | 0.0.2 | ✅ |
-| `@alita/inspx` | 0.0.2 | ✅ |
-| `@alita/plugins` | 3.5.5 | ✅ |
-| `@alita/request` | 3.1.2 | ✅ |
-| `@alita/types` | 3.1.2 | ✅ |
-| `all` | 0.0.0 | ✅ |
-| `all-contributors-cli` | latest | ✅ |
-| `all-node-versions` | latest | ✅ |
-| `all-package-names` | 2.0.897 | ✅ |
-| `all-the-package-names` | 2.0.2294 | ✅ |
-| `@alloc/quick-lru` | latest | ✅ |
-| `@alloc/types` | 2.3.0 | ✅ |
-| `allof-merge` | 0.6.8 | ✅ |
-| `allotment` | 1.20.5 | ✅ |
-| `@alloy-js/core` | 0.24.1 | ✅ |
-| `@alloy-js/typescript` | 0.24.0 | ✅ |
-| `@alloyidentity/web-sdk` | 2.9.0 | ✅ |
-| `allure` | 3.14.3 | ✅ |
-| `allure-codeceptjs` | 3.10.2 | ✅ |
-| `allure-commandline` | 2.43.0 | ✅ |
-| `allure-cucumberjs` | 3.10.2 | ✅ |
-| `allure-cypress` | 3.10.2 | ✅ |
-| `allure-jest` | 3.10.2 | ✅ |
-| `allure-js-commons` | 3.10.2 | ✅ |
-| `allure-js-parser` | 0.1.0 | ✅ |
-| `allure-mocha` | latest | ✅ |
-| `allure-playwright` | 3.10.2 | ✅ |
-| `allure-vitest` | 3.10.2 | ✅ |
-| `ally.js` | latest | ✅ |
-| `almond` | latest | ✅ |
-| `almost-equal` | 1.1.0 | ✅ |
-| `@almothafar/angular-signature-pad` | 10.0.0 | ✅ |
-| `alpha-complex` | latest | ✅ |
-| `alpha-shape` | latest | ✅ |
-| `alpha-sort` | 5.0.0 | ✅ |
-| `alphanum-sort` | latest | ✅ |
-| `alpinejs` | latest | ✅ |
-| `@alpinejs/anchor` | 3.15.12 | ✅ |
-| `@alpinejs/collapse` | latest | ✅ |
-| `@alpinejs/focus` | 3.15.12 | ✅ |
-| `@alpinejs/intersect` | latest | ✅ |
-| `@alpinejs/mask` | latest | ✅ |
-| `@alpinejs/morph` | 3.15.12 | ✅ |
-| `@alpinejs/persist` | latest | ✅ |
-| `@alpinejs/sort` | 3.15.12 | ✅ |
-| `already` | latest | ✅ |
-| `alt` | 0.18.6 | ✅ |
-| `altair-express-middleware` | 8.5.7 | ✅ |
-| `altair-static` | 8.5.7 | ✅ |
-| `@altano/repository-tools` | 2.0.3 | ✅ |
-| `altcha` | 3.2.1 | ✅ |
-| `altcha-lib` | 2.2.0 | ✅ |
-| `@altcha/crypto` | 0.0.2 | ✅ |
-| `alter` | latest | ✅ |
-| `alterschema` | latest | ✅ |
-| `always-error` | 1.0.0 | ✅ |
-| `always-tail` | 0.2.0 | ✅ |
-| `@alwaysmeticulous/api` | latest | ✅ |
-| `@alwaysmeticulous/recorder-loader` | 2.303.1 | ✅ |
-| `@alwaysmeticulous/sdk-bundles-api` | latest | ✅ |
-| `am-i-a-dependency` | latest | ✅ |
-| `@ama-sdk/core` | 14.3.3 | ✅ |
-| `@ama-sdk/schematics` | 14.4.4 | ✅ |
-| `@amap/amap-jsapi-loader` | latest | ✅ |
-| `amator` | 1.1.0 | ✅ |
-| `amazon-chime-sdk-component-library-react` | 3.12.0 | ✅ |
-| `amazon-chime-sdk-js` | latest | ✅ |
-| `amazon-cognito-identity-js` | 6.3.20 | ✅ |
-| `amazon-connect-chatjs` | latest | ✅ |
-| `amazon-connect-streams` | 2.27.1 | ✅ |
-| `amazon-connect-taskjs` | 2.0.0 | ✅ |
-| `@amazon-connect/core` | latest | ✅ |
-| `amazon-ivs-web-broadcast` | 1.37.0 | ✅ |
-| `amazon-kinesis-video-streams-webrtc` | latest | ✅ |
-| `amazon-quicksight-embedding-sdk` | 2.11.3 | ✅ |
-| `amazon-s3-uri` | latest | ✅ |
-| `amazon-sp-api` | 1.2.1 | ✅ |
-| `amazon-textract-response-parser` | latest | ✅ |
-| `ambi` | latest | ✅ |
-| `@amcharts/amcharts4` | latest | ✅ |
-| `@amcharts/amcharts4-geodata` | 4.1.31 | ✅ |
-| `@amcharts/amcharts5` | 5.19.1 | ✅ |
-| `@amcharts/amcharts5-fonts` | 5.0.1 | ✅ |
-| `@amcharts/amcharts5-geodata` | 5.1.5 | ✅ |
-| `amcharts3` | 3.21.15 | ✅ |
-| `amd-name-resolver` | latest | ✅ |
-| `amdefine` | latest | ✅ |
-| `amf-client-js` | 5.10.2-10 | ✅ |
-| `@aminya/eslint-plugin-only-warn` | 1.2.2 | ✅ |
-| `@aminya/node-gyp-build` | 4.8.1-aminya.1 | ✅ |
-| `@amityco/ts-sdk` | 7.23.0 | ✅ |
-| `@aml-org/amf-antlr-parsers` | 0.9.6 | ✅ |
-| `@aml-org/amf-custom-validator` | 1.7.8 | ✅ |
-| `ammo` | 3.0.3 | ✅ |
-| `@amonks/bump` | 1.0.2 | ✅ |
-| `@amoo-miki/compression-webpack-plugin` | 4.0.1-rc.1 | ✅ |
-| `@amoo-miki/dns-sync` | 0.2.2 | ✅ |
-| `@amoo-miki/hoek` | 6.1.3 | ✅ |
-| `@amoo-miki/jest-config` | 27.5.1 | ✅ |
-| `@amoo-miki/jest-jasmine2` | 26.4.2-rc.1 | ✅ |
-| `@amoo-miki/numeral` | 2.6.0 | ✅ |
-| `@amoo-miki/sass-loader` | latest | ✅ |
-| `@amoo-miki/terser-webpack-plugin` | latest | ✅ |
-| `@amoo-miki/webpack` | 4.46.0-xxhash.1 | ✅ |
-| `amp` | 0.3.1 | ✅ |
-| `amp-message` | 0.1.2 | ✅ |
-| `ampersand-class-extend` | latest | ✅ |
-| `ampersand-collection` | latest | ✅ |
-| `ampersand-events` | latest | ✅ |
-| `ampersand-model` | 8.0.1 | ✅ |
-| `ampersand-state` | latest | ✅ |
-| `ampersand-sync` | 5.1.0 | ✅ |
-| `ampersand-version` | latest | ✅ |
-| `amphtml-validator` | latest | ✅ |
-| `amplify-app` | 4.3.12 | ✅ |
-| `amplify-appsync-simulator` | latest | ✅ |
-| `amplify-category-analytics` | 4.4.2 | ✅ |
-| `amplify-category-function` | 4.3.2 | ✅ |
-| `amplify-category-geo` | 2.11.2 | ✅ |
-| `amplify-category-hosting` | 3.4.10 | ✅ |
-| `amplify-category-interactions` | 4.3.2 | ✅ |
-| `amplify-category-notifications` | 2.23.2 | ✅ |
-| `amplify-category-predictions` | 4.3.2 | ✅ |
-| `amplify-category-xr` | 3.4.4 | ✅ |
-| `amplify-cli-core` | latest | ✅ |
-| `amplify-cli-logger` | 1.2.3 | ✅ |
-| `amplify-codegen` | latest | ✅ |
-| `amplify-codegen-appsync-model-plugin` | 1.24.4 | ✅ |
-| `amplify-console-hosting` | 2.4.4 | ✅ |
-| `amplify-container-hosting` | 2.5.14 | ✅ |
-| `amplify-dotnet-function-runtime-provider` | latest | ✅ |
-| `amplify-dotnet-function-template-provider` | 2.4.6 | ✅ |
-| `amplify-dynamodb-simulator` | latest | ✅ |
-| `amplify-frontend-android` | 3.4.1 | ✅ |
-| `amplify-frontend-ios` | 3.5.10 | ✅ |
-| `amplify-frontend-javascript` | 3.7.6 | ✅ |
-| `amplify-function-plugin-interface` | 1.9.7 | ✅ |
-| `amplify-go-function-runtime-provider` | latest | ✅ |
-| `amplify-go-function-template-provider` | 1.3.15 | ✅ |
-| `amplify-graphql-docs-generator` | 2.2.4 | ✅ |
-| `amplify-graphql-types-generator` | 2.8.5 | ✅ |
-| `amplify-headless-interface` | latest | ✅ |
-| `amplify-java-function-runtime-provider` | latest | ✅ |
-| `amplify-java-function-template-provider` | latest | ✅ |
-| `amplify-nodejs-function-runtime-provider` | latest | ✅ |
-| `amplify-nodejs-function-template-provider` | 2.6.5 | ✅ |
-| `amplify-prompts` | latest | ✅ |
-| `amplify-provider-awscloudformation` | latest | ✅ |
-| `amplify-python-function-runtime-provider` | latest | ✅ |
-| `amplify-python-function-template-provider` | 1.3.17 | ✅ |
-| `amplify-storage-simulator` | latest | ✅ |
-| `amplify-util-headless-input` | latest | ✅ |
-| `amplify-util-import` | latest | ✅ |
-| `amplify-util-mock` | 4.8.2 | ✅ |
-| `amplify-velocity-template` | 1.4.17 | ✅ |
-| `amplitude` | 6.0.0 | ✅ |
-| `amplitude-js` | 8.21.10 | ✅ |
-| `@amplitude/ampli` | latest | ✅ |
-| `@amplitude/analytics-browser` | 2.45.3 | ✅ |
-| `@amplitude/analytics-client-common` | 2.4.52 | ✅ |
-| `@amplitude/analytics-connector` | 1.6.4 | ✅ |
-| `@amplitude/analytics-core` | latest | ✅ |
-| `@amplitude/analytics-node` | latest | ✅ |
-| `@amplitude/analytics-react-native` | latest | ✅ |
-| `@amplitude/analytics-remote-config` | 0.6.3 | ✅ |
-| `@amplitude/analytics-types` | latest | ✅ |
-| `@amplitude/engagement-browser` | 1.0.11 | ✅ |
-| `@amplitude/experiment-core` | 0.13.3 | ✅ |
-| `@amplitude/experiment-js-client` | 1.21.3 | ✅ |
-| `@amplitude/experiment-node-server` | 1.13.6 | ✅ |
-| `@amplitude/experiment-react-native-client` | latest | ✅ |
-| `@amplitude/identify` | 1.10.2 | ✅ |
-| `@amplitude/node` | 1.10.2 | ✅ |
-| `@amplitude/plugin-autocapture-browser` | 1.28.2 | ✅ |
-| `@amplitude/plugin-network-capture-browser` | 1.10.10 | ✅ |
-| `@amplitude/plugin-page-url-enrichment-browser` | 0.7.18 | ✅ |
-| `@amplitude/plugin-page-view-tracking-browser` | 2.11.5 | ✅ |
-| `@amplitude/plugin-session-replay-browser` | 1.33.2 | ✅ |
-| `@amplitude/plugin-web-attribution-browser` | 2.2.17 | ✅ |
-| `@amplitude/plugin-web-vitals-browser` | latest | ✅ |
-| `@amplitude/rrdom` | latest | ✅ |
-| `@amplitude/rrweb-packer` | 2.1.2 | ✅ |
-| `@amplitude/rrweb-plugin-console-record` | 2.1.3 | ✅ |
-| `@amplitude/rrweb-plugin-console-replay` | 2.1.1 | ✅ |
-| `@amplitude/rrweb-record` | 2.1.3 | ✅ |
-| `@amplitude/rrweb-snapshot` | latest | ✅ |
-| `@amplitude/rrweb-types` | latest | ✅ |
-| `@amplitude/rrweb-utils` | latest | ✅ |
-| `@amplitude/session-replay-browser` | latest | ✅ |
-| `@amplitude/storybook-addon-amplitude` | 3.0.0 | ✅ |
-| `@amplitude/targeting` | 0.3.4 | ✅ |
-| `@amplitude/types` | 1.10.2 | ✅ |
-| `@amplitude/ua-parser-js` | 0.7.33 | ✅ |
-| `@amplitude/utils` | 1.10.2 | ✅ |
-| `@ampproject/remapping` | latest | ✅ |
-| `@ampproject/toolbox-core` | 2.10.1 | ✅ |
-| `@ampproject/toolbox-optimizer` | latest | ✅ |
-| `@ampproject/toolbox-runtime-version` | latest | ✅ |
-| `@ampproject/toolbox-script-csp` | 2.10.1 | ✅ |
-| `@ampproject/toolbox-validator-rules` | 2.10.1 | ✅ |
-| `amqp` | 0.2.7 | ✅ |
-| `amqp-connection-manager` | 5.0.0 | ✅ |
-| `amqplib` | latest | ✅ |
-| `an-array` | 1.0.0 | ✅ |
-| `anafanafo` | latest | ✅ |
-| `@analogjs/platform` | 2.6.4 | ✅ |
-| `@analogjs/vite-plugin-angular` | latest | ✅ |
-| `@analogjs/vite-plugin-nitro` | 2.6.4 | ✅ |
-| `@analogjs/vitest-angular` | 2.6.3 | ✅ |
-| `analytics` | 0.8.19 | ✅ |
-| `analytics-events` | 2.2.5 | ✅ |
-| `analytics-node` | latest | ✅ |
-| `analytics-utils` | 1.1.1 | ✅ |
-| `@analytics/cookie-utils` | 0.2.14 | ✅ |
-| `@analytics/core` | 0.13.2 | ✅ |
-| `@analytics/global-storage-utils` | 0.1.9 | ✅ |
-| `@analytics/google-analytics` | latest | ✅ |
-| `@analytics/google-tag-manager` | latest | ✅ |
-| `@analytics/localstorage-utils` | 0.1.12 | ✅ |
-| `@analytics/mixpanel` | 0.4.0 | ✅ |
-| `@analytics/segment` | latest | ✅ |
-| `@analytics/session-storage-utils` | 0.0.9 | ✅ |
-| `@analytics/storage-utils` | 0.4.4 | ✅ |
-| `@analytics/type-utils` | 0.6.4 | ✅ |
-| `analyze-desumasu-dearu` | latest | ✅ |
-| `@anatine/esbuild-decorators` | latest | ✅ |
-| `@anatine/zod-mock` | 3.14.0 | ✅ |
-| `@anatine/zod-nestjs` | latest | ✅ |
-| `@anatine/zod-openapi` | 2.2.8 | ✅ |
-| `anchor` | latest | ✅ |
-| `anchor-markdown-header` | 0.8.4 | ✅ |
-| `anchorme` | latest | ✅ |
-| `and` | 0.0.3 | ✅ |
-| `@andrewbranch/untar.js` | 1.0.3 | ✅ |
-| `android-device-list` | 1.2.10 | ✅ |
-| `android-string-resource` | latest | ✅ |
-| `android-versions` | latest | ✅ |
-| `ang-jsoneditor` | latest | ✅ |
-| `angular-2-local-storage` | 3.0.2 | ✅ |
-| `angular-animate` | 1.8.3 | ✅ |
-| `angular-animations` | 0.11.0 | ✅ |
-| `@angular-architects/module-federation` | 21.2.2 | ✅ |
-| `@angular-architects/module-federation-runtime` | 21.2.2 | ✅ |
-| `@angular-architects/module-federation-tools` | latest | ✅ |
-| `@angular-architects/native-federation` | latest | ✅ |
-| `@angular-architects/ngrx-toolkit` | 21.0.1 | ✅ |
-| `angular-archwizard` | 7.0.0 | ✅ |
-| `angular-aria` | 1.8.3 | ✅ |
-| `angular-auth-oidc-client` | 21.0.2 | ✅ |
-| `angular-auto-focus` | 1.0.4 | ✅ |
-| `angular-bindonce` | 0.3.1 | ✅ |
-| `angular-block-ui` | 0.2.2 | ✅ |
-| `angular-bootstrap` | 0.12.2 | ✅ |
-| `angular-bootstrap-multiselect` | latest | ✅ |
-| `@angular-builders/common` | 6.0.1 | ✅ |
-| `@angular-builders/custom-esbuild` | 22.0.1 | ✅ |
-| `@angular-builders/custom-webpack` | latest | ✅ |
-| `@angular-builders/jest` | 22.0.1 | ✅ |
-| `angular-calendar` | 0.32.2 | ✅ |
-| `angular-carousel` | 1.1.0 | ✅ |
-| `angular-chart.js` | 2.1.1 | ✅ |
-| `angular-code-input` | 2.0.0 | ✅ |
-| `angular-cookies` | 1.8.3 | ✅ |
-| `angular-datatables` | latest | ✅ |
-| `@angular-devkit/architect` | latest | ✅ |
-| `@angular-devkit/build-angular` | 22.0.7 | ✅ |
-| `@angular-devkit/build-ng-packagr` | latest | ✅ |
-| `@angular-devkit/build-optimizer` | latest | ✅ |
-| `@angular-devkit/build-webpack` | latest | ✅ |
-| `@angular-devkit/core` | latest | ✅ |
-| `@angular-devkit/schematics` | latest | ✅ |
-| `@angular-devkit/schematics-cli` | latest | ✅ |
-| `angular-drag-and-drop-lists` | 2.1.0 | ✅ |
-| `angular-draggable-droppable` | 9.0.1 | ✅ |
-| `angular-dynamic-locale` | latest | ✅ |
-| `angular-elastic` | 2.5.1 | ✅ |
-| `angular-eslint` | 22.0.0 | ✅ |
-| `@angular-eslint/builder` | latest | ✅ |
-| `@angular-eslint/bundled-angular-compiler` | latest | ✅ |
-| `@angular-eslint/eslint-plugin` | latest | ✅ |
-| `@angular-eslint/eslint-plugin-template` | latest | ✅ |
-| `@angular-eslint/schematics` | latest | ✅ |
-| `@angular-eslint/template-parser` | latest | ✅ |
-| `@angular-eslint/test-utils` | 22.1.0 | ✅ |
-| `@angular-eslint/utils` | latest | ✅ |
-| `angular-estree-parser` | 15.5.0 | ✅ |
-| `angular-expressions` | 1.5.5 | ✅ |
-| `@angular-extensions/elements` | 20.0.2 | ✅ |
-| `@angular-extensions/pretty-html-log` | 5.1.1 | ✅ |
-| `angular-feather` | 6.5.1 | ✅ |
-| `angular-feature-toggle` | latest | ✅ |
-| `angular-file` | 4.0.2 | ✅ |
-| `angular-file-saver` | 1.1.3 | ✅ |
-| `angular-file-upload` | 2.6.1 | ✅ |
-| `angular-filter` | 0.5.17 | ✅ |
-| `angular-froala-wysiwyg` | latest | ✅ |
-| `angular-gettext` | 2.4.2 | ✅ |
-| `angular-gettext-tools` | 2.5.3 | ✅ |
-| `angular-google-charts` | 16.1.0 | ✅ |
-| `angular-google-tag-manager` | 1.13.0 | ✅ |
-| `angular-gridster2` | 22.0.0 | ✅ |
-| `angular-highcharts` | 21.0.2 | ✅ |
-| `angular-hotkeys` | 1.7.0 | ✅ |
-| `angular-html-parser` | 10.11.0 | ✅ |
-| `angular-http-server` | latest | ✅ |
-| `angular-i18n` | 1.8.3 | ✅ |
-| `angular-i18next` | latest | ✅ |
-| `angular-iban` | 21.0.0 | ✅ |
-| `angular-imask` | 7.6.1 | ✅ |
-| `angular-in-memory-web-api` | 0.22.0 | ✅ |
-| `angular-loading-bar` | 0.9.0 | ✅ |
-| `angular-local-storage` | latest | ✅ |
-| `angular-marked` | latest | ✅ |
-| `angular-material` | latest | ✅ |
-| `@angular-material-components/datetime-picker` | 16.0.1 | ✅ |
-| `@angular-material-components/moment-adapter` | latest | ✅ |
-| `angular-material-data-table` | 0.10.10 | ✅ |
-| `angular-material-rail-drawer` | 3.0.2 | ✅ |
-| `angular-mentions` | latest | ✅ |
-| `angular-messages` | 1.8.3 | ✅ |
-| `angular-mocks` | 1.8.3 | ✅ |
-| `angular-moment` | 1.3.0 | ✅ |
-| `angular-ng-autocomplete` | 2.0.12 | ✅ |
-| `angular-nvd3` | 1.0.9 | ✅ |
-| `angular-oauth2-oidc` | 22.0.2 | ✅ |
-| `angular-oauth2-oidc-jwks` | latest | ✅ |
-| `angular-plotly.js` | latest | ✅ |
-| `angular-recursion` | latest | ✅ |
-| `@angular-redux/store` | 10.0.0 | ✅ |
-| `angular-relative-date` | latest | ✅ |
-| `angular-resizable-element` | 8.0.3 | ✅ |
-| `angular-resize-event` | latest | ✅ |
-| `angular-resource` | 1.8.3 | ✅ |
-| `angular-route` | 1.8.3 | ✅ |
-| `angular-router-loader` | 0.8.5 | ✅ |
-| `angular-sanitize` | 1.8.3 | ✅ |
-| `angular-scenario` | 1.8.3 | ✅ |
-| `angular-scroll` | 1.0.2 | ✅ |
-| `angular-shepherd` | 22.0.0 | ✅ |
-| `@angular-slider/ngx-slider` | latest | ✅ |
-| `angular-smart-table` | 2.1.11 | ✅ |
-| `angular-sortable-view` | latest | ✅ |
-| `angular-split` | 20.0.0 | ✅ |
-| `angular-svg-icon` | latest | ✅ |
-| `angular-svg-round-progressbar` | 15.0.0 | ✅ |
-| `angular-timer` | 1.3.5 | ✅ |
-| `angular-touch` | 1.8.3 | ✅ |
-| `angular-translate` | 2.19.1 | ✅ |
-| `angular-translate-loader-static-files` | 2.19.1 | ✅ |
-| `angular-translate-storage-cookie` | 2.19.1 | ✅ |
-| `angular-tree-control` | 0.2.30 | ✅ |
-| `angular-ui-bootstrap` | 2.5.6 | ✅ |
-| `angular-ui-grid` | 4.12.7 | ✅ |
-| `angular-ui-indeterminate` | latest | ✅ |
-| `angular-ui-mask` | latest | ✅ |
-| `angular-ui-router` | 1.1.2 | ✅ |
-| `angular-ui-sortable` | latest | ✅ |
-| `angular-ui-tree` | 2.22.6 | ✅ |
-| `angular-user-idle` | latest | ✅ |
-| `angular-xeditable` | 0.10.2 | ✅ |
-| `@angular/animations` | latest | ✅ |
-| `@angular/build` | latest | ✅ |
-| `@angular/cdk` | latest | ✅ |
-| `@angular/cdk-experimental` | latest | ✅ |
-| `@angular/cli` | latest | ✅ |
-| `@angular/compiler` | latest | ✅ |
-| `@angular/compiler-cli` | latest | ✅ |
-| `@angular/core` | 22.1.0 | ✅ |
-| `@angular/elements` | 22.0.7 | ✅ |
-| `@angular/fire` | 20.0.1 | ✅ |
-| `@angular/flex-layout` | 15.0.0-beta.42 | ✅ |
-| `@angular/forms` | latest | ✅ |
-| `@angular/google-maps` | 22.0.4 | ✅ |
-| `@angular/http` | 7.2.16 | ✅ |
-| `@angular/language-service` | 22.0.5 | ✅ |
-| `@angular/localize` | 22.0.5 | ✅ |
-| `@angular/material` | latest | ✅ |
-| `@angular/material-date-fns-adapter` | 22.0.5 | ✅ |
-| `@angular/material-luxon-adapter` | 22.0.5 | ✅ |
-| `@angular/material-moment-adapter` | 22.0.4 | ✅ |
-| `@angular/platform-browser` | latest | ✅ |
-| `@angular/platform-browser-dynamic` | latest | ✅ |
-| `@angular/platform-server` | 22.0.6 | ✅ |
-| `@angular/pwa` | 22.0.7 | ✅ |
-| `@angular/router` | 22.0.8 | ✅ |
-| `@angular/service-worker` | latest | ✅ |
-| `@angular/ssr` | latest | ✅ |
-| `@angular/tsc-wrapped` | 4.4.6 | ✅ |
-| `@angular/upgrade` | 22.0.8 | ✅ |
-| `@angular/youtube-player` | latest | ✅ |
-| `angular2-draggable` | 16.0.0 | ✅ |
-| `angular2-hotkeys` | latest | ✅ |
-| `angular2-moment` | 1.9.0 | ✅ |
-| `angular2-multiselect-dropdown` | 10.0.0 | ✅ |
-| `angular2-notifications` | 16.0.1 | ✅ |
-| `angular2-signaturepad` | 4.0.2 | ✅ |
-| `angular2-template-loader` | latest | ✅ |
-| `angular2-text-mask` | latest | ✅ |
-| `angular2-uuid` | 1.1.1 | ✅ |
-| `@angularclass/hmr` | 3.0.0 | ✅ |
-| `angularjs-slider` | 7.1.0 | ✅ |
-| `angularjs-toaster` | latest | ✅ |
-| `angulartics` | 1.6.0 | ✅ |
-| `angulartics2` | latest | ✅ |
-| `angularx-flatpickr` | 8.1.0 | ✅ |
-| `angularx-qrcode` | 21.0.5 | ✅ |
-| `animate.css` | latest | ✅ |
-| `animated` | 0.2.2 | ✅ |
-| `animated-scroll-to` | latest | ✅ |
-| `animation-bus` | latest | ✅ |
-| `animation-frame-polyfill` | 1.1.0 | ✅ |
-| `animejs` | latest | ✅ |
-| `@annalib/anna-feature-lib` | 48.2.0-final-ng-19 | ✅ |
-| `announcekit-react` | latest | ✅ |
-| `@anolilab/multi-semantic-release` | 4.4.5 | ✅ |
-| `another-json` | latest | ✅ |
-| `anser` | latest | ✅ |
-| `ansi` | 0.3.1 | ✅ |
-| `ansi-256-colors` | 1.1.0 | ✅ |
-| `ansi-align` | latest | ✅ |
-| `ansi-bgblack` | 0.1.1 | ✅ |
-| `ansi-bgblue` | 0.1.1 | ✅ |
-| `ansi-bgcyan` | 0.1.1 | ✅ |
-| `ansi-bggreen` | 0.1.1 | ✅ |
-| `ansi-bgmagenta` | 0.1.1 | ✅ |
-| `ansi-bgred` | 0.1.1 | ✅ |
-| `ansi-bgwhite` | 0.1.1 | ✅ |
-| `ansi-bgyellow` | 0.1.1 | ✅ |
-| `ansi-black` | 0.1.1 | ✅ |
-| `ansi-blue` | 0.1.1 | ✅ |
-| `ansi-bold` | 0.1.1 | ✅ |
-| `ansi-color` | 0.2.2 | ✅ |
-| `ansi-colors` | latest | ✅ |
-| `ansi-cyan` | 0.1.1 | ✅ |
-| `ansi-diff` | 1.2.0 | ✅ |
-| `ansi-diff-stream` | 1.2.1 | ✅ |
-| `ansi-dim` | 0.1.1 | ✅ |
-| `ansi-escape-sequences` | 6.2.4 | ✅ |
-| `ansi-escapes` | 7.3.0 | ✅ |
-| `ansi-font` | 0.0.2 | ✅ |
-| `ansi-fragments` | 0.2.1 | ✅ |
-| `ansi-gray` | latest | ✅ |
-| `ansi-green` | 0.1.1 | ✅ |
-| `ansi-grey` | 0.1.1 | ✅ |
-| `ansi-hidden` | 0.1.1 | ✅ |
-| `ansi-html` | latest | ✅ |
-| `ansi-html-community` | latest | ✅ |
-| `ansi-inverse` | 0.1.1 | ✅ |
-| `ansi-italic` | 0.1.1 | ✅ |
-| `ansi-magenta` | 0.1.1 | ✅ |
-| `ansi-parser` | 3.2.11 | ✅ |
-| `ansi-purge` | latest | ✅ |
-| `ansi-red` | 0.1.1 | ✅ |
-| `ansi-regex` | latest | ✅ |
-| `ansi-reset` | 0.1.1 | ✅ |
-| `ansi-sequence-parser` | 1.1.3 | ✅ |
-| `ansi-split` | 1.0.1 | ✅ |
-| `ansi-strikethrough` | 0.1.1 | ✅ |
-| `ansi-style-parser` | latest | ✅ |
-| `ansi-styles` | latest | ✅ |
-| `ansi-to-html` | latest | ✅ |
-| `ansi-to-react` | latest | ✅ |
-| `ansi-to-rgb` | 1.0.0 | ✅ |
-| `ansi-truncate` | latest | ✅ |
-| `ansi-underline` | 0.1.1 | ✅ |
-| `ansi-white` | 0.1.1 | ✅ |
-| `ansi-wrap` | latest | ✅ |
-| `ansi-yellow` | 0.1.1 | ✅ |
-| `ansi_up` | latest | ✅ |
-| `ansicolor` | latest | ✅ |
-| `ansicolors` | latest | ✅ |
-| `ansis` | latest | ✅ |
-| `ansistyles` | latest | ✅ |
-| `ant-design-palettes` | 1.1.3 | ✅ |
-| `ant-design-vue` | latest | ✅ |
-| `@ant-design/antd-theme-variable` | 1.0.0 | ✅ |
-| `@ant-design/charts` | latest | ✅ |
-| `@ant-design/charts-util` | 0.0.3 | ✅ |
-| `@ant-design/colors` | latest | ✅ |
-| `@ant-design/compatible` | latest | ✅ |
-| `@ant-design/create-react-context` | 0.2.6 | ✅ |
-| `@ant-design/css-animation` | 1.7.3 | ✅ |
-| `@ant-design/cssinjs` | latest | ✅ |
-| `@ant-design/cssinjs-utils` | latest | ✅ |
-| `@ant-design/dark-theme` | 2.0.2 | ✅ |
-| `@ant-design/fast-color` | latest | ✅ |
-| `@ant-design/flowchart` | 1.2.3 | ✅ |
-| `@ant-design/graphs` | latest | ✅ |
-| `@ant-design/happy-work-theme` | 2.0.0 | ✅ |
-| `@ant-design/icons` | latest | ✅ |
-| `@ant-design/icons-angular` | latest | ✅ |
-| `@ant-design/icons-react` | 2.0.1 | ✅ |
-| `@ant-design/icons-svg` | latest | ✅ |
-| `@ant-design/icons-vue` | 7.0.1 | ✅ |
-| `@ant-design/maps` | 1.0.8 | ✅ |
-| `@ant-design/moment-webpack-plugin` | latest | ✅ |
-| `@ant-design/nextjs-registry` | 1.3.0 | ✅ |
-| `@ant-design/plots` | 2.6.8 | ✅ |
-| `@ant-design/pro-card` | 2.10.0 | ✅ |
-| `@ant-design/pro-cli` | 3.4.0 | ✅ |
-| `@ant-design/pro-components` | 2.8.10 | ✅ |
-| `@ant-design/pro-descriptions` | 2.6.10 | ✅ |
-| `@ant-design/pro-field` | 3.1.0 | ✅ |
-| `@ant-design/pro-form` | 2.32.0 | ✅ |
-| `@ant-design/pro-layout` | 7.22.7 | ✅ |
-| `@ant-design/pro-list` | 2.6.9 | ✅ |
-| `@ant-design/pro-provider` | 2.16.2 | ✅ |
-| `@ant-design/pro-skeleton` | 2.2.1 | ✅ |
-| `@ant-design/pro-table` | 3.21.0 | ✅ |
-| `@ant-design/pro-utils` | 2.18.0 | ✅ |
-| `@ant-design/react-slick` | latest | ✅ |
-| `@ant-design/tools` | 19.2.0 | ✅ |
-| `@ant-design/v5-patch-for-react-19` | 1.0.3 | ✅ |
-| `@ant-design/x` | 2.8.0 | ✅ |
-| `antd` | latest | ✅ |
-| `antd-dayjs-webpack-plugin` | latest | ✅ |
-| `antd-img-crop` | latest | ✅ |
-| `antd-mask-input` | 2.0.7 | ✅ |
-| `antd-mobile` | latest | ✅ |
-| `antd-mobile-alita` | 2.3.4 | ✅ |
-| `antd-mobile-icons` | latest | ✅ |
-| `antd-mobile-v5-count` | 1.0.1 | ✅ |
-| `antd-style` | 4.1.0 | ✅ |
-| `antd-token-previewer` | 3.0.0 | ✅ |
-| `@antfu/eslint-config` | 9.1.0 | ✅ |
-| `@antfu/eslint-config-basic` | latest | ✅ |
-| `@antfu/eslint-config-ts` | latest | ✅ |
-| `@antfu/eslint-config-vue` | latest | ✅ |
-| `@antfu/eslint-define-config` | 1.23.0-2 | ✅ |
-| `@antfu/install-pkg` | latest | ✅ |
-| `@antfu/ni` | 30.2.0 | ✅ |
-| `@antfu/utils` | latest | ✅ |
-| `@anthropic-ai/bedrock-sdk` | 0.32.0 | ✅ |
-| `@anthropic-ai/mcpb` | 2.1.2 | ✅ |
-| `@anthropic-ai/sdk` | 0.115.0 | ✅ |
-| `@anthropic-ai/tokenizer` | 0.0.4 | ✅ |
-| `@anthropic-ai/vertex-sdk` | latest | ✅ |
-| `anti-trojan-source` | latest | ✅ |
-| `antlr4` | 4.13.2 | ✅ |
-| `antlr4-c3` | latest | ✅ |
-| `antlr4ng` | latest | ✅ |
-| `antlr4ts` | latest | ✅ |
-| `antlr4ts-cli` | 0.5.0-alpha.4 | ✅ |
-| `@antoinette-agency/sofetch` | 1.4.1 | ✅ |
-| `@antoniomuso/lz4-napi-linux-arm64-musl` | 2.9.1 | ✅ |
-| `@antoniomuso/lz4-napi-linux-x64-gnu` | 2.9.1 | ✅ |
-| `@antoniomuso/lz4-napi-linux-x64-musl` | 2.9.1 | ✅ |
-| `@anttiviljami/dtsgenerator` | 3.20.0 | ✅ |
-| `@antv/adjust` | 0.2.5 | ✅ |
-| `@antv/algorithm` | 0.1.26 | ✅ |
-| `@antv/async-hook` | latest | ✅ |
-| `@antv/attr` | 0.3.5 | ✅ |
-| `@antv/color-util` | latest | ✅ |
-| `@antv/component` | 2.1.11 | ✅ |
-| `@antv/coord` | 0.4.7 | ✅ |
-| `@antv/data-set` | 0.11.8 | ✅ |
-| `@antv/dom-util` | 2.0.4 | ✅ |
-| `@antv/event-emitter` | 0.1.3 | ✅ |
-| `@antv/expr` | latest | ✅ |
-| `@antv/g` | 6.3.1 | ✅ |
-| `@antv/g-base` | 0.5.16 | ✅ |
-| `@antv/g-camera-api` | 2.0.45 | ✅ |
-| `@antv/g-canvas` | 2.2.0 | ✅ |
-| `@antv/g-device-api` | latest | ✅ |
-| `@antv/g-dom-mutation-observer-api` | 2.0.42 | ✅ |
-| `@antv/g-lite` | 2.7.0 | ✅ |
-| `@antv/g-math` | 3.1.0 | ✅ |
-| `@antv/g-plugin-canvas-path-generator` | 2.1.26 | ✅ |
-| `@antv/g-plugin-canvas-picker` | 2.3.1 | ✅ |
-| `@antv/g-plugin-canvas-renderer` | 2.5.1 | ✅ |
-| `@antv/g-plugin-dom-interaction` | 2.1.31 | ✅ |
-| `@antv/g-plugin-dragndrop` | 2.1.1 | ✅ |
-| `@antv/g-plugin-html-renderer` | 2.3.1 | ✅ |
-| `@antv/g-plugin-image-loader` | 2.3.1 | ✅ |
-| `@antv/g-plugin-svg-picker` | 2.0.46 | ✅ |
-| `@antv/g-plugin-svg-renderer` | 2.4.1 | ✅ |
-| `@antv/g-svg` | 2.1.1 | ✅ |
-| `@antv/g-web-animations-api` | 2.1.32 | ✅ |
-| `@antv/g-webgpu` | 2.1.1 | ✅ |
-| `@antv/g-webgpu-core` | 0.7.2 | ✅ |
-| `@antv/g-webgpu-engine` | 0.7.2 | ✅ |
-| `@antv/g2` | 5.4.8 | ✅ |
-| `@antv/g2-extension-plot` | 0.2.2 | ✅ |
-| `@antv/g2-plugin-slider` | 2.1.1 | ✅ |
-| `@antv/g2plot` | 2.4.35 | ✅ |
-| `@antv/g6` | 5.1.1 | ✅ |
-| `@antv/g6-core` | latest | ✅ |
-| `@antv/g6-element` | latest | ✅ |
-| `@antv/g6-extension-react` | latest | ✅ |
-| `@antv/g6-pc` | 0.8.25 | ✅ |
-| `@antv/g6-plugin` | 0.8.25 | ✅ |
-| `@antv/gl-matrix` | 2.7.1 | ✅ |
-| `@antv/graphin` | latest | ✅ |
-| `@antv/graphlib` | 2.0.4 | ✅ |
-| `@antv/hierarchy` | 0.7.1 | ✅ |
-| `@antv/l7` | latest | ✅ |
-| `@antv/l7-component` | latest | ✅ |
-| `@antv/l7-core` | 2.29.1 | ✅ |
-| `@antv/l7-layers` | latest | ✅ |
-| `@antv/l7-map` | 2.29.1 | ✅ |
-| `@antv/l7-maps` | latest | ✅ |
-| `@antv/l7-renderer` | latest | ✅ |
-| `@antv/l7-scene` | latest | ✅ |
-| `@antv/l7-source` | latest | ✅ |
-| `@antv/l7-utils` | 2.29.1 | ✅ |
-| `@antv/l7plot` | 0.5.11 | ✅ |
-| `@antv/l7plot-component` | 0.0.11 | ✅ |
-| `@antv/layout` | 2.0.0 | ✅ |
-| `@antv/matrix-util` | latest | ✅ |
-| `@antv/path-util` | latest | ✅ |
-| `@antv/scale` | latest | ✅ |
-| `@antv/util` | 3.3.11 | ✅ |
-| `@antv/vendor` | latest | ✅ |
-| `@antv/x6` | 3.1.7 | ✅ |
-| `@antv/x6-react-components` | 2.0.9 | ✅ |
-| `@antv/x6-react-shape` | 3.0.1 | ✅ |
-| `@antv/xflow` | 2.2.4 | ✅ |
-| `@antv/xflow-core` | 2.0.0 | ✅ |
-| `@antv/xflow-extension` | 2.0.0 | ✅ |
-| `@antv/xflow-hook` | 2.0.0 | ✅ |
-| `@anush008/tokenizers` | 0.6.0 | ✅ |
-| `@anush008/tokenizers-linux-x64-gnu` | 0.6.0 | ✅ |
-| `@anvilco/anvil` | 3.3.2 | ✅ |
-| `@anvilco/apollo-server-plugin-introspection-metadata` | 2.2.3 | ✅ |
-| `@anvilco/node-fetch` | 3.1.2-beta.0 | ✅ |
-| `any` | latest | ✅ |
-| `any-base` | 1.1.0 | ✅ |
-| `any-date-parser` | latest | ✅ |
-| `any-json` | 3.1.0 | ✅ |
-| `any-observable` | latest | ✅ |
-| `any-promise` | latest | ✅ |
-| `any-shell-escape` | 0.1.1 | ✅ |
-| `any-signal` | 4.2.0 | ✅ |
-| `@anycable/core` | 1.1.6 | ✅ |
-| `@anycable/turbo-stream` | latest | ✅ |
-| `@anycable/web` | 1.1.1 | ✅ |
-| `anychart` | 8.14.1 | ✅ |
-| `anylogger` | 1.0.11 | ✅ |
-| `anymatch` | latest | ✅ |
-| `anypoint-apb` | 2.2.4 | ✅ |
-| `aos` | 2.3.4 | ✅ |
-| `aot-test-generators` | latest | ✅ |
-| `ap` | 0.2.0 | ✅ |
-| `apache-arrow` | 21.2.0 | ✅ |
-| `@apache-arrow/ts` | latest | ✅ |
-| `apache-crypt` | 1.2.6 | ✅ |
-| `apache-md5` | 1.1.8 | ✅ |
-| `@apaleo/angular-api-proxy-housekeeping` | 0.10.15 | ✅ |
-| `@aparajita/capacitor-biometric-auth` | 10.0.0 | ✅ |
-| `apca-w3` | latest | ✅ |
-| `apexcharts` | 5.15.2 | ✅ |
-| `apexcharts-clevision` | 3.28.5 | ✅ |
-| `@apexcura/core` | 0.0.17-Beta1690 | ✅ |
-| `@apexcura/ui-components` | 0.0.16-Beta1309 | ✅ |
-| `apg-conv-api` | 1.0.1 | ✅ |
-| `apg-js` | 4.4.0 | ✅ |
-| `apg-lib` | 3.1.1 | ✅ |
-| `apg-lite` | 1.0.5 | ✅ |
-| `aphrodite` | 2.4.0 | ✅ |
-| `api` | 6.1.3 | ✅ |
-| `api-blueprint-http-formatter` | 0.0.1 | ✅ |
-| `api-contract-validator` | 2.2.8 | ✅ |
-| `api-dylux` | latest | ✅ |
-| `api-ref-bundler` | 0.5.1 | ✅ |
-| `api-schema-builder` | latest | ✅ |
-| `api-spec-converter` | latest | ✅ |
-| `@api-ts/io-ts-http` | 3.2.1 | ✅ |
-| `@api-ts/openapi-generator` | latest | ✅ |
-| `@api-ts/response` | 2.1.0 | ✅ |
-| `@api-ts/superagent-wrapper` | latest | ✅ |
-| `@api-ts/typed-express-router` | latest | ✅ |
-| `apib-include-directive` | latest | ✅ |
-| `apib2swagger` | latest | ✅ |
-| `apicache` | 1.6.3 | ✅ |
-| `@apideck/better-ajv-errors` | latest | ✅ |
-| `@apideck/portman` | 1.35.0 | ✅ |
-| `@apideck/vault-js` | 1.8.1 | ✅ |
-| `@apidevtools/json-schema-ref-parser` | latest | ✅ |
-| `@apidevtools/openapi-schemas` | latest | ✅ |
-| `@apidevtools/swagger-cli` | 4.0.4 | ✅ |
-| `@apidevtools/swagger-methods` | latest | ✅ |
-| `@apidevtools/swagger-parser` | 12.1.0 | ✅ |
-| `apidoc` | latest | ✅ |
-| `apidoc-core` | latest | ✅ |
-| `apify` | latest | ✅ |
-| `apify-client` | 2.23.4 | ✅ |
-| `@apify/consts` | 2.53.3 | ✅ |
-| `@apify/datastructures` | 2.0.6 | ✅ |
-| `@apify/eslint-config` | 2.0.6 | ✅ |
-| `@apify/input_secrets` | latest | ✅ |
-| `@apify/log` | 2.5.41 | ✅ |
-| `@apify/n8n-nodes-apify` | latest | ✅ |
-| `@apify/ps-tree` | 1.2.0 | ✅ |
-| `@apify/pseudo_url` | 2.0.82 | ✅ |
-| `@apify/timeout` | 0.3.5 | ✅ |
-| `@apify/tsconfig` | 0.2.0 | ✅ |
-| `@apify/utilities` | 2.34.1 | ✅ |
-| `apigeelint` | 2.85.1 | ✅ |
-| `@apimatic/authentication-adapters` | 0.5.14 | ✅ |
-| `@apimatic/axios-client-adapter` | 0.3.21 | ✅ |
-| `@apimatic/convert-to-stream` | 0.1.9 | ✅ |
-| `@apimatic/core` | 0.10.30 | ✅ |
-| `@apimatic/core-interfaces` | latest | ✅ |
-| `@apimatic/file-wrapper` | 0.3.9 | ✅ |
-| `@apimatic/http-headers` | latest | ✅ |
-| `@apimatic/http-query` | 0.3.9 | ✅ |
-| `@apimatic/json-bigint` | latest | ✅ |
-| `@apimatic/oauth-adapters` | latest | ✅ |
-| `@apimatic/proxy` | 0.1.4 | ✅ |
-| `@apimatic/schema` | latest | ✅ |
-| `apisauce` | 3.2.2 | ✅ |
-| `@apisyouwonthate/style-guide` | 1.5.0 | ✅ |
-| `@apitools/openapi-parser` | latest | ✅ |
-| `@apm-js-collab/code-transformer` | 0.18.0 | ✅ |
-| `@apm-js-collab/tracing-hooks` | 0.11.0 | ✅ |
-| `apn` | latest | ✅ |
-| `@apocentre/alias-sampling` | 0.5.3 | ✅ |
-| `apollo` | 2.34.0 | ✅ |
-| `apollo-absinthe-upload-link` | 1.7.0 | ✅ |
-| `apollo-angular` | 14.1.0 | ✅ |
-| `apollo-boost` | latest | ✅ |
-| `apollo-cache` | 1.3.5 | ✅ |
-| `apollo-cache-control` | 0.15.0 | ✅ |
-| `apollo-cache-inmemory` | latest | ✅ |
-| `apollo-cache-persist` | latest | ✅ |
-| `apollo-client` | latest | ✅ |
-| `apollo-codegen` | latest | ✅ |
-| `apollo-codegen-core` | 0.40.9 | ✅ |
-| `apollo-codegen-flow` | 0.38.9 | ✅ |
-| `apollo-codegen-flow-legacy` | 0.28.1 | ✅ |
-| `apollo-codegen-scala` | 0.39.9 | ✅ |
-| `apollo-codegen-swift` | 0.40.9 | ✅ |
-| `apollo-codegen-typescript` | 0.40.9 | ✅ |
-| `apollo-codegen-typescript-legacy` | 0.28.1 | ✅ |
-| `apollo-datasource` | 3.3.2 | ✅ |
-| `apollo-datasource-http` | 0.21.0 | ✅ |
-| `apollo-datasource-rest` | 3.7.0 | ✅ |
-| `apollo-engine-reporting` | latest | ✅ |
-| `apollo-engine-reporting-protobuf` | 0.5.2 | ✅ |
-| `apollo-env` | latest | ✅ |
-| `apollo-errors` | 1.9.0 | ✅ |
-| `apollo-fetch` | 0.7.0 | ✅ |
-| `apollo-graphql` | latest | ✅ |
-| `apollo-language-server` | 1.26.9 | ✅ |
-| `apollo-link` | 1.2.14 | ✅ |
-| `apollo-link-batch` | latest | ✅ |
-| `apollo-link-batch-http` | latest | ✅ |
-| `apollo-link-context` | latest | ✅ |
-| `apollo-link-core` | latest | ✅ |
-| `apollo-link-debounce` | latest | ✅ |
-| `apollo-link-dedup` | 1.0.21 | ✅ |
-| `apollo-link-error` | latest | ✅ |
-| `apollo-link-http` | 1.5.17 | ✅ |
-| `apollo-link-http-common` | 0.2.16 | ✅ |
-| `apollo-link-logger` | latest | ✅ |
-| `apollo-link-persisted-queries` | latest | ✅ |
-| `apollo-link-queue` | 3.1.0 | ✅ |
-| `apollo-link-rest` | 0.9.0 | ✅ |
-| `apollo-link-retry` | 2.2.16 | ✅ |
-| `apollo-link-scalars` | 5.1.0 | ✅ |
-| `apollo-link-schema` | 1.2.5 | ✅ |
-| `apollo-link-sentry` | latest | ✅ |
-| `apollo-link-state` | latest | ✅ |
-| `apollo-link-timeout` | latest | ✅ |
-| `apollo-link-token-refresh` | 0.7.0 | ✅ |
-| `apollo-link-ws` | 1.0.20 | ✅ |
-| `apollo-map-props` | 2.0.1 | ✅ |
-| `apollo-reporting-protobuf` | 3.4.0 | ✅ |
-| `apollo-server` | 3.13.0 | ✅ |
-| `apollo-server-cache-redis` | 3.3.1 | ✅ |
-| `apollo-server-caching` | 3.3.0 | ✅ |
-| `apollo-server-core` | 3.13.0 | ✅ |
-| `apollo-server-env` | 4.2.1 | ✅ |
-| `apollo-server-errors` | 3.3.1 | ✅ |
-| `apollo-server-express` | 3.13.0 | ✅ |
-| `apollo-server-fastify` | 3.13.0 | ✅ |
-| `apollo-server-koa` | latest | ✅ |
-| `apollo-server-lambda` | 3.13.0 | ✅ |
-| `apollo-server-micro` | latest | ✅ |
-| `apollo-server-module-graphiql` | 1.4.0 | ✅ |
-| `apollo-server-plugin-base` | 3.7.2 | ✅ |
-| `apollo-server-plugin-response-cache` | 3.8.2 | ✅ |
-| `apollo-server-testing` | 2.25.3 | ✅ |
-| `apollo-server-types` | 3.8.0 | ✅ |
-| `apollo-tracing` | latest | ✅ |
-| `apollo-upload-client` | 19.0.0 | ✅ |
-| `apollo-utilities` | 1.3.4 | ✅ |
-| `@apollo/cache-control-types` | 1.0.3 | ✅ |
-| `@apollo/client` | 4.2.8 | ✅ |
-| `@apollo/client-devtools-vscode` | latest | ✅ |
-| `@apollo/client-integration-nextjs` | latest | ✅ |
-| `@apollo/client-react-streaming` | 0.14.5 | ✅ |
-| `@apollo/composition` | 2.14.2 | ✅ |
-| `@apollo/core-schema` | latest | ✅ |
-| `@apollo/datasource-rest` | 6.4.1 | ✅ |
-| `@apollo/experimental-nextjs-app-support` | 0.14.5 | ✅ |
-| `@apollo/federation` | latest | ✅ |
-| `@apollo/federation-internals` | 2.14.2 | ✅ |
-| `@apollo/gateway` | 2.14.2 | ✅ |
-| `@apollo/generate-persisted-query-manifest` | latest | ✅ |
-| `@apollo/persisted-query-lists` | 1.1.0 | ✅ |
-| `@apollo/protobufjs` | latest | ✅ |
-| `@apollo/query-graphs` | 2.14.2 | ✅ |
-| `@apollo/query-planner` | 2.14.2 | ✅ |
-| `@apollo/react-common` | 3.1.4 | ✅ |
-| `@apollo/react-components` | 4.0.0 | ✅ |
-| `@apollo/react-hoc` | latest | ✅ |
-| `@apollo/react-hooks` | 4.0.0 | ✅ |
-| `@apollo/react-ssr` | latest | ✅ |
-| `@apollo/react-testing` | 4.0.0 | ✅ |
-| `@apollo/rover` | 0.41.0 | ✅ |
-| `@apollo/sandbox` | latest | ✅ |
-| `@apollo/server` | 5.5.1 | ✅ |
-| `@apollo/server-gateway-interface` | 2.0.0 | ✅ |
-| `@apollo/server-plugin-landing-page-graphql-playground` | latest | ✅ |
-| `@apollo/server-plugin-response-cache` | 5.0.0 | ✅ |
-| `@apollo/subgraph` | 2.14.2 | ✅ |
-| `@apollo/usage-reporting-protobuf` | latest | ✅ |
-| `@apollo/utils.createhash` | 3.0.1 | ✅ |
-| `@apollo/utils.dropunuseddefinitions` | latest | ✅ |
-| `@apollo/utils.fetcher` | 3.1.0 | ✅ |
-| `@apollo/utils.isnodelike` | 3.0.0 | ✅ |
-| `@apollo/utils.keyvadapter` | latest | ✅ |
-| `@apollo/utils.keyvaluecache` | latest | ✅ |
-| `@apollo/utils.logger` | latest | ✅ |
-| `@apollo/utils.printwithreducedwhitespace` | latest | ✅ |
-| `@apollo/utils.removealiases` | latest | ✅ |
-| `@apollo/utils.sortast` | latest | ✅ |
-| `@apollo/utils.stripsensitiveliterals` | latest | ✅ |
-| `@apollo/utils.usagereporting` | latest | ✅ |
-| `@apollo/utils.withrequired` | 3.0.0 | ✅ |
-| `apollo3-cache-persist` | 0.15.0 | ✅ |
-| `@apollographql/apollo-tools` | 0.5.4 | ✅ |
-| `@apollographql/graphql-language-service-interface` | 2.0.2 | ✅ |
-| `@apollographql/graphql-language-service-parser` | 2.0.2 | ✅ |
-| `@apollographql/graphql-language-service-types` | 2.0.2 | ✅ |
-| `@apollographql/graphql-language-service-utils` | 2.0.2 | ✅ |
-| `@apollographql/graphql-playground-html` | 1.6.29 | ✅ |
-| `@apollographql/graphql-upload-8-fork` | 8.1.4 | ✅ |
-| `apostrophe` | latest | ✅ |
-| `@apostrophecms/apostrophe-astro` | 1.13.0 | ✅ |
-| `@apostrophecms/emulate-mongo-3-driver` | latest | ✅ |
-| `@apostrophecms/vite` | 1.1.2 | ✅ |
-| `@apostrophecms/vue-material-design-icons` | 1.0.0 | ✅ |
-| `app` | 0.1.0 | ✅ |
-| `app-builder` | 7.0.4 | ✅ |
-| `app-builder-bin` | 4.2.0 | ✅ |
-| `app-builder-lib` | 26.15.3 | ✅ |
-| `app-client` | 0.1.0 | ✅ |
-| `app-icon` | 0.13.2 | ✅ |
-| `app-icon-badge` | 0.1.2 | ✅ |
-| `app-module-path` | latest | ✅ |
-| `app-path` | 4.0.0 | ✅ |
-| `app-root-dir` | latest | ✅ |
-| `app-root-path` | 3.1.0 | ✅ |
-| `app-store-server-api` | 1.0.0 | ✅ |
-| `apparatus` | 0.0.10 | ✅ |
-| `appcenter` | 5.0.3 | ✅ |
-| `appcenter-analytics` | 5.0.3 | ✅ |
-| `appcenter-cli` | 3.0.4 | ✅ |
-| `appcenter-crashes` | 5.0.3 | ✅ |
-| `appcenter-file-upload-client` | latest | ✅ |
-| `appcenter-file-upload-client-node` | 1.2.12 | ✅ |
-| `appcenter-link-scripts` | 5.0.3 | ✅ |
-| `appdata-path` | 1.0.0 | ✅ |
-| `appdirectory` | 0.1.0 | ✅ |
-| `appdirsjs` | 1.2.7 | ✅ |
-| `appdynamics` | latest | ✅ |
-| `append-buffer` | latest | ✅ |
-| `append-field` | latest | ✅ |
-| `append-query` | 2.1.1 | ✅ |
-| `append-transform` | latest | ✅ |
-| `append-type` | latest | ✅ |
-| `@apphosting/adapter-nextjs` | 14.0.21 | ✅ |
-| `@apphosting/build` | 0.1.7 | ✅ |
-| `@apphosting/common` | latest | ✅ |
-| `appium-adb` | latest | ✅ |
-| `appium-android-driver` | latest | ✅ |
-| `appium-base-driver` | 7.11.3 | ✅ |
-| `appium-chromedriver` | latest | ✅ |
-| `appium-chromium-driver` | 3.0.5 | ✅ |
-| `appium-doctor` | 1.16.2 | ✅ |
-| `appium-espresso-driver` | latest | ✅ |
-| `appium-fake-driver` | latest | ✅ |
-| `appium-flutter-driver` | latest | ✅ |
-| `appium-flutter-finder` | 0.2.0 | ✅ |
-| `appium-geckodriver` | latest | ✅ |
-| `appium-ios-device` | latest | ✅ |
-| `appium-ios-driver` | latest | ✅ |
-| `appium-ios-remotexpc` | 5.12.0 | ✅ |
-| `appium-ios-simulator` | latest | ✅ |
-| `appium-ios-tuntap` | 1.1.0 | ✅ |
-| `appium-mac-driver` | 1.10.2 | ✅ |
-| `appium-mac2-driver` | latest | ✅ |
-| `appium-remote-debugger` | latest | ✅ |
-| `appium-safari-driver` | latest | ✅ |
-| `appium-sdb` | 1.0.1-beta.1 | ✅ |
-| `appium-support` | latest | ✅ |
-| `appium-tizen-driver` | 1.1.1-beta.5 | ✅ |
-| `appium-uiautomator2-driver` | latest | ✅ |
-| `appium-webdriveragent` | latest | ✅ |
-| `appium-windows-driver` | latest | ✅ |
-| `appium-xcode` | 6.2.6 | ✅ |
-| `appium-xcuitest-driver` | latest | ✅ |
-| `appium-youiengine-driver` | 1.2.9 | ✅ |
-| `@appium/base-driver` | 10.7.1 | ✅ |
-| `@appium/base-plugin` | latest | ✅ |
-| `@appium/docutils` | 2.5.1 | ✅ |
-| `@appium/execute-driver-plugin` | 6.0.6 | ✅ |
-| `@appium/logger` | 2.0.9 | ✅ |
-| `@appium/opencv` | 4.1.6 | ✅ |
-| `@appium/schema` | 1.2.1 | ✅ |
-| `@appium/strongbox` | 1.1.2 | ✅ |
-| `@appium/support` | 7.2.5 | ✅ |
-| `@appium/tsconfig` | 1.1.2 | ✅ |
-| `@appium/typedoc-plugin-appium` | 0.6.6 | ✅ |
-| `@appium/types` | 1.5.1 | ✅ |
-| `applause` | 2.0.4 | ✅ |
-| `apple-signin-auth` | 2.0.0 | ✅ |
-| `@apple/app-store-server-library` | 3.1.0 | ✅ |
-| `applescript` | latest | ✅ |
-| `@applicaster/quick-brick-core` | latest | ✅ |
-| `@applicaster/quick-brick-js-2-native` | 12.0.1 | ✅ |
-| `@applicaster/quick-brick-player` | 15.1.3 | ✅ |
-| `@applicaster/zapp-react-dom-app` | 15.1.3 | ✅ |
-| `@applicaster/zapp-react-native-app` | latest | ✅ |
-| `@applicaster/zapp-react-native-bridge` | 15.1.3 | ✅ |
-| `@applicaster/zapp-react-native-utils` | 15.1.3 | ✅ |
-| `@applicaster/zapplicaster-cli` | latest | ✅ |
-| `application-config` | 3.0.0 | ✅ |
-| `application-config-path` | 1.0.0 | ✅ |
-| `applicationinsights` | 3.15.1 | ✅ |
-| `applicationinsights-js` | 1.0.21 | ✅ |
-| `applicationinsights-native-metrics` | 0.0.11 | ✅ |
-| `@appliedblockchain/eslint-config` | 3.1.1 | ✅ |
-| `@applitools/core` | 4.66.1 | ✅ |
-| `@applitools/core-base` | latest | ✅ |
-| `@applitools/css-tree` | 1.2.0 | ✅ |
-| `@applitools/dom-capture` | 11.8.4 | ✅ |
-| `@applitools/dom-shared` | 1.2.2 | ✅ |
-| `@applitools/dom-snapshot` | latest | ✅ |
-| `@applitools/driver` | 1.26.5 | ✅ |
-| `@applitools/ec-client` | 1.12.38 | ✅ |
-| `@applitools/eg-frpc` | 1.0.5 | ✅ |
-| `@applitools/eg-socks5-proxy-server` | 1.1.0 | ✅ |
-| `@applitools/eyes` | latest | ✅ |
-| `@applitools/eyes-cypress` | 3.60.9 | ✅ |
-| `@applitools/eyes-playwright` | latest | ✅ |
-| `@applitools/eyes-puppeteer` | 1.31.28 | ✅ |
-| `@applitools/eyes-sdk-core` | latest | ✅ |
-| `@applitools/eyes-storybook` | latest | ✅ |
-| `@applitools/eyes-testcafe` | 6.3.50 | ✅ |
-| `@applitools/functional-commons` | 2.0.2 | ✅ |
-| `@applitools/image` | 1.2.13 | ✅ |
-| `@applitools/jsdom` | latest | ✅ |
-| `@applitools/logger` | 2.3.0 | ✅ |
-| `@applitools/monitoring-commons` | 2.1.4 | ✅ |
-| `@applitools/nml-client` | latest | ✅ |
-| `@applitools/req` | 1.11.2 | ✅ |
-| `@applitools/screenshoter` | latest | ✅ |
-| `@applitools/snippets` | latest | ✅ |
-| `@applitools/socket` | 1.3.15 | ✅ |
-| `@applitools/spec-driver-playwright` | latest | ✅ |
-| `@applitools/spec-driver-puppeteer` | 1.8.5 | ✅ |
-| `@applitools/spec-driver-webdriver` | latest | ✅ |
-| `@applitools/spec-driver-webdriverio` | 1.5.10 | ✅ |
-| `@applitools/tunnel-client` | latest | ✅ |
-| `@applitools/ufg-client` | latest | ✅ |
-| `@applitools/utils` | 1.15.1 | ✅ |
-| `@applitools/visual-grid-client` | 15.14.1 | ✅ |
-| `approximate-number` | 3.0.1 | ✅ |
-| `appsflyer-capacitor-plugin` | 6.18.0 | ✅ |
-| `@appsignal/core` | latest | ✅ |
-| `@appsignal/javascript` | latest | ✅ |
-| `@appsignal/opentelemetry-instrumentation-bullmq` | 0.8.0 | ✅ |
-| `@appsignal/plugin-breadcrumbs-network` | 1.1.24 | ✅ |
-| `@appsignal/plugin-path-decorator` | 1.0.18 | ✅ |
-| `@appsignal/plugin-window-events` | 1.0.26 | ✅ |
-| `@appsignal/react` | 1.0.31 | ✅ |
-| `@appsignal/types` | latest | ✅ |
-| `@appthreat/atom` | latest | ✅ |
-| `@appthreat/atom-common` | latest | ✅ |
-| `@appthreat/atom-parsetools` | latest | ✅ |
-| `@appthreat/cdx-proto` | latest | ✅ |
-| `@appthreat/sqlite3` | 8.0.2 | ✅ |
-| `appwright` | latest | ✅ |
-| `appwrite` | latest | ✅ |
-| `aproba` | latest | ✅ |
-| `aptos` | latest | ✅ |
-| `@aptos-labs/aptos-cli` | 3.0.0 | ✅ |
-| `@aptos-labs/aptos-client` | 1.0.0 | ✅ |
-| `@aptos-labs/aptos-dynamic-transaction-composer` | 0.1.7 | ✅ |
-| `@aptos-labs/gas-station-client` | latest | ✅ |
-| `@aptos-labs/script-composer-pack` | 0.2.4 | ✅ |
-| `@aptos-labs/ts-sdk` | 7.2.0 | ✅ |
-| `@aptos-labs/wallet-adapter-core` | 8.5.1 | ✅ |
-| `@aptos-labs/wallet-standard` | 2.0.0 | ✅ |
-| `ar-gql` | 3.1.2 | ✅ |
-| `arangojs` | 10.3.1 | ✅ |
-| `@arbitrum/nitro-contracts` | 3.2.0 | ✅ |
-| `@arbitrum/sdk` | 4.1.0 | ✅ |
-| `arbundles` | 0.11.2 | ✅ |
-| `arc` | 1.0.0 | ✅ |
-| `@arcanis/slice-ansi` | latest | ✅ |
-| `@arcblock/did` | 1.30.24 | ✅ |
-| `arcgis-js-api` | latest | ✅ |
-| `@arcgis/components-controllers` | 4.34.9 | ✅ |
-| `@arcgis/components-utils` | latest | ✅ |
-| `@arcgis/core` | 5.0.17 | ✅ |
-| `@arcgis/lumina` | latest | ✅ |
-| `@arcgis/map-components` | 5.1.12 | ✅ |
-| `@arcgis/toolkit` | latest | ✅ |
-| `arch` | latest | ✅ |
-| `archetype` | 0.13.1 | ✅ |
-| `@architect/asap` | 7.0.10 | ✅ |
-| `@architect/hydrate` | 6.0.2 | ✅ |
-| `@architect/inventory` | 6.1.0 | ✅ |
-| `@architect/parser` | 8.0.1 | ✅ |
-| `@architect/utils` | 6.0.3 | ✅ |
-| `archive-type` | latest | ✅ |
-| `archiver` | latest | ✅ |
-| `archiver-promise` | 1.0.0 | ✅ |
-| `archiver-utils` | latest | ✅ |
-| `archiver-zip-encrypted` | latest | ✅ |
-| `archy` | latest | ✅ |
-| `arcjet` | 1.9.1 | ✅ |
-| `@arcjet/analyze` | 1.9.1 | ✅ |
-| `@arcjet/analyze-wasm` | 1.9.1 | ✅ |
-| `@arcjet/cache` | 1.9.1 | ✅ |
-| `@arcjet/duration` | 1.9.1 | ✅ |
-| `@arcjet/env` | 1.9.1 | ✅ |
-| `@arcjet/headers` | 1.9.1 | ✅ |
-| `@arcjet/ip` | 1.9.1 | ✅ |
-| `@arcjet/logger` | 1.9.1 | ✅ |
-| `@arcjet/next` | 1.9.1 | ✅ |
-| `@arcjet/protocol` | 1.9.1 | ✅ |
-| `@arcjet/runtime` | 1.8.0 | ✅ |
-| `@arcjet/sprintf` | 1.9.1 | ✅ |
-| `@arcjet/stable-hash` | 1.9.1 | ✅ |
-| `@arcjet/transport` | 1.9.1 | ✅ |
-| `@arco-design/color` | 0.4.0 | ✅ |
-| `@arco-design/web-react` | 2.66.16 | ✅ |
-| `@arco-design/web-vue` | 2.58.0 | ✅ |
-| `arconnect` | 1.0.4 | ✅ |
-| `arcsecond` | 5.0.0 | ✅ |
-| `arctic` | 3.7.0 | ✅ |
-| `@ardatan/aggregate-error` | 0.0.6 | ✅ |
-| `@ardatan/fetch-event-source` | 2.0.2 | ✅ |
-| `@ardatan/graphql-tools` | 4.1.0 | ✅ |
-| `@ardatan/grpc-reflection-js` | latest | ✅ |
-| `@ardatan/relay-compiler` | 13.0.2 | ✅ |
-| `@ardatan/sync-fetch` | latest | ✅ |
-| `are-docs-informative` | 0.1.1 | ✅ |
-| `are-passive-events-supported` | latest | ✅ |
-| `are-we-there-yet` | latest | ✅ |
-| `@arethetypeswrong/cli` | 0.18.5 | ✅ |
-| `@arethetypeswrong/core` | latest | ✅ |
-| `arg` | 5.0.2 | ✅ |
-| `@argent/x-shared` | 1.0.0 | ✅ |
-| `@argent/x-ui` | 1.87.0 | ✅ |
-| `argh` | 1.0.0 | ✅ |
-| `argon2id` | 1.0.1 | ✅ |
-| `@argos-ci/api-client` | 0.26.0 | ✅ |
-| `@argos-ci/browser` | latest | ✅ |
-| `@argos-ci/cli` | 6.3.0 | ✅ |
-| `@argos-ci/core` | latest | ✅ |
-| `@argos-ci/playwright` | latest | ✅ |
-| `@argos-ci/util` | 4.0.4 | ✅ |
-| `argparse` | latest | ✅ |
-| `args` | 5.0.3 | ✅ |
-| `args-js` | 0.10.12 | ✅ |
-| `args-parser` | 1.3.0 | ✅ |
-| `args-tokenizer` | 0.3.0 | ✅ |
-| `argsarray` | 0.0.1 | ✅ |
-| `argue-cli` | 3.1.0 | ✅ |
-| `arguments-extended` | latest | ✅ |
-| `argv` | 0.0.3 | ✅ |
-| `argv-formatter` | latest | ✅ |
-| `argv-split` | 3.2.1 | ✅ |
-| `argv-tools` | latest | ✅ |
-| `argx` | 4.0.4 | ✅ |
-| `aria-hidden` | latest | ✅ |
-| `aria-query` | latest | ✅ |
-| `ariakit` | latest | ✅ |
-| `ariakit-react-utils` | latest | ✅ |
-| `ariakit-utils` | latest | ✅ |
-| `@ariakit/core` | latest | ✅ |
-| `@ariakit/react` | latest | ✅ |
-| `@ariakit/react-core` | latest | ✅ |
-| `@ariakit/test` | 0.7.1 | ✅ |
-| `arima` | 0.2.8 | ✅ |
-| `arity-n` | 1.0.4 | ✅ |
-| `@arizeai/openinference-core` | 2.4.0 | ✅ |
-| `@arizeai/openinference-instrumentation-langchain` | 4.0.14 | ✅ |
-| `@arizeai/openinference-semantic-conventions` | 2.5.0 | ✅ |
-| `@arizeai/openinference-vercel` | 3.1.0 | ✅ |
-| `@arizeai/phoenix-client` | 6.13.0 | ✅ |
-| `@ark-ui/anatomy` | 3.5.0 | ✅ |
-| `@ark-ui/react` | latest | ✅ |
-| `@ark-ui/solid` | 5.37.1 | ✅ |
-| `@ark-ui/vue` | 5.37.2 | ✅ |
-| `@ark/attest` | 0.56.3 | ✅ |
-| `@ark/fs` | 0.56.2 | ✅ |
-| `@ark/regex` | latest | ✅ |
-| `@ark/schema` | latest | ✅ |
-| `@ark/util` | latest | ✅ |
-| `arktype` | latest | ✅ |
-| `@arkweid/lefthook` | 0.7.7 | ✅ |
-| `arquero` | 8.0.3 | ✅ |
-| `arr-diff` | latest | ✅ |
-| `arr-exclude` | latest | ✅ |
-| `arr-filter` | latest | ✅ |
-| `arr-flatten` | latest | ✅ |
-| `arr-map` | latest | ✅ |
-| `arr-pluck` | latest | ✅ |
-| `arr-rotate` | latest | ✅ |
-| `arr-swap` | latest | ✅ |
-| `arr-union` | latest | ✅ |
-| `@arr/every` | 1.0.1 | ✅ |
-| `array-back` | 6.2.3 | ✅ |
-| `array-bounds` | latest | ✅ |
-| `array-buffer-byte-length` | latest | ✅ |
-| `array-buffer-to-hex` | latest | ✅ |
-| `array-changes` | latest | ✅ |
-| `array-changes-async` | latest | ✅ |
-| `array-differ` | latest | ✅ |
-| `array-each` | latest | ✅ |
-| `array-equal` | latest | ✅ |
-| `array-every` | 0.1.2 | ✅ |
-| `array-filter` | latest | ✅ |
-| `array-find` | 1.0.0 | ✅ |
-| `array-find-index` | latest | ✅ |
-| `array-flat-polyfill` | 1.0.1 | ✅ |
-| `array-flatten` | latest | ✅ |
-| `array-from` | 2.1.1 | ✅ |
-| `array-hyper-unique` | 2.1.8 | ✅ |
-| `array-ify` | latest | ✅ |
-| `array-includes` | latest | ✅ |
-| `array-index` | 1.0.0 | ✅ |
-| `array-indexofobject` | 0.0.1 | ✅ |
-| `array-initial` | latest | ✅ |
-| `array-intersection` | 0.1.2 | ✅ |
-| `array-iterate` | 2.0.1 | ✅ |
-| `array-keyed-map` | latest | ✅ |
-| `array-last` | latest | ✅ |
-| `array-map` | 0.0.1 | ✅ |
-| `array-move` | latest | ✅ |
-| `array-next` | latest | ✅ |
-| `array-normalize` | latest | ✅ |
-| `array-parallel` | 0.1.3 | ✅ |
-| `array-pull-all-with-glob` | 7.1.3 | ✅ |
-| `array-push-at-sort-position` | 5.0.0 | ✅ |
-| `array-range` | latest | ✅ |
-| `array-rearrange` | latest | ✅ |
-| `array-reduce` | 0.0.0 | ✅ |
-| `array-series` | 0.1.5 | ✅ |
-| `array-shuffle` | 4.1.0 | ✅ |
-| `array-slice` | latest | ✅ |
-| `array-sort` | latest | ✅ |
-| `array-source` | 0.0.4 | ✅ |
-| `array-timsort` | latest | ✅ |
-| `array-to-error` | 1.1.1 | ✅ |
-| `array-to-sentence` | 2.0.0 | ✅ |
-| `array-to-table` | 1.0.1 | ✅ |
-| `array-to-tree` | 3.3.2 | ✅ |
-| `array-tools` | 2.0.9 | ✅ |
-| `array-tree-filter` | 3.0.3 | ✅ |
-| `array-treeify` | 0.1.5 | ✅ |
-| `array-unflat-js` | latest | ✅ |
-| `array-union` | 3.0.1 | ✅ |
-| `array-uniq` | latest | ✅ |
-| `array-unique` | latest | ✅ |
-| `array.partial` | latest | ✅ |
-| `array.prototype.at` | 1.1.3 | ✅ |
-| `array.prototype.every` | 1.1.7 | ✅ |
-| `array.prototype.filter` | latest | ✅ |
-| `array.prototype.find` | latest | ✅ |
-| `array.prototype.findindex` | 2.2.4 | ✅ |
-| `array.prototype.findlast` | latest | ✅ |
-| `array.prototype.findlastindex` | latest | ✅ |
-| `array.prototype.flat` | latest | ✅ |
-| `array.prototype.flatmap` | latest | ✅ |
-| `array.prototype.flatten` | 1.2.1 | ✅ |
-| `array.prototype.foreach` | latest | ✅ |
-| `array.prototype.map` | 1.0.8 | ✅ |
-| `array.prototype.reduce` | latest | ✅ |
-| `array.prototype.some` | 1.1.6 | ✅ |
-| `array.prototype.toreversed` | 1.1.2 | ✅ |
-| `array.prototype.tosorted` | latest | ✅ |
-| `arraybuffer-loader` | 1.0.8 | ✅ |
-| `arraybuffer-to-buffer` | 0.0.7 | ✅ |
-| `arraybuffer.prototype.slice` | latest | ✅ |
-| `arraybuffer.slice` | 0.0.7 | ✅ |
-| `arraydiff` | 0.1.3 | ✅ |
-| `arraydiff-async` | latest | ✅ |
-| `arraydiff-papandreou` | latest | ✅ |
-| `arrayiffy-if-string` | latest | ✅ |
-| `arrayify-compact` | latest | ✅ |
-| `arrayify-stream` | 3.0.0 | ✅ |
-| `arrgv` | latest | ✅ |
-| `arrify` | latest | ✅ |
-| `arrivals` | 2.1.2 | ✅ |
-| `arrive` | 2.5.3 | ✅ |
-| `@arrows/array` | 1.4.1 | ✅ |
-| `@arrows/composition` | 1.2.2 | ✅ |
-| `@arrows/dispatch` | 1.0.3 | ✅ |
-| `@arrows/error` | 1.0.2 | ✅ |
-| `@arrows/multimethod` | 2.1.0 | ✅ |
-| `art` | 0.10.3 | ✅ |
-| `art-template` | 4.13.4 | ✅ |
-| `@arthurgeron/eslint-plugin-react-usememo` | 3.0.1 | ✅ |
-| `articles` | 0.2.2 | ✅ |
-| `artillery` | 2.0.33 | ✅ |
-| `artillery-plugin-apdex` | 1.24.0 | ✅ |
-| `artillery-plugin-ensure` | 1.27.0 | ✅ |
-| `artillery-plugin-expect` | 2.27.0 | ✅ |
-| `artillery-plugin-fake-data` | 1.24.0 | ✅ |
-| `artillery-plugin-metrics-by-endpoint` | 1.27.0 | ✅ |
-| `artillery-plugin-publish-metrics` | 2.38.0 | ✅ |
-| `artillery-plugin-slack` | 1.22.0 | ✅ |
-| `artillery-plugin-statsd` | 2.2.1 | ✅ |
-| `@artilleryio/int-commons` | 2.24.0 | ✅ |
-| `@artilleryio/int-core` | 2.28.0 | ✅ |
-| `@artilleryio/sketches-js` | 2.1.1 | ✅ |
-| `artplayer` | 5.4.0 | ✅ |
-| `@artsy/fresnel` | latest | ✅ |
-| `@artsy/icons` | 3.74.0 | ✅ |
-| `@artsy/reaction` | 29.13.0 | ✅ |
-| `@arvinxu/layout-kit` | 1.4.0 | ✅ |
-| `arweave` | 1.15.7 | ✅ |
-| `arweave-multihost` | 0.1.0 | ✅ |
-| `arweave-stream-tx` | 1.2.2 | ✅ |
-| `@arweave/wasm-secp256k1` | 0.0.8 | ✅ |
-| `as-array` | 2.0.0 | ✅ |
-| `@as-integrations/aws-lambda` | 4.1.0 | ✅ |
-| `@as-integrations/express4` | latest | ✅ |
-| `@as-integrations/express5` | 1.1.2 | ✅ |
-| `@as-integrations/fastify` | latest | ✅ |
-| `@as-integrations/koa` | 2.0.0 | ✅ |
-| `@as-integrations/next` | 4.1.0 | ✅ |
-| `as-number` | 1.0.0 | ✅ |
-| `as-table` | 1.0.55 | ✅ |
-| `as-typed` | 1.3.2 | ✅ |
-| `@asamuzakjp/css-color` | latest | ✅ |
-| `@asamuzakjp/dom-selector` | latest | ✅ |
-| `@asamuzakjp/nwsapi` | latest | ✅ |
-| `asana` | latest | ✅ |
-| `asap` | latest | ✅ |
-| `asar` | latest | ✅ |
-| `ascii-table` | 0.0.9 | ✅ |
-| `ascii-table3` | 1.0.3 | ✅ |
-| `ascii-tree` | 0.3.0 | ✅ |
-| `asciichart` | latest | ✅ |
-| `asciidoctor` | latest | ✅ |
-| `asciidoctor-kroki` | 1.0.1 | ✅ |
-| `asciidoctor-opal-runtime` | 2.1.0 | ✅ |
-| `asciidoctor.js` | 1.5.9 | ✅ |
-| `@asciidoctor/cli` | latest | ✅ |
-| `@asciidoctor/core` | latest | ✅ |
-| `@asciidoctor/opal-runtime` | latest | ✅ |
-| `asciinema-player` | latest | ✅ |
-| `ascli` | 1.0.1 | ✅ |
-| `@asd20/ui` | 3.50.1 | ✅ |
-| `ask-sdk-model` | 1.86.0 | ✅ |
-| `askcharacter` | latest | ✅ |
-| `askpassword` | latest | ✅ |
-| `asl-path-validator` | 0.17.0 | ✅ |
-| `asl-validator` | 4.0.0 | ✅ |
-| `asmcrypto.js` | 2.3.2 | ✅ |
-| `asn1` | latest | ✅ |
-| `asn1-ber` | 1.2.2 | ✅ |
-| `asn1-ts` | 11.1.0 | ✅ |
-| `asn1.js` | latest | ✅ |
-| `asn1.js-rfc2560` | 5.0.1 | ✅ |
-| `asn1.js-rfc5280` | 3.0.0 | ✅ |
-| `asn1js` | latest | ✅ |
-| `aspida` | latest | ✅ |
-| `@aspida/axios` | 1.14.0 | ✅ |
-| `@aspida/fetch` | 1.14.0 | ✅ |
-| `aspnet-prerendering` | 3.0.1 | ✅ |
-| `@aspnet/signalr` | latest | ✅ |
-| `assemble-core` | latest | ✅ |
-| `assemble-fs` | latest | ✅ |
-| `assemble-handle` | latest | ✅ |
-| `assemble-loader` | latest | ✅ |
-| `assemble-render-file` | latest | ✅ |
-| `assemble-streams` | latest | ✅ |
-| `assemblyai` | 4.36.3 | ✅ |
-| `assemblyscript` | latest | ✅ |
-| `@assemblyscript/loader` | 0.28.19 | ✅ |
-| `assert` | latest | ✅ |
-| `assert-args` | 1.2.1 | ✅ |
-| `assert-browserify` | 2.0.0 | ✅ |
-| `assert-never` | latest | ✅ |
-| `assert-node-version` | latest | ✅ |
-| `assert-ok` | 1.0.0 | ✅ |
-| `assert-okam` | latest | ✅ |
-| `assert-options` | 0.8.3 | ✅ |
-| `assert-plus` | latest | ✅ |
-| `assert-ts` | 0.3.4 | ✅ |
-| `assert-valid-glob-opts` | latest | ✅ |
-| `assertic` | 1.3.0 | ✅ |
-| `assertion-error` | latest | ✅ |
-| `assertion-error-formatter` | 3.0.0 | ✅ |
-| `asset-resolver` | latest | ✅ |
-| `assetgraph` | 7.13.0 | ✅ |
-| `assets` | latest | ✅ |
-| `assets-webpack-plugin` | 7.1.1 | ✅ |
-| `assign-deep` | 1.0.1 | ✅ |
-| `assign-symbols` | latest | ✅ |
-| `assignment` | 2.2.1 | ✅ |
-| `assistant-cloud` | latest | ✅ |
-| `assistant-stream` | 0.3.25 | ✅ |
-| `@assistant-ui/react` | 0.14.27 | ✅ |
-| `@assistant-ui/react-ai-sdk` | 1.3.40 | ✅ |
-| `@assistant-ui/react-markdown` | latest | ✅ |
-| `@assistant-ui/react-ui` | 0.2.1 | ✅ |
-| `@assistant-ui/tap` | latest | ✅ |
-| `assume` | 2.3.0 | ✅ |
-| `assured` | 2.0.0 | ✅ |
-| `@ast-grep/cli` | 0.44.1 | ✅ |
-| `@ast-grep/cli-linux-arm64-gnu` | 0.44.1 | ✅ |
-| `@ast-grep/napi` | 0.44.1 | ✅ |
-| `@ast-grep/napi-darwin-arm64` | 0.44.1 | ✅ |
-| `@ast-grep/napi-darwin-x64` | 0.44.1 | ✅ |
-| `@ast-grep/napi-linux-arm64-gnu` | 0.44.1 | ✅ |
-| `@ast-grep/napi-linux-arm64-musl` | 0.44.1 | ✅ |
-| `@ast-grep/napi-linux-x64-gnu` | 0.44.1 | ✅ |
-| `@ast-grep/napi-linux-x64-musl` | 0.44.1 | ✅ |
-| `@ast-grep/napi-win32-arm64-msvc` | 0.44.1 | ✅ |
-| `@ast-grep/napi-win32-ia32-msvc` | 0.44.1 | ✅ |
-| `@ast-grep/napi-win32-x64-msvc` | 0.44.1 | ✅ |
-| `ast-kit` | 3.0.0 | ✅ |
-| `ast-metadata-inferer` | 0.8.1 | ✅ |
-| `ast-module-types` | latest | ✅ |
-| `ast-monkey-traverse` | 4.1.3 | ✅ |
-| `ast-monkey-util` | 3.1.3 | ✅ |
-| `ast-parents` | 0.0.1 | ✅ |
-| `ast-query` | 2.0.0 | ✅ |
-| `ast-stringify` | 0.2.1 | ✅ |
-| `ast-transform` | latest | ✅ |
-| `ast-traverse` | 0.1.1 | ✅ |
-| `ast-types` | latest | ✅ |
-| `ast-types-flow` | latest | ✅ |
-| `ast-types-x` | latest | ✅ |
-| `ast-v8-to-istanbul` | latest | ✅ |
-| `ast-walker-scope` | 0.10.0 | ✅ |
-| `@asteasolutions/zod-to-openapi` | 8.5.0 | ✅ |
-| `astral-regex` | 2.0.0 | ✅ |
-| `@astral-sh/ruff-wasm-web` | 0.15.22 | ✅ |
-| `astray` | latest | ✅ |
-| `astring` | latest | ✅ |
-| `astro-auto-import` | latest | ✅ |
-| `@astro-community/astro-embed-baseline-status` | 0.2.2 | ✅ |
-| `@astro-community/astro-embed-bluesky` | 0.2.3 | ✅ |
-| `@astro-community/astro-embed-integration` | 0.12.1 | ✅ |
-| `@astro-community/astro-embed-link-preview` | 0.3.1 | ✅ |
-| `@astro-community/astro-embed-twitter` | latest | ✅ |
-| `@astro-community/astro-embed-utils` | latest | ✅ |
-| `@astro-community/astro-embed-vimeo` | 0.3.12 | ✅ |
-| `@astro-community/astro-embed-youtube` | latest | ✅ |
-| `astro-compressor` | 1.3.0 | ✅ |
-| `astro-embed` | 0.13.1 | ✅ |
-| `astro-eslint-parser` | 3.0.0 | ✅ |
-| `astro-expressive-code` | 0.44.0 | ✅ |
-| `astro-icon` | 1.1.5 | ✅ |
-| `astro-integration-kit` | 0.20.0 | ✅ |
-| `astro-mermaid` | 2.1.0 | ✅ |
-| `astro-og-canvas` | 0.13.0 | ✅ |
-| `astro-pagefind` | 2.0.1 | ✅ |
-| `astro-robots-txt` | 1.0.0 | ✅ |
-| `astro-seo` | latest | ✅ |
-| `astro-sst` | 3.1.3 | ✅ |
-| `astrojs-compiler-sync` | 1.1.1 | ✅ |
-| `@astrojs/check` | latest | ✅ |
-| `@astrojs/cli-kit` | 0.4.1 | ✅ |
-| `@astrojs/compiler` | 4.0.0 | ✅ |
-| `@astrojs/internal-helpers` | 0.10.1 | ✅ |
-| `@astrojs/language-server` | latest | ✅ |
-| `@astrojs/markdoc` | 2.0.4 | ✅ |
-| `@astrojs/markdown-remark` | 7.2.1 | ✅ |
-| `@astrojs/mdx` | 7.0.3 | ✅ |
-| `@astrojs/netlify` | 8.1.2 | ✅ |
-| `@astrojs/node` | 11.0.2 | ✅ |
-| `@astrojs/partytown` | 2.1.7 | ✅ |
-| `@astrojs/preact` | 6.0.1 | ✅ |
-| `@astrojs/prism` | 4.0.2 | ✅ |
-| `@astrojs/react` | 6.0.1 | ✅ |
-| `@astrojs/rss` | 4.0.19 | ✅ |
-| `@astrojs/sitemap` | 3.7.3 | ✅ |
-| `@astrojs/starlight` | 0.41.3 | ✅ |
-| `@astrojs/starlight-markdoc` | 0.7.0 | ✅ |
-| `@astrojs/starlight-tailwind` | latest | ✅ |
-| `@astrojs/svelte` | 9.0.1 | ✅ |
-| `@astrojs/tailwind` | 6.0.2 | ✅ |
-| `@astrojs/telemetry` | 3.3.2 | ✅ |
-| `@astrojs/ts-plugin` | 1.10.10 | ✅ |
-| `@astrojs/underscore-redirects` | 1.0.3 | ✅ |
-| `@astrojs/vercel` | 11.0.3 | ✅ |
-| `@astrojs/vue` | latest | ✅ |
-| `@astrojs/webapi` | latest | ✅ |
-| `@astrojs/yaml2ts` | latest | ✅ |
-| `@astrolib/analytics` | 0.6.1 | ✅ |
-| `@astrolib/seo` | 1.0.0-beta.8 | ✅ |
-| `@astronautlabs/jsonpath` | latest | ✅ |
-| `astronomia` | 4.2.0 | ✅ |
-| `astronomical` | 3.0.7 | ✅ |
-| `astronomy-engine` | 2.1.19 | ✅ |
-| `astw` | 2.2.0 | ✅ |
-| `asty` | latest | ✅ |
-| `@asymmetrik/ngx-leaflet` | latest | ✅ |
-| `async` | latest | ✅ |
-| `async-array-reduce` | latest | ✅ |
-| `async-await-mutex-lock` | 1.0.12 | ✅ |
-| `async-await-queue` | 2.1.4 | ✅ |
-| `async-cache` | latest | ✅ |
-| `async-cache-dedupe` | 3.4.0 | ✅ |
-| `async-csv` | 2.1.3 | ✅ |
-| `async-disk-cache` | 2.1.0 | ✅ |
-| `async-done` | latest | ✅ |
-| `async-each` | latest | ✅ |
-| `async-each-series` | 1.1.0 | ✅ |
-| `async-es` | 3.2.6 | ✅ |
-| `async-eventemitter` | 0.2.4 | ✅ |
-| `async-exit-hook` | 2.0.1 | ✅ |
-| `async-file` | 2.0.2 | ✅ |
-| `async-foreach` | 0.1.3 | ✅ |
-| `async-function` | latest | ✅ |
-| `async-generator-function` | 1.0.0 | ✅ |
-| `async-helpers` | latest | ✅ |
-| `async-hook-domain` | latest | ✅ |
-| `async-hook-jl` | 1.7.6 | ✅ |
-| `async-limiter` | latest | ✅ |
-| `async-listen` | latest | ✅ |
-| `async-listener` | latest | ✅ |
-| `async-lock` | latest | ✅ |
-| `async-mqtt` | latest | ✅ |
-| `async-mutex` | latest | ✅ |
-| `async-promise-queue` | 1.0.5 | ✅ |
-| `async-ratelimiter` | latest | ✅ |
-| `async-redis` | latest | ✅ |
-| `async-request-handler` | 1.1.2 | ✅ |
-| `async-retry` | latest | ✅ |
-| `async-retry-ng` | 2.0.2 | ✅ |
-| `async-rwlock` | latest | ✅ |
-| `async-scheduler` | latest | ✅ |
-| `async-sema` | latest | ✅ |
-| `async-settle` | latest | ✅ |
-| `async-some` | latest | ✅ |
-| `async-stream-emitter` | latest | ✅ |
-| `async-test-util` | latest | ✅ |
-| `async-throttle` | 1.1.0 | ✅ |
-| `async-to-gen` | latest | ✅ |
-| `async-traverse-tree` | 1.1.1 | ✅ |
-| `async-validator` | latest | ✅ |
-| `async-value` | latest | ✅ |
-| `async-value-promise` | latest | ✅ |
-| `async-wait-until` | 2.0.31 | ✅ |
-| `async.ensureasync` | latest | ✅ |
-| `async.parallellimit` | latest | ✅ |
-| `async.queue` | latest | ✅ |
-| `async.util.arrayeach` | 0.5.2 | ✅ |
-| `async.util.eachoflimit` | 0.5.2 | ✅ |
-| `async.util.ensureasync` | latest | ✅ |
-| `async.util.isarray` | 0.5.2 | ✅ |
-| `async.util.isarraylike` | 0.5.2 | ✅ |
-| `async.util.keyiterator` | 0.5.2 | ✅ |
-| `async.util.keys` | 0.5.2 | ✅ |
-| `async.util.map` | 0.5.2 | ✅ |
-| `async.util.noop` | 0.5.2 | ✅ |
-| `async.util.once` | 0.5.2 | ✅ |
-| `async.util.onlyonce` | 0.5.2 | ✅ |
-| `async.util.parallel` | latest | ✅ |
-| `async.util.queue` | latest | ✅ |
-| `async.util.restparam` | 0.5.2 | ✅ |
-| `async.util.setimmediate` | latest | ✅ |
-| `async_hooks` | 1.0.0 | ✅ |
-| `asyncapi-validator` | 5.1.1 | ✅ |
-| `@asyncapi/avro-schema-parser` | 3.0.24 | ✅ |
-| `@asyncapi/bundler` | latest | ✅ |
-| `@asyncapi/cli` | latest | ✅ |
-| `@asyncapi/converter` | latest | ✅ |
-| `@asyncapi/diff` | latest | ✅ |
-| `@asyncapi/generator` | latest | ✅ |
-| `@asyncapi/generator-components` | 0.7.1 | ✅ |
-| `@asyncapi/generator-helpers` | 1.1.1 | ✅ |
-| `@asyncapi/generator-hooks` | latest | ✅ |
-| `@asyncapi/generator-react-sdk` | 1.1.3 | ✅ |
-| `@asyncapi/html-template` | latest | ✅ |
-| `@asyncapi/modelina` | 5.10.1 | ✅ |
-| `@asyncapi/modelina-cli` | latest | ✅ |
-| `@asyncapi/multi-parser` | latest | ✅ |
-| `@asyncapi/nunjucks-filters` | latest | ✅ |
-| `@asyncapi/openapi-schema-parser` | 3.0.24 | ✅ |
-| `@asyncapi/optimizer` | latest | ✅ |
-| `@asyncapi/parser` | latest | ✅ |
-| `@asyncapi/protobuf-schema-parser` | 3.7.0 | ✅ |
-| `@asyncapi/raml-dt-schema-parser` | latest | ✅ |
-| `@asyncapi/react-component` | 3.1.4 | ✅ |
-| `@asyncapi/specs` | 6.11.1 | ✅ |
-| `@asyncapi/studio` | latest | ✅ |
-| `asyncbox` | 6.3.4 | ✅ |
-| `asynchronous-local-storage` | 1.0.2 | ✅ |
-| `asynciterator` | 3.10.0 | ✅ |
-| `asynciterator.prototype` | 1.0.0 | ✅ |
-| `asynckit` | latest | ✅ |
-| `asynclist` | 0.0.3 | ✅ |
-| `asyncreduce` | 0.1.4 | ✅ |
-| `asyncro` | 3.0.0 | ✅ |
-| `asyncstorage-down` | 4.2.0 | ✅ |
-| `at-least-node` | latest | ✅ |
-| `at.js` | 1.5.4 | ✅ |
-| `athena-client` | 2.5.1 | ✅ |
-| `athena-express` | latest | ✅ |
-| `athena-express-plus` | 8.1.0 | ✅ |
-| `@atlantis-l/radix-tool` | 0.8.9 | ✅ |
-| `@atlas-engine/fullstack_server` | 15.1.4 | ✅ |
-| `@atlaskit/atlassian-context` | 1.0.0 | ✅ |
-| `@atlaskit/browser-apis` | 1.1.0 | ✅ |
-| `@atlaskit/feature-gate-js-client` | 6.0.0 | ✅ |
-| `@atlaskit/legacy-custom-icons` | 0.22.20 | ✅ |
-| `@atlaskit/people-teams-ui-public` | 5.1.2 | ✅ |
-| `@atlaskit/platform-feature-flags-react` | latest | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop` | latest | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-auto-scroll` | 3.0.0 | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-flourish` | latest | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-hitbox` | 2.0.0 | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-live-region` | latest | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-autoscroll` | latest | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-migration` | latest | ✅ |
-| `@atlaskit/pragmatic-drag-and-drop-react-drop-indicator` | 4.1.0 | ✅ |
-| `@atlaskit/teams-avatar` | 3.1.2 | ✅ |
-| `@atlaskit/tmp-editor-statsig` | latest | ✅ |
-| `@atlaspack/rust` | 3.30.0 | ✅ |
-| `atlassian-jwt` | 2.0.3 | ✅ |
-| `atlassian-openapi` | 1.0.21 | ✅ |
-| `@atlassian-test-staging/test` | 49.4.12467 | ✅ |
-| `@atlassian/atlassian-openapi` | 1.0.6 | ✅ |
-| `atmosphere.js` | 5.0.38 | ✅ |
-| `atoa` | 1.0.0 | ✅ |
-| `atob-lite` | 2.0.0 | ✅ |
-| `atomic-batcher` | 1.0.2 | ✅ |
-| `atomic-sleep` | 1.0.0 | ✅ |
-| `atomically` | latest | ✅ |
-| `atomico` | 2.2.0 | ✅ |
-| `@atomist/sdm` | 2.1.6 | ✅ |
-| `@atomist/slack-messages` | latest | ✅ |
-| `@atproto/api` | 0.20.34 | ✅ |
-| `@atproto/common` | 0.7.2 | ✅ |
-| `@atproto/common-web` | 0.5.6 | ✅ |
-| `@atproto/crypto` | 0.5.4 | ✅ |
-| `@atproto/lexicon` | latest | ✅ |
-| `@atproto/pds` | 0.5.21 | ✅ |
-| `@atproto/syntax` | latest | ✅ |
-| `@atproto/xrpc` | latest | ✅ |
-| `attach-ware` | 3.0.0 | ✅ |
-| `attempt-x` | 1.1.3 | ✅ |
-| `attr-accept` | latest | ✅ |
-| `attributes-parser` | 2.2.3 | ✅ |
-| `aud` | latest | ✅ |
-| `audio-buffer` | 7.3.2 | ✅ |
-| `audio-context-polyfill` | 1.0.0 | ✅ |
-| `audio-decode` | 3.11.4 | ✅ |
-| `audio-extensions` | 0.0.0 | ✅ |
-| `audio-format` | 2.3.2 | ✅ |
-| `audio-recorder-polyfill` | latest | ✅ |
-| `audio-type` | 2.4.2 | ✅ |
-| `audiobuffer-to-wav` | latest | ✅ |
-| `audiomotion-analyzer` | 4.5.4 | ✅ |
-| `audiosprite` | 0.7.2 | ✅ |
-| `audit` | 0.0.6 | ✅ |
-| `audit-ci` | 7.1.0 | ✅ |
-| `audit-resolve-core` | 3.0.0-3 | ✅ |
-| `auditjs` | latest | ✅ |
-| `@augment-vir/assert` | latest | ✅ |
-| `@augment-vir/common` | latest | ✅ |
-| `@augment-vir/core` | latest | ✅ |
-| `@augmentcode/auggie` | 0.32.0 | ✅ |
-| `aurelia-binding` | latest | ✅ |
-| `aurelia-bootstrapper` | 2.4.1 | ✅ |
-| `aurelia-dependency-injection` | 1.6.1 | ✅ |
-| `aurelia-event-aggregator` | 1.0.3 | ✅ |
-| `aurelia-fetch-client` | 1.8.2 | ✅ |
-| `aurelia-framework` | 1.4.1 | ✅ |
-| `aurelia-history` | 1.2.1 | ✅ |
-| `aurelia-history-browser` | 1.4.0 | ✅ |
-| `aurelia-hot-module-reload` | 0.3.0 | ✅ |
-| `aurelia-loader` | 1.0.2 | ✅ |
-| `aurelia-loader-webpack` | 2.2.5 | ✅ |
-| `aurelia-logging` | 1.5.2 | ✅ |
-| `aurelia-logging-console` | 1.1.1 | ✅ |
-| `aurelia-metadata` | 1.0.8 | ✅ |
-| `aurelia-pal` | 1.8.2 | ✅ |
-| `aurelia-pal-browser` | 1.8.1 | ✅ |
-| `aurelia-path` | 1.1.8 | ✅ |
-| `aurelia-polyfills` | 1.3.4 | ✅ |
-| `aurelia-route-recognizer` | 1.3.2 | ✅ |
-| `aurelia-router` | 1.7.1 | ✅ |
-| `aurelia-task-queue` | 1.3.3 | ✅ |
-| `aurelia-templating` | 1.11.1 | ✅ |
-| `aurelia-templating-binding` | 1.6.0 | ✅ |
-| `aurelia-templating-resources` | 1.15.1 | ✅ |
-| `aurelia-templating-router` | 1.5.0 | ✅ |
-| `aurelia-webpack-plugin` | 5.0.6 | ✅ |
-| `@aurodesignsystem/auro-library` | 5.13.1 | ✅ |
-| `@aurodesignsystem/design-tokens` | latest | ✅ |
-| `@aurodesignsystem/webcorestylesheets` | latest | ✅ |
-| `auth-astro` | 4.2.0 | ✅ |
-| `auth-header` | 1.0.0 | ✅ |
-| `@auth/core` | 0.34.3 | ✅ |
-| `@auth/drizzle-adapter` | 1.11.3 | ✅ |
-| `@auth/mongodb-adapter` | latest | ✅ |
-| `@auth/prisma-adapter` | 2.11.3 | ✅ |
-| `@auth/supabase-adapter` | 1.11.2 | ✅ |
-| `@auth/sveltekit` | 1.11.2 | ✅ |
-| `auth0-deploy-cli` | 8.40.0 | ✅ |
-| `auth0-id-generator` | latest | ✅ |
-| `auth0-js` | 10.2.0 | ✅ |
-| `auth0-lock` | latest | ✅ |
-| `auth0-password-policies` | 3.1.0 | ✅ |
-| `@auth0/angular-jwt` | 5.2.0 | ✅ |
-| `@auth0/auth0-angular` | latest | ✅ |
-| `@auth0/auth0-react` | 2.20.0 | ✅ |
-| `@auth0/auth0-spa-js` | 2.22.0 | ✅ |
-| `@auth0/auth0-vue` | latest | ✅ |
-| `@auth0/s3` | 1.0.1 | ✅ |
-| `@auth0/thumbprint` | latest | ✅ |
-| `@auth0/xmldom` | latest | ✅ |
-| `authdog` | 0.1.1 | ✅ |
-| `@authenio/samlify-node-xmllint` | 2.0.0 | ✅ |
-| `@authenio/xml-encryption` | 2.0.2 | ✅ |
-| `author-regex` | 1.0.0 | ✅ |
-| `authorize-ios` | 1.2.1 | ✅ |
-| `authorizenet` | 1.0.10 | ✅ |
-| `authy` | latest | ✅ |
-| `@authzed/authzed-node` | 1.6.1 | ✅ |
-| `auto` | latest | ✅ |
-| `auto-bind` | latest | ✅ |
-| `auto-bind-inheritance` | 1.0.6 | ✅ |
-| `@auto-canary/conventional-commits` | 8.1.0-canary.789.10408.0 | ✅ |
-| `@auto-canary/crates` | 8.1.0-canary.789.10408.0 | ✅ |
-| `auto-changelog` | 2.6.0 | ✅ |
-| `auto-config-loader` | latest | ✅ |
-| `auto-console-group` | latest | ✅ |
-| `@auto-it/bot-list` | latest | ✅ |
-| `@auto-it/conventional-commits` | 11.3.6 | ✅ |
-| `@auto-it/core` | latest | ✅ |
-| `@auto-it/first-time-contributor` | 11.3.6 | ✅ |
-| `@auto-it/git-tag` | 11.3.6 | ✅ |
-| `@auto-it/npm` | 11.3.6 | ✅ |
-| `@auto-it/package-json-utils` | 11.3.6 | ✅ |
-| `@auto-it/released` | 11.3.6 | ✅ |
-| `@auto-it/slack` | latest | ✅ |
-| `@auto-it/version-file` | 11.3.6 | ✅ |
-| `auto-launch` | latest | ✅ |
-| `auto-parse` | 2.5.0 | ✅ |
-| `auto-text-size` | latest | ✅ |
-| `autobind-decorator` | latest | ✅ |
-| `@autoblocks/client` | 0.0.103 | ✅ |
-| `autocannon` | 8.0.0 | ✅ |
-| `autocomplete.js` | 0.38.1 | ✅ |
-| `autocreate` | 1.2.0 | ✅ |
-| `autod` | 3.1.2 | ✅ |
-| `autodll-webpack-plugin` | latest | ✅ |
-| `autoevals` | 0.3.0 | ✅ |
-| `autolinker` | 4.1.5 | ✅ |
-| `@automapper/classes` | 8.8.1 | ✅ |
-| `@automapper/core` | latest | ✅ |
-| `@automapper/nestjs` | latest | ✅ |
-| `@automapper/pojos` | latest | ✅ |
-| `@automapper/types` | 6.3.1 | ✅ |
-| `automatic-semicolon-insertion` | 3.0.6 | ✅ |
-| `automation-events` | 8.0.1 | ✅ |
-| `@automerge/automerge` | 3.3.2 | ✅ |
-| `@automock/adapters.nestjs` | 2.1.0 | ✅ |
-| `@automock/common` | latest | ✅ |
-| `@automock/core` | 2.1.0 | ✅ |
-| `@automock/jest` | latest | ✅ |
-| `@automock/types` | 2.0.1 | ✅ |
-| `autonumeric` | 4.10.10 | ✅ |
-| `autoprefixer` | latest | ✅ |
-| `autoprefixer-core` | 6.0.1 | ✅ |
-| `autoprefixer-stylus` | 1.0.0 | ✅ |
-| `autoprops` | 4.0.2 | ✅ |
-| `autorest` | 3.8.0 | ✅ |
-| `@autorest/codemodel` | 4.20.1 | ✅ |
-| `@autorest/core` | 3.10.9 | ✅ |
-| `@autorest/csharp` | 3.0.0-beta.20251203.1 | ✅ |
-| `@autorest/extension-base` | 3.6.1 | ✅ |
-| `@autorest/modelerfour` | 4.27.3 | ✅ |
-| `@autorest/openapi-to-typespec` | 0.11.14 | ✅ |
-| `@autorest/schemas` | 1.3.5 | ✅ |
-| `autosize` | 6.0.1 | ✅ |
-| `autosuggest-highlight` | latest | ✅ |
-| `@autotelic/fastify-opentelemetry` | 0.23.0 | ✅ |
-| `autoYr` | latest | ✅ |
-| `ava` | 8.0.1 | ✅ |
-| `ava-files` | latest | ✅ |
-| `ava-init` | latest | ✅ |
-| `@ava/babel` | 2.0.0 | ✅ |
-| `@ava/babel-plugin-throws-helper` | 4.0.0 | ✅ |
-| `@ava/babel-preset-stage-4` | 4.0.0 | ✅ |
-| `@ava/babel-preset-transform-test-files` | 6.0.0 | ✅ |
-| `@ava/pretty-format` | 1.1.0 | ✅ |
-| `@ava/require-precompiled` | 1.0.0 | ✅ |
-| `@ava/typescript` | latest | ✅ |
-| `@ava/write-file-atomic` | latest | ✅ |
-| `available-typed-arrays` | latest | ✅ |
-| `avalanche` | 3.16.0 | ✅ |
-| `avatax` | 26.6.0 | ✅ |
-| `avo` | 3.5.0 | ✅ |
-| `avo-inspector` | 3.2.0 | ✅ |
-| `avro-js` | latest | ✅ |
-| `avro-schema-registry` | latest | ✅ |
-| `avsc` | 5.7.9 | ✅ |
-| `avsdf-base` | 1.0.0 | ✅ |
-| `avvio` | latest | ✅ |
-| `@aw-web-design/x-default-browser` | 1.4.126 | ✅ |
-| `await-busboy` | 1.0.3 | ✅ |
-| `await-event` | 2.1.0 | ✅ |
-| `await-event-emitter` | 2.0.2 | ✅ |
-| `await-first` | latest | ✅ |
-| `await-handler` | latest | ✅ |
-| `await-lock` | 3.0.0 | ✅ |
-| `await-semaphore` | 0.1.3 | ✅ |
-| `await-spawn` | 4.0.2 | ✅ |
-| `await-timeout` | latest | ✅ |
-| `await-to-js` | 3.0.0 | ✅ |
-| `awaitqueue` | 3.3.1 | ✅ |
-| `awesome-ajv-errors` | latest | ✅ |
-| `awesome-bootstrap-checkbox` | 2.0.1 | ✅ |
-| `awesome-code-frame` | 1.1.0 | ✅ |
-| `@awesome-cordova-plugins/core` | latest | ✅ |
-| `@awesome-cordova-plugins/file` | 9.2.0 | ✅ |
-| `@awesome-cordova-plugins/file-opener` | 9.2.0 | ✅ |
-| `@awesome-cordova-plugins/http` | 9.2.0 | ✅ |
-| `@awesome-cordova-plugins/in-app-browser` | latest | ✅ |
-| `awesome-debounce-promise` | 2.1.0 | ✅ |
-| `awesome-imperative-promise` | 1.0.1 | ✅ |
-| `awesome-only-resolves-last-promise` | 1.0.3 | ✅ |
-| `awesome-phonenumber` | latest | ✅ |
-| `awesome-typescript-loader` | 5.2.1 | ✅ |
-| `awesomplete` | latest | ✅ |
-| `awilix` | 13.0.5 | ✅ |
-| `awilix-manager` | 7.0.0 | ✅ |
-| `aws-amplify` | 6.18.0 | ✅ |
-| `aws-amplify-react` | 5.1.43 | ✅ |
-| `@aws-amplify/adapter-nextjs` | 1.7.3 | ✅ |
-| `@aws-amplify/ai-constructs` | 1.6.2 | ✅ |
-| `@aws-amplify/amplify-app` | latest | ✅ |
-| `@aws-amplify/amplify-appsync-simulator` | latest | ✅ |
-| `@aws-amplify/amplify-category-analytics` | 5.0.47 | ✅ |
-| `@aws-amplify/amplify-category-api` | latest | ✅ |
-| `@aws-amplify/amplify-category-auth` | latest | ✅ |
-| `@aws-amplify/amplify-category-custom` | latest | ✅ |
-| `@aws-amplify/amplify-category-function` | latest | ✅ |
-| `@aws-amplify/amplify-category-geo` | latest | ✅ |
-| `@aws-amplify/amplify-category-hosting` | latest | ✅ |
-| `@aws-amplify/amplify-category-interactions` | latest | ✅ |
-| `@aws-amplify/amplify-category-notifications` | latest | ✅ |
-| `@aws-amplify/amplify-category-predictions` | latest | ✅ |
-| `@aws-amplify/amplify-category-storage` | latest | ✅ |
-| `@aws-amplify/amplify-cli-core` | 4.6.0 | ✅ |
-| `@aws-amplify/amplify-cli-logger` | 1.3.8 | ✅ |
-| `@aws-amplify/amplify-cli-shared-interfaces` | 1.2.6 | ✅ |
-| `@aws-amplify/amplify-console-hosting` | latest | ✅ |
-| `@aws-amplify/amplify-container-hosting` | latest | ✅ |
-| `@aws-amplify/amplify-dotnet-function-template-provider` | latest | ✅ |
-| `@aws-amplify/amplify-environment-parameters` | latest | ✅ |
-| `@aws-amplify/amplify-frontend-android` | latest | ✅ |
-| `@aws-amplify/amplify-frontend-flutter` | latest | ✅ |
-| `@aws-amplify/amplify-frontend-ios` | latest | ✅ |
-| `@aws-amplify/amplify-frontend-javascript` | latest | ✅ |
-| `@aws-amplify/amplify-function-plugin-interface` | 1.12.1 | ✅ |
-| `@aws-amplify/amplify-go-function-template-provider` | latest | ✅ |
-| `@aws-amplify/amplify-nodejs-function-template-provider` | latest | ✅ |
-| `@aws-amplify/amplify-opensearch-simulator` | latest | ✅ |
-| `@aws-amplify/amplify-prompts` | 2.8.7 | ✅ |
-| `@aws-amplify/amplify-provider-awscloudformation` | latest | ✅ |
-| `@aws-amplify/amplify-python-function-template-provider` | latest | ✅ |
-| `@aws-amplify/amplify-util-import` | latest | ✅ |
-| `@aws-amplify/amplify-util-mock` | latest | ✅ |
-| `@aws-amplify/amplify-util-uibuilder` | latest | ✅ |
-| `@aws-amplify/analytics` | 7.0.94 | ✅ |
-| `@aws-amplify/api` | 6.3.27 | ✅ |
-| `@aws-amplify/api-graphql` | 4.8.8 | ✅ |
-| `@aws-amplify/api-rest` | 4.6.4 | ✅ |
-| `@aws-amplify/appsync-modelgen-plugin` | 2.15.2 | ✅ |
-| `@aws-amplify/auth` | 6.20.0 | ✅ |
-| `@aws-amplify/auth-construct` | 1.11.2 | ✅ |
-| `@aws-amplify/auth-construct-alpha` | 0.6.1 | ✅ |
-| `@aws-amplify/backend` | latest | ✅ |
-| `@aws-amplify/backend-auth` | latest | ✅ |
-| `@aws-amplify/backend-cli` | 1.8.3 | ✅ |
-| `@aws-amplify/backend-data` | latest | ✅ |
-| `@aws-amplify/backend-deployer` | latest | ✅ |
-| `@aws-amplify/backend-function` | latest | ✅ |
-| `@aws-amplify/backend-output-schemas` | 1.8.0 | ✅ |
-| `@aws-amplify/backend-output-storage` | latest | ✅ |
-| `@aws-amplify/backend-secret` | 1.4.2 | ✅ |
-| `@aws-amplify/backend-storage` | latest | ✅ |
-| `@aws-amplify/cache` | latest | ✅ |
-| `@aws-amplify/cli` | 14.5.1 | ✅ |
-| `@aws-amplify/cli-core` | latest | ✅ |
-| `@aws-amplify/cli-extensibility-helper` | latest | ✅ |
-| `@aws-amplify/cli-internal` | latest | ✅ |
-| `@aws-amplify/client-config` | 1.10.2 | ✅ |
-| `@aws-amplify/codegen-ui` | 2.20.6 | ✅ |
-| `@aws-amplify/codegen-ui-react` | 2.20.6 | ✅ |
-| `@aws-amplify/core` | 6.16.4 | ✅ |
-| `@aws-amplify/data-construct` | 1.16.2 | ✅ |
-| `@aws-amplify/data-schema` | 1.26.0 | ✅ |
-| `@aws-amplify/data-schema-types` | 1.2.1 | ✅ |
-| `@aws-amplify/datastore` | 5.1.9 | ✅ |
-| `@aws-amplify/deployed-backend-client` | 1.8.2 | ✅ |
-| `@aws-amplify/form-generator` | 1.2.7 | ✅ |
-| `@aws-amplify/function-construct-alpha` | 0.2.1 | ✅ |
-| `@aws-amplify/geo` | 3.0.94 | ✅ |
-| `@aws-amplify/graphql-api-construct` | latest | ✅ |
-| `@aws-amplify/graphql-auth-transformer` | 4.2.9 | ✅ |
-| `@aws-amplify/graphql-default-value-transformer` | latest | ✅ |
-| `@aws-amplify/graphql-directives` | 2.8.0 | ✅ |
-| `@aws-amplify/graphql-docs-generator` | 4.2.1 | ✅ |
-| `@aws-amplify/graphql-function-transformer` | 3.1.20 | ✅ |
-| `@aws-amplify/graphql-generator` | 0.5.3 | ✅ |
-| `@aws-amplify/graphql-http-transformer` | 3.0.23 | ✅ |
-| `@aws-amplify/graphql-index-transformer` | 3.1.3 | ✅ |
-| `@aws-amplify/graphql-maps-to-transformer` | 4.0.23 | ✅ |
-| `@aws-amplify/graphql-model-transformer` | 3.5.0 | ✅ |
-| `@aws-amplify/graphql-predictions-transformer` | 3.0.23 | ✅ |
-| `@aws-amplify/graphql-relational-transformer` | 3.1.15 | ✅ |
-| `@aws-amplify/graphql-schema-generator` | 0.11.16 | ✅ |
-| `@aws-amplify/graphql-searchable-transformer` | 3.1.4 | ✅ |
-| `@aws-amplify/graphql-sql-transformer` | 0.4.22 | ✅ |
-| `@aws-amplify/graphql-transformer` | latest | ✅ |
-| `@aws-amplify/graphql-transformer-core` | 3.6.1 | ✅ |
-| `@aws-amplify/graphql-transformer-interfaces` | 4.4.0 | ✅ |
-| `@aws-amplify/graphql-transformer-migrator` | latest | ✅ |
-| `@aws-amplify/graphql-types-generator` | 3.6.0 | ✅ |
-| `@aws-amplify/interactions` | latest | ✅ |
-| `@aws-amplify/model-generator` | 1.2.3 | ✅ |
-| `@aws-amplify/notifications` | 2.0.94 | ✅ |
-| `@aws-amplify/platform-core` | 1.11.1 | ✅ |
-| `@aws-amplify/plugin-types` | 1.12.1 | ✅ |
-| `@aws-amplify/predictions` | 6.1.73 | ✅ |
-| `@aws-amplify/pubsub` | latest | ✅ |
-| `@aws-amplify/react-native` | 1.3.3 | ✅ |
-| `@aws-amplify/rtn-push-notification` | 1.3.1 | ✅ |
-| `@aws-amplify/sandbox` | 2.2.1 | ✅ |
-| `@aws-amplify/schema-generator` | 1.4.1 | ✅ |
-| `@aws-amplify/storage` | 6.16.0 | ✅ |
-| `@aws-amplify/storage-construct-alpha` | 0.2.3 | ✅ |
-| `@aws-amplify/ui` | latest | ✅ |
-| `@aws-amplify/ui-angular` | latest | ✅ |
-| `@aws-amplify/ui-components` | latest | ✅ |
-| `@aws-amplify/ui-react` | 6.15.4 | ✅ |
-| `@aws-amplify/ui-react-core` | 3.6.4 | ✅ |
-| `@aws-amplify/ui-react-core-notifications` | 2.3.4 | ✅ |
-| `@aws-amplify/ui-react-liveness` | 3.6.7 | ✅ |
-| `@aws-amplify/ui-react-native` | 2.7.4 | ✅ |
-| `@aws-amplify/ui-react-storage` | 3.17.3 | ✅ |
-| `@aws-amplify/ui-vue` | latest | ✅ |
-| `@aws-amplify/xr` | 4.0.15 | ✅ |
-| `aws-api-gateway-client` | 0.3.7 | ✅ |
-| `aws-appsync` | 4.1.10 | ✅ |
-| `aws-appsync-auth-link` | 4.0.2 | ✅ |
-| `aws-appsync-subscription-link` | latest | ✅ |
-| `@aws-appsync/eslint-plugin` | 2.0.2 | ✅ |
-| `@aws-appsync/utils` | latest | ✅ |
-| `aws-arn-parser` | latest | ✅ |
-| `aws-cdk` | latest | ✅ |
-| `aws-cdk-github-oidc` | 4.2.5 | ✅ |
-| `aws-cdk-lib` | 2.262.2 | ✅ |
-| `aws-cdk-local` | 3.0.4 | ✅ |
-| `@aws-cdk/assert` | latest | ✅ |
-| `@aws-cdk/asset-awscli-v1` | latest | ✅ |
-| `@aws-cdk/asset-kubectl-v20` | latest | ✅ |
-| `@aws-cdk/asset-node-proxy-agent-v5` | 2.0.166 | ✅ |
-| `@aws-cdk/asset-node-proxy-agent-v6` | latest | ✅ |
-| `@aws-cdk/assets` | 1.203.0 | ✅ |
-| `@aws-cdk/aws-acmpca` | latest | ✅ |
-| `@aws-cdk/aws-amplify-alpha` | latest | ✅ |
-| `@aws-cdk/aws-apigateway` | latest | ✅ |
-| `@aws-cdk/aws-apigatewayv2` | latest | ✅ |
-| `@aws-cdk/aws-apigatewayv2-alpha` | 2.114.1-alpha.0 | ✅ |
-| `@aws-cdk/aws-apigatewayv2-authorizers-alpha` | latest | ✅ |
-| `@aws-cdk/aws-apigatewayv2-integrations-alpha` | latest | ✅ |
-| `@aws-cdk/aws-applicationautoscaling` | latest | ✅ |
-| `@aws-cdk/aws-apprunner-alpha` | 2.261.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-appsync` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-appsync-alpha` | 2.59.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-autoscaling` | latest | ✅ |
-| `@aws-cdk/aws-autoscaling-common` | latest | ✅ |
-| `@aws-cdk/aws-autoscaling-hooktargets` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-batch` | latest | ✅ |
-| `@aws-cdk/aws-batch-alpha` | 2.95.1-alpha.0 | ✅ |
-| `@aws-cdk/aws-certificatemanager` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-cloudformation` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-cloudfront` | latest | ✅ |
-| `@aws-cdk/aws-cloudwatch` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-cloudwatch-actions` | 1.203.0 | ✅ |
-| `@aws-cdk/aws-codebuild` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-codecommit` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-codedeploy` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-codeguruprofiler` | latest | ✅ |
-| `@aws-cdk/aws-codepipeline` | latest | ✅ |
-| `@aws-cdk/aws-codepipeline-actions` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-codestarnotifications` | latest | ✅ |
-| `@aws-cdk/aws-cognito` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-cognito-identitypool-alpha` | latest | ✅ |
-| `@aws-cdk/aws-dynamodb` | latest | ✅ |
-| `@aws-cdk/aws-ec2` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-ecr` | latest | ✅ |
-| `@aws-cdk/aws-ecr-assets` | latest | ✅ |
-| `@aws-cdk/aws-ecs` | latest | ✅ |
-| `@aws-cdk/aws-efs` | latest | ✅ |
-| `@aws-cdk/aws-elasticloadbalancing` | latest | ✅ |
-| `@aws-cdk/aws-elasticloadbalancingv2` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-elasticsearch` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-events` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-events-targets` | latest | ✅ |
-| `@aws-cdk/aws-globalaccelerator` | latest | ✅ |
-| `@aws-cdk/aws-glue-alpha` | latest | ✅ |
-| `@aws-cdk/aws-iam` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-kinesis` | latest | ✅ |
-| `@aws-cdk/aws-kinesisfirehose` | latest | ✅ |
-| `@aws-cdk/aws-kinesisfirehose-alpha` | 2.186.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-kinesisfirehose-destinations-alpha` | 2.186.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-kms` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-lambda` | latest | ✅ |
-| `@aws-cdk/aws-lambda-event-sources` | 1.203.0 | ✅ |
-| `@aws-cdk/aws-lambda-go-alpha` | 2.261.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-lambda-python-alpha` | 2.261.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-location` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-logs` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-rds` | latest | ✅ |
-| `@aws-cdk/aws-redshift-alpha` | 2.261.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-route53` | latest | ✅ |
-| `@aws-cdk/aws-route53-targets` | latest | ✅ |
-| `@aws-cdk/aws-s3` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-s3-assets` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-s3-notifications` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-sam` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-scheduler-alpha` | 2.186.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-scheduler-targets-alpha` | 2.186.0-alpha.0 | ✅ |
-| `@aws-cdk/aws-secretsmanager` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-service-spec` | 0.1.194 | ✅ |
-| `@aws-cdk/aws-servicecatalog` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-servicediscovery` | latest | ✅ |
-| `@aws-cdk/aws-signer` | latest | ✅ |
-| `@aws-cdk/aws-sns` | latest | ✅ |
-| `@aws-cdk/aws-sns-subscriptions` | latest | ✅ |
-| `@aws-cdk/aws-sqs` | latest | ✅ |
-| `@aws-cdk/aws-ssm` | 1.204.0 | ✅ |
-| `@aws-cdk/aws-stepfunctions` | latest | ✅ |
-| `@aws-cdk/cdk-assets-lib` | 1.4.13 | ✅ |
-| `@aws-cdk/cfnspec` | 2.105.0-alpha.0 | ✅ |
-| `@aws-cdk/cli-plugin-contract` | 2.182.2 | ✅ |
-| `@aws-cdk/cloud-assembly-schema` | latest | ✅ |
-| `@aws-cdk/cloudformation-diff` | latest | ✅ |
-| `@aws-cdk/core` | 1.204.0 | ✅ |
-| `@aws-cdk/custom-resources` | latest | ✅ |
-| `@aws-cdk/cx-api` | 2.261.0 | ✅ |
-| `@aws-cdk/integ-runner` | 2.203.0 | ✅ |
-| `@aws-cdk/integ-tests-alpha` | 2.261.0-alpha.0 | ✅ |
-| `@aws-cdk/lambda-layer-awscli` | 1.204.0 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v23` | 2.0.8 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v24` | 2.0.242 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v26` | 2.1.0 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v27` | 2.1.0 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v28` | 2.2.1 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v29` | 2.1.1 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v30` | 2.0.4 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v31` | 2.1.0 | ✅ |
-| `@aws-cdk/lambda-layer-kubectl-v32` | 2.1.0 | ✅ |
-| `@aws-cdk/region-info` | 2.261.0 | ✅ |
-| `@aws-cdk/service-spec-types` | 0.0.260 | ✅ |
-| `@aws-cdk/toolkit-lib` | latest | ✅ |
-| `aws-cloudfront-sign` | 3.0.2 | ✅ |
-| `aws-cron-parser` | latest | ✅ |
-| `@aws-crypto/branch-keystore-node` | 5.0.0 | ✅ |
-| `@aws-crypto/cache-material` | 5.0.0 | ✅ |
-| `@aws-crypto/caching-materials-manager-node` | 5.0.0 | ✅ |
-| `@aws-crypto/client-node` | 5.0.0 | ✅ |
-| `@aws-crypto/crc32` | latest | ✅ |
-| `@aws-crypto/crc32c` | latest | ✅ |
-| `@aws-crypto/decrypt-node` | latest | ✅ |
-| `@aws-crypto/encrypt-node` | 5.0.0 | ✅ |
-| `@aws-crypto/hkdf-node` | 5.0.0 | ✅ |
-| `@aws-crypto/ie11-detection` | latest | ✅ |
-| `@aws-crypto/kdf-ctr-mode-node` | 5.0.0 | ✅ |
-| `@aws-crypto/kms-keyring` | 5.0.0 | ✅ |
-| `@aws-crypto/kms-keyring-node` | 5.0.0 | ✅ |
-| `@aws-crypto/material-management` | latest | ✅ |
-| `@aws-crypto/material-management-node` | 5.0.0 | ✅ |
-| `@aws-crypto/raw-aes-keyring-node` | 5.0.0 | ✅ |
-| `@aws-crypto/raw-keyring` | 5.0.0 | ✅ |
-| `@aws-crypto/raw-rsa-keyring-node` | 5.0.0 | ✅ |
-| `@aws-crypto/serialize` | latest | ✅ |
-| `@aws-crypto/sha1-browser` | latest | ✅ |
-| `@aws-crypto/sha256-browser` | latest | ✅ |
-| `@aws-crypto/sha256-js` | latest | ✅ |
-| `@aws-crypto/sha256-universal` | 5.2.0 | ✅ |
-| `@aws-crypto/supports-web-crypto` | latest | ✅ |
-| `@aws-crypto/util` | latest | ✅ |
-| `aws-dynamodb-local` | 0.0.14 | ✅ |
-| `aws-elasticsearch-connector` | latest | ✅ |
-| `aws-embedded-metrics` | 4.2.1 | ✅ |
-| `aws-info` | 1.3.0 | ✅ |
-| `aws-iot-device-sdk` | 2.2.16 | ✅ |
-| `aws-iot-device-sdk-v2` | 1.27.0 | ✅ |
-| `aws-jwt-verify` | latest | ✅ |
-| `aws-kinesis-agg` | 4.2.8 | ✅ |
-| `aws-lambda` | 1.0.7 | ✅ |
-| `aws-lambda-graphql` | 1.0.0-alpha.24 | ✅ |
-| `aws-lambda-mock-context` | latest | ✅ |
-| `@aws-lambda-powertools/batch` | 2.34.0 | ✅ |
-| `@aws-lambda-powertools/commons` | 2.33.1 | ✅ |
-| `@aws-lambda-powertools/idempotency` | 2.33.1 | ✅ |
-| `@aws-lambda-powertools/jmespath` | latest | ✅ |
-| `@aws-lambda-powertools/logger` | latest | ✅ |
-| `@aws-lambda-powertools/metrics` | 2.34.0 | ✅ |
-| `@aws-lambda-powertools/parameters` | 2.34.0 | ✅ |
-| `@aws-lambda-powertools/parser` | 2.34.0 | ✅ |
-| `@aws-lambda-powertools/tracer` | 2.34.0 | ✅ |
-| `aws-lambda-test-utils` | 1.3.0 | ✅ |
-| `@aws-lite/client` | 0.23.7 | ✅ |
-| `@aws-lite/s3` | 0.2.7 | ✅ |
-| `@aws-lite/ssm` | 0.2.5 | ✅ |
-| `aws-msk-iam-sasl-signer-js` | 1.0.3 | ✅ |
-| `aws-opensearch-connector` | 1.2.0 | ✅ |
-| `aws-param-store` | 3.2.0 | ✅ |
-| `aws-rum-web` | 3.1.0 | ✅ |
-| `aws-sdk` | 2.1693.0 | ✅ |
-| `aws-sdk-client-mock` | 4.1.0 | ✅ |
-| `aws-sdk-client-mock-jest` | latest | ✅ |
-| `aws-sdk-client-mock-vitest` | 7.1.0 | ✅ |
-| `aws-sdk-js-codemod` | 3.0.2 | ✅ |
-| `aws-sdk-mock` | 6.2.2 | ✅ |
-| `@aws-sdk/abort-controller` | latest | ✅ |
-| `@aws-sdk/body-checksum-browser` | latest | ✅ |
-| `@aws-sdk/body-checksum-node` | latest | ✅ |
-| `@aws-sdk/chunked-blob-reader` | 3.374.0 | ✅ |
-| `@aws-sdk/chunked-blob-reader-native` | 3.374.0 | ✅ |
-| `@aws-sdk/chunked-stream-reader-node` | latest | ✅ |
-| `@aws-sdk/client-accessanalyzer` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-account` | latest | ✅ |
-| `@aws-sdk/client-acm` | 3.1092.0 | ✅ |
-| `@aws-sdk/client-acm-pca` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-amp` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-amplify` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-amplifybackend` | latest | ✅ |
-| `@aws-sdk/client-amplifyuibuilder` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-api-gateway` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-apigatewaymanagementapi` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-apigatewayv2` | latest | ✅ |
-| `@aws-sdk/client-app-mesh` | latest | ✅ |
-| `@aws-sdk/client-appconfig` | latest | ✅ |
-| `@aws-sdk/client-appconfigdata` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-appflow` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-appintegrations` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-application-auto-scaling` | latest | ✅ |
-| `@aws-sdk/client-application-discovery-service` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-application-insights` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-applicationcostprofiler` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-apprunner` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-appstream` | latest | ✅ |
-| `@aws-sdk/client-appsync` | 3.1092.0 | ✅ |
-| `@aws-sdk/client-arc-zonal-shift` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-athena` | 3.1085.0 | ✅ |
-| `@aws-sdk/client-auditmanager` | latest | ✅ |
-| `@aws-sdk/client-auto-scaling` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-auto-scaling-plans` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-backup` | latest | ✅ |
-| `@aws-sdk/client-backup-gateway` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-batch` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-bedrock` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-bedrock-agent` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-bedrock-agent-runtime` | 3.1085.0 | ✅ |
-| `@aws-sdk/client-bedrock-agentcore` | 3.1090.0 | ✅ |
-| `@aws-sdk/client-bedrock-runtime` | 3.1091.0 | ✅ |
-| `@aws-sdk/client-billingconductor` | latest | ✅ |
-| `@aws-sdk/client-braket` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-budgets` | latest | ✅ |
-| `@aws-sdk/client-chime` | latest | ✅ |
-| `@aws-sdk/client-chime-sdk-identity` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-chime-sdk-media-pipelines` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-chime-sdk-meetings` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-chime-sdk-messaging` | 3.1093.0 | ✅ |
-| `@aws-sdk/client-chime-sdk-voice` | latest | ✅ |
-| `@aws-sdk/client-cleanrooms` | latest | ✅ |
-| `@aws-sdk/client-cloud9` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-cloudcontrol` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-clouddirectory` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-cloudformation` | 3.1078.0 | ✅ |
-| `@aws-sdk/client-cloudfront` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-cloudfront-keyvaluestore` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-cloudhsm` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-cloudhsm-v2` | latest | ✅ |
-| `@aws-sdk/client-cloudsearch` | latest | ✅ |
-| `@aws-sdk/client-cloudsearch-domain` | latest | ✅ |
-| `@aws-sdk/client-cloudtrail` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-cloudtrail-data` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-cloudwatch` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-cloudwatch-events` | latest | ✅ |
-| `@aws-sdk/client-cloudwatch-logs` | 3.1098.0 | ✅ |
-| `@aws-sdk/client-codeartifact` | latest | ✅ |
-| `@aws-sdk/client-codebuild` | latest | ✅ |
-| `@aws-sdk/client-codecatalyst` | latest | ✅ |
-| `@aws-sdk/client-codecommit` | latest | ✅ |
-| `@aws-sdk/client-codedeploy` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-codeguru-reviewer` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-codeguruprofiler` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-codepipeline` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-cognito-identity` | latest | ✅ |
-| `@aws-sdk/client-cognito-identity-provider` | latest | ✅ |
-| `@aws-sdk/client-cognito-sync` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-comprehend` | latest | ✅ |
-| `@aws-sdk/client-comprehendmedical` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-compute-optimizer` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-config-service` | latest | ✅ |
-| `@aws-sdk/client-connect` | latest | ✅ |
-| `@aws-sdk/client-connect-contact-lens` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-connectcampaigns` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-connectcases` | latest | ✅ |
-| `@aws-sdk/client-connectparticipant` | latest | ✅ |
-| `@aws-sdk/client-controltower` | latest | ✅ |
-| `@aws-sdk/client-cost-and-usage-report-service` | latest | ✅ |
-| `@aws-sdk/client-cost-explorer` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-customer-profiles` | latest | ✅ |
-| `@aws-sdk/client-data-pipeline` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-database-migration-service` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-databrew` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-dataexchange` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-datasync` | latest | ✅ |
-| `@aws-sdk/client-datazone` | 3.1090.0 | ✅ |
-| `@aws-sdk/client-dax` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-detective` | latest | ✅ |
-| `@aws-sdk/client-device-farm` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-devops-guru` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-direct-connect` | latest | ✅ |
-| `@aws-sdk/client-directory-service` | latest | ✅ |
-| `@aws-sdk/client-dlm` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-docdb` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-docdb-elastic` | latest | ✅ |
-| `@aws-sdk/client-drs` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-dynamodb` | latest | ✅ |
-| `@aws-sdk/client-dynamodb-streams` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-ebs` | latest | ✅ |
-| `@aws-sdk/client-ec2` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-ec2-instance-connect` | latest | ✅ |
-| `@aws-sdk/client-ecr` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-ecr-public` | latest | ✅ |
-| `@aws-sdk/client-ecs` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-efs` | latest | ✅ |
-| `@aws-sdk/client-eks` | latest | ✅ |
-| `@aws-sdk/client-elastic-beanstalk` | latest | ✅ |
-| `@aws-sdk/client-elastic-inference` | latest | ✅ |
-| `@aws-sdk/client-elastic-load-balancing` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-elastic-load-balancing-v2` | latest | ✅ |
-| `@aws-sdk/client-elastic-transcoder` | latest | ✅ |
-| `@aws-sdk/client-elasticache` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-elasticsearch-service` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-emr` | latest | ✅ |
-| `@aws-sdk/client-emr-containers` | latest | ✅ |
-| `@aws-sdk/client-emr-serverless` | latest | ✅ |
-| `@aws-sdk/client-eventbridge` | 3.1078.0 | ✅ |
-| `@aws-sdk/client-evidently` | latest | ✅ |
-| `@aws-sdk/client-finspace` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-finspace-data` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-firehose` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-fis` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-fms` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-forecast` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-forecastquery` | latest | ✅ |
-| `@aws-sdk/client-frauddetector` | latest | ✅ |
-| `@aws-sdk/client-fsx` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-gamelift` | latest | ✅ |
-| `@aws-sdk/client-geo-places` | 3.1089.0 | ✅ |
-| `@aws-sdk/client-glacier` | latest | ✅ |
-| `@aws-sdk/client-global-accelerator` | latest | ✅ |
-| `@aws-sdk/client-glue` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-grafana` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-greengrass` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-greengrassv2` | 3.1093.0 | ✅ |
-| `@aws-sdk/client-groundstation` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-guardduty` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-health` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-healthlake` | latest | ✅ |
-| `@aws-sdk/client-iam` | latest | ✅ |
-| `@aws-sdk/client-identitystore` | latest | ✅ |
-| `@aws-sdk/client-imagebuilder` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-inspector` | latest | ✅ |
-| `@aws-sdk/client-inspector2` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-iot` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-iot-1click-devices-service` | latest | ✅ |
-| `@aws-sdk/client-iot-1click-projects` | latest | ✅ |
-| `@aws-sdk/client-iot-data-plane` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-iot-events` | 3.1076.0 | ✅ |
-| `@aws-sdk/client-iot-events-data` | 3.1076.0 | ✅ |
-| `@aws-sdk/client-iot-jobs-data-plane` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-iot-wireless` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-iotanalytics` | 3.986.0 | ✅ |
-| `@aws-sdk/client-iotdeviceadvisor` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-iotfleethub` | 3.918.0 | ✅ |
-| `@aws-sdk/client-iotfleetwise` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-iotsecuretunneling` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-iotsitewise` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-iotthingsgraph` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-iottwinmaker` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-ivs` | latest | ✅ |
-| `@aws-sdk/client-ivschat` | latest | ✅ |
-| `@aws-sdk/client-kafka` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-kafkaconnect` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-kendra` | latest | ✅ |
-| `@aws-sdk/client-kendra-ranking` | latest | ✅ |
-| `@aws-sdk/client-keyspaces` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-kinesis` | 3.1078.0 | ✅ |
-| `@aws-sdk/client-kinesis-analytics` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-kinesis-analytics-v2` | latest | ✅ |
-| `@aws-sdk/client-kinesis-video` | latest | ✅ |
-| `@aws-sdk/client-kinesis-video-archived-media` | latest | ✅ |
-| `@aws-sdk/client-kinesis-video-media` | latest | ✅ |
-| `@aws-sdk/client-kinesis-video-signaling` | 3.1094.0 | ✅ |
-| `@aws-sdk/client-kinesis-video-webrtc-storage` | latest | ✅ |
-| `@aws-sdk/client-kms` | 3.1098.0 | ✅ |
-| `@aws-sdk/client-lakeformation` | latest | ✅ |
-| `@aws-sdk/client-lambda` | latest | ✅ |
-| `@aws-sdk/client-lex-model-building-service` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-lex-models-v2` | latest | ✅ |
-| `@aws-sdk/client-lex-runtime-service` | latest | ✅ |
-| `@aws-sdk/client-lex-runtime-v2` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-license-manager` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-license-manager-linux-subscriptions` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-license-manager-user-subscriptions` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-lightsail` | latest | ✅ |
-| `@aws-sdk/client-location` | 3.1092.0 | ✅ |
-| `@aws-sdk/client-lookoutequipment` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-lookoutmetrics` | latest | ✅ |
-| `@aws-sdk/client-lookoutvision` | 3.918.0 | ✅ |
-| `@aws-sdk/client-m2` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-machine-learning` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-macie` | 3.451.0 | ✅ |
-| `@aws-sdk/client-macie2` | 3.1085.0 | ✅ |
-| `@aws-sdk/client-managedblockchain` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-marketplace-agreement` | latest | ✅ |
-| `@aws-sdk/client-marketplace-catalog` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-marketplace-commerce-analytics` | latest | ✅ |
-| `@aws-sdk/client-marketplace-entitlement-service` | latest | ✅ |
-| `@aws-sdk/client-marketplace-metering` | latest | ✅ |
-| `@aws-sdk/client-mediaconnect` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-mediaconvert` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-medialive` | latest | ✅ |
-| `@aws-sdk/client-mediapackage` | latest | ✅ |
-| `@aws-sdk/client-mediapackage-vod` | latest | ✅ |
-| `@aws-sdk/client-mediastore` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-mediastore-data` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-mediatailor` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-memorydb` | latest | ✅ |
-| `@aws-sdk/client-mgn` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-migration-hub` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-migration-hub-refactor-spaces` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-migrationhub-config` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-migrationhuborchestrator` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-migrationhubstrategy` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-mq` | latest | ✅ |
-| `@aws-sdk/client-mturk` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-mwaa` | 3.1093.0 | ✅ |
-| `@aws-sdk/client-neptune` | latest | ✅ |
-| `@aws-sdk/client-network-firewall` | latest | ✅ |
-| `@aws-sdk/client-networkmanager` | latest | ✅ |
-| `@aws-sdk/client-oam` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-omics` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-opensearch` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-opensearchserverless` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-opsworks` | latest | ✅ |
-| `@aws-sdk/client-opsworkscm` | latest | ✅ |
-| `@aws-sdk/client-organizations` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-outposts` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-panorama` | 3.1076.0 | ✅ |
-| `@aws-sdk/client-personalize` | latest | ✅ |
-| `@aws-sdk/client-personalize-events` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-personalize-runtime` | 3.1094.0 | ✅ |
-| `@aws-sdk/client-pi` | latest | ✅ |
-| `@aws-sdk/client-pinpoint` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-pinpoint-email` | latest | ✅ |
-| `@aws-sdk/client-pinpoint-sms-voice` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-pinpoint-sms-voice-v2` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-pipes` | latest | ✅ |
-| `@aws-sdk/client-polly` | 3.1098.0 | ✅ |
-| `@aws-sdk/client-pricing` | latest | ✅ |
-| `@aws-sdk/client-privatenetworks` | latest | ✅ |
-| `@aws-sdk/client-proton` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-qldb` | latest | ✅ |
-| `@aws-sdk/client-qldb-session` | latest | ✅ |
-| `@aws-sdk/client-quicksight` | 3.1092.0 | ✅ |
-| `@aws-sdk/client-ram` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-rbin` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-rds` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-rds-data` | 3.1092.0 | ✅ |
-| `@aws-sdk/client-redshift` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-redshift-data` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-redshift-serverless` | latest | ✅ |
-| `@aws-sdk/client-rekognition` | 3.1092.0 | ✅ |
-| `@aws-sdk/client-rekognitionstreaming` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-resiliencehub` | latest | ✅ |
-| `@aws-sdk/client-resource-explorer-2` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-resource-groups` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-resource-groups-tagging-api` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-robomaker` | 3.918.0 | ✅ |
-| `@aws-sdk/client-rolesanywhere` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-route-53` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-route-53-domains` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-route53-recovery-cluster` | latest | ✅ |
-| `@aws-sdk/client-route53-recovery-control-config` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-route53-recovery-readiness` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-route53resolver` | latest | ✅ |
-| `@aws-sdk/client-rum` | latest | ✅ |
-| `@aws-sdk/client-s3` | 3.1098.0 | ✅ |
-| `@aws-sdk/client-s3-control` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-s3outposts` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-s3vectors` | latest | ✅ |
-| `@aws-sdk/client-sagemaker` | 3.1091.0 | ✅ |
-| `@aws-sdk/client-sagemaker-a2i-runtime` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-sagemaker-edge` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-sagemaker-featurestore-runtime` | latest | ✅ |
-| `@aws-sdk/client-sagemaker-geospatial` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-sagemaker-metrics` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-sagemaker-runtime` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-savingsplans` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-scheduler` | latest | ✅ |
-| `@aws-sdk/client-schemas` | latest | ✅ |
-| `@aws-sdk/client-securityhub` | latest | ✅ |
-| `@aws-sdk/client-securitylake` | latest | ✅ |
-| `@aws-sdk/client-serverlessapplicationrepository` | latest | ✅ |
-| `@aws-sdk/client-service-catalog` | 3.1088.0 | ✅ |
-| `@aws-sdk/client-service-catalog-appregistry` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-service-quotas` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-servicediscovery` | latest | ✅ |
-| `@aws-sdk/client-ses` | latest | ✅ |
-| `@aws-sdk/client-sesv2` | 3.1079.0 | ✅ |
-| `@aws-sdk/client-sfn` | latest | ✅ |
-| `@aws-sdk/client-shield` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-signer` | latest | ✅ |
-| `@aws-sdk/client-simspaceweaver` | 3.1076.0 | ✅ |
-| `@aws-sdk/client-sms` | 3.879.0 | ✅ |
-| `@aws-sdk/client-snow-device-management` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-snowball` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-sns` | latest | ✅ |
-| `@aws-sdk/client-sqs` | latest | ✅ |
-| `@aws-sdk/client-ssm` | latest | ✅ |
-| `@aws-sdk/client-ssm-contacts` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-ssm-incidents` | latest | ✅ |
-| `@aws-sdk/client-ssm-sap` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-sso` | latest | ✅ |
-| `@aws-sdk/client-sso-admin` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-sso-oidc` | latest | ✅ |
-| `@aws-sdk/client-storage-gateway` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-sts` | latest | ✅ |
-| `@aws-sdk/client-support` | latest | ✅ |
-| `@aws-sdk/client-support-app` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-swf` | latest | ✅ |
-| `@aws-sdk/client-synthetics` | 3.1095.0 | ✅ |
-| `@aws-sdk/client-textract` | 3.1085.0 | ✅ |
-| `@aws-sdk/client-timestream-query` | latest | ✅ |
-| `@aws-sdk/client-timestream-write` | latest | ✅ |
-| `@aws-sdk/client-tnb` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-transcribe` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-transcribe-streaming` | latest | ✅ |
-| `@aws-sdk/client-transfer` | 3.1087.0 | ✅ |
-| `@aws-sdk/client-translate` | latest | ✅ |
-| `@aws-sdk/client-verifiedpermissions` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-voice-id` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-waf` | latest | ✅ |
-| `@aws-sdk/client-waf-regional` | latest | ✅ |
-| `@aws-sdk/client-wafv2` | 3.1086.0 | ✅ |
-| `@aws-sdk/client-wellarchitected` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-wisdom` | 3.1083.0 | ✅ |
-| `@aws-sdk/client-workdocs` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-worklink` | 3.658.1 | ✅ |
-| `@aws-sdk/client-workmail` | latest | ✅ |
-| `@aws-sdk/client-workmailmessageflow` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-workspaces` | 3.1081.0 | ✅ |
-| `@aws-sdk/client-workspaces-web` | 3.1080.0 | ✅ |
-| `@aws-sdk/client-xray` | 3.1087.0 | ✅ |
-| `@aws-sdk/cloudfront-signer` | latest | ✅ |
-| `@aws-sdk/config-resolver` | latest | ✅ |
-| `@aws-sdk/core` | latest | ✅ |
-| `@aws-sdk/crc64-nvme-crt` | latest | ✅ |
-| `@aws-sdk/credential-provider-cognito-identity` | latest | ✅ |
-| `@aws-sdk/credential-provider-env` | latest | ✅ |
-| `@aws-sdk/credential-provider-http` | latest | ✅ |
-| `@aws-sdk/credential-provider-imds` | latest | ✅ |
-| `@aws-sdk/credential-provider-ini` | latest | ✅ |
-| `@aws-sdk/credential-provider-node` | latest | ✅ |
-| `@aws-sdk/credential-provider-process` | latest | ✅ |
-| `@aws-sdk/credential-provider-sso` | latest | ✅ |
-| `@aws-sdk/credential-provider-web-identity` | latest | ✅ |
-| `@aws-sdk/credential-providers` | latest | ✅ |
-| `@aws-sdk/crt-loader` | 3.972.64 | ✅ |
-| `@aws-sdk/ec2-metadata-service` | latest | ✅ |
-| `@aws-sdk/endpoint-cache` | latest | ✅ |
-| `@aws-sdk/eventstream-codec` | 3.374.0 | ✅ |
-| `@aws-sdk/eventstream-handler-node` | 3.972.25 | ✅ |
-| `@aws-sdk/eventstream-marshaller` | 3.120.0 | ✅ |
-| `@aws-sdk/eventstream-serde-browser` | 3.374.0 | ✅ |
-| `@aws-sdk/eventstream-serde-config-resolver` | 3.374.0 | ✅ |
-| `@aws-sdk/eventstream-serde-node` | 3.374.0 | ✅ |
-| `@aws-sdk/eventstream-serde-universal` | 3.374.0 | ✅ |
-| `@aws-sdk/fetch-http-handler` | latest | ✅ |
-| `@aws-sdk/hash-blob-browser` | 3.374.0 | ✅ |
-| `@aws-sdk/hash-node` | latest | ✅ |
-| `@aws-sdk/hash-stream-node` | 3.374.0 | ✅ |
-| `@aws-sdk/invalid-dependency` | latest | ✅ |
-| `@aws-sdk/is-array-buffer` | latest | ✅ |
-| `@aws-sdk/lib-dynamodb` | latest | ✅ |
-| `@aws-sdk/lib-storage` | latest | ✅ |
-| `@aws-sdk/md5-js` | 3.374.0 | ✅ |
-| `@aws-sdk/middleware-apply-body-checksum` | 3.374.0 | ✅ |
-| `@aws-sdk/middleware-bucket-endpoint` | latest | ✅ |
-| `@aws-sdk/middleware-content-length` | latest | ✅ |
-| `@aws-sdk/middleware-endpoint` | 3.374.0 | ✅ |
-| `@aws-sdk/middleware-endpoint-discovery` | latest | ✅ |
-| `@aws-sdk/middleware-eventstream` | 3.972.21 | ✅ |
-| `@aws-sdk/middleware-expect-continue` | latest | ✅ |
-| `@aws-sdk/middleware-flexible-checksums` | latest | ✅ |
-| `@aws-sdk/middleware-header-default` | 3.110.0 | ✅ |
-| `@aws-sdk/middleware-host-header` | latest | ✅ |
-| `@aws-sdk/middleware-location-constraint` | latest | ✅ |
-| `@aws-sdk/middleware-logger` | latest | ✅ |
-| `@aws-sdk/middleware-recursion-detection` | latest | ✅ |
-| `@aws-sdk/middleware-retry` | latest | ✅ |
-| `@aws-sdk/middleware-sdk-api-gateway` | 3.972.21 | ✅ |
-| `@aws-sdk/middleware-sdk-ec2` | 3.972.41 | ✅ |
-| `@aws-sdk/middleware-sdk-glacier` | 3.972.22 | ✅ |
-| `@aws-sdk/middleware-sdk-machinelearning` | 3.972.21 | ✅ |
-| `@aws-sdk/middleware-sdk-rds` | 3.972.42 | ✅ |
-| `@aws-sdk/middleware-sdk-route53` | 3.972.19 | ✅ |
-| `@aws-sdk/middleware-sdk-s3` | latest | ✅ |
-| `@aws-sdk/middleware-sdk-s3-control` | 3.972.37 | ✅ |
-| `@aws-sdk/middleware-sdk-sqs` | latest | ✅ |
-| `@aws-sdk/middleware-sdk-sts` | latest | ✅ |
-| `@aws-sdk/middleware-sdk-transcribe-streaming` | 3.972.26 | ✅ |
-| `@aws-sdk/middleware-serde` | latest | ✅ |
-| `@aws-sdk/middleware-signing` | latest | ✅ |
-| `@aws-sdk/middleware-ssec` | latest | ✅ |
-| `@aws-sdk/middleware-stack` | latest | ✅ |
-| `@aws-sdk/middleware-user-agent` | latest | ✅ |
-| `@aws-sdk/middleware-websocket` | 3.972.36 | ✅ |
-| `@aws-sdk/nested-clients` | latest | ✅ |
-| `@aws-sdk/node-config-provider` | latest | ✅ |
-| `@aws-sdk/node-http-handler` | latest | ✅ |
-| `@aws-sdk/property-provider` | latest | ✅ |
-| `@aws-sdk/protocol-http` | latest | ✅ |
-| `@aws-sdk/querystring-builder` | latest | ✅ |
-| `@aws-sdk/querystring-parser` | latest | ✅ |
-| `@aws-sdk/rds-signer` | latest | ✅ |
-| `@aws-sdk/region-config-resolver` | latest | ✅ |
-| `@aws-sdk/s3-presigned-post` | latest | ✅ |
-| `@aws-sdk/s3-request-presigner` | 3.1097.0 | ✅ |
-| `@aws-sdk/service-error-classification` | latest | ✅ |
-| `@aws-sdk/sha256-tree-hash` | latest | ✅ |
-| `@aws-sdk/shared-ini-file-loader` | latest | ✅ |
-| `@aws-sdk/signature-v4` | latest | ✅ |
-| `@aws-sdk/signature-v4-crt` | 3.1092.0 | ✅ |
-| `@aws-sdk/signature-v4-multi-region` | latest | ✅ |
-| `@aws-sdk/signature-v4a` | 3.1082.0 | ✅ |
-| `@aws-sdk/smithy-client` | latest | ✅ |
-| `@aws-sdk/token-providers` | latest | ✅ |
-| `@aws-sdk/types` | latest | ✅ |
-| `@aws-sdk/url-parser` | latest | ✅ |
-| `@aws-sdk/url-parser-browser` | 3.1.0 | ✅ |
-| `@aws-sdk/url-parser-native` | latest | ✅ |
-| `@aws-sdk/url-parser-node` | latest | ✅ |
-| `@aws-sdk/util-arn-parser` | latest | ✅ |
-| `@aws-sdk/util-base64` | 3.374.0 | ✅ |
-| `@aws-sdk/util-base64-browser` | 3.209.0 | ✅ |
-| `@aws-sdk/util-base64-node` | 3.209.0 | ✅ |
-| `@aws-sdk/util-body-length-browser` | latest | ✅ |
-| `@aws-sdk/util-body-length-node` | latest | ✅ |
-| `@aws-sdk/util-buffer-from` | latest | ✅ |
-| `@aws-sdk/util-config-provider` | 3.374.0 | ✅ |
-| `@aws-sdk/util-create-request` | latest | ✅ |
-| `@aws-sdk/util-credentials` | 3.56.0 | ✅ |
-| `@aws-sdk/util-defaults-mode-browser` | 3.374.0 | ✅ |
-| `@aws-sdk/util-defaults-mode-node` | 3.374.0 | ✅ |
-| `@aws-sdk/util-dynamodb` | latest | ✅ |
-| `@aws-sdk/util-endpoints` | latest | ✅ |
-| `@aws-sdk/util-format-url` | latest | ✅ |
-| `@aws-sdk/util-hex-encoding` | latest | ✅ |
-| `@aws-sdk/util-locate-window` | latest | ✅ |
-| `@aws-sdk/util-middleware` | 3.374.0 | ✅ |
-| `@aws-sdk/util-retry` | 3.374.0 | ✅ |
-| `@aws-sdk/util-stream` | 3.374.0 | ✅ |
-| `@aws-sdk/util-stream-browser` | latest | ✅ |
-| `@aws-sdk/util-stream-node` | 3.374.0 | ✅ |
-| `@aws-sdk/util-uri-escape` | latest | ✅ |
-| `@aws-sdk/util-user-agent-browser` | latest | ✅ |
-| `@aws-sdk/util-user-agent-node` | latest | ✅ |
-| `@aws-sdk/util-utf8` | 3.374.0 | ✅ |
-| `@aws-sdk/util-utf8-browser` | latest | ✅ |
-| `@aws-sdk/util-utf8-node` | latest | ✅ |
-| `@aws-sdk/util-waiter` | 3.374.0 | ✅ |
-| `@aws-sdk/xhr-http-handler` | 3.1098.0 | ✅ |
-| `@aws-sdk/xml-builder` | latest | ✅ |
-| `aws-serverless-express` | 3.4.0 | ✅ |
-| `aws-ses-v2-local` | latest | ✅ |
-| `aws-sign` | latest | ✅ |
-| `aws-sign2` | latest | ✅ |
-| `aws-sigv4-fetch` | latest | ✅ |
-| `aws-sigv4-sign` | 1.2.1 | ✅ |
-| `@aws-solutions-constructs/aws-cloudfront-s3` | 2.103.0 | ✅ |
-| `@aws-solutions-constructs/core` | 2.103.0 | ✅ |
-| `@aws-solutions-constructs/resources` | 2.103.0 | ✅ |
-| `aws-ssl-profiles` | latest | ✅ |
-| `aws-xray-sdk` | latest | ✅ |
-| `aws-xray-sdk-core` | 3.12.0 | ✅ |
-| `aws-xray-sdk-express` | latest | ✅ |
-| `aws-xray-sdk-mysql` | latest | ✅ |
-| `aws-xray-sdk-postgres` | latest | ✅ |
-| `@aws/amazon-location-utilities-auth-helper` | 1.3.3 | ✅ |
-| `@aws/aws-distro-opentelemetry-node-autoinstrumentation` | 0.12.0 | ✅ |
-| `@aws/codecatalyst-adk` | 1.0.20 | ✅ |
-| `@aws/codecatalyst-adk-model-parser` | 1.0.20 | ✅ |
-| `@aws/codecatalyst-adk-utils` | 1.0.20 | ✅ |
-| `@aws/dynamodb-auto-marshaller` | 0.7.1 | ✅ |
-| `@aws/dynamodb-batch-iterator` | latest | ✅ |
-| `@aws/dynamodb-data-mapper` | latest | ✅ |
-| `@aws/dynamodb-data-mapper-annotations` | 0.7.3 | ✅ |
-| `@aws/dynamodb-data-marshaller` | latest | ✅ |
-| `@aws/dynamodb-expressions` | 0.7.3 | ✅ |
-| `@aws/dynamodb-query-iterator` | latest | ✅ |
-| `@aws/lambda-invoke-store` | latest | ✅ |
-| `aws4` | latest | ✅ |
-| `aws4-axios` | 3.4.0 | ✅ |
-| `aws4fetch` | 1.0.20 | ✅ |
-| `awscdk-resources-mongodbatlas` | 4.0.0 | ✅ |
-| `@awsui/components-react` | latest | ✅ |
-| `@ax-llm/ax` | 23.0.1 | ✅ |
-| `@axa-fr/oidc-client` | latest | ✅ |
-| `@axa-fr/oidc-client-service-worker` | latest | ✅ |
-| `axax` | 0.2.2 | ✅ |
-| `axe-core` | 4.12.1 | ✅ |
-| `@axe-core/cli` | latest | ✅ |
-| `@axe-core/puppeteer` | 4.12.1 | ✅ |
-| `@axe-core/react` | 4.12.1 | ✅ |
-| `@axe-core/watcher` | 4.5.0 | ✅ |
-| `@axe-core/webdriverio` | latest | ✅ |
-| `@axe-core/webdriverjs` | latest | ✅ |
-| `axe-html-reporter` | 2.2.11 | ✅ |
-| `axe-puppeteer` | 1.1.1 | ✅ |
-| `axe-reporter-html` | 2.0.0 | ✅ |
-| `axe-sarif-converter` | 3.1.0 | ✅ |
-| `@axelar-network/axelar-gmp-sdk-solidity` | 6.2.0 | ✅ |
-| `@axinom/mosaic-messages` | 0.67.0 | ✅ |
-| `@axiomhq/js` | 1.8.0 | ✅ |
-| `@axiomhq/logging` | 0.3.0 | ✅ |
-| `@axiomhq/pino` | latest | ✅ |
-| `@axiomhq/winston` | latest | ✅ |
-| `axios` | latest | ✅ |
-| `axios-auth-refresh` | 5.0.2 | ✅ |
-| `axios-better-stacktrace` | 2.1.7 | ✅ |
-| `axios-cache-adapter` | latest | ✅ |
-| `axios-cache-interceptor` | 1.12.0 | ✅ |
-| `axios-cached-dns-resolve` | 3.3.0 | ✅ |
-| `axios-case-converter` | 1.1.1 | ✅ |
-| `axios-concurrency` | 1.0.4 | ✅ |
-| `axios-cookiejar-support` | latest | ✅ |
-| `axios-curlirize` | latest | ✅ |
-| `axios-ddos-guard-bypass` | 1.0.3 | ✅ |
-| `axios-debug-log` | 1.0.0 | ✅ |
-| `axios-error` | 1.0.4 | ✅ |
-| `axios-extensions` | latest | ✅ |
-| `axios-hooks` | latest | ✅ |
-| `axios-http2-adapter` | 1.0.3 | ✅ |
-| `axios-https-proxy-fix` | 0.17.1 | ✅ |
-| `axios-jsonp` | 1.0.4 | ✅ |
-| `axios-logger` | 2.8.1 | ✅ |
-| `axios-mock-adapter` | latest | ✅ |
-| `axios-ntlm` | 1.4.6 | ✅ |
-| `axios-oauth-1.0a` | 0.4.1 | ✅ |
-| `axios-oauth-client` | latest | ✅ |
-| `axios-observable` | 2.1.0 | ✅ |
-| `axios-proxy-builder` | 0.1.2 | ✅ |
-| `axios-rate-limit` | 1.9.0 | ✅ |
-| `axios-retry` | latest | ✅ |
-| `axios-token-interceptor` | latest | ✅ |
-| `axobject-query` | latest | ✅ |
-| `azle` | 0.33.0 | ✅ |
-| `@azu/format-text` | latest | ✅ |
-| `@azu/style-format` | latest | ✅ |
-| `azure` | 2.3.1-preview | ✅ |
-| `azure-arm-authorization` | 8.3.1 | ✅ |
-| `azure-arm-batch` | 7.0.0 | ✅ |
-| `azure-arm-cdn` | 4.2.0 | ✅ |
-| `azure-arm-commerce` | 2.1.0 | ✅ |
-| `azure-arm-compute` | 10.0.0 | ✅ |
-| `azure-arm-datalake-analytics` | 3.1.0-preview | ✅ |
-| `azure-arm-datalake-store` | 3.1.2-preview | ✅ |
-| `azure-arm-devtestlabs` | 3.2.0 | ✅ |
-| `azure-arm-dns` | 3.2.0 | ✅ |
-| `azure-arm-hdinsight` | 0.13.0 | ✅ |
-| `azure-arm-hdinsight-jobs` | 0.1.1 | ✅ |
-| `azure-arm-insights` | 1.0.2-preview | ✅ |
-| `azure-arm-iothub` | 2.1.0 | ✅ |
-| `azure-arm-keyvault` | 1.2.0 | ✅ |
-| `azure-arm-network` | 13.0.0 | ✅ |
-| `azure-arm-notificationhubs` | 1.2.0 | ✅ |
-| `azure-arm-powerbiembedded` | 1.2.0-preview | ✅ |
-| `azure-arm-rediscache` | 3.0.0 | ✅ |
-| `azure-arm-resource` | 7.4.0 | ✅ |
-| `azure-arm-sb` | 3.2.0 | ✅ |
-| `azure-arm-servermanagement` | 1.1.0 | ✅ |
-| `azure-arm-servicefabric` | 2.1.0-preview | ✅ |
-| `azure-arm-storage` | 8.1.0 | ✅ |
-| `azure-arm-trafficmanager` | 4.1.0 | ✅ |
-| `azure-arm-website` | 5.7.0 | ✅ |
-| `azure-asm-compute` | 0.18.0 | ✅ |
-| `azure-asm-hdinsight` | 0.10.3 | ✅ |
-| `azure-asm-mgmt` | 0.10.2 | ✅ |
-| `azure-asm-network` | 0.13.1 | ✅ |
-| `azure-asm-sb` | 0.10.2 | ✅ |
-| `azure-asm-scheduler` | 0.10.2 | ✅ |
-| `azure-asm-sql` | 0.10.3 | ✅ |
-| `azure-asm-storage` | 0.12.1 | ✅ |
-| `azure-asm-store` | 0.10.2 | ✅ |
-| `azure-asm-subscription` | 0.11.0 | ✅ |
-| `azure-asm-trafficmanager` | 0.10.4 | ✅ |
-| `azure-asm-website` | 0.10.7 | ✅ |
-| `azure-batch` | 9.0.0 | ✅ |
-| `azure-common` | latest | ✅ |
-| `azure-devops-extension-api` | 5.275.0 | ✅ |
-| `azure-devops-extension-sdk` | 5.0.0 | ✅ |
-| `azure-devops-node-api` | 15.1.2 | ✅ |
-| `@azure-devops/mcp` | 2.8.1 | ✅ |
-| `azure-functions-core-tools` | latest | ✅ |
-| `azure-functions-ts-essentials` | 1.3.2 | ✅ |
-| `azure-gallery` | 2.0.0-pre.20 | ✅ |
-| `azure-graph` | 4.3.0 | ✅ |
-| `azure-iot-common` | 1.13.3 | ✅ |
-| `azure-iot-device` | 1.18.4 | ✅ |
-| `azure-iot-http-base` | 1.12.3 | ✅ |
-| `azure-keyvault` | 3.0.5 | ✅ |
-| `azure-kusto-data` | 7.2.0 | ✅ |
-| `azure-kusto-ingest` | latest | ✅ |
-| `azure-maps-control` | latest | ✅ |
-| `azure-monitoring` | 0.10.6 | ✅ |
-| `azure-pipelines-task-lib` | latest | ✅ |
-| `@azure-rest/ai-content-safety` | 1.0.1 | ✅ |
-| `@azure-rest/ai-document-intelligence` | latest | ✅ |
-| `@azure-rest/ai-inference` | 1.0.0-beta.6 | ✅ |
-| `@azure-rest/ai-translation-text` | latest | ✅ |
-| `@azure-rest/core-client` | latest | ✅ |
-| `azure-sb` | 0.11.2 | ✅ |
-| `azure-scheduler` | 0.10.4 | ✅ |
-| `azure-storage` | 2.10.7 | ✅ |
-| `@azure-tools/async-io` | 3.0.254 | ✅ |
-| `@azure-tools/azcopy-node` | 3.4.15 | ✅ |
-| `@azure-tools/codegen` | 2.10.1 | ✅ |
-| `@azure-tools/json` | latest | ✅ |
-| `@azure-tools/jsonschema` | 1.3.1 | ✅ |
-| `@azure-tools/openapi` | 3.6.1 | ✅ |
-| `@azure-tools/openapi-tools-common` | latest | ✅ |
-| `@azure-tools/spec-gen-sdk` | 0.9.7 | ✅ |
-| `@azure-tools/tasks` | 3.0.255 | ✅ |
-| `@azure-tools/test-recorder` | 3.5.2 | ✅ |
-| `@azure-tools/test-utils-vitest` | 1.0.0 | ✅ |
-| `@azure-tools/typespec-apiview` | latest | ✅ |
-| `@azure-tools/typespec-autorest` | 0.70.0 | ✅ |
-| `@azure-tools/typespec-azure-core` | 0.70.0 | ✅ |
-| `@azure-tools/typespec-azure-portal-core` | latest | ✅ |
-| `@azure-tools/typespec-azure-resource-manager` | latest | ✅ |
-| `@azure-tools/typespec-azure-rulesets` | 0.70.0 | ✅ |
-| `@azure-tools/typespec-client-generator-cli` | 0.33.1 | ✅ |
-| `@azure-tools/typespec-client-generator-core` | 0.70.0 | ✅ |
-| `@azure-tools/typespec-liftr-base` | 0.14.0 | ✅ |
-| `@azure-tools/uri` | 3.1.1 | ✅ |
-| `@azure/abort-controller` | latest | ✅ |
-| `@azure/ai-agents` | 1.1.0 | ✅ |
-| `@azure/ai-form-recognizer` | latest | ✅ |
-| `@azure/ai-projects` | 2.3.1 | ✅ |
-| `@azure/app-configuration` | 1.12.1 | ✅ |
-| `@azure/app-configuration-provider` | latest | ✅ |
-| `@azure/arm-apimanagement` | 10.0.0 | ✅ |
-| `@azure/arm-appcontainers` | latest | ✅ |
-| `@azure/arm-appservice` | 19.0.0 | ✅ |
-| `@azure/arm-authorization` | 9.0.0 | ✅ |
-| `@azure/arm-automation` | latest | ✅ |
-| `@azure/arm-botservice` | 4.0.0 | ✅ |
-| `@azure/arm-cognitiveservices` | latest | ✅ |
-| `@azure/arm-compute` | 24.1.0 | ✅ |
-| `@azure/arm-containerinstance` | 9.1.0 | ✅ |
-| `@azure/arm-containerregistry` | 12.0.0 | ✅ |
-| `@azure/arm-containerservice` | 25.3.0 | ✅ |
-| `@azure/arm-cosmosdb` | 17.0.0 | ✅ |
-| `@azure/arm-cosmosdbforpostgresql` | 1.0.0 | ✅ |
-| `@azure/arm-eventhub` | latest | ✅ |
-| `@azure/arm-fabric` | 1.0.0 | ✅ |
-| `@azure/arm-features` | 3.1.0 | ✅ |
-| `@azure/arm-keyvault` | 5.0.0 | ✅ |
-| `@azure/arm-locks` | 2.1.0 | ✅ |
-| `@azure/arm-logic` | latest | ✅ |
-| `@azure/arm-machinelearning` | 3.0.0 | ✅ |
-| `@azure/arm-managementgroups` | 2.0.2 | ✅ |
-| `@azure/arm-mariadb` | latest | ✅ |
-| `@azure/arm-monitor` | 7.0.0 | ✅ |
-| `@azure/arm-mysql` | latest | ✅ |
-| `@azure/arm-mysql-flexible` | latest | ✅ |
-| `@azure/arm-network` | 37.0.0 | ✅ |
-| `@azure/arm-postgresql` | latest | ✅ |
-| `@azure/arm-postgresql-flexible` | 9.0.0 | ✅ |
-| `@azure/arm-privatedns` | 4.0.0 | ✅ |
-| `@azure/arm-recoveryservices` | 7.1.0 | ✅ |
-| `@azure/arm-rediscache` | 8.2.0 | ✅ |
-| `@azure/arm-resourcegraph` | 4.2.1 | ✅ |
-| `@azure/arm-resources` | 7.0.0 | ✅ |
-| `@azure/arm-resources-subscriptions` | 2.1.0 | ✅ |
-| `@azure/arm-security` | 5.0.0 | ✅ |
-| `@azure/arm-servicebus` | latest | ✅ |
-| `@azure/arm-sql` | 11.0.0 | ✅ |
-| `@azure/arm-sqlvirtualmachine` | latest | ✅ |
-| `@azure/arm-storage` | 20.1.0 | ✅ |
-| `@azure/arm-subscriptions` | 6.0.0 | ✅ |
-| `@azure/arm-synapse` | latest | ✅ |
-| `@azure/arm-webpubsub` | 1.2.0 | ✅ |
-| `@azure/avocado` | 0.11.0 | ✅ |
-| `@azure/cognitiveservices-computervision` | 8.2.0 | ✅ |
-| `@azure/communication-chat` | 1.6.0 | ✅ |
-| `@azure/communication-common` | 2.4.2 | ✅ |
-| `@azure/communication-email` | 1.1.0 | ✅ |
-| `@azure/communication-identity` | latest | ✅ |
-| `@azure/communication-react` | 1.32.0 | ✅ |
-| `@azure/communication-signaling` | 1.0.0-beta.34 | ✅ |
-| `@azure/communication-sms` | 1.2.0-beta.4 | ✅ |
-| `@azure/core-amqp` | latest | ✅ |
-| `@azure/core-asynciterator-polyfill` | 1.0.2 | ✅ |
-| `@azure/core-auth` | latest | ✅ |
-| `@azure/core-client` | latest | ✅ |
-| `@azure/core-http` | 3.0.5 | ✅ |
-| `@azure/core-http-compat` | latest | ✅ |
-| `@azure/core-lro` | latest | ✅ |
-| `@azure/core-paging` | 1.7.0 | ✅ |
-| `@azure/core-rest-pipeline` | latest | ✅ |
-| `@azure/core-sse` | 2.4.0 | ✅ |
-| `@azure/core-tracing` | latest | ✅ |
-| `@azure/core-util` | latest | ✅ |
-| `@azure/core-xml` | latest | ✅ |
-| `@azure/cosmos` | 4.9.3 | ✅ |
-| `@azure/data-tables` | latest | ✅ |
-| `@azure/event-hubs` | 6.0.4 | ✅ |
-| `@azure/eventgrid` | latest | ✅ |
-| `@azure/eventhubs-checkpointstore-blob` | latest | ✅ |
-| `@azure/functions` | latest | ✅ |
-| `@azure/identity` | 4.13.1 | ✅ |
-| `@azure/keyvault-certificates` | 4.10.3 | ✅ |
-| `@azure/keyvault-common` | latest | ✅ |
-| `@azure/keyvault-keys` | latest | ✅ |
-| `@azure/keyvault-secrets` | 4.11.2 | ✅ |
-| `@azure/logger` | latest | ✅ |
-| `@azure/maps-common` | 1.0.0-beta.2 | ✅ |
-| `@azure/microsoft-playwright-testing` | 1.0.0-beta.9 | ✅ |
-| `@azure/monitor-ingestion` | 1.2.0 | ✅ |
-| `@azure/monitor-opentelemetry` | 1.18.2 | ✅ |
-| `@azure/monitor-opentelemetry-exporter` | 1.0.0-beta.32 | ✅ |
-| `@azure/monitor-query` | latest | ✅ |
-| `@azure/ms-rest-azure-env` | 2.0.0 | ✅ |
-| `@azure/ms-rest-azure-js` | 2.1.0 | ✅ |
-| `@azure/ms-rest-js` | 2.7.0 | ✅ |
-| `@azure/ms-rest-nodeauth` | 3.1.1 | ✅ |
-| `@azure/msal` | latest | ✅ |
-| `@azure/msal-angular` | 6.0.0 | ✅ |
-| `@azure/msal-common` | latest | ✅ |
-| `@azure/msal-node` | 5.4.3 | ✅ |
-| `@azure/msal-node-extensions` | 5.3.3 | ✅ |
-| `@azure/msal-react` | 5.5.4 | ✅ |
-| `@azure/oad` | latest | ✅ |
-| `@azure/openai` | 2.0.0 | ✅ |
-| `@azure/openai-assistants` | latest | ✅ |
-| `@azure/openapi-markdown` | 0.9.4 | ✅ |
-| `@azure/opentelemetry-instrumentation-azure-sdk` | 1.0.0 | ✅ |
-| `@azure/schema-registry` | 1.3.0 | ✅ |
-| `@azure/search-documents` | 13.0.0 | ✅ |
-| `@azure/service-bus` | 7.9.5 | ✅ |
-| `@azure/static-web-apps-cli` | 2.0.10 | ✅ |
-| `@azure/storage-blob` | 12.33.0 | ✅ |
-| `@azure/storage-common` | 12.4.1 | ✅ |
-| `@azure/storage-file-datalake` | 12.31.0 | ✅ |
-| `@azure/storage-file-share` | 12.32.0 | ✅ |
-| `@azure/storage-queue` | 12.31.0 | ✅ |
-| `@azure/swagger-validation-common` | 0.1.2 | ✅ |
-| `@azure/template` | 1.0.11 | ✅ |
-| `@azure/web-pubsub` | 1.2.0 | ✅ |
-| `@azure/web-pubsub-client` | latest | ✅ |
-| `azurite` | latest | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `a` | 4.0.8 |
+| `a-big-triangle` | latest |
+| `a-calc` | 3.0.0 |
+| `a-sync-waterfall` | 1.0.1 |
+| `a11y-dialog` | 8.1.5 |
+| `a11y-focus-store` | 1.0.0 |
+| `a11y-status` | latest |
+| `@a11y/focus-trap` | 1.0.5 |
+| `@a2a-js/sdk` | 1.0.1 |
+| `a5-js` | 0.9.0 |
+| `@aa-sdk/core` | 4.88.4 |
+| `@aaronhayes/react-use-hubspot-form` | 2.1.2 |
+| `@aaroon/workbox-rspack-plugin` | latest |
+| `@aashutoshrathi/word-wrap` | latest |
+| `ab-downloader` | 1.0.2 |
+| `abab` | 2.0.6 |
+| `abbrev` | latest |
+| `abcq` | 1.0.2 |
+| `abi-wan-kanabi` | latest |
+| `abitype` | latest |
+| `ably` | 2.24.0 |
+| `@ably/msgpack-js` | 0.4.1 |
+| `abort-controller` | latest |
+| `abort-controller-es5` | 2.0.1 |
+| `abort-controller-x` | 0.5.0 |
+| `abort-error` | 1.0.2 |
+| `abortable-iterator` | 5.1.0 |
+| `@abp/core` | 10.5.0 |
+| `@abp/utils` | 10.5.0 |
+| `@abraham/reflection` | latest |
+| `abs` | latest |
+| `abs-svg-path` | 0.1.1 |
+| `@absinthe/socket` | latest |
+| `absolute` | 0.0.1 |
+| `absolute-path` | latest |
+| `absolute-version` | 2.0.0 |
+| `abstract-cache` | 1.0.1 |
+| `@abstract-foundation/agw-client` | 1.12.3 |
+| `abstract-level` | 3.1.1 |
+| `abstract-leveldown` | latest |
+| `abstract-logging` | latest |
+| `abstract-syntax-tree` | latest |
+| `abstractionkit` | 0.4.1 |
+| `@abtasty/pulsar-common-ui` | 2.153.0 |
+| `@acala-network/type-definitions` | latest |
+| `accept` | 3.1.3 |
+| `accept-language` | 3.0.20 |
+| `accept-language-parser` | 1.5.0 |
+| `accepts` | latest |
+| `access-control` | 1.0.1 |
+| `accesscontrol` | 3.0.0 |
+| `accessibility-checker` | 4.0.29 |
+| `accessibility-developer-tools` | 2.12.0 |
+| `accessible-nprogress` | 2.1.2 |
+| `accessor-fn` | 1.5.3 |
+| `accessory` | latest |
+| `accord` | latest |
+| `@account-abstraction/contracts` | latest |
+| `@account-kit/infra` | 4.88.4 |
+| `@account-kit/logging` | 4.88.4 |
+| `@account-kit/signer` | 4.88.4 |
+| `@account-kit/smart-contracts` | 4.88.4 |
+| `@accounter/client` | 0.0.12 |
+| `accounting` | 0.4.1 |
+| `accounting-js` | latest |
+| `ace-builds` | 1.44.0 |
+| `ace-code` | 1.44.0 |
+| `@acemir/cssom` | 0.9.31 |
+| `@achingbrain/nat-port-mapper` | 4.0.5 |
+| `@achingbrain/node-fetch` | 2.6.7 |
+| `@achingbrain/semantic-release-github` | 0.0.2 |
+| `@achingbrain/ssdp` | 4.2.4 |
+| `@achrinza/event-pubsub` | 5.0.11 |
+| `@achrinza/strong-type` | latest |
+| `acme` | 3.0.3 |
+| `acme-client` | latest |
+| `acme-dns-01-cli` | 3.0.7 |
+| `acme-v2` | 3.0.3 |
+| `acorn` | latest |
+| `acorn-bigint` | 1.0.0 |
+| `acorn-class-fields` | 1.0.0 |
+| `acorn-dynamic-import` | 4.0.0 |
+| `acorn-globals` | 7.0.1 |
+| `acorn-hammerhead` | 0.6.3 |
+| `acorn-import-assertions` | latest |
+| `acorn-import-attributes` | latest |
+| `acorn-import-meta` | 1.1.0 |
+| `acorn-import-phases` | latest |
+| `acorn-jsx` | 5.3.2 |
+| `acorn-jsx-walk` | 2.0.0 |
+| `acorn-loose` | 8.5.2 |
+| `acorn-node` | latest |
+| `acorn-numeric-separator` | latest |
+| `acorn-object-spread` | latest |
+| `acorn-private-class-elements` | 1.0.0 |
+| `acorn-private-methods` | 1.0.0 |
+| `acorn-stage3` | 4.0.0 |
+| `acorn-static-class-features` | 1.0.0 |
+| `acorn-to-esprima` | latest |
+| `acorn-typescript` | 1.4.13 |
+| `acorn-walk` | latest |
+| `acorn5-object-spread` | 5.1.2 |
+| `acquerello` | 4.0.3 |
+| `acrcloud` | latest |
+| `@action-validator/cli` | 0.6.0 |
+| `actioncable` | 5.2.8-1 |
+| `actioncable-vue` | 3.1.2 |
+| `actions` | 1.3.0 |
+| `actions-toolkit` | 6.0.1 |
+| `@actions/artifact` | 6.2.1 |
+| `@actions/cache` | 6.2.0 |
+| `@actions/core` | latest |
+| `@actions/exec` | latest |
+| `@actions/github` | latest |
+| `@actions/glob` | 0.7.0 |
+| `@actions/http-client` | latest |
+| `@actions/io` | latest |
+| `@actions/tool-cache` | 4.0.0 |
+| `active-inflector` | 0.1.0 |
+| `active-model-adapter` | 5.0.0 |
+| `active-x-obfuscator` | latest |
+| `@activeadmin/activeadmin` | latest |
+| `activedirectory` | 0.7.2 |
+| `activedirectory2` | 2.2.0 |
+| `@activepieces/piece-google-drive` | 0.7.10 |
+| `@activepieces/piece-slack` | 0.17.3 |
+| `@activepieces/pieces-common` | latest |
+| `@activepieces/pieces-framework` | 0.32.0 |
+| `@activepieces/shared` | 0.96.2 |
+| `activestorage` | latest |
+| `activity-detector` | 3.0.0 |
+| `@acuminous/bitsyntax` | 0.1.2 |
+| `@acuris/aws-es-connection` | 2.3.0 |
+| `@ada-support/embed-types` | 1.9.5 |
+| `adal-angular` | latest |
+| `adal-node` | 0.2.4 |
+| `@adaline/anthropic` | 1.14.1 |
+| `@adaline/azure` | 1.11.1 |
+| `@adaline/gateway` | latest |
+| `@adaline/google` | 1.18.1 |
+| `@adaline/groq` | 1.12.1 |
+| `@adaline/open-router` | 1.11.5 |
+| `@adaline/openai` | 1.22.5 |
+| `@adaline/provider` | 1.10.5 |
+| `@adaline/together-ai` | 1.10.6 |
+| `@adaline/vertex` | 1.15.1 |
+| `@adalo/constants` | 0.10.0 |
+| `@adaptabletools/adaptable` | latest |
+| `@adaptabletools/adaptable-angular-aggrid` | 23.0.11 |
+| `@adaptabletools/adaptable-react-aggrid` | 23.0.14 |
+| `adaptive-bezier-curve` | latest |
+| `adaptive-expressions` | latest |
+| `adaptive-quadratic-curve` | latest |
+| `adaptivecards` | 3.0.6 |
+| `adaptivecards-templating` | latest |
+| `adbkit` | 2.11.1 |
+| `adbkit-apkreader` | 3.2.0 |
+| `adbkit-logcat` | 2.0.1 |
+| `adbkit-monkey` | 1.0.1 |
+| `adblock-detect-react` | 1.3.1 |
+| `add` | 2.0.9 |
+| `add-asset-html-webpack-plugin` | latest |
+| `add-dom-event-listener` | 1.1.0 |
+| `add-event-listener` | 1.0.0 |
+| `add-filename-increment` | 1.0.0 |
+| `add-line-numbers` | latest |
+| `add-matchers` | 0.6.2 |
+| `add-px-to-style` | latest |
+| `add-stream` | latest |
+| `add-to-calendar-button` | 2.15.0 |
+| `add-to-calendar-button-react` | latest |
+| `add-variable-declarations` | 6.0.42 |
+| `addons-linter` | latest |
+| `addons-moz-compare` | 1.3.0 |
+| `addons-scanner-utils` | latest |
+| `addr-to-ip-port` | 2.0.0 |
+| `address` | latest |
+| `address-rfc2821` | 2.2.1 |
+| `address-rfc2822` | 2.2.4 |
+| `addresser` | 1.1.20 |
+| `addressparser` | 1.0.1 |
+| `adf-to-md` | 1.2.1 |
+| `@adguard/dnr-rulesets` | 3.2.20251213130044 |
+| `@adiwajshing/keyed-db` | 0.2.4 |
+| `adjust-sourcemap-loader` | latest |
+| `@adjustcom/adjust-web-sdk` | 5.8.3 |
+| `adler-32` | 1.3.1 |
+| `adm-zip` | latest |
+| `admin-lte` | latest |
+| `adminjs` | latest |
+| `@adminjs/design-system` | latest |
+| `@adminjs/express` | 6.1.1 |
+| `@adminjs/nestjs` | 7.0.0 |
+| `@adobe/adobe-client-data-layer` | 3.0.1 |
+| `@adobe/aem-headless-client-js` | 4.0.0 |
+| `@adobe/aem-react-editable-components` | 2.1.1 |
+| `@adobe/aem-spa-component-mapping` | 1.1.1 |
+| `@adobe/aem-spa-page-model-manager` | 1.5.0 |
+| `@adobe/aio-lib-core-config` | latest |
+| `@adobe/aio-lib-core-errors` | latest |
+| `@adobe/aio-lib-core-logging` | latest |
+| `@adobe/aio-lib-core-networking` | 5.1.0 |
+| `@adobe/aio-lib-core-tvm` | 4.0.3 |
+| `@adobe/aio-lib-env` | 3.0.1 |
+| `@adobe/aio-lib-ims` | 8.1.2 |
+| `@adobe/aio-lib-state` | 5.3.1 |
+| `@adobe/css-tools` | latest |
+| `@adobe/fetch` | 4.3.0 |
+| `@adobe/helix-log` | 7.0.0 |
+| `@adobe/helix-shared-utils` | 3.0.2 |
+| `@adobe/jsonschema2md` | 8.0.11 |
+| `@adobe/lit-mobx` | 2.2.2 |
+| `@adobe/mdast-util-gridtables` | 4.0.19 |
+| `@adobe/node-fetch-retry` | 2.2.0 |
+| `@adobe/pdfservices-node-sdk` | latest |
+| `@adobe/react-native-aepcore` | 7.0.0 |
+| `@adobe/react-native-aepedgeidentity` | 7.0.0 |
+| `@adobe/react-spectrum` | 3.47.2 |
+| `@adobe/react-spectrum-ui` | latest |
+| `@adobe/react-spectrum-workflow` | latest |
+| `@adobe/spectrum-css-workflow-icons` | 5.0.0 |
+| `adonis-preset-ts` | 2.1.0 |
+| `@adonisjs/ace` | 14.1.0 |
+| `@adonisjs/application` | 9.0.1 |
+| `@adonisjs/assembler` | latest |
+| `@adonisjs/auth` | latest |
+| `@adonisjs/bodyparser` | 11.0.4 |
+| `@adonisjs/bouncer` | 4.0.0 |
+| `@adonisjs/config` | latest |
+| `@adonisjs/core` | 7.3.5 |
+| `@adonisjs/cors` | latest |
+| `@adonisjs/drive` | latest |
+| `@adonisjs/encryption` | latest |
+| `@adonisjs/env` | 7.0.0 |
+| `@adonisjs/eslint-config` | latest |
+| `@adonisjs/eslint-plugin` | latest |
+| `@adonisjs/events` | latest |
+| `@adonisjs/fold` | 11.0.0 |
+| `@adonisjs/generic-exceptions` | 3.0.1 |
+| `@adonisjs/hash` | 10.1.0 |
+| `@adonisjs/health` | latest |
+| `@adonisjs/http-server` | latest |
+| `@adonisjs/ioc-transformer` | 2.3.4 |
+| `@adonisjs/logger` | latest |
+| `@adonisjs/lucid` | latest |
+| `@adonisjs/mail` | 10.4.0 |
+| `@adonisjs/presets` | latest |
+| `@adonisjs/profiler` | 6.0.9 |
+| `@adonisjs/redis` | 10.0.0 |
+| `@adonisjs/repl` | latest |
+| `@adonisjs/require-ts` | 2.0.13 |
+| `@adonisjs/session` | latest |
+| `@adonisjs/shield` | 9.0.0 |
+| `@adonisjs/sink` | 5.4.3 |
+| `@adonisjs/static` | 2.0.1 |
+| `@adonisjs/tsconfig` | latest |
+| `@adonisjs/validator` | 13.0.2 |
+| `adr-tools` | 2.0.4 |
+| `@adraffy/ens-normalize` | 1.11.1 |
+| `@aduh95/viz.js` | 3.7.0 |
+| `advanced-cropper` | 0.17.1 |
+| `adverb-where` | latest |
+| `@adyen/adyen-web` | latest |
+| `@adyen/api-library` | 31.0.0 |
+| `@adyen/bento-design-tokens` | latest |
+| `adze` | 2.3.0 |
+| `ae-cvss-calculator` | 1.0.13 |
+| `aedes` | 1.1.1 |
+| `aedes-packet` | 4.0.1 |
+| `aedes-persistence` | 10.3.1 |
+| `aegir` | 48.1.2 |
+| `@aelesia/commons` | 0.5.0 |
+| `aem-clientlib-generator` | latest |
+| `aemsync` | 5.2.4 |
+| `aes-decrypter` | 4.0.2 |
+| `aes-js` | latest |
+| `aes256` | 1.1.0 |
+| `@aesoper/normal-utils` | 0.1.5 |
+| `@af-utils/scrollend-polyfill` | 0.0.14 |
+| `affine-hull` | latest |
+| `afinn-165` | 2.0.2 |
+| `afinn-165-financialmarketnews` | 3.0.0 |
+| `aframe` | latest |
+| `aframe-extras` | latest |
+| `aframe-forcegraph-component` | latest |
+| `after` | 0.8.2 |
+| `after-all-results` | latest |
+| `afterframe` | latest |
+| `aftership` | 8.1.0 |
+| `ag-auth` | latest |
+| `ag-channel` | 5.0.0 |
+| `ag-charts-angular` | latest |
+| `ag-charts-community` | 14.0.0 |
+| `ag-charts-core` | latest |
+| `ag-charts-enterprise` | latest |
+| `ag-charts-locale` | 14.0.0 |
+| `ag-charts-react` | 14.0.0 |
+| `ag-charts-types` | 14.0.0 |
+| `ag-grid` | 18.1.2 |
+| `ag-grid-community` | 36.0.0 |
+| `@ag-grid-community/all-modules` | 27.3.0 |
+| `@ag-grid-community/angular` | 32.3.9 |
+| `@ag-grid-community/client-side-row-model` | 32.3.9 |
+| `@ag-grid-community/core` | latest |
+| `@ag-grid-community/csv-export` | 32.3.9 |
+| `@ag-grid-community/infinite-row-model` | 32.3.9 |
+| `@ag-grid-community/locale` | 36.0.0 |
+| `@ag-grid-community/react` | 32.3.9 |
+| `@ag-grid-community/styles` | 32.3.9 |
+| `@ag-grid-community/theming` | 32.3.9 |
+| `ag-grid-enterprise` | 36.0.1 |
+| `@ag-grid-enterprise/all-modules` | 27.3.0 |
+| `@ag-grid-enterprise/charts` | latest |
+| `@ag-grid-enterprise/clipboard` | 32.3.9 |
+| `@ag-grid-enterprise/column-tool-panel` | 32.3.9 |
+| `@ag-grid-enterprise/core` | 32.3.9 |
+| `@ag-grid-enterprise/excel-export` | 32.3.9 |
+| `@ag-grid-enterprise/filter-tool-panel` | 32.3.9 |
+| `@ag-grid-enterprise/master-detail` | latest |
+| `@ag-grid-enterprise/menu` | 32.3.9 |
+| `@ag-grid-enterprise/multi-filter` | 32.3.9 |
+| `@ag-grid-enterprise/range-selection` | 32.3.9 |
+| `@ag-grid-enterprise/rich-select` | 32.3.9 |
+| `@ag-grid-enterprise/row-grouping` | 32.3.9 |
+| `@ag-grid-enterprise/server-side-row-model` | 32.3.9 |
+| `@ag-grid-enterprise/set-filter` | 32.3.9 |
+| `@ag-grid-enterprise/side-bar` | 32.3.9 |
+| `@ag-grid-enterprise/sparklines` | 32.3.9 |
+| `@ag-grid-enterprise/status-bar` | 32.3.9 |
+| `@ag-grid-enterprise/viewport-row-model` | latest |
+| `ag-grid-react` | 36.0.0 |
+| `ag-grid-vue` | 31.3.4 |
+| `ag-grid-vue3` | 36.0.0 |
+| `@ag-media/react-pdf-table` | 2.0.3 |
+| `ag-psd` | latest |
+| `ag-request` | 1.1.0 |
+| `ag-simple-broker` | latest |
+| `@ag-ui/client` | latest |
+| `@ag-ui/core` | 0.0.57 |
+| `@ag-ui/encoder` | latest |
+| `@ag-ui/langgraph` | latest |
+| `@ag-ui/proto` | latest |
+| `agenda` | 6.2.5 |
+| `agendash` | 8.2.3 |
+| `agent-base` | latest |
+| `@agent-infra/logger` | 0.0.1 |
+| `@agent-infra/mcp-server-browser` | 1.2.29 |
+| `agent-phin` | 1.0.4 |
+| `@agentclientprotocol/sdk` | latest |
+| `agentkeepalive` | latest |
+| `aggregate-error` | latest |
+| `aggregation` | latest |
+| `@agm/core` | latest |
+| `@agnai/sentencepiece-js` | 1.1.1 |
+| `@agnai/web-tokenizers` | 0.1.6-pre3 |
+| `agora-access-token` | 2.0.4 |
+| `@agora-js/media` | 4.24.6 |
+| `@agora-js/report` | 4.24.6 |
+| `@agora-js/shared` | 4.24.6 |
+| `agora-rtc-react` | latest |
+| `agora-rte-extension` | 1.2.4 |
+| `agora-rtm-sdk` | latest |
+| `agora-token` | 2.0.5 |
+| `@agoric/assert` | 0.6.1-u16.0 |
+| `@agoric/base-zone` | latest |
+| `@agoric/cosmic-proto` | 0.5.0 |
+| `@agoric/deploy-script-support` | 0.11.0 |
+| `@agoric/ertp` | 0.17.0 |
+| `@agoric/governance` | 0.11.0 |
+| `@agoric/import-manager` | 0.3.12 |
+| `@agoric/inter-protocol` | 0.17.0 |
+| `@agoric/internal` | latest |
+| `@agoric/notifier` | 0.7.0 |
+| `@agoric/pegasus` | 0.8.0 |
+| `@agoric/same-structure` | 0.2.8-u14.0 |
+| `@agoric/sparse-ints` | 0.2.4-u23.0 |
+| `@agoric/spawner` | 0.6.9 |
+| `@agoric/store` | latest |
+| `@agoric/swingset-liveslots` | latest |
+| `@agoric/time` | 0.4.0 |
+| `@agoric/vat-data` | 0.6.0 |
+| `@agoric/wallet` | 0.19.0 |
+| `@agoric/wallet-backend` | 0.15.0 |
+| `@agoric/wallet-ui` | 0.5.2 |
+| `@agoric/xsnap-lockdown` | 0.14.1 |
+| `@agoric/zoe` | 0.27.0 |
+| `ahocorasick` | 1.0.2 |
+| `ahooks` | latest |
+| `ahooks-v3-count` | latest |
+| `@ahooksjs/use-request` | latest |
+| `@ahooksjs/use-url-state` | 3.5.1 |
+| `ahoy.js` | latest |
+| `@ahrippl/shared-components-test` | latest |
+| `@ahryman40k/ts-fhir-types` | 4.0.39 |
+| `ai` | 7.0.41 |
+| `ai-fallback` | 3.0.0 |
+| `ai-sdk-provider-codex-cli` | 2.1.1 |
+| `ai-sdk-provider-gemini-cli` | 2.0.1 |
+| `@ai-sdk-tools/devtools` | 1.2.0 |
+| `@ai-sdk/amazon-bedrock` | 5.0.17 |
+| `@ai-sdk/azure` | 4.0.11 |
+| `@ai-sdk/cerebras` | latest |
+| `@ai-sdk/cohere` | latest |
+| `@ai-sdk/deepinfra` | 3.0.11 |
+| `@ai-sdk/deepseek` | 3.0.9 |
+| `@ai-sdk/elevenlabs` | 3.0.12 |
+| `@ai-sdk/fal` | 3.0.11 |
+| `@ai-sdk/fireworks` | latest |
+| `@ai-sdk/gateway` | latest |
+| `@ai-sdk/google` | 4.0.27 |
+| `@ai-sdk/google-vertex` | 5.0.18 |
+| `@ai-sdk/groq` | 4.0.10 |
+| `@ai-sdk/mistral` | 4.0.10 |
+| `@ai-sdk/openai` | 4.0.23 |
+| `@ai-sdk/openai-compatible` | 3.0.6 |
+| `@ai-sdk/perplexity` | 4.0.10 |
+| `@ai-sdk/provider` | latest |
+| `@ai-sdk/provider-utils` | latest |
+| `@ai-sdk/react` | 4.0.45 |
+| `@ai-sdk/replicate` | latest |
+| `@ai-sdk/rsc` | latest |
+| `@ai-sdk/solid` | 1.2.13 |
+| `@ai-sdk/svelte` | latest |
+| `@ai-sdk/togetherai` | latest |
+| `@ai-sdk/ui-utils` | 1.2.11 |
+| `@ai-sdk/vercel` | 3.0.11 |
+| `@ai-sdk/vue` | latest |
+| `@ai-sdk/xai` | 4.0.10 |
+| `@ai-zen/node-fetch-event-source` | latest |
+| `aigle` | latest |
+| `aigle-core` | latest |
+| `@aikidosec/safe-chain` | 1.5.12 |
+| `air-datepicker` | 3.6.0 |
+| `airbnb` | 0.0.2 |
+| `airbnb-js-shims` | 2.2.1 |
+| `airbnb-prop-types` | 2.16.0 |
+| `@airbrake/browser` | latest |
+| `@airbrake/node` | 2.1.9 |
+| `airtable` | 0.12.2 |
+| `@airtable/blocks` | latest |
+| `@airtable/blocks-cli` | latest |
+| `@airtable/blocks-testing` | 0.0.6 |
+| `@airtable/blocks-webpack-bundler` | 1.1.1 |
+| `@airtable/eslint-plugin-blocks` | latest |
+| `airtap` | 5.0.0 |
+| `@airtop/core` | 0.0.1 |
+| `@airtop/sdk` | 0.1.47 |
+| `@airwallex/airtracker` | 3.2.0 |
+| `@airwallex/components-sdk` | latest |
+| `@aivenio/tsc-output-parser` | latest |
+| `aiware-js` | 0.0.0 |
+| `ajax-request` | 1.2.3 |
+| `ajv` | latest |
+| `ajv-cli` | 5.0.0 |
+| `ajv-cmd` | 0.13.3 |
+| `ajv-draft-04` | latest |
+| `ajv-errors` | latest |
+| `ajv-formats` | latest |
+| `ajv-formats-draft2019` | latest |
+| `ajv-ftl-i18n` | 0.3.0 |
+| `ajv-i18n` | 4.2.0 |
+| `ajv-keywords` | latest |
+| `ajv-oai` | 1.2.1 |
+| `ajv-pack` | 0.3.1 |
+| `akamai-edgegrid` | 4.0.4 |
+| `@akashrajpurohit/snowflake-id` | 2.0.0 |
+| `akeyless` | 5.0.26 |
+| `akismet-api` | 6.0.0 |
+| `@aklinker1/rollup-plugin-visualizer` | 5.12.0 |
+| `@akryum/tinypool` | latest |
+| `@akryum/winattr` | latest |
+| `alasql` | 4.17.3 |
+| `alawmulaw` | 6.0.0 |
+| `alcalzone-shared` | latest |
+| `@alcalzone/ansi-tokenize` | 0.3.0 |
+| `@alcalzone/jsonl-db` | 4.0.2 |
+| `@alcalzone/pak` | 0.12.0 |
+| `@alcalzone/proper-lockfile` | 4.1.3-0 |
+| `@alcalzone/release-script` | 5.2.1 |
+| `@alcalzone/release-script-core` | 5.2.0 |
+| `@alcalzone/release-script-plugin-changelog` | 5.2.1 |
+| `@alcalzone/release-script-plugin-exec` | 5.2.0 |
+| `@alcalzone/release-script-plugin-git` | 5.2.0 |
+| `@alcalzone/release-script-plugin-package` | 5.2.0 |
+| `@alcalzone/release-script-plugin-version` | 5.2.0 |
+| `alce` | latest |
+| `alchemy` | latest |
+| `alchemy-sdk` | 3.6.5 |
+| `alea` | 1.0.1 |
+| `@alenaksu/json-viewer` | latest |
+| `@alephium/web3` | 3.0.4 |
+| `alertifyjs` | 1.14.0 |
+| `alex` | latest |
+| `@alex_neo/playwright-azure-reporter` | latest |
+| `@alexandernanberg/react-pdf-renderer` | 4.0.0-canary-5 |
+| `@alexlafroscia/yaml-merge` | 4.1.0 |
+| `@alfalab/core-components` | 50.22.0 |
+| `@alfalab/icons` | 3.483.0 |
+| `@alfresco/adf-cli` | latest |
+| `@alfresco/adf-content-services` | latest |
+| `@alfresco/adf-extensions` | 8.5.0 |
+| `@alfresco/adf-insights` | latest |
+| `@alfresco/adf-process-services-cloud` | latest |
+| `@alfresco/adf-testing` | 7.0.0-alpha.6 |
+| `@alfresco/js-api` | 9.5.0 |
+| `alge` | latest |
+| `algo-msgpack-with-bigint` | 2.1.1 |
+| `@algolia/abtesting` | 1.21.1 |
+| `@algolia/autocomplete-core` | 1.19.9 |
+| `@algolia/autocomplete-js` | 1.19.9 |
+| `@algolia/autocomplete-plugin-algolia-insights` | 1.19.9 |
+| `@algolia/autocomplete-preset-algolia` | 1.19.9 |
+| `@algolia/autocomplete-shared` | 1.19.9 |
+| `@algolia/autocomplete-theme-classic` | 1.19.9 |
+| `@algolia/autoY-plugin-query-suggestions` | latest |
+| `@algolia/autoY-plugin-recent-searches` | latest |
+| `@algolia/cache-browser-local-storage` | 4.26.0 |
+| `@algolia/cache-common` | 4.26.0 |
+| `@algolia/cache-in-memory` | 4.26.0 |
+| `@algolia/client-abtesting` | latest |
+| `@algolia/client-account` | 4.26.0 |
+| `@algolia/client-analytics` | latest |
+| `@algolia/client-common` | latest |
+| `@algolia/client-insights` | latest |
+| `@algolia/client-personalization` | 5.56.0 |
+| `@algolia/client-query-suggestions` | latest |
+| `@algolia/client-recommendation` | 4.26.0 |
+| `@algolia/client-search` | 5.56.0 |
+| `@algolia/events` | 4.0.1 |
+| `@algolia/ingestion` | latest |
+| `@algolia/logger-common` | 4.26.0 |
+| `@algolia/logger-console` | 5.55.1 |
+| `@algolia/monitoring` | latest |
+| `@algolia/recommend` | latest |
+| `@algolia/recommend-core` | 1.16.0 |
+| `@algolia/recommend-react` | 1.16.0 |
+| `@algolia/recommend-vdom` | 1.16.0 |
+| `@algolia/requester-browser-xhr` | latest |
+| `@algolia/requester-common` | 4.26.0 |
+| `@algolia/requester-fetch` | latest |
+| `@algolia/requester-node-http` | latest |
+| `@algolia/transporter` | 4.26.0 |
+| `@algolia/ui-components-highlight-vdom` | latest |
+| `@algolia/ui-components-shared` | latest |
+| `algoliasearch` | 5.56.0 |
+| `algoliasearch-helper` | 3.29.1 |
+| `algosdk` | 3.6.0 |
+| `@ali-hm/angular-tree-component` | 22.0.6 |
+| `ali-oss` | latest |
+| `alias-hq` | latest |
+| `aliasify` | 2.1.0 |
+| `@alicloud/alfa-react` | 2.0.9 |
+| `@alicloud/credentials` | 2.4.5 |
+| `@alicloud/darabonba-encode-util` | 0.0.2 |
+| `@alicloud/endpoint-util` | 0.0.2 |
+| `@alicloud/gateway-spi` | 0.0.8 |
+| `@alicloud/openapi-client` | 0.4.15 |
+| `@alicloud/openapi-util` | 0.3.3 |
+| `@alicloud/pop-core` | 1.8.0 |
+| `@alicloud/tea-typescript` | 1.8.0 |
+| `@alicloud/tea-util` | 1.4.11 |
+| `@alicloud/tea-xml` | 0.0.3 |
+| `@aliemir/dom-to-fiber-utils` | 0.5.1 |
+| `alien-signals` | latest |
+| `@alifd/next` | 1.27.34 |
+| `align-spaces` | 3.0.0 |
+| `align-text` | latest |
+| `@alita/babel-transform-jsx-class` | 0.0.2 |
+| `@alita/inspx` | 0.0.2 |
+| `@alita/plugins` | 3.5.5 |
+| `@alita/request` | 3.1.2 |
+| `@alita/types` | 3.1.2 |
+| `all` | 0.0.0 |
+| `all-contributors-cli` | latest |
+| `all-node-versions` | latest |
+| `all-package-names` | 2.0.897 |
+| `all-the-package-names` | 2.0.2294 |
+| `@alloc/quick-lru` | latest |
+| `@alloc/types` | 2.3.0 |
+| `allof-merge` | 0.6.8 |
+| `allotment` | 1.20.5 |
+| `@alloy-js/core` | 0.24.1 |
+| `@alloy-js/typescript` | 0.24.0 |
+| `@alloyidentity/web-sdk` | 2.9.0 |
+| `allure` | 3.14.3 |
+| `allure-codeceptjs` | 3.10.2 |
+| `allure-commandline` | 2.43.0 |
+| `allure-cucumberjs` | 3.10.2 |
+| `allure-cypress` | 3.10.2 |
+| `allure-jest` | 3.10.2 |
+| `allure-js-commons` | 3.10.2 |
+| `allure-js-parser` | 0.1.0 |
+| `allure-mocha` | latest |
+| `allure-playwright` | 3.10.2 |
+| `allure-vitest` | 3.10.2 |
+| `ally.js` | latest |
+| `almond` | latest |
+| `almost-equal` | 1.1.0 |
+| `@almothafar/angular-signature-pad` | 10.0.0 |
+| `alpha-complex` | latest |
+| `alpha-shape` | latest |
+| `alpha-sort` | 5.0.0 |
+| `alphanum-sort` | latest |
+| `alpinejs` | latest |
+| `@alpinejs/anchor` | 3.15.12 |
+| `@alpinejs/collapse` | latest |
+| `@alpinejs/focus` | 3.15.12 |
+| `@alpinejs/intersect` | latest |
+| `@alpinejs/mask` | latest |
+| `@alpinejs/morph` | 3.15.12 |
+| `@alpinejs/persist` | latest |
+| `@alpinejs/sort` | 3.15.12 |
+| `already` | latest |
+| `alt` | 0.18.6 |
+| `altair-express-middleware` | 8.5.7 |
+| `altair-static` | 8.5.7 |
+| `@altano/repository-tools` | 2.0.3 |
+| `altcha` | 3.2.1 |
+| `altcha-lib` | 2.2.0 |
+| `@altcha/crypto` | 0.0.2 |
+| `alter` | latest |
+| `alterschema` | latest |
+| `always-error` | 1.0.0 |
+| `always-tail` | 0.2.0 |
+| `@alwaysmeticulous/api` | latest |
+| `@alwaysmeticulous/recorder-loader` | 2.303.1 |
+| `@alwaysmeticulous/sdk-bundles-api` | latest |
+| `am-i-a-dependency` | latest |
+| `@ama-sdk/core` | 14.3.3 |
+| `@ama-sdk/schematics` | 14.4.4 |
+| `@amap/amap-jsapi-loader` | latest |
+| `amator` | 1.1.0 |
+| `amazon-chime-sdk-component-library-react` | 3.12.0 |
+| `amazon-chime-sdk-js` | latest |
+| `amazon-cognito-identity-js` | 6.3.20 |
+| `amazon-connect-chatjs` | latest |
+| `amazon-connect-streams` | 2.27.1 |
+| `amazon-connect-taskjs` | 2.0.0 |
+| `@amazon-connect/core` | latest |
+| `amazon-ivs-web-broadcast` | 1.37.0 |
+| `amazon-kinesis-video-streams-webrtc` | latest |
+| `amazon-quicksight-embedding-sdk` | 2.11.3 |
+| `amazon-s3-uri` | latest |
+| `amazon-sp-api` | 1.2.1 |
+| `amazon-textract-response-parser` | latest |
+| `ambi` | latest |
+| `@amcharts/amcharts4` | latest |
+| `@amcharts/amcharts4-geodata` | 4.1.31 |
+| `@amcharts/amcharts5` | 5.19.1 |
+| `@amcharts/amcharts5-fonts` | 5.0.1 |
+| `@amcharts/amcharts5-geodata` | 5.1.5 |
+| `amcharts3` | 3.21.15 |
+| `amd-name-resolver` | latest |
+| `amdefine` | latest |
+| `amf-client-js` | 5.10.2-10 |
+| `@aminya/eslint-plugin-only-warn` | 1.2.2 |
+| `@aminya/node-gyp-build` | 4.8.1-aminya.1 |
+| `@amityco/ts-sdk` | 7.23.0 |
+| `@aml-org/amf-custom-validator` | 1.7.8 |
+| `ammo` | 3.0.3 |
+| `@amonks/bump` | 1.0.2 |
+| `@amoo-miki/jest-config` | 27.5.1 |
+| `@amoo-miki/numeral` | 2.6.0 |
+| `@amoo-miki/sass-loader` | latest |
+| `@amoo-miki/terser-webpack-plugin` | latest |
+| `amp` | 0.3.1 |
+| `amp-message` | 0.1.2 |
+| `ampersand-class-extend` | latest |
+| `ampersand-collection` | latest |
+| `ampersand-events` | latest |
+| `ampersand-model` | 8.0.1 |
+| `ampersand-state` | latest |
+| `ampersand-sync` | 5.1.0 |
+| `ampersand-version` | latest |
+| `amphtml-validator` | latest |
+| `amplify-app` | 4.3.12 |
+| `amplify-appsync-simulator` | latest |
+| `amplify-category-analytics` | 4.4.2 |
+| `amplify-category-function` | 4.3.2 |
+| `amplify-category-geo` | 2.11.2 |
+| `amplify-category-hosting` | 3.4.10 |
+| `amplify-category-interactions` | 4.3.2 |
+| `amplify-category-notifications` | 2.23.2 |
+| `amplify-category-predictions` | 4.3.2 |
+| `amplify-category-xr` | 3.4.4 |
+| `amplify-cli-core` | latest |
+| `amplify-codegen` | latest |
+| `amplify-codegen-appsync-model-plugin` | 1.24.4 |
+| `amplify-console-hosting` | 2.4.4 |
+| `amplify-container-hosting` | 2.5.14 |
+| `amplify-dotnet-function-runtime-provider` | latest |
+| `amplify-dotnet-function-template-provider` | 2.4.6 |
+| `amplify-dynamodb-simulator` | latest |
+| `amplify-frontend-android` | 3.4.1 |
+| `amplify-frontend-ios` | 3.5.10 |
+| `amplify-function-plugin-interface` | 1.9.7 |
+| `amplify-go-function-runtime-provider` | latest |
+| `amplify-go-function-template-provider` | 1.3.15 |
+| `amplify-graphql-docs-generator` | 2.2.4 |
+| `amplify-graphql-types-generator` | 2.8.5 |
+| `amplify-headless-interface` | latest |
+| `amplify-java-function-runtime-provider` | latest |
+| `amplify-java-function-template-provider` | latest |
+| `amplify-nodejs-function-runtime-provider` | latest |
+| `amplify-prompts` | latest |
+| `amplify-provider-awscloudformation` | latest |
+| `amplify-python-function-runtime-provider` | latest |
+| `amplify-python-function-template-provider` | 1.3.17 |
+| `amplify-storage-simulator` | latest |
+| `amplify-util-headless-input` | latest |
+| `amplify-util-import` | latest |
+| `amplify-util-mock` | 4.8.2 |
+| `amplify-velocity-template` | 1.4.17 |
+| `amplitude` | 6.0.0 |
+| `amplitude-js` | 8.21.10 |
+| `@amplitude/ampli` | latest |
+| `@amplitude/analytics-client-common` | 2.4.52 |
+| `@amplitude/analytics-connector` | 1.6.4 |
+| `@amplitude/analytics-core` | latest |
+| `@amplitude/analytics-node` | latest |
+| `@amplitude/analytics-react-native` | latest |
+| `@amplitude/analytics-remote-config` | 0.6.3 |
+| `@amplitude/analytics-types` | latest |
+| `@amplitude/engagement-browser` | 1.0.11 |
+| `@amplitude/experiment-core` | 0.13.3 |
+| `@amplitude/experiment-js-client` | 1.21.3 |
+| `@amplitude/experiment-node-server` | 1.13.6 |
+| `@amplitude/experiment-react-native-client` | latest |
+| `@amplitude/identify` | 1.10.2 |
+| `@amplitude/node` | 1.10.2 |
+| `@amplitude/plugin-autocapture-browser` | 1.28.2 |
+| `@amplitude/plugin-page-url-enrichment-browser` | 0.7.18 |
+| `@amplitude/plugin-page-view-tracking-browser` | 2.11.5 |
+| `@amplitude/plugin-session-replay-browser` | 1.33.2 |
+| `@amplitude/plugin-web-attribution-browser` | 2.2.17 |
+| `@amplitude/plugin-web-vitals-browser` | latest |
+| `@amplitude/rrdom` | latest |
+| `@amplitude/rrweb-packer` | 2.1.2 |
+| `@amplitude/rrweb-plugin-console-record` | 2.1.3 |
+| `@amplitude/rrweb-plugin-console-replay` | 2.1.1 |
+| `@amplitude/rrweb-record` | 2.1.3 |
+| `@amplitude/rrweb-snapshot` | latest |
+| `@amplitude/rrweb-types` | latest |
+| `@amplitude/rrweb-utils` | latest |
+| `@amplitude/session-replay-browser` | latest |
+| `@amplitude/storybook-addon-amplitude` | 3.0.0 |
+| `@amplitude/targeting` | 0.3.4 |
+| `@amplitude/types` | 1.10.2 |
+| `@amplitude/ua-parser-js` | 0.7.33 |
+| `@amplitude/utils` | 1.10.2 |
+| `@ampproject/remapping` | latest |
+| `@ampproject/toolbox-core` | 2.10.1 |
+| `@ampproject/toolbox-optimizer` | latest |
+| `@ampproject/toolbox-runtime-version` | latest |
+| `@ampproject/toolbox-script-csp` | 2.10.1 |
+| `@ampproject/toolbox-validator-rules` | 2.10.1 |
+| `amqp` | 0.2.7 |
+| `amqp-connection-manager` | 5.0.0 |
+| `amqplib` | latest |
+| `anafanafo` | latest |
+| `@analogjs/platform` | 2.6.4 |
+| `@analogjs/vite-plugin-angular` | latest |
+| `@analogjs/vitest-angular` | 2.6.3 |
+| `analytics` | 0.8.19 |
+| `analytics-events` | 2.2.5 |
+| `analytics-node` | latest |
+| `analytics-utils` | 1.1.1 |
+| `@analytics/cookie-utils` | 0.2.14 |
+| `@analytics/core` | 0.13.2 |
+| `@analytics/global-storage-utils` | 0.1.9 |
+| `@analytics/google-analytics` | latest |
+| `@analytics/google-tag-manager` | latest |
+| `@analytics/localstorage-utils` | 0.1.12 |
+| `@analytics/mixpanel` | 0.4.0 |
+| `@analytics/segment` | latest |
+| `@analytics/session-storage-utils` | 0.0.9 |
+| `@analytics/storage-utils` | 0.4.4 |
+| `@analytics/type-utils` | 0.6.4 |
+| `analyze-desumasu-dearu` | latest |
+| `@anatine/esbuild-decorators` | latest |
+| `@anatine/zod-mock` | 3.14.0 |
+| `@anatine/zod-nestjs` | latest |
+| `@anatine/zod-openapi` | 2.2.8 |
+| `anchor` | latest |
+| `anchor-markdown-header` | 0.8.4 |
+| `anchorme` | latest |
+| `and` | 0.0.3 |
+| `@andrewbranch/untar.js` | 1.0.3 |
+| `android-device-list` | 1.2.10 |
+| `android-string-resource` | latest |
+| `android-versions` | latest |
+| `ang-jsoneditor` | latest |
+| `angular-2-local-storage` | 3.0.2 |
+| `angular-animate` | 1.8.3 |
+| `angular-animations` | 0.11.0 |
+| `@angular-architects/module-federation` | 21.2.2 |
+| `@angular-architects/module-federation-runtime` | 21.2.2 |
+| `@angular-architects/module-federation-tools` | latest |
+| `@angular-architects/native-federation` | latest |
+| `@angular-architects/ngrx-toolkit` | 21.0.1 |
+| `angular-archwizard` | 7.0.0 |
+| `angular-aria` | 1.8.3 |
+| `angular-auth-oidc-client` | 21.0.2 |
+| `angular-auto-focus` | 1.0.4 |
+| `angular-bindonce` | 0.3.1 |
+| `angular-block-ui` | 0.2.2 |
+| `angular-bootstrap` | 0.12.2 |
+| `angular-bootstrap-multiselect` | latest |
+| `@angular-builders/common` | 6.0.1 |
+| `@angular-builders/custom-esbuild` | 22.0.1 |
+| `@angular-builders/custom-webpack` | latest |
+| `@angular-builders/jest` | 22.0.1 |
+| `angular-calendar` | 0.32.2 |
+| `angular-chart.js` | 2.1.1 |
+| `angular-code-input` | 2.0.0 |
+| `angular-cookies` | 1.8.3 |
+| `angular-datatables` | latest |
+| `@angular-devkit/architect` | latest |
+| `@angular-devkit/build-angular` | 22.0.7 |
+| `@angular-devkit/build-ng-packagr` | latest |
+| `@angular-devkit/build-optimizer` | latest |
+| `@angular-devkit/build-webpack` | latest |
+| `@angular-devkit/core` | latest |
+| `@angular-devkit/schematics` | latest |
+| `@angular-devkit/schematics-cli` | latest |
+| `angular-drag-and-drop-lists` | 2.1.0 |
+| `angular-draggable-droppable` | 9.0.1 |
+| `angular-dynamic-locale` | latest |
+| `angular-elastic` | 2.5.1 |
+| `angular-eslint` | 22.0.0 |
+| `@angular-eslint/builder` | latest |
+| `@angular-eslint/bundled-angular-compiler` | latest |
+| `@angular-eslint/eslint-plugin` | latest |
+| `@angular-eslint/eslint-plugin-template` | latest |
+| `@angular-eslint/schematics` | latest |
+| `@angular-eslint/template-parser` | latest |
+| `@angular-eslint/test-utils` | 22.1.0 |
+| `@angular-eslint/utils` | latest |
+| `angular-estree-parser` | 15.5.0 |
+| `angular-expressions` | 1.5.5 |
+| `@angular-extensions/pretty-html-log` | 5.1.1 |
+| `angular-feather` | 6.5.1 |
+| `angular-feature-toggle` | latest |
+| `angular-file` | 4.0.2 |
+| `angular-file-saver` | 1.1.3 |
+| `angular-file-upload` | 2.6.1 |
+| `angular-filter` | 0.5.17 |
+| `angular-froala-wysiwyg` | latest |
+| `angular-gettext` | 2.4.2 |
+| `angular-gettext-tools` | 2.5.3 |
+| `angular-google-charts` | 16.1.0 |
+| `angular-google-tag-manager` | 1.13.0 |
+| `angular-gridster2` | 22.0.0 |
+| `angular-highcharts` | 21.0.2 |
+| `angular-hotkeys` | 1.7.0 |
+| `angular-html-parser` | 10.11.0 |
+| `angular-http-server` | latest |
+| `angular-i18n` | 1.8.3 |
+| `angular-i18next` | latest |
+| `angular-iban` | 21.0.0 |
+| `angular-imask` | 7.6.1 |
+| `angular-in-memory-web-api` | 0.22.0 |
+| `angular-loading-bar` | 0.9.0 |
+| `angular-local-storage` | latest |
+| `angular-marked` | latest |
+| `angular-material` | latest |
+| `@angular-material-components/datetime-picker` | 16.0.1 |
+| `@angular-material-components/moment-adapter` | latest |
+| `angular-material-data-table` | 0.10.10 |
+| `angular-material-rail-drawer` | 3.0.2 |
+| `angular-mentions` | latest |
+| `angular-messages` | 1.8.3 |
+| `angular-mocks` | 1.8.3 |
+| `angular-moment` | 1.3.0 |
+| `angular-ng-autocomplete` | 2.0.12 |
+| `angular-nvd3` | 1.0.9 |
+| `angular-oauth2-oidc` | 22.0.2 |
+| `angular-oauth2-oidc-jwks` | latest |
+| `angular-plotly.js` | latest |
+| `angular-recursion` | latest |
+| `@angular-redux/store` | 10.0.0 |
+| `angular-relative-date` | latest |
+| `angular-resizable-element` | 8.0.3 |
+| `angular-resize-event` | latest |
+| `angular-resource` | 1.8.3 |
+| `angular-route` | 1.8.3 |
+| `angular-router-loader` | 0.8.5 |
+| `angular-sanitize` | 1.8.3 |
+| `angular-scenario` | 1.8.3 |
+| `angular-scroll` | 1.0.2 |
+| `@angular-slider/ngx-slider` | latest |
+| `angular-smart-table` | 2.1.11 |
+| `angular-sortable-view` | latest |
+| `angular-split` | 20.0.0 |
+| `angular-svg-icon` | latest |
+| `angular-svg-round-progressbar` | 15.0.0 |
+| `angular-timer` | 1.3.5 |
+| `angular-touch` | 1.8.3 |
+| `angular-translate` | 2.19.1 |
+| `angular-translate-loader-static-files` | 2.19.1 |
+| `angular-translate-storage-cookie` | 2.19.1 |
+| `angular-tree-control` | 0.2.30 |
+| `angular-ui-bootstrap` | 2.5.6 |
+| `angular-ui-indeterminate` | latest |
+| `angular-ui-mask` | latest |
+| `angular-ui-router` | 1.1.2 |
+| `angular-ui-sortable` | latest |
+| `angular-user-idle` | latest |
+| `angular-xeditable` | 0.10.2 |
+| `@angular/animations` | latest |
+| `@angular/build` | latest |
+| `@angular/cdk` | latest |
+| `@angular/cdk-experimental` | latest |
+| `@angular/cli` | latest |
+| `@angular/compiler` | latest |
+| `@angular/compiler-cli` | latest |
+| `@angular/core` | 22.1.0 |
+| `@angular/elements` | 22.0.7 |
+| `@angular/fire` | 20.0.1 |
+| `@angular/flex-layout` | 15.0.0-beta.42 |
+| `@angular/forms` | latest |
+| `@angular/google-maps` | 22.0.4 |
+| `@angular/http` | 7.2.16 |
+| `@angular/language-service` | 22.0.5 |
+| `@angular/localize` | 22.0.5 |
+| `@angular/material` | latest |
+| `@angular/material-date-fns-adapter` | 22.0.5 |
+| `@angular/material-luxon-adapter` | 22.0.5 |
+| `@angular/material-moment-adapter` | 22.0.4 |
+| `@angular/platform-browser` | latest |
+| `@angular/platform-browser-dynamic` | latest |
+| `@angular/platform-server` | 22.0.6 |
+| `@angular/pwa` | 22.0.7 |
+| `@angular/router` | 22.0.8 |
+| `@angular/service-worker` | latest |
+| `@angular/ssr` | latest |
+| `@angular/tsc-wrapped` | 4.4.6 |
+| `@angular/youtube-player` | latest |
+| `angular2-draggable` | 16.0.0 |
+| `angular2-hotkeys` | latest |
+| `angular2-moment` | 1.9.0 |
+| `angular2-notifications` | 16.0.1 |
+| `angular2-signaturepad` | 4.0.2 |
+| `angular2-template-loader` | latest |
+| `angular2-text-mask` | latest |
+| `angular2-uuid` | 1.1.1 |
+| `@angularclass/hmr` | 3.0.0 |
+| `angularjs-slider` | 7.1.0 |
+| `angularjs-toaster` | latest |
+| `angulartics2` | latest |
+| `angularx-flatpickr` | 8.1.0 |
+| `angularx-qrcode` | 21.0.5 |
+| `animate.css` | latest |
+| `animated` | 0.2.2 |
+| `animated-scroll-to` | latest |
+| `animation-bus` | latest |
+| `animation-frame-polyfill` | 1.1.0 |
+| `animejs` | latest |
+| `@annalib/anna-feature-lib` | 48.2.0-final-ng-19 |
+| `announcekit-react` | latest |
+| `another-json` | latest |
+| `anser` | latest |
+| `ansi` | 0.3.1 |
+| `ansi-256-colors` | 1.1.0 |
+| `ansi-align` | latest |
+| `ansi-bgblack` | 0.1.1 |
+| `ansi-bgblue` | 0.1.1 |
+| `ansi-bgcyan` | 0.1.1 |
+| `ansi-bggreen` | 0.1.1 |
+| `ansi-bgmagenta` | 0.1.1 |
+| `ansi-bgred` | 0.1.1 |
+| `ansi-bgwhite` | 0.1.1 |
+| `ansi-bgyellow` | 0.1.1 |
+| `ansi-black` | 0.1.1 |
+| `ansi-blue` | 0.1.1 |
+| `ansi-bold` | 0.1.1 |
+| `ansi-color` | 0.2.2 |
+| `ansi-colors` | latest |
+| `ansi-cyan` | 0.1.1 |
+| `ansi-diff` | 1.2.0 |
+| `ansi-diff-stream` | 1.2.1 |
+| `ansi-dim` | 0.1.1 |
+| `ansi-escape-sequences` | 6.2.4 |
+| `ansi-escapes` | 7.3.0 |
+| `ansi-font` | 0.0.2 |
+| `ansi-fragments` | 0.2.1 |
+| `ansi-gray` | latest |
+| `ansi-green` | 0.1.1 |
+| `ansi-grey` | 0.1.1 |
+| `ansi-hidden` | 0.1.1 |
+| `ansi-html` | latest |
+| `ansi-html-community` | latest |
+| `ansi-inverse` | 0.1.1 |
+| `ansi-italic` | 0.1.1 |
+| `ansi-magenta` | 0.1.1 |
+| `ansi-parser` | 3.2.11 |
+| `ansi-purge` | latest |
+| `ansi-red` | 0.1.1 |
+| `ansi-regex` | latest |
+| `ansi-reset` | 0.1.1 |
+| `ansi-sequence-parser` | 1.1.3 |
+| `ansi-split` | 1.0.1 |
+| `ansi-strikethrough` | 0.1.1 |
+| `ansi-style-parser` | latest |
+| `ansi-styles` | latest |
+| `ansi-to-html` | latest |
+| `ansi-to-react` | latest |
+| `ansi-to-rgb` | 1.0.0 |
+| `ansi-truncate` | latest |
+| `ansi-underline` | 0.1.1 |
+| `ansi-white` | 0.1.1 |
+| `ansi-wrap` | latest |
+| `ansi-yellow` | 0.1.1 |
+| `ansi_up` | latest |
+| `ansicolor` | latest |
+| `ansicolors` | latest |
+| `ansis` | latest |
+| `ansistyles` | latest |
+| `ant-design-vue` | latest |
+| `@ant-design/antd-theme-variable` | 1.0.0 |
+| `@ant-design/charts` | latest |
+| `@ant-design/charts-util` | 0.0.3 |
+| `@ant-design/colors` | latest |
+| `@ant-design/compatible` | latest |
+| `@ant-design/create-react-context` | 0.2.6 |
+| `@ant-design/css-animation` | 1.7.3 |
+| `@ant-design/cssinjs` | latest |
+| `@ant-design/cssinjs-utils` | latest |
+| `@ant-design/dark-theme` | 2.0.2 |
+| `@ant-design/fast-color` | latest |
+| `@ant-design/flowchart` | 1.2.3 |
+| `@ant-design/graphs` | latest |
+| `@ant-design/happy-work-theme` | 2.0.0 |
+| `@ant-design/icons` | latest |
+| `@ant-design/icons-angular` | latest |
+| `@ant-design/icons-react` | 2.0.1 |
+| `@ant-design/icons-svg` | latest |
+| `@ant-design/icons-vue` | 7.0.1 |
+| `@ant-design/maps` | 1.0.8 |
+| `@ant-design/moment-webpack-plugin` | latest |
+| `@ant-design/nextjs-registry` | 1.3.0 |
+| `@ant-design/plots` | 2.6.8 |
+| `@ant-design/pro-card` | 2.10.0 |
+| `@ant-design/pro-cli` | 3.4.0 |
+| `@ant-design/pro-components` | 2.8.10 |
+| `@ant-design/pro-descriptions` | 2.6.10 |
+| `@ant-design/pro-field` | 3.1.0 |
+| `@ant-design/pro-form` | 2.32.0 |
+| `@ant-design/pro-layout` | 7.22.7 |
+| `@ant-design/pro-list` | 2.6.9 |
+| `@ant-design/pro-provider` | 2.16.2 |
+| `@ant-design/pro-skeleton` | 2.2.1 |
+| `@ant-design/pro-table` | 3.21.0 |
+| `@ant-design/pro-utils` | 2.18.0 |
+| `@ant-design/react-slick` | latest |
+| `@ant-design/tools` | 19.2.0 |
+| `@ant-design/v5-patch-for-react-19` | 1.0.3 |
+| `@ant-design/x` | 2.8.0 |
+| `antd` | latest |
+| `antd-dayjs-webpack-plugin` | latest |
+| `antd-img-crop` | latest |
+| `antd-mask-input` | 2.0.7 |
+| `antd-mobile` | latest |
+| `antd-mobile-alita` | 2.3.4 |
+| `antd-mobile-icons` | latest |
+| `antd-mobile-v5-count` | 1.0.1 |
+| `antd-style` | 4.1.0 |
+| `antd-token-previewer` | 3.0.0 |
+| `@antfu/eslint-config` | 9.1.0 |
+| `@antfu/eslint-config-basic` | latest |
+| `@antfu/eslint-config-ts` | latest |
+| `@antfu/eslint-config-vue` | latest |
+| `@antfu/eslint-define-config` | 1.23.0-2 |
+| `@antfu/install-pkg` | latest |
+| `@antfu/ni` | 30.2.0 |
+| `@antfu/utils` | latest |
+| `@anthropic-ai/bedrock-sdk` | 0.32.0 |
+| `@anthropic-ai/mcpb` | 2.1.2 |
+| `@anthropic-ai/sdk` | 0.115.0 |
+| `@anthropic-ai/tokenizer` | 0.0.4 |
+| `@anthropic-ai/vertex-sdk` | latest |
+| `anti-trojan-source` | latest |
+| `antlr4` | 4.13.2 |
+| `antlr4-c3` | latest |
+| `antlr4ng` | latest |
+| `antlr4ts` | latest |
+| `@antoinette-agency/sofetch` | 1.4.1 |
+| `@anttiviljami/dtsgenerator` | 3.20.0 |
+| `@antv/adjust` | 0.2.5 |
+| `@antv/algorithm` | 0.1.26 |
+| `@antv/async-hook` | latest |
+| `@antv/attr` | 0.3.5 |
+| `@antv/color-util` | latest |
+| `@antv/component` | 2.1.11 |
+| `@antv/coord` | 0.4.7 |
+| `@antv/data-set` | 0.11.8 |
+| `@antv/dom-util` | 2.0.4 |
+| `@antv/event-emitter` | 0.1.3 |
+| `@antv/expr` | latest |
+| `@antv/g` | 6.3.1 |
+| `@antv/g-base` | 0.5.16 |
+| `@antv/g-camera-api` | 2.0.45 |
+| `@antv/g-canvas` | 2.2.0 |
+| `@antv/g-device-api` | latest |
+| `@antv/g-dom-mutation-observer-api` | 2.0.42 |
+| `@antv/g-lite` | 2.7.0 |
+| `@antv/g-math` | 3.1.0 |
+| `@antv/g-plugin-canvas-path-generator` | 2.1.26 |
+| `@antv/g-plugin-canvas-picker` | 2.3.1 |
+| `@antv/g-plugin-canvas-renderer` | 2.5.1 |
+| `@antv/g-plugin-dom-interaction` | 2.1.31 |
+| `@antv/g-plugin-dragndrop` | 2.1.1 |
+| `@antv/g-plugin-image-loader` | 2.3.1 |
+| `@antv/g-plugin-svg-picker` | 2.0.46 |
+| `@antv/g-plugin-svg-renderer` | 2.4.1 |
+| `@antv/g-svg` | 2.1.1 |
+| `@antv/g-web-animations-api` | 2.1.32 |
+| `@antv/g-webgpu` | 2.1.1 |
+| `@antv/g-webgpu-core` | 0.7.2 |
+| `@antv/g-webgpu-engine` | 0.7.2 |
+| `@antv/g2` | 5.4.8 |
+| `@antv/g2-extension-plot` | 0.2.2 |
+| `@antv/g2-plugin-slider` | 2.1.1 |
+| `@antv/g2plot` | 2.4.35 |
+| `@antv/g6` | 5.1.1 |
+| `@antv/g6-core` | latest |
+| `@antv/g6-element` | latest |
+| `@antv/g6-extension-react` | latest |
+| `@antv/gl-matrix` | 2.7.1 |
+| `@antv/graphin` | latest |
+| `@antv/graphlib` | 2.0.4 |
+| `@antv/hierarchy` | 0.7.1 |
+| `@antv/l7` | latest |
+| `@antv/l7-component` | latest |
+| `@antv/l7-core` | 2.29.1 |
+| `@antv/l7-layers` | latest |
+| `@antv/l7-maps` | latest |
+| `@antv/l7-renderer` | latest |
+| `@antv/l7-scene` | latest |
+| `@antv/l7-source` | latest |
+| `@antv/l7plot` | 0.5.11 |
+| `@antv/l7plot-component` | 0.0.11 |
+| `@antv/layout` | 2.0.0 |
+| `@antv/matrix-util` | latest |
+| `@antv/path-util` | latest |
+| `@antv/scale` | latest |
+| `@antv/util` | 3.3.11 |
+| `@antv/vendor` | latest |
+| `@antv/x6` | 3.1.7 |
+| `@antv/x6-react-components` | 2.0.9 |
+| `@antv/xflow` | 2.2.4 |
+| `@antv/xflow-core` | 2.0.0 |
+| `@antv/xflow-extension` | 2.0.0 |
+| `@antv/xflow-hook` | 2.0.0 |
+| `@anvilco/apollo-server-plugin-introspection-metadata` | 2.2.3 |
+| `@anvilco/node-fetch` | 3.1.2-beta.0 |
+| `any` | latest |
+| `any-base` | 1.1.0 |
+| `any-date-parser` | latest |
+| `any-json` | 3.1.0 |
+| `any-observable` | latest |
+| `any-promise` | latest |
+| `any-shell-escape` | 0.1.1 |
+| `any-signal` | 4.2.0 |
+| `@anycable/core` | 1.1.6 |
+| `@anycable/turbo-stream` | latest |
+| `@anycable/web` | 1.1.1 |
+| `anychart` | 8.14.1 |
+| `anylogger` | 1.0.11 |
+| `anymatch` | latest |
+| `anypoint-apb` | 2.2.4 |
+| `aos` | 2.3.4 |
+| `aot-test-generators` | latest |
+| `ap` | 0.2.0 |
+| `apache-arrow` | 21.2.0 |
+| `@apache-arrow/ts` | latest |
+| `apache-crypt` | 1.2.6 |
+| `apache-md5` | 1.1.8 |
+| `@apaleo/angular-api-proxy-housekeeping` | 0.10.15 |
+| `apca-w3` | latest |
+| `apexcharts` | 5.15.2 |
+| `apexcharts-clevision` | 3.28.5 |
+| `@apexcura/core` | 0.0.17-Beta1690 |
+| `@apexcura/ui-components` | 0.0.16-Beta1309 |
+| `apg-conv-api` | 1.0.1 |
+| `apg-js` | 4.4.0 |
+| `apg-lib` | 3.1.1 |
+| `apg-lite` | 1.0.5 |
+| `aphrodite` | 2.4.0 |
+| `api` | 6.1.3 |
+| `api-blueprint-http-formatter` | 0.0.1 |
+| `api-contract-validator` | 2.2.8 |
+| `api-dylux` | latest |
+| `api-ref-bundler` | 0.5.1 |
+| `api-schema-builder` | latest |
+| `api-spec-converter` | latest |
+| `@api-ts/io-ts-http` | 3.2.1 |
+| `@api-ts/openapi-generator` | latest |
+| `@api-ts/response` | 2.1.0 |
+| `@api-ts/superagent-wrapper` | latest |
+| `@api-ts/typed-express-router` | latest |
+| `apib-include-directive` | latest |
+| `apib2swagger` | latest |
+| `apicache` | 1.6.3 |
+| `@apideck/better-ajv-errors` | latest |
+| `@apideck/portman` | 1.35.0 |
+| `@apideck/vault-js` | 1.8.1 |
+| `@apidevtools/json-schema-ref-parser` | latest |
+| `@apidevtools/openapi-schemas` | latest |
+| `@apidevtools/swagger-cli` | 4.0.4 |
+| `@apidevtools/swagger-methods` | latest |
+| `@apidevtools/swagger-parser` | 12.1.0 |
+| `apidoc` | latest |
+| `apidoc-core` | latest |
+| `apify` | latest |
+| `apify-client` | 2.23.4 |
+| `@apify/consts` | 2.53.3 |
+| `@apify/datastructures` | 2.0.6 |
+| `@apify/eslint-config` | 2.0.6 |
+| `@apify/input_secrets` | latest |
+| `@apify/log` | 2.5.41 |
+| `@apify/n8n-nodes-apify` | latest |
+| `@apify/ps-tree` | 1.2.0 |
+| `@apify/pseudo_url` | 2.0.82 |
+| `@apify/timeout` | 0.3.5 |
+| `@apify/tsconfig` | 0.2.0 |
+| `@apify/utilities` | 2.34.1 |
+| `apigeelint` | 2.85.1 |
+| `@apimatic/authentication-adapters` | 0.5.14 |
+| `@apimatic/axios-client-adapter` | 0.3.21 |
+| `@apimatic/convert-to-stream` | 0.1.9 |
+| `@apimatic/core` | 0.10.30 |
+| `@apimatic/core-interfaces` | latest |
+| `@apimatic/file-wrapper` | 0.3.9 |
+| `@apimatic/http-headers` | latest |
+| `@apimatic/http-query` | 0.3.9 |
+| `@apimatic/json-bigint` | latest |
+| `@apimatic/oauth-adapters` | latest |
+| `@apimatic/proxy` | 0.1.4 |
+| `@apimatic/schema` | latest |
+| `apisauce` | 3.2.2 |
+| `@apisyouwonthate/style-guide` | 1.5.0 |
+| `@apitools/openapi-parser` | latest |
+| `@apm-js-collab/code-transformer` | 0.18.0 |
+| `@apm-js-collab/tracing-hooks` | 0.11.0 |
+| `apn` | latest |
+| `@apocentre/alias-sampling` | 0.5.3 |
+| `apollo-absinthe-upload-link` | 1.7.0 |
+| `apollo-angular` | 14.1.0 |
+| `apollo-boost` | latest |
+| `apollo-cache` | 1.3.5 |
+| `apollo-cache-control` | 0.15.0 |
+| `apollo-cache-inmemory` | latest |
+| `apollo-cache-persist` | latest |
+| `apollo-client` | latest |
+| `apollo-codegen` | latest |
+| `apollo-codegen-flow` | 0.38.9 |
+| `apollo-codegen-flow-legacy` | 0.28.1 |
+| `apollo-codegen-scala` | 0.39.9 |
+| `apollo-codegen-swift` | 0.40.9 |
+| `apollo-codegen-typescript` | 0.40.9 |
+| `apollo-codegen-typescript-legacy` | 0.28.1 |
+| `apollo-datasource` | 3.3.2 |
+| `apollo-datasource-http` | 0.21.0 |
+| `apollo-datasource-rest` | 3.7.0 |
+| `apollo-engine-reporting` | latest |
+| `apollo-engine-reporting-protobuf` | 0.5.2 |
+| `apollo-env` | latest |
+| `apollo-errors` | 1.9.0 |
+| `apollo-fetch` | 0.7.0 |
+| `apollo-graphql` | latest |
+| `apollo-link` | 1.2.14 |
+| `apollo-link-batch` | latest |
+| `apollo-link-batch-http` | latest |
+| `apollo-link-context` | latest |
+| `apollo-link-core` | latest |
+| `apollo-link-debounce` | latest |
+| `apollo-link-dedup` | 1.0.21 |
+| `apollo-link-error` | latest |
+| `apollo-link-http` | 1.5.17 |
+| `apollo-link-http-common` | 0.2.16 |
+| `apollo-link-logger` | latest |
+| `apollo-link-persisted-queries` | latest |
+| `apollo-link-queue` | 3.1.0 |
+| `apollo-link-rest` | 0.9.0 |
+| `apollo-link-retry` | 2.2.16 |
+| `apollo-link-scalars` | 5.1.0 |
+| `apollo-link-schema` | 1.2.5 |
+| `apollo-link-sentry` | latest |
+| `apollo-link-state` | latest |
+| `apollo-link-timeout` | latest |
+| `apollo-link-token-refresh` | 0.7.0 |
+| `apollo-link-ws` | 1.0.20 |
+| `apollo-map-props` | 2.0.1 |
+| `apollo-reporting-protobuf` | 3.4.0 |
+| `apollo-server` | 3.13.0 |
+| `apollo-server-cache-redis` | 3.3.1 |
+| `apollo-server-caching` | 3.3.0 |
+| `apollo-server-core` | 3.13.0 |
+| `apollo-server-env` | 4.2.1 |
+| `apollo-server-errors` | 3.3.1 |
+| `apollo-server-express` | 3.13.0 |
+| `apollo-server-fastify` | 3.13.0 |
+| `apollo-server-koa` | latest |
+| `apollo-server-lambda` | 3.13.0 |
+| `apollo-server-micro` | latest |
+| `apollo-server-module-graphiql` | 1.4.0 |
+| `apollo-server-plugin-base` | 3.7.2 |
+| `apollo-server-plugin-response-cache` | 3.8.2 |
+| `apollo-server-testing` | 2.25.3 |
+| `apollo-server-types` | 3.8.0 |
+| `apollo-tracing` | latest |
+| `apollo-upload-client` | 19.0.0 |
+| `apollo-utilities` | 1.3.4 |
+| `@apollo/cache-control-types` | 1.0.3 |
+| `@apollo/client` | 4.2.8 |
+| `@apollo/client-devtools-vscode` | latest |
+| `@apollo/client-integration-nextjs` | latest |
+| `@apollo/client-react-streaming` | 0.14.5 |
+| `@apollo/composition` | 2.14.2 |
+| `@apollo/core-schema` | latest |
+| `@apollo/datasource-rest` | 6.4.1 |
+| `@apollo/experimental-nextjs-app-support` | 0.14.5 |
+| `@apollo/federation` | latest |
+| `@apollo/federation-internals` | 2.14.2 |
+| `@apollo/gateway` | 2.14.2 |
+| `@apollo/generate-persisted-query-manifest` | latest |
+| `@apollo/persisted-query-lists` | 1.1.0 |
+| `@apollo/protobufjs` | latest |
+| `@apollo/query-graphs` | 2.14.2 |
+| `@apollo/query-planner` | 2.14.2 |
+| `@apollo/react-common` | 3.1.4 |
+| `@apollo/react-hoc` | latest |
+| `@apollo/react-hooks` | 4.0.0 |
+| `@apollo/react-ssr` | latest |
+| `@apollo/react-testing` | 4.0.0 |
+| `@apollo/rover` | 0.41.0 |
+| `@apollo/sandbox` | latest |
+| `@apollo/server` | 5.5.1 |
+| `@apollo/server-gateway-interface` | 2.0.0 |
+| `@apollo/server-plugin-landing-page-graphql-playground` | latest |
+| `@apollo/server-plugin-response-cache` | 5.0.0 |
+| `@apollo/subgraph` | 2.14.2 |
+| `@apollo/usage-reporting-protobuf` | latest |
+| `@apollo/utils.createhash` | 3.0.1 |
+| `@apollo/utils.dropunuseddefinitions` | latest |
+| `@apollo/utils.fetcher` | 3.1.0 |
+| `@apollo/utils.isnodelike` | 3.0.0 |
+| `@apollo/utils.keyvadapter` | latest |
+| `@apollo/utils.keyvaluecache` | latest |
+| `@apollo/utils.logger` | latest |
+| `@apollo/utils.printwithreducedwhitespace` | latest |
+| `@apollo/utils.removealiases` | latest |
+| `@apollo/utils.sortast` | latest |
+| `@apollo/utils.stripsensitiveliterals` | latest |
+| `@apollo/utils.usagereporting` | latest |
+| `@apollo/utils.withrequired` | 3.0.0 |
+| `apollo3-cache-persist` | 0.15.0 |
+| `@apollographql/apollo-tools` | 0.5.4 |
+| `@apollographql/graphql-language-service-interface` | 2.0.2 |
+| `@apollographql/graphql-language-service-parser` | 2.0.2 |
+| `@apollographql/graphql-language-service-types` | 2.0.2 |
+| `@apollographql/graphql-language-service-utils` | 2.0.2 |
+| `@apollographql/graphql-playground-html` | 1.6.29 |
+| `@apollographql/graphql-upload-8-fork` | 8.1.4 |
+| `apostrophe` | latest |
+| `@apostrophecms/apostrophe-astro` | 1.13.0 |
+| `@apostrophecms/emulate-mongo-3-driver` | latest |
+| `@apostrophecms/vite` | 1.1.2 |
+| `@apostrophecms/vue-material-design-icons` | 1.0.0 |
+| `app-builder` | 7.0.4 |
+| `app-builder-bin` | 4.2.0 |
+| `app-builder-lib` | 26.15.3 |
+| `app-client` | 0.1.0 |
+| `app-icon` | 0.13.2 |
+| `app-icon-badge` | 0.1.2 |
+| `app-module-path` | latest |
+| `app-root-dir` | latest |
+| `app-root-path` | 3.1.0 |
+| `app-store-server-api` | 1.0.0 |
+| `apparatus` | 0.0.10 |
+| `appcenter` | 5.0.3 |
+| `appcenter-analytics` | 5.0.3 |
+| `appcenter-cli` | 3.0.4 |
+| `appcenter-crashes` | 5.0.3 |
+| `appcenter-file-upload-client` | latest |
+| `appcenter-file-upload-client-node` | 1.2.12 |
+| `appcenter-link-scripts` | 5.0.3 |
+| `appdata-path` | 1.0.0 |
+| `appdirectory` | 0.1.0 |
+| `appdirsjs` | 1.2.7 |
+| `appdynamics` | latest |
+| `append-buffer` | latest |
+| `append-field` | latest |
+| `append-query` | 2.1.1 |
+| `append-transform` | latest |
+| `append-type` | latest |
+| `@apphosting/adapter-nextjs` | 14.0.21 |
+| `@apphosting/build` | 0.1.7 |
+| `@apphosting/common` | latest |
+| `appium-adb` | latest |
+| `appium-android-driver` | latest |
+| `appium-base-driver` | 7.11.3 |
+| `appium-chromedriver` | latest |
+| `appium-chromium-driver` | 3.0.5 |
+| `appium-doctor` | 1.16.2 |
+| `appium-espresso-driver` | latest |
+| `appium-fake-driver` | latest |
+| `appium-flutter-driver` | latest |
+| `appium-flutter-finder` | 0.2.0 |
+| `appium-geckodriver` | latest |
+| `appium-ios-device` | latest |
+| `appium-ios-driver` | latest |
+| `appium-ios-simulator` | latest |
+| `appium-mac2-driver` | latest |
+| `appium-remote-debugger` | latest |
+| `appium-safari-driver` | latest |
+| `appium-sdb` | 1.0.1-beta.1 |
+| `appium-support` | latest |
+| `appium-uiautomator2-driver` | latest |
+| `appium-webdriveragent` | latest |
+| `appium-windows-driver` | latest |
+| `appium-xcode` | 6.2.6 |
+| `appium-xcuitest-driver` | latest |
+| `appium-youiengine-driver` | 1.2.9 |
+| `@appium/base-driver` | 10.7.1 |
+| `@appium/base-plugin` | latest |
+| `@appium/docutils` | 2.5.1 |
+| `@appium/execute-driver-plugin` | 6.0.6 |
+| `@appium/logger` | 2.0.9 |
+| `@appium/opencv` | 4.1.6 |
+| `@appium/schema` | 1.2.1 |
+| `@appium/strongbox` | 1.1.2 |
+| `@appium/support` | 7.2.5 |
+| `@appium/tsconfig` | 1.1.2 |
+| `@appium/typedoc-plugin-appium` | 0.6.6 |
+| `@appium/types` | 1.5.1 |
+| `applause` | 2.0.4 |
+| `apple-signin-auth` | 2.0.0 |
+| `@apple/app-store-server-library` | 3.1.0 |
+| `applescript` | latest |
+| `@applicaster/quick-brick-core` | latest |
+| `@applicaster/quick-brick-js-2-native` | 12.0.1 |
+| `@applicaster/zapp-react-native-app` | latest |
+| `@applicaster/zapplicaster-cli` | latest |
+| `application-config-path` | 1.0.0 |
+| `applicationinsights` | 3.15.1 |
+| `applicationinsights-js` | 1.0.21 |
+| `@appliedblockchain/eslint-config` | 3.1.1 |
+| `@applitools/core` | 4.66.1 |
+| `@applitools/core-base` | latest |
+| `@applitools/css-tree` | 1.2.0 |
+| `@applitools/dom-capture` | 11.8.4 |
+| `@applitools/dom-shared` | 1.2.2 |
+| `@applitools/dom-snapshot` | latest |
+| `@applitools/ec-client` | 1.12.38 |
+| `@applitools/eg-frpc` | 1.0.5 |
+| `@applitools/eg-socks5-proxy-server` | 1.1.0 |
+| `@applitools/eyes` | latest |
+| `@applitools/eyes-cypress` | 3.60.9 |
+| `@applitools/eyes-playwright` | latest |
+| `@applitools/eyes-puppeteer` | 1.31.28 |
+| `@applitools/eyes-sdk-core` | latest |
+| `@applitools/eyes-storybook` | latest |
+| `@applitools/eyes-testcafe` | 6.3.50 |
+| `@applitools/functional-commons` | 2.0.2 |
+| `@applitools/jsdom` | latest |
+| `@applitools/logger` | 2.3.0 |
+| `@applitools/monitoring-commons` | 2.1.4 |
+| `@applitools/nml-client` | latest |
+| `@applitools/req` | 1.11.2 |
+| `@applitools/screenshoter` | latest |
+| `@applitools/snippets` | latest |
+| `@applitools/socket` | 1.3.15 |
+| `@applitools/spec-driver-playwright` | latest |
+| `@applitools/spec-driver-puppeteer` | 1.8.5 |
+| `@applitools/spec-driver-webdriver` | latest |
+| `@applitools/spec-driver-webdriverio` | 1.5.10 |
+| `@applitools/tunnel-client` | latest |
+| `@applitools/ufg-client` | latest |
+| `@applitools/utils` | 1.15.1 |
+| `@applitools/visual-grid-client` | 15.14.1 |
+| `approximate-number` | 3.0.1 |
+| `appsflyer-capacitor-plugin` | 6.18.0 |
+| `@appsignal/core` | latest |
+| `@appsignal/javascript` | latest |
+| `@appsignal/opentelemetry-instrumentation-bullmq` | 0.8.0 |
+| `@appsignal/plugin-breadcrumbs-network` | 1.1.24 |
+| `@appsignal/plugin-path-decorator` | 1.0.18 |
+| `@appsignal/plugin-window-events` | 1.0.26 |
+| `@appsignal/react` | 1.0.31 |
+| `@appsignal/types` | latest |
+| `@appthreat/atom` | latest |
+| `@appthreat/atom-common` | latest |
+| `@appthreat/atom-parsetools` | latest |
+| `@appthreat/cdx-proto` | latest |
+| `@appthreat/sqlite3` | 8.0.2 |
+| `appwright` | latest |
+| `appwrite` | latest |
+| `aproba` | latest |
+| `aptos` | latest |
+| `@aptos-labs/aptos-cli` | 3.0.0 |
+| `@aptos-labs/aptos-client` | 1.0.0 |
+| `@aptos-labs/aptos-dynamic-transaction-composer` | 0.1.7 |
+| `@aptos-labs/gas-station-client` | latest |
+| `@aptos-labs/script-composer-pack` | 0.2.4 |
+| `@aptos-labs/ts-sdk` | 7.2.0 |
+| `@aptos-labs/wallet-adapter-core` | 8.5.1 |
+| `@aptos-labs/wallet-standard` | 2.0.0 |
+| `ar-gql` | 3.1.2 |
+| `arangojs` | 10.3.1 |
+| `@arbitrum/nitro-contracts` | 3.2.0 |
+| `@arbitrum/sdk` | 4.1.0 |
+| `arc` | 1.0.0 |
+| `@arcanis/slice-ansi` | latest |
+| `@arcblock/did` | 1.30.24 |
+| `arcgis-js-api` | latest |
+| `@arcgis/components-controllers` | 4.34.9 |
+| `@arcgis/components-utils` | latest |
+| `@arcgis/core` | 5.0.17 |
+| `@arcgis/lumina` | latest |
+| `@arcgis/map-components` | 5.1.12 |
+| `@arcgis/toolkit` | latest |
+| `arch` | latest |
+| `@architect/asap` | 7.0.10 |
+| `@architect/hydrate` | 6.0.2 |
+| `@architect/inventory` | 6.1.0 |
+| `@architect/parser` | 8.0.1 |
+| `@architect/utils` | 6.0.3 |
+| `archive-type` | latest |
+| `archiver` | latest |
+| `archiver-promise` | 1.0.0 |
+| `archiver-utils` | latest |
+| `archiver-zip-encrypted` | latest |
+| `archy` | latest |
+| `arcjet` | 1.9.1 |
+| `@arcjet/analyze` | 1.9.1 |
+| `@arcjet/analyze-wasm` | 1.9.1 |
+| `@arcjet/cache` | 1.9.1 |
+| `@arcjet/duration` | 1.9.1 |
+| `@arcjet/env` | 1.9.1 |
+| `@arcjet/headers` | 1.9.1 |
+| `@arcjet/ip` | 1.9.1 |
+| `@arcjet/logger` | 1.9.1 |
+| `@arcjet/next` | 1.9.1 |
+| `@arcjet/protocol` | 1.9.1 |
+| `@arcjet/runtime` | 1.8.0 |
+| `@arcjet/sprintf` | 1.9.1 |
+| `@arcjet/stable-hash` | 1.9.1 |
+| `@arcjet/transport` | 1.9.1 |
+| `@arco-design/color` | 0.4.0 |
+| `@arco-design/web-react` | 2.66.16 |
+| `@arco-design/web-vue` | 2.58.0 |
+| `arconnect` | 1.0.4 |
+| `arcsecond` | 5.0.0 |
+| `arctic` | 3.7.0 |
+| `@ardatan/aggregate-error` | 0.0.6 |
+| `@ardatan/fetch-event-source` | 2.0.2 |
+| `@ardatan/graphql-tools` | 4.1.0 |
+| `@ardatan/grpc-reflection-js` | latest |
+| `@ardatan/sync-fetch` | latest |
+| `are-docs-informative` | 0.1.1 |
+| `are-passive-events-supported` | latest |
+| `are-we-there-yet` | latest |
+| `@arethetypeswrong/cli` | 0.18.5 |
+| `@arethetypeswrong/core` | latest |
+| `arg` | 5.0.2 |
+| `@argent/x-shared` | 1.0.0 |
+| `@argent/x-ui` | 1.87.0 |
+| `argh` | 1.0.0 |
+| `argon2id` | 1.0.1 |
+| `@argos-ci/api-client` | 0.26.0 |
+| `@argos-ci/browser` | latest |
+| `@argos-ci/cli` | 6.3.0 |
+| `@argos-ci/core` | latest |
+| `@argos-ci/playwright` | latest |
+| `@argos-ci/util` | 4.0.4 |
+| `argparse` | latest |
+| `args` | 5.0.3 |
+| `args-js` | 0.10.12 |
+| `args-parser` | 1.3.0 |
+| `args-tokenizer` | 0.3.0 |
+| `argsarray` | 0.0.1 |
+| `argue-cli` | 3.1.0 |
+| `arguments-extended` | latest |
+| `argv` | 0.0.3 |
+| `argv-formatter` | latest |
+| `argv-split` | 3.2.1 |
+| `argv-tools` | latest |
+| `argx` | 4.0.4 |
+| `aria-hidden` | latest |
+| `aria-query` | latest |
+| `ariakit` | latest |
+| `ariakit-react-utils` | latest |
+| `ariakit-utils` | latest |
+| `@ariakit/core` | latest |
+| `@ariakit/react` | latest |
+| `@ariakit/react-core` | latest |
+| `@ariakit/test` | 0.7.1 |
+| `arity-n` | 1.0.4 |
+| `@arizeai/openinference-core` | 2.4.0 |
+| `@arizeai/openinference-instrumentation-langchain` | 4.0.14 |
+| `@arizeai/openinference-semantic-conventions` | 2.5.0 |
+| `@arizeai/openinference-vercel` | 3.1.0 |
+| `@arizeai/phoenix-client` | 6.13.0 |
+| `@ark-ui/anatomy` | 3.5.0 |
+| `@ark-ui/react` | latest |
+| `@ark-ui/solid` | 5.37.1 |
+| `@ark-ui/vue` | 5.37.2 |
+| `@ark/fs` | 0.56.2 |
+| `@ark/regex` | latest |
+| `@ark/schema` | latest |
+| `@ark/util` | latest |
+| `arktype` | latest |
+| `arquero` | 8.0.3 |
+| `arr-diff` | latest |
+| `arr-exclude` | latest |
+| `arr-filter` | latest |
+| `arr-flatten` | latest |
+| `arr-map` | latest |
+| `arr-pluck` | latest |
+| `arr-rotate` | latest |
+| `arr-swap` | latest |
+| `arr-union` | latest |
+| `@arr/every` | 1.0.1 |
+| `array-back` | 6.2.3 |
+| `array-bounds` | latest |
+| `array-buffer-byte-length` | latest |
+| `array-buffer-to-hex` | latest |
+| `array-changes` | latest |
+| `array-changes-async` | latest |
+| `array-differ` | latest |
+| `array-each` | latest |
+| `array-equal` | latest |
+| `array-every` | 0.1.2 |
+| `array-filter` | latest |
+| `array-find` | 1.0.0 |
+| `array-find-index` | latest |
+| `array-flat-polyfill` | 1.0.1 |
+| `array-flatten` | latest |
+| `array-from` | 2.1.1 |
+| `array-hyper-unique` | 2.1.8 |
+| `array-ify` | latest |
+| `array-includes` | latest |
+| `array-index` | 1.0.0 |
+| `array-indexofobject` | 0.0.1 |
+| `array-initial` | latest |
+| `array-intersection` | 0.1.2 |
+| `array-iterate` | 2.0.1 |
+| `array-keyed-map` | latest |
+| `array-last` | latest |
+| `array-map` | 0.0.1 |
+| `array-move` | latest |
+| `array-next` | latest |
+| `array-normalize` | latest |
+| `array-parallel` | 0.1.3 |
+| `array-pull-all-with-glob` | 7.1.3 |
+| `array-push-at-sort-position` | 5.0.0 |
+| `array-range` | latest |
+| `array-rearrange` | latest |
+| `array-reduce` | 0.0.0 |
+| `array-series` | 0.1.5 |
+| `array-shuffle` | 4.1.0 |
+| `array-slice` | latest |
+| `array-sort` | latest |
+| `array-source` | 0.0.4 |
+| `array-timsort` | latest |
+| `array-to-error` | 1.1.1 |
+| `array-to-sentence` | 2.0.0 |
+| `array-to-table` | 1.0.1 |
+| `array-to-tree` | 3.3.2 |
+| `array-tools` | 2.0.9 |
+| `array-tree-filter` | 3.0.3 |
+| `array-treeify` | 0.1.5 |
+| `array-unflat-js` | latest |
+| `array-union` | 3.0.1 |
+| `array-uniq` | latest |
+| `array-unique` | latest |
+| `array.partial` | latest |
+| `array.prototype.at` | 1.1.3 |
+| `array.prototype.every` | 1.1.7 |
+| `array.prototype.filter` | latest |
+| `array.prototype.find` | latest |
+| `array.prototype.findindex` | 2.2.4 |
+| `array.prototype.findlast` | latest |
+| `array.prototype.findlastindex` | latest |
+| `array.prototype.flat` | latest |
+| `array.prototype.flatmap` | latest |
+| `array.prototype.flatten` | 1.2.1 |
+| `array.prototype.foreach` | latest |
+| `array.prototype.map` | 1.0.8 |
+| `array.prototype.reduce` | latest |
+| `array.prototype.some` | 1.1.6 |
+| `array.prototype.toreversed` | 1.1.2 |
+| `array.prototype.tosorted` | latest |
+| `arraybuffer-loader` | 1.0.8 |
+| `arraybuffer-to-buffer` | 0.0.7 |
+| `arraybuffer.prototype.slice` | latest |
+| `arraybuffer.slice` | 0.0.7 |
+| `arraydiff` | 0.1.3 |
+| `arraydiff-async` | latest |
+| `arraydiff-papandreou` | latest |
+| `arrayiffy-if-string` | latest |
+| `arrayify-compact` | latest |
+| `arrayify-stream` | 3.0.0 |
+| `arrgv` | latest |
+| `arrify` | latest |
+| `arrivals` | 2.1.2 |
+| `arrive` | 2.5.3 |
+| `@arrows/array` | 1.4.1 |
+| `@arrows/composition` | 1.2.2 |
+| `@arrows/dispatch` | 1.0.3 |
+| `@arrows/error` | 1.0.2 |
+| `@arrows/multimethod` | 2.1.0 |
+| `art` | 0.10.3 |
+| `art-template` | 4.13.4 |
+| `@arthurgeron/eslint-plugin-react-usememo` | 3.0.1 |
+| `articles` | 0.2.2 |
+| `artillery` | 2.0.33 |
+| `artillery-plugin-apdex` | 1.24.0 |
+| `artillery-plugin-ensure` | 1.27.0 |
+| `artillery-plugin-expect` | 2.27.0 |
+| `artillery-plugin-fake-data` | 1.24.0 |
+| `artillery-plugin-metrics-by-endpoint` | 1.27.0 |
+| `artillery-plugin-publish-metrics` | 2.38.0 |
+| `artillery-plugin-statsd` | 2.2.1 |
+| `@artilleryio/int-commons` | 2.24.0 |
+| `@artilleryio/int-core` | 2.28.0 |
+| `@artilleryio/sketches-js` | 2.1.1 |
+| `artplayer` | 5.4.0 |
+| `@artsy/fresnel` | latest |
+| `@artsy/icons` | 3.74.0 |
+| `@artsy/reaction` | 29.13.0 |
+| `arweave` | 1.15.7 |
+| `arweave-multihost` | 0.1.0 |
+| `arweave-stream-tx` | 1.2.2 |
+| `as-array` | 2.0.0 |
+| `@as-integrations/aws-lambda` | 4.1.0 |
+| `@as-integrations/express4` | latest |
+| `@as-integrations/express5` | 1.1.2 |
+| `@as-integrations/fastify` | latest |
+| `@as-integrations/koa` | 2.0.0 |
+| `@as-integrations/next` | 4.1.0 |
+| `as-number` | 1.0.0 |
+| `as-table` | 1.0.55 |
+| `as-typed` | 1.3.2 |
+| `@asamuzakjp/css-color` | latest |
+| `@asamuzakjp/dom-selector` | latest |
+| `@asamuzakjp/nwsapi` | latest |
+| `asana` | latest |
+| `asap` | latest |
+| `asar` | latest |
+| `ascii-table` | 0.0.9 |
+| `ascii-table3` | 1.0.3 |
+| `ascii-tree` | 0.3.0 |
+| `asciichart` | latest |
+| `asciidoctor` | latest |
+| `asciidoctor-kroki` | 1.0.1 |
+| `asciidoctor-opal-runtime` | 2.1.0 |
+| `asciidoctor.js` | 1.5.9 |
+| `@asciidoctor/cli` | latest |
+| `@asciidoctor/core` | latest |
+| `@asciidoctor/opal-runtime` | latest |
+| `asciinema-player` | latest |
+| `ascli` | 1.0.1 |
+| `ask-sdk-model` | 1.86.0 |
+| `askcharacter` | latest |
+| `askpassword` | latest |
+| `asl-path-validator` | 0.17.0 |
+| `asl-validator` | 4.0.0 |
+| `asmcrypto.js` | 2.3.2 |
+| `asn1` | latest |
+| `asn1-ber` | 1.2.2 |
+| `asn1-ts` | 11.1.0 |
+| `asn1.js` | latest |
+| `asn1.js-rfc2560` | 5.0.1 |
+| `asn1.js-rfc5280` | 3.0.0 |
+| `asn1js` | latest |
+| `aspida` | latest |
+| `@aspida/axios` | 1.14.0 |
+| `@aspida/fetch` | 1.14.0 |
+| `aspnet-prerendering` | 3.0.1 |
+| `@aspnet/signalr` | latest |
+| `assemble-core` | latest |
+| `assemble-fs` | latest |
+| `assemble-handle` | latest |
+| `assemble-loader` | latest |
+| `assemble-render-file` | latest |
+| `assemble-streams` | latest |
+| `assemblyai` | 4.36.3 |
+| `assemblyscript` | latest |
+| `@assemblyscript/loader` | 0.28.19 |
+| `assert` | latest |
+| `assert-browserify` | 2.0.0 |
+| `assert-never` | latest |
+| `assert-node-version` | latest |
+| `assert-ok` | 1.0.0 |
+| `assert-okam` | latest |
+| `assert-options` | 0.8.3 |
+| `assert-plus` | latest |
+| `assert-ts` | 0.3.4 |
+| `assert-valid-glob-opts` | latest |
+| `assertic` | 1.3.0 |
+| `assertion-error` | latest |
+| `assertion-error-formatter` | 3.0.0 |
+| `asset-resolver` | latest |
+| `assetgraph` | 7.13.0 |
+| `assets` | latest |
+| `assets-webpack-plugin` | 7.1.1 |
+| `assign-deep` | 1.0.1 |
+| `assign-symbols` | latest |
+| `assignment` | 2.2.1 |
+| `assistant-cloud` | latest |
+| `assistant-stream` | 0.3.25 |
+| `@assistant-ui/react` | 0.14.27 |
+| `@assistant-ui/react-ai-sdk` | 1.3.40 |
+| `@assistant-ui/react-markdown` | latest |
+| `@assistant-ui/react-ui` | 0.2.1 |
+| `@assistant-ui/tap` | latest |
+| `assume` | 2.3.0 |
+| `assured` | 2.0.0 |
+| `ast-kit` | 3.0.0 |
+| `ast-metadata-inferer` | 0.8.1 |
+| `ast-module-types` | latest |
+| `ast-monkey-traverse` | 4.1.3 |
+| `ast-monkey-util` | 3.1.3 |
+| `ast-parents` | 0.0.1 |
+| `ast-stringify` | 0.2.1 |
+| `ast-transform` | latest |
+| `ast-traverse` | 0.1.1 |
+| `ast-types` | latest |
+| `ast-types-flow` | latest |
+| `ast-types-x` | latest |
+| `ast-v8-to-istanbul` | latest |
+| `ast-walker-scope` | 0.10.0 |
+| `@asteasolutions/zod-to-openapi` | 8.5.0 |
+| `astral-regex` | 2.0.0 |
+| `@astral-sh/ruff-wasm-web` | 0.15.22 |
+| `astray` | latest |
+| `astring` | latest |
+| `astro-auto-import` | latest |
+| `@astro-community/astro-embed-baseline-status` | 0.2.2 |
+| `@astro-community/astro-embed-bluesky` | 0.2.3 |
+| `@astro-community/astro-embed-integration` | 0.12.1 |
+| `@astro-community/astro-embed-link-preview` | 0.3.1 |
+| `@astro-community/astro-embed-twitter` | latest |
+| `@astro-community/astro-embed-utils` | latest |
+| `@astro-community/astro-embed-vimeo` | 0.3.12 |
+| `@astro-community/astro-embed-youtube` | latest |
+| `astro-compressor` | 1.3.0 |
+| `astro-embed` | 0.13.1 |
+| `astro-expressive-code` | 0.44.0 |
+| `astro-icon` | 1.1.5 |
+| `astro-integration-kit` | 0.20.0 |
+| `astro-mermaid` | 2.1.0 |
+| `astro-og-canvas` | 0.13.0 |
+| `astro-pagefind` | 2.0.1 |
+| `astro-robots-txt` | 1.0.0 |
+| `astro-seo` | latest |
+| `astro-sst` | 3.1.3 |
+| `astrojs-compiler-sync` | 1.1.1 |
+| `@astrojs/check` | latest |
+| `@astrojs/cli-kit` | 0.4.1 |
+| `@astrojs/compiler` | 4.0.0 |
+| `@astrojs/internal-helpers` | 0.10.1 |
+| `@astrojs/language-server` | latest |
+| `@astrojs/markdown-remark` | 7.2.1 |
+| `@astrojs/mdx` | 7.0.3 |
+| `@astrojs/netlify` | 8.1.2 |
+| `@astrojs/node` | 11.0.2 |
+| `@astrojs/partytown` | 2.1.7 |
+| `@astrojs/prism` | 4.0.2 |
+| `@astrojs/rss` | 4.0.19 |
+| `@astrojs/sitemap` | 3.7.3 |
+| `@astrojs/starlight` | 0.41.3 |
+| `@astrojs/starlight-markdoc` | 0.7.0 |
+| `@astrojs/starlight-tailwind` | latest |
+| `@astrojs/svelte` | 9.0.1 |
+| `@astrojs/tailwind` | 6.0.2 |
+| `@astrojs/telemetry` | 3.3.2 |
+| `@astrojs/ts-plugin` | 1.10.10 |
+| `@astrojs/underscore-redirects` | 1.0.3 |
+| `@astrojs/vercel` | 11.0.3 |
+| `@astrojs/vue` | latest |
+| `@astrojs/webapi` | latest |
+| `@astrojs/yaml2ts` | latest |
+| `@astrolib/seo` | 1.0.0-beta.8 |
+| `@astronautlabs/jsonpath` | latest |
+| `astronomia` | 4.2.0 |
+| `astronomical` | 3.0.7 |
+| `astronomy-engine` | 2.1.19 |
+| `astw` | 2.2.0 |
+| `asty` | latest |
+| `@asymmetrik/ngx-leaflet` | latest |
+| `async` | latest |
+| `async-array-reduce` | latest |
+| `async-await-mutex-lock` | 1.0.12 |
+| `async-await-queue` | 2.1.4 |
+| `async-cache` | latest |
+| `async-cache-dedupe` | 3.4.0 |
+| `async-csv` | 2.1.3 |
+| `async-disk-cache` | 2.1.0 |
+| `async-done` | latest |
+| `async-each` | latest |
+| `async-each-series` | 1.1.0 |
+| `async-exit-hook` | 2.0.1 |
+| `async-file` | 2.0.2 |
+| `async-foreach` | 0.1.3 |
+| `async-function` | latest |
+| `async-generator-function` | 1.0.0 |
+| `async-helpers` | latest |
+| `async-hook-domain` | latest |
+| `async-limiter` | latest |
+| `async-listen` | latest |
+| `async-listener` | latest |
+| `async-lock` | latest |
+| `async-mqtt` | latest |
+| `async-mutex` | latest |
+| `async-promise-queue` | 1.0.5 |
+| `async-ratelimiter` | latest |
+| `async-redis` | latest |
+| `async-request-handler` | 1.1.2 |
+| `async-retry` | latest |
+| `async-retry-ng` | 2.0.2 |
+| `async-rwlock` | latest |
+| `async-scheduler` | latest |
+| `async-sema` | latest |
+| `async-settle` | latest |
+| `async-some` | latest |
+| `async-stream-emitter` | latest |
+| `async-test-util` | latest |
+| `async-throttle` | 1.1.0 |
+| `async-to-gen` | latest |
+| `async-traverse-tree` | 1.1.1 |
+| `async-validator` | latest |
+| `async-value` | latest |
+| `async-value-promise` | latest |
+| `async-wait-until` | 2.0.31 |
+| `async.ensureasync` | latest |
+| `async.parallellimit` | latest |
+| `async.queue` | latest |
+| `async.util.arrayeach` | 0.5.2 |
+| `async.util.eachoflimit` | 0.5.2 |
+| `async.util.ensureasync` | latest |
+| `async.util.isarray` | 0.5.2 |
+| `async.util.isarraylike` | 0.5.2 |
+| `async.util.keyiterator` | 0.5.2 |
+| `async.util.keys` | 0.5.2 |
+| `async.util.map` | 0.5.2 |
+| `async.util.noop` | 0.5.2 |
+| `async.util.once` | 0.5.2 |
+| `async.util.onlyonce` | 0.5.2 |
+| `async.util.parallel` | latest |
+| `async.util.queue` | latest |
+| `async.util.restparam` | 0.5.2 |
+| `async.util.setimmediate` | latest |
+| `async_hooks` | 1.0.0 |
+| `asyncapi-validator` | 5.1.1 |
+| `@asyncapi/avro-schema-parser` | 3.0.24 |
+| `@asyncapi/bundler` | latest |
+| `@asyncapi/cli` | latest |
+| `@asyncapi/converter` | latest |
+| `@asyncapi/diff` | latest |
+| `@asyncapi/generator` | latest |
+| `@asyncapi/generator-components` | 0.7.1 |
+| `@asyncapi/generator-helpers` | 1.1.1 |
+| `@asyncapi/generator-hooks` | latest |
+| `@asyncapi/generator-react-sdk` | 1.1.3 |
+| `@asyncapi/html-template` | latest |
+| `@asyncapi/modelina` | 5.10.1 |
+| `@asyncapi/modelina-cli` | latest |
+| `@asyncapi/multi-parser` | latest |
+| `@asyncapi/nunjucks-filters` | latest |
+| `@asyncapi/openapi-schema-parser` | 3.0.24 |
+| `@asyncapi/optimizer` | latest |
+| `@asyncapi/parser` | latest |
+| `@asyncapi/protobuf-schema-parser` | 3.7.0 |
+| `@asyncapi/raml-dt-schema-parser` | latest |
+| `@asyncapi/react-component` | 3.1.4 |
+| `@asyncapi/specs` | 6.11.1 |
+| `@asyncapi/studio` | latest |
+| `asyncbox` | 6.3.4 |
+| `asynchronous-local-storage` | 1.0.2 |
+| `asynciterator` | 3.10.0 |
+| `asynciterator.prototype` | 1.0.0 |
+| `asynckit` | latest |
+| `asynclist` | 0.0.3 |
+| `asyncro` | 3.0.0 |
+| `asyncstorage-down` | 4.2.0 |
+| `at-least-node` | latest |
+| `at.js` | 1.5.4 |
+| `athena-client` | 2.5.1 |
+| `athena-express` | latest |
+| `athena-express-plus` | 8.1.0 |
+| `@atlantis-l/radix-tool` | 0.8.9 |
+| `@atlaskit/atlassian-context` | 1.0.0 |
+| `@atlaskit/browser-apis` | 1.1.0 |
+| `@atlaskit/feature-gate-js-client` | 6.0.0 |
+| `@atlaskit/legacy-custom-icons` | 0.22.20 |
+| `@atlaskit/people-teams-ui-public` | 5.1.2 |
+| `@atlaskit/platform-feature-flags-react` | latest |
+| `@atlaskit/pragmatic-drag-and-drop` | latest |
+| `@atlaskit/pragmatic-drag-and-drop-auto-scroll` | 3.0.0 |
+| `@atlaskit/pragmatic-drag-and-drop-flourish` | latest |
+| `@atlaskit/pragmatic-drag-and-drop-hitbox` | 2.0.0 |
+| `@atlaskit/pragmatic-drag-and-drop-live-region` | latest |
+| `@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-autoscroll` | latest |
+| `@atlaskit/pragmatic-drag-and-drop-react-beautiful-dnd-migration` | latest |
+| `@atlaskit/pragmatic-drag-and-drop-react-drop-indicator` | 4.1.0 |
+| `@atlaskit/teams-avatar` | 3.1.2 |
+| `@atlaskit/tmp-editor-statsig` | latest |
+| `atlassian-jwt` | 2.0.3 |
+| `@atlassian-test-staging/test` | 49.4.12467 |
+| `@atlassian/atlassian-openapi` | 1.0.6 |
+| `atmosphere.js` | 5.0.38 |
+| `atoa` | 1.0.0 |
+| `atob-lite` | 2.0.0 |
+| `atomic-batcher` | 1.0.2 |
+| `atomic-sleep` | 1.0.0 |
+| `atomically` | latest |
+| `atomico` | 2.2.0 |
+| `@atomist/sdm` | 2.1.6 |
+| `@atomist/slack-messages` | latest |
+| `@atproto/api` | 0.20.34 |
+| `@atproto/common` | 0.7.2 |
+| `@atproto/common-web` | 0.5.6 |
+| `@atproto/crypto` | 0.5.4 |
+| `@atproto/lexicon` | latest |
+| `@atproto/pds` | 0.5.21 |
+| `@atproto/syntax` | latest |
+| `@atproto/xrpc` | latest |
+| `attach-ware` | 3.0.0 |
+| `attempt-x` | 1.1.3 |
+| `attr-accept` | latest |
+| `attributes-parser` | 2.2.3 |
+| `aud` | latest |
+| `audio-buffer` | 7.3.2 |
+| `audio-context-polyfill` | 1.0.0 |
+| `audio-decode` | 3.11.4 |
+| `audio-extensions` | 0.0.0 |
+| `audio-format` | 2.3.2 |
+| `audio-recorder-polyfill` | latest |
+| `audio-type` | 2.4.2 |
+| `audiobuffer-to-wav` | latest |
+| `audiomotion-analyzer` | 4.5.4 |
+| `audit` | 0.0.6 |
+| `audit-ci` | 7.1.0 |
+| `audit-resolve-core` | 3.0.0-3 |
+| `auditjs` | latest |
+| `@augment-vir/assert` | latest |
+| `@augment-vir/common` | latest |
+| `@augment-vir/core` | latest |
+| `@augmentcode/auggie` | 0.32.0 |
+| `aurelia-binding` | latest |
+| `aurelia-bootstrapper` | 2.4.1 |
+| `aurelia-dependency-injection` | 1.6.1 |
+| `aurelia-event-aggregator` | 1.0.3 |
+| `aurelia-history` | 1.2.1 |
+| `aurelia-history-browser` | 1.4.0 |
+| `aurelia-hot-module-reload` | 0.3.0 |
+| `aurelia-loader` | 1.0.2 |
+| `aurelia-loader-webpack` | 2.2.5 |
+| `aurelia-logging` | 1.5.2 |
+| `aurelia-logging-console` | 1.1.1 |
+| `aurelia-metadata` | 1.0.8 |
+| `aurelia-pal` | 1.8.2 |
+| `aurelia-pal-browser` | 1.8.1 |
+| `aurelia-path` | 1.1.8 |
+| `aurelia-polyfills` | 1.3.4 |
+| `aurelia-route-recognizer` | 1.3.2 |
+| `aurelia-router` | 1.7.1 |
+| `aurelia-task-queue` | 1.3.3 |
+| `aurelia-templating` | 1.11.1 |
+| `aurelia-templating-binding` | 1.6.0 |
+| `aurelia-templating-resources` | 1.15.1 |
+| `aurelia-templating-router` | 1.5.0 |
+| `aurelia-webpack-plugin` | 5.0.6 |
+| `@aurodesignsystem/auro-library` | 5.13.1 |
+| `@aurodesignsystem/design-tokens` | latest |
+| `@aurodesignsystem/webcorestylesheets` | latest |
+| `auth-astro` | 4.2.0 |
+| `auth-header` | 1.0.0 |
+| `@auth/core` | 0.34.3 |
+| `@auth/drizzle-adapter` | 1.11.3 |
+| `@auth/mongodb-adapter` | latest |
+| `@auth/prisma-adapter` | 2.11.3 |
+| `@auth/supabase-adapter` | 1.11.2 |
+| `@auth/sveltekit` | 1.11.2 |
+| `auth0-deploy-cli` | 8.40.0 |
+| `auth0-id-generator` | latest |
+| `auth0-js` | 10.2.0 |
+| `auth0-lock` | latest |
+| `auth0-password-policies` | 3.1.0 |
+| `@auth0/angular-jwt` | 5.2.0 |
+| `@auth0/auth0-angular` | latest |
+| `@auth0/auth0-react` | 2.20.0 |
+| `@auth0/auth0-spa-js` | 2.22.0 |
+| `@auth0/auth0-vue` | latest |
+| `@auth0/s3` | 1.0.1 |
+| `@auth0/thumbprint` | latest |
+| `@auth0/xmldom` | latest |
+| `authdog` | 0.1.1 |
+| `@authenio/samlify-node-xmllint` | 2.0.0 |
+| `@authenio/xml-encryption` | 2.0.2 |
+| `author-regex` | 1.0.0 |
+| `authorize-ios` | 1.2.1 |
+| `authorizenet` | 1.0.10 |
+| `authy` | latest |
+| `@authzed/authzed-node` | 1.6.1 |
+| `auto` | latest |
+| `auto-bind` | latest |
+| `auto-bind-inheritance` | 1.0.6 |
+| `@auto-canary/conventional-commits` | 8.1.0-canary.789.10408.0 |
+| `@auto-canary/crates` | 8.1.0-canary.789.10408.0 |
+| `auto-changelog` | 2.6.0 |
+| `auto-config-loader` | latest |
+| `auto-console-group` | latest |
+| `@auto-it/bot-list` | latest |
+| `@auto-it/conventional-commits` | 11.3.6 |
+| `@auto-it/core` | latest |
+| `@auto-it/first-time-contributor` | 11.3.6 |
+| `@auto-it/git-tag` | 11.3.6 |
+| `@auto-it/npm` | 11.3.6 |
+| `@auto-it/package-json-utils` | 11.3.6 |
+| `@auto-it/released` | 11.3.6 |
+| `@auto-it/slack` | latest |
+| `@auto-it/version-file` | 11.3.6 |
+| `auto-launch` | latest |
+| `auto-parse` | 2.5.0 |
+| `auto-text-size` | latest |
+| `autobind-decorator` | latest |
+| `@autoblocks/client` | 0.0.103 |
+| `autocomplete.js` | 0.38.1 |
+| `autocreate` | 1.2.0 |
+| `autod` | 3.1.2 |
+| `autodll-webpack-plugin` | latest |
+| `autoevals` | 0.3.0 |
+| `autolinker` | 4.1.5 |
+| `@automapper/classes` | 8.8.1 |
+| `@automapper/core` | latest |
+| `@automapper/nestjs` | latest |
+| `@automapper/pojos` | latest |
+| `automatic-semicolon-insertion` | 3.0.6 |
+| `automation-events` | 8.0.1 |
+| `@automerge/automerge` | 3.3.2 |
+| `@automock/adapters.nestjs` | 2.1.0 |
+| `@automock/common` | latest |
+| `@automock/core` | 2.1.0 |
+| `@automock/jest` | latest |
+| `@automock/types` | 2.0.1 |
+| `autonumeric` | 4.10.10 |
+| `autoprefixer` | latest |
+| `autoprefixer-core` | 6.0.1 |
+| `autoprefixer-stylus` | 1.0.0 |
+| `autoprops` | 4.0.2 |
+| `autorest` | 3.8.0 |
+| `@autorest/codemodel` | 4.20.1 |
+| `@autorest/core` | 3.10.9 |
+| `@autorest/csharp` | 3.0.0-beta.20251203.1 |
+| `@autorest/extension-base` | 3.6.1 |
+| `@autorest/modelerfour` | 4.27.3 |
+| `@autorest/openapi-to-typespec` | 0.11.14 |
+| `@autorest/schemas` | 1.3.5 |
+| `autosize` | 6.0.1 |
+| `autosuggest-highlight` | latest |
+| `@autotelic/fastify-opentelemetry` | 0.23.0 |
+| `autoYr` | latest |
+| `ava` | 8.0.1 |
+| `ava-files` | latest |
+| `ava-init` | latest |
+| `@ava/babel` | 2.0.0 |
+| `@ava/babel-plugin-throws-helper` | 4.0.0 |
+| `@ava/babel-preset-stage-4` | 4.0.0 |
+| `@ava/babel-preset-transform-test-files` | 6.0.0 |
+| `@ava/pretty-format` | 1.1.0 |
+| `@ava/require-precompiled` | 1.0.0 |
+| `@ava/typescript` | latest |
+| `@ava/write-file-atomic` | latest |
+| `available-typed-arrays` | latest |
+| `avalanche` | 3.16.0 |
+| `avatax` | 26.6.0 |
+| `avo` | 3.5.0 |
+| `avro-js` | latest |
+| `avro-schema-registry` | latest |
+| `avsc` | 5.7.9 |
+| `avsdf-base` | 1.0.0 |
+| `avvio` | latest |
+| `await-busboy` | 1.0.3 |
+| `await-event` | 2.1.0 |
+| `await-event-emitter` | 2.0.2 |
+| `await-first` | latest |
+| `await-handler` | latest |
+| `await-lock` | 3.0.0 |
+| `await-semaphore` | 0.1.3 |
+| `await-spawn` | 4.0.2 |
+| `await-timeout` | latest |
+| `await-to-js` | 3.0.0 |
+| `awaitqueue` | 3.3.1 |
+| `awesome-ajv-errors` | latest |
+| `awesome-bootstrap-checkbox` | 2.0.1 |
+| `awesome-code-frame` | 1.1.0 |
+| `@awesome-cordova-plugins/core` | latest |
+| `@awesome-cordova-plugins/file-opener` | 9.2.0 |
+| `@awesome-cordova-plugins/http` | 9.2.0 |
+| `@awesome-cordova-plugins/in-app-browser` | latest |
+| `awesome-debounce-promise` | 2.1.0 |
+| `awesome-imperative-promise` | 1.0.1 |
+| `awesome-only-resolves-last-promise` | 1.0.3 |
+| `awesome-phonenumber` | latest |
+| `awesome-typescript-loader` | 5.2.1 |
+| `awesomplete` | latest |
+| `awilix` | 13.0.5 |
+| `awilix-manager` | 7.0.0 |
+| `aws-amplify` | 6.18.0 |
+| `aws-amplify-react` | 5.1.43 |
+| `@aws-amplify/ai-constructs` | 1.6.2 |
+| `@aws-amplify/amplify-app` | latest |
+| `@aws-amplify/amplify-appsync-simulator` | latest |
+| `@aws-amplify/amplify-category-analytics` | 5.0.47 |
+| `@aws-amplify/amplify-category-api` | latest |
+| `@aws-amplify/amplify-category-auth` | latest |
+| `@aws-amplify/amplify-category-custom` | latest |
+| `@aws-amplify/amplify-category-function` | latest |
+| `@aws-amplify/amplify-category-geo` | latest |
+| `@aws-amplify/amplify-category-hosting` | latest |
+| `@aws-amplify/amplify-category-interactions` | latest |
+| `@aws-amplify/amplify-category-notifications` | latest |
+| `@aws-amplify/amplify-category-predictions` | latest |
+| `@aws-amplify/amplify-category-storage` | latest |
+| `@aws-amplify/amplify-cli-core` | 4.6.0 |
+| `@aws-amplify/amplify-cli-logger` | 1.3.8 |
+| `@aws-amplify/amplify-cli-shared-interfaces` | 1.2.6 |
+| `@aws-amplify/amplify-console-hosting` | latest |
+| `@aws-amplify/amplify-container-hosting` | latest |
+| `@aws-amplify/amplify-dotnet-function-template-provider` | latest |
+| `@aws-amplify/amplify-environment-parameters` | latest |
+| `@aws-amplify/amplify-frontend-android` | latest |
+| `@aws-amplify/amplify-frontend-flutter` | latest |
+| `@aws-amplify/amplify-frontend-ios` | latest |
+| `@aws-amplify/amplify-frontend-javascript` | latest |
+| `@aws-amplify/amplify-function-plugin-interface` | 1.12.1 |
+| `@aws-amplify/amplify-go-function-template-provider` | latest |
+| `@aws-amplify/amplify-nodejs-function-template-provider` | latest |
+| `@aws-amplify/amplify-opensearch-simulator` | latest |
+| `@aws-amplify/amplify-prompts` | 2.8.7 |
+| `@aws-amplify/amplify-provider-awscloudformation` | latest |
+| `@aws-amplify/amplify-python-function-template-provider` | latest |
+| `@aws-amplify/amplify-util-import` | latest |
+| `@aws-amplify/amplify-util-mock` | latest |
+| `@aws-amplify/amplify-util-uibuilder` | latest |
+| `@aws-amplify/analytics` | 7.0.94 |
+| `@aws-amplify/api` | 6.3.27 |
+| `@aws-amplify/api-graphql` | 4.8.8 |
+| `@aws-amplify/api-rest` | 4.6.4 |
+| `@aws-amplify/appsync-modelgen-plugin` | 2.15.2 |
+| `@aws-amplify/auth` | 6.20.0 |
+| `@aws-amplify/auth-construct` | 1.11.2 |
+| `@aws-amplify/backend` | latest |
+| `@aws-amplify/backend-auth` | latest |
+| `@aws-amplify/backend-data` | latest |
+| `@aws-amplify/backend-deployer` | latest |
+| `@aws-amplify/backend-function` | latest |
+| `@aws-amplify/backend-output-schemas` | 1.8.0 |
+| `@aws-amplify/backend-output-storage` | latest |
+| `@aws-amplify/backend-secret` | 1.4.2 |
+| `@aws-amplify/backend-storage` | latest |
+| `@aws-amplify/cache` | latest |
+| `@aws-amplify/cli` | 14.5.1 |
+| `@aws-amplify/cli-core` | latest |
+| `@aws-amplify/cli-extensibility-helper` | latest |
+| `@aws-amplify/cli-internal` | latest |
+| `@aws-amplify/client-config` | 1.10.2 |
+| `@aws-amplify/codegen-ui` | 2.20.6 |
+| `@aws-amplify/codegen-ui-react` | 2.20.6 |
+| `@aws-amplify/core` | 6.16.4 |
+| `@aws-amplify/data-construct` | 1.16.2 |
+| `@aws-amplify/data-schema` | 1.26.0 |
+| `@aws-amplify/data-schema-types` | 1.2.1 |
+| `@aws-amplify/deployed-backend-client` | 1.8.2 |
+| `@aws-amplify/form-generator` | 1.2.7 |
+| `@aws-amplify/function-construct-alpha` | 0.2.1 |
+| `@aws-amplify/geo` | 3.0.94 |
+| `@aws-amplify/graphql-api-construct` | latest |
+| `@aws-amplify/graphql-auth-transformer` | 4.2.9 |
+| `@aws-amplify/graphql-default-value-transformer` | latest |
+| `@aws-amplify/graphql-directives` | 2.8.0 |
+| `@aws-amplify/graphql-docs-generator` | 4.2.1 |
+| `@aws-amplify/graphql-function-transformer` | 3.1.20 |
+| `@aws-amplify/graphql-generator` | 0.5.3 |
+| `@aws-amplify/graphql-http-transformer` | 3.0.23 |
+| `@aws-amplify/graphql-index-transformer` | 3.1.3 |
+| `@aws-amplify/graphql-maps-to-transformer` | 4.0.23 |
+| `@aws-amplify/graphql-model-transformer` | 3.5.0 |
+| `@aws-amplify/graphql-predictions-transformer` | 3.0.23 |
+| `@aws-amplify/graphql-relational-transformer` | 3.1.15 |
+| `@aws-amplify/graphql-schema-generator` | 0.11.16 |
+| `@aws-amplify/graphql-searchable-transformer` | 3.1.4 |
+| `@aws-amplify/graphql-sql-transformer` | 0.4.22 |
+| `@aws-amplify/graphql-transformer` | latest |
+| `@aws-amplify/graphql-transformer-core` | 3.6.1 |
+| `@aws-amplify/graphql-transformer-interfaces` | 4.4.0 |
+| `@aws-amplify/graphql-transformer-migrator` | latest |
+| `@aws-amplify/graphql-types-generator` | 3.6.0 |
+| `@aws-amplify/interactions` | latest |
+| `@aws-amplify/model-generator` | 1.2.3 |
+| `@aws-amplify/notifications` | 2.0.94 |
+| `@aws-amplify/platform-core` | 1.11.1 |
+| `@aws-amplify/plugin-types` | 1.12.1 |
+| `@aws-amplify/predictions` | 6.1.73 |
+| `@aws-amplify/pubsub` | latest |
+| `@aws-amplify/react-native` | 1.3.3 |
+| `@aws-amplify/rtn-push-notification` | 1.3.1 |
+| `@aws-amplify/schema-generator` | 1.4.1 |
+| `@aws-amplify/storage` | 6.16.0 |
+| `@aws-amplify/storage-construct-alpha` | 0.2.3 |
+| `@aws-amplify/ui` | latest |
+| `@aws-amplify/ui-angular` | latest |
+| `@aws-amplify/ui-components` | latest |
+| `@aws-amplify/ui-react` | 6.15.4 |
+| `@aws-amplify/ui-react-core` | 3.6.4 |
+| `@aws-amplify/ui-react-core-notifications` | 2.3.4 |
+| `@aws-amplify/ui-react-liveness` | 3.6.7 |
+| `@aws-amplify/ui-react-native` | 2.7.4 |
+| `@aws-amplify/ui-react-storage` | 3.17.3 |
+| `@aws-amplify/ui-vue` | latest |
+| `@aws-amplify/xr` | 4.0.15 |
+| `aws-api-gateway-client` | 0.3.7 |
+| `aws-appsync` | 4.1.10 |
+| `aws-appsync-auth-link` | 4.0.2 |
+| `aws-appsync-subscription-link` | latest |
+| `@aws-appsync/eslint-plugin` | 2.0.2 |
+| `@aws-appsync/utils` | latest |
+| `aws-arn-parser` | latest |
+| `aws-cdk` | latest |
+| `aws-cdk-github-oidc` | 4.2.5 |
+| `aws-cdk-lib` | 2.262.2 |
+| `aws-cdk-local` | 3.0.4 |
+| `@aws-cdk/assert` | latest |
+| `@aws-cdk/asset-awscli-v1` | latest |
+| `@aws-cdk/asset-kubectl-v20` | latest |
+| `@aws-cdk/asset-node-proxy-agent-v5` | 2.0.166 |
+| `@aws-cdk/asset-node-proxy-agent-v6` | latest |
+| `@aws-cdk/assets` | 1.203.0 |
+| `@aws-cdk/aws-acmpca` | latest |
+| `@aws-cdk/aws-amplify-alpha` | latest |
+| `@aws-cdk/aws-apigateway` | latest |
+| `@aws-cdk/aws-apigatewayv2` | latest |
+| `@aws-cdk/aws-apigatewayv2-alpha` | 2.114.1-alpha.0 |
+| `@aws-cdk/aws-apigatewayv2-authorizers-alpha` | latest |
+| `@aws-cdk/aws-apigatewayv2-integrations-alpha` | latest |
+| `@aws-cdk/aws-applicationautoscaling` | latest |
+| `@aws-cdk/aws-apprunner-alpha` | 2.261.0-alpha.0 |
+| `@aws-cdk/aws-appsync` | 1.204.0 |
+| `@aws-cdk/aws-appsync-alpha` | 2.59.0-alpha.0 |
+| `@aws-cdk/aws-autoscaling` | latest |
+| `@aws-cdk/aws-autoscaling-common` | latest |
+| `@aws-cdk/aws-autoscaling-hooktargets` | 1.204.0 |
+| `@aws-cdk/aws-batch` | latest |
+| `@aws-cdk/aws-batch-alpha` | 2.95.1-alpha.0 |
+| `@aws-cdk/aws-certificatemanager` | 1.204.0 |
+| `@aws-cdk/aws-cloudformation` | 1.204.0 |
+| `@aws-cdk/aws-cloudfront` | latest |
+| `@aws-cdk/aws-cloudwatch` | 1.204.0 |
+| `@aws-cdk/aws-cloudwatch-actions` | 1.203.0 |
+| `@aws-cdk/aws-codebuild` | 1.204.0 |
+| `@aws-cdk/aws-codecommit` | 1.204.0 |
+| `@aws-cdk/aws-codeguruprofiler` | latest |
+| `@aws-cdk/aws-codepipeline` | latest |
+| `@aws-cdk/aws-codepipeline-actions` | 1.204.0 |
+| `@aws-cdk/aws-codestarnotifications` | latest |
+| `@aws-cdk/aws-cognito` | 1.204.0 |
+| `@aws-cdk/aws-cognito-identitypool-alpha` | latest |
+| `@aws-cdk/aws-dynamodb` | latest |
+| `@aws-cdk/aws-ec2` | 1.204.0 |
+| `@aws-cdk/aws-ecr` | latest |
+| `@aws-cdk/aws-ecr-assets` | latest |
+| `@aws-cdk/aws-ecs` | latest |
+| `@aws-cdk/aws-efs` | latest |
+| `@aws-cdk/aws-elasticloadbalancing` | latest |
+| `@aws-cdk/aws-elasticloadbalancingv2` | 1.204.0 |
+| `@aws-cdk/aws-elasticsearch` | 1.204.0 |
+| `@aws-cdk/aws-events` | 1.204.0 |
+| `@aws-cdk/aws-events-targets` | latest |
+| `@aws-cdk/aws-globalaccelerator` | latest |
+| `@aws-cdk/aws-glue-alpha` | latest |
+| `@aws-cdk/aws-iam` | 1.204.0 |
+| `@aws-cdk/aws-kinesis` | latest |
+| `@aws-cdk/aws-kinesisfirehose` | latest |
+| `@aws-cdk/aws-kinesisfirehose-destinations-alpha` | 2.186.0-alpha.0 |
+| `@aws-cdk/aws-kms` | 1.204.0 |
+| `@aws-cdk/aws-lambda` | latest |
+| `@aws-cdk/aws-lambda-event-sources` | 1.203.0 |
+| `@aws-cdk/aws-lambda-go-alpha` | 2.261.0-alpha.0 |
+| `@aws-cdk/aws-lambda-python-alpha` | 2.261.0-alpha.0 |
+| `@aws-cdk/aws-location` | 1.204.0 |
+| `@aws-cdk/aws-logs` | 1.204.0 |
+| `@aws-cdk/aws-rds` | latest |
+| `@aws-cdk/aws-redshift-alpha` | 2.261.0-alpha.0 |
+| `@aws-cdk/aws-route53` | latest |
+| `@aws-cdk/aws-route53-targets` | latest |
+| `@aws-cdk/aws-s3` | 1.204.0 |
+| `@aws-cdk/aws-s3-assets` | 1.204.0 |
+| `@aws-cdk/aws-s3-notifications` | 1.204.0 |
+| `@aws-cdk/aws-sam` | 1.204.0 |
+| `@aws-cdk/aws-scheduler-alpha` | 2.186.0-alpha.0 |
+| `@aws-cdk/aws-scheduler-targets-alpha` | 2.186.0-alpha.0 |
+| `@aws-cdk/aws-secretsmanager` | 1.204.0 |
+| `@aws-cdk/aws-service-spec` | 0.1.194 |
+| `@aws-cdk/aws-servicecatalog` | 1.204.0 |
+| `@aws-cdk/aws-servicediscovery` | latest |
+| `@aws-cdk/aws-signer` | latest |
+| `@aws-cdk/aws-sns` | latest |
+| `@aws-cdk/aws-sns-subscriptions` | latest |
+| `@aws-cdk/aws-sqs` | latest |
+| `@aws-cdk/aws-ssm` | 1.204.0 |
+| `@aws-cdk/aws-stepfunctions` | latest |
+| `@aws-cdk/cdk-assets-lib` | 1.4.13 |
+| `@aws-cdk/cfnspec` | 2.105.0-alpha.0 |
+| `@aws-cdk/cli-plugin-contract` | 2.182.2 |
+| `@aws-cdk/cloud-assembly-schema` | latest |
+| `@aws-cdk/cloudformation-diff` | latest |
+| `@aws-cdk/core` | 1.204.0 |
+| `@aws-cdk/custom-resources` | latest |
+| `@aws-cdk/cx-api` | 2.261.0 |
+| `@aws-cdk/integ-runner` | 2.203.0 |
+| `@aws-cdk/integ-tests-alpha` | 2.261.0-alpha.0 |
+| `@aws-cdk/lambda-layer-awscli` | 1.204.0 |
+| `@aws-cdk/lambda-layer-kubectl-v23` | 2.0.8 |
+| `@aws-cdk/lambda-layer-kubectl-v24` | 2.0.242 |
+| `@aws-cdk/lambda-layer-kubectl-v26` | 2.1.0 |
+| `@aws-cdk/lambda-layer-kubectl-v27` | 2.1.0 |
+| `@aws-cdk/lambda-layer-kubectl-v28` | 2.2.1 |
+| `@aws-cdk/lambda-layer-kubectl-v29` | 2.1.1 |
+| `@aws-cdk/lambda-layer-kubectl-v30` | 2.0.4 |
+| `@aws-cdk/lambda-layer-kubectl-v31` | 2.1.0 |
+| `@aws-cdk/lambda-layer-kubectl-v32` | 2.1.0 |
+| `@aws-cdk/region-info` | 2.261.0 |
+| `@aws-cdk/service-spec-types` | 0.0.260 |
+| `@aws-cdk/toolkit-lib` | latest |
+| `aws-cloudfront-sign` | 3.0.2 |
+| `aws-cron-parser` | latest |
+| `@aws-crypto/branch-keystore-node` | 5.0.0 |
+| `@aws-crypto/cache-material` | 5.0.0 |
+| `@aws-crypto/caching-materials-manager-node` | 5.0.0 |
+| `@aws-crypto/client-node` | 5.0.0 |
+| `@aws-crypto/crc32` | latest |
+| `@aws-crypto/crc32c` | latest |
+| `@aws-crypto/decrypt-node` | latest |
+| `@aws-crypto/encrypt-node` | 5.0.0 |
+| `@aws-crypto/hkdf-node` | 5.0.0 |
+| `@aws-crypto/ie11-detection` | latest |
+| `@aws-crypto/kdf-ctr-mode-node` | 5.0.0 |
+| `@aws-crypto/kms-keyring` | 5.0.0 |
+| `@aws-crypto/kms-keyring-node` | 5.0.0 |
+| `@aws-crypto/material-management` | latest |
+| `@aws-crypto/material-management-node` | 5.0.0 |
+| `@aws-crypto/raw-aes-keyring-node` | 5.0.0 |
+| `@aws-crypto/raw-keyring` | 5.0.0 |
+| `@aws-crypto/raw-rsa-keyring-node` | 5.0.0 |
+| `@aws-crypto/serialize` | latest |
+| `@aws-crypto/sha1-browser` | latest |
+| `@aws-crypto/sha256-browser` | latest |
+| `@aws-crypto/sha256-js` | latest |
+| `@aws-crypto/sha256-universal` | 5.2.0 |
+| `@aws-crypto/supports-web-crypto` | latest |
+| `@aws-crypto/util` | latest |
+| `aws-dynamodb-local` | 0.0.14 |
+| `aws-elasticsearch-connector` | latest |
+| `aws-embedded-metrics` | 4.2.1 |
+| `aws-info` | 1.3.0 |
+| `aws-iot-device-sdk` | 2.2.16 |
+| `aws-jwt-verify` | latest |
+| `aws-kinesis-agg` | 4.2.8 |
+| `aws-lambda` | 1.0.7 |
+| `aws-lambda-graphql` | 1.0.0-alpha.24 |
+| `aws-lambda-mock-context` | latest |
+| `@aws-lambda-powertools/batch` | 2.34.0 |
+| `@aws-lambda-powertools/commons` | 2.33.1 |
+| `@aws-lambda-powertools/idempotency` | 2.33.1 |
+| `@aws-lambda-powertools/jmespath` | latest |
+| `@aws-lambda-powertools/logger` | latest |
+| `@aws-lambda-powertools/metrics` | 2.34.0 |
+| `@aws-lambda-powertools/parameters` | 2.34.0 |
+| `@aws-lambda-powertools/parser` | 2.34.0 |
+| `@aws-lambda-powertools/tracer` | 2.34.0 |
+| `aws-lambda-test-utils` | 1.3.0 |
+| `@aws-lite/client` | 0.23.7 |
+| `@aws-lite/s3` | 0.2.7 |
+| `@aws-lite/ssm` | 0.2.5 |
+| `aws-msk-iam-sasl-signer-js` | 1.0.3 |
+| `aws-opensearch-connector` | 1.2.0 |
+| `aws-param-store` | 3.2.0 |
+| `aws-rum-web` | 3.1.0 |
+| `aws-sdk` | 2.1693.0 |
+| `aws-sdk-client-mock` | 4.1.0 |
+| `aws-sdk-client-mock-jest` | latest |
+| `aws-sdk-client-mock-vitest` | 7.1.0 |
+| `aws-sdk-js-codemod` | 3.0.2 |
+| `aws-sdk-mock` | 6.2.2 |
+| `@aws-sdk/abort-controller` | latest |
+| `@aws-sdk/body-checksum-browser` | latest |
+| `@aws-sdk/body-checksum-node` | latest |
+| `@aws-sdk/chunked-blob-reader` | 3.374.0 |
+| `@aws-sdk/chunked-stream-reader-node` | latest |
+| `@aws-sdk/client-accessanalyzer` | 3.1087.0 |
+| `@aws-sdk/client-account` | latest |
+| `@aws-sdk/client-acm` | 3.1092.0 |
+| `@aws-sdk/client-acm-pca` | 3.1087.0 |
+| `@aws-sdk/client-amp` | 3.1080.0 |
+| `@aws-sdk/client-amplify` | 3.1086.0 |
+| `@aws-sdk/client-amplifybackend` | latest |
+| `@aws-sdk/client-amplifyuibuilder` | 3.1087.0 |
+| `@aws-sdk/client-api-gateway` | 3.1079.0 |
+| `@aws-sdk/client-apigatewaymanagementapi` | 3.1086.0 |
+| `@aws-sdk/client-apigatewayv2` | latest |
+| `@aws-sdk/client-app-mesh` | latest |
+| `@aws-sdk/client-appconfig` | latest |
+| `@aws-sdk/client-appconfigdata` | 3.1087.0 |
+| `@aws-sdk/client-appflow` | 3.1080.0 |
+| `@aws-sdk/client-appintegrations` | 3.1081.0 |
+| `@aws-sdk/client-application-auto-scaling` | latest |
+| `@aws-sdk/client-application-discovery-service` | 3.1080.0 |
+| `@aws-sdk/client-application-insights` | 3.1081.0 |
+| `@aws-sdk/client-applicationcostprofiler` | 3.1083.0 |
+| `@aws-sdk/client-apprunner` | 3.1088.0 |
+| `@aws-sdk/client-appstream` | latest |
+| `@aws-sdk/client-appsync` | 3.1092.0 |
+| `@aws-sdk/client-arc-zonal-shift` | 3.1081.0 |
+| `@aws-sdk/client-athena` | 3.1085.0 |
+| `@aws-sdk/client-auditmanager` | latest |
+| `@aws-sdk/client-auto-scaling` | 3.1086.0 |
+| `@aws-sdk/client-auto-scaling-plans` | 3.1080.0 |
+| `@aws-sdk/client-backup` | latest |
+| `@aws-sdk/client-backup-gateway` | 3.1081.0 |
+| `@aws-sdk/client-batch` | 3.1086.0 |
+| `@aws-sdk/client-bedrock` | 3.1086.0 |
+| `@aws-sdk/client-bedrock-agent` | 3.1087.0 |
+| `@aws-sdk/client-bedrock-agent-runtime` | 3.1085.0 |
+| `@aws-sdk/client-bedrock-agentcore` | 3.1090.0 |
+| `@aws-sdk/client-bedrock-runtime` | 3.1091.0 |
+| `@aws-sdk/client-billingconductor` | latest |
+| `@aws-sdk/client-braket` | 3.1080.0 |
+| `@aws-sdk/client-budgets` | latest |
+| `@aws-sdk/client-chime` | latest |
+| `@aws-sdk/client-chime-sdk-identity` | 3.1079.0 |
+| `@aws-sdk/client-chime-sdk-media-pipelines` | 3.1087.0 |
+| `@aws-sdk/client-chime-sdk-meetings` | 3.1087.0 |
+| `@aws-sdk/client-chime-sdk-messaging` | 3.1093.0 |
+| `@aws-sdk/client-chime-sdk-voice` | latest |
+| `@aws-sdk/client-cleanrooms` | latest |
+| `@aws-sdk/client-cloudcontrol` | 3.1087.0 |
+| `@aws-sdk/client-cloudformation` | 3.1078.0 |
+| `@aws-sdk/client-cloudfront` | 3.1079.0 |
+| `@aws-sdk/client-cloudfront-keyvaluestore` | 3.1086.0 |
+| `@aws-sdk/client-cloudhsm` | 3.1081.0 |
+| `@aws-sdk/client-cloudhsm-v2` | latest |
+| `@aws-sdk/client-cloudsearch` | latest |
+| `@aws-sdk/client-cloudsearch-domain` | latest |
+| `@aws-sdk/client-cloudtrail` | 3.1087.0 |
+| `@aws-sdk/client-cloudtrail-data` | 3.1081.0 |
+| `@aws-sdk/client-cloudwatch` | 3.1079.0 |
+| `@aws-sdk/client-cloudwatch-events` | latest |
+| `@aws-sdk/client-cloudwatch-logs` | 3.1098.0 |
+| `@aws-sdk/client-codeartifact` | latest |
+| `@aws-sdk/client-codebuild` | latest |
+| `@aws-sdk/client-codecatalyst` | latest |
+| `@aws-sdk/client-codecommit` | latest |
+| `@aws-sdk/client-codedeploy` | 3.1087.0 |
+| `@aws-sdk/client-codeguru-reviewer` | 3.1081.0 |
+| `@aws-sdk/client-codeguruprofiler` | 3.1083.0 |
+| `@aws-sdk/client-codepipeline` | 3.1086.0 |
+| `@aws-sdk/client-cognito-identity` | latest |
+| `@aws-sdk/client-cognito-identity-provider` | latest |
+| `@aws-sdk/client-cognito-sync` | 3.1083.0 |
+| `@aws-sdk/client-comprehend` | latest |
+| `@aws-sdk/client-comprehendmedical` | 3.1088.0 |
+| `@aws-sdk/client-compute-optimizer` | 3.1079.0 |
+| `@aws-sdk/client-config-service` | latest |
+| `@aws-sdk/client-connect` | latest |
+| `@aws-sdk/client-connectcampaigns` | 3.1083.0 |
+| `@aws-sdk/client-connectcases` | latest |
+| `@aws-sdk/client-connectparticipant` | latest |
+| `@aws-sdk/client-controltower` | latest |
+| `@aws-sdk/client-cost-and-usage-report-service` | latest |
+| `@aws-sdk/client-cost-explorer` | 3.1087.0 |
+| `@aws-sdk/client-customer-profiles` | latest |
+| `@aws-sdk/client-data-pipeline` | 3.1080.0 |
+| `@aws-sdk/client-database-migration-service` | 3.1087.0 |
+| `@aws-sdk/client-databrew` | 3.1080.0 |
+| `@aws-sdk/client-dataexchange` | 3.1081.0 |
+| `@aws-sdk/client-datasync` | latest |
+| `@aws-sdk/client-datazone` | 3.1090.0 |
+| `@aws-sdk/client-dax` | 3.1079.0 |
+| `@aws-sdk/client-detective` | latest |
+| `@aws-sdk/client-device-farm` | 3.1087.0 |
+| `@aws-sdk/client-devops-guru` | 3.1080.0 |
+| `@aws-sdk/client-direct-connect` | latest |
+| `@aws-sdk/client-directory-service` | latest |
+| `@aws-sdk/client-docdb` | 3.1087.0 |
+| `@aws-sdk/client-docdb-elastic` | latest |
+| `@aws-sdk/client-drs` | 3.1083.0 |
+| `@aws-sdk/client-dynamodb` | latest |
+| `@aws-sdk/client-dynamodb-streams` | 3.1086.0 |
+| `@aws-sdk/client-ebs` | latest |
+| `@aws-sdk/client-ec2` | 3.1079.0 |
+| `@aws-sdk/client-ec2-instance-connect` | latest |
+| `@aws-sdk/client-ecr` | 3.1079.0 |
+| `@aws-sdk/client-ecr-public` | latest |
+| `@aws-sdk/client-ecs` | 3.1079.0 |
+| `@aws-sdk/client-efs` | latest |
+| `@aws-sdk/client-eks` | latest |
+| `@aws-sdk/client-elastic-beanstalk` | latest |
+| `@aws-sdk/client-elastic-inference` | latest |
+| `@aws-sdk/client-elastic-load-balancing` | 3.1087.0 |
+| `@aws-sdk/client-elastic-load-balancing-v2` | latest |
+| `@aws-sdk/client-elastic-transcoder` | latest |
+| `@aws-sdk/client-elasticache` | 3.1086.0 |
+| `@aws-sdk/client-elasticsearch-service` | 3.1086.0 |
+| `@aws-sdk/client-emr` | latest |
+| `@aws-sdk/client-emr-containers` | latest |
+| `@aws-sdk/client-emr-serverless` | latest |
+| `@aws-sdk/client-eventbridge` | 3.1078.0 |
+| `@aws-sdk/client-evidently` | latest |
+| `@aws-sdk/client-finspace` | 3.1080.0 |
+| `@aws-sdk/client-finspace-data` | 3.1081.0 |
+| `@aws-sdk/client-firehose` | 3.1079.0 |
+| `@aws-sdk/client-fis` | 3.1079.0 |
+| `@aws-sdk/client-fms` | 3.1079.0 |
+| `@aws-sdk/client-forecast` | 3.1080.0 |
+| `@aws-sdk/client-forecastquery` | latest |
+| `@aws-sdk/client-frauddetector` | latest |
+| `@aws-sdk/client-fsx` | 3.1088.0 |
+| `@aws-sdk/client-gamelift` | latest |
+| `@aws-sdk/client-geo-places` | 3.1089.0 |
+| `@aws-sdk/client-glacier` | latest |
+| `@aws-sdk/client-global-accelerator` | latest |
+| `@aws-sdk/client-glue` | 3.1086.0 |
+| `@aws-sdk/client-grafana` | 3.1080.0 |
+| `@aws-sdk/client-greengrass` | 3.1080.0 |
+| `@aws-sdk/client-greengrassv2` | 3.1093.0 |
+| `@aws-sdk/client-groundstation` | 3.1081.0 |
+| `@aws-sdk/client-guardduty` | 3.1087.0 |
+| `@aws-sdk/client-health` | 3.1088.0 |
+| `@aws-sdk/client-healthlake` | latest |
+| `@aws-sdk/client-iam` | latest |
+| `@aws-sdk/client-identitystore` | latest |
+| `@aws-sdk/client-imagebuilder` | 3.1080.0 |
+| `@aws-sdk/client-inspector` | latest |
+| `@aws-sdk/client-inspector2` | 3.1087.0 |
+| `@aws-sdk/client-iot` | 3.1086.0 |
+| `@aws-sdk/client-iot-1click-devices-service` | latest |
+| `@aws-sdk/client-iot-1click-projects` | latest |
+| `@aws-sdk/client-iot-data-plane` | 3.1086.0 |
+| `@aws-sdk/client-iot-events` | 3.1076.0 |
+| `@aws-sdk/client-iot-events-data` | 3.1076.0 |
+| `@aws-sdk/client-iot-jobs-data-plane` | 3.1080.0 |
+| `@aws-sdk/client-iot-wireless` | 3.1079.0 |
+| `@aws-sdk/client-iotanalytics` | 3.986.0 |
+| `@aws-sdk/client-iotdeviceadvisor` | 3.1083.0 |
+| `@aws-sdk/client-iotfleethub` | 3.918.0 |
+| `@aws-sdk/client-iotfleetwise` | 3.1081.0 |
+| `@aws-sdk/client-iotsecuretunneling` | 3.1079.0 |
+| `@aws-sdk/client-iotsitewise` | 3.1080.0 |
+| `@aws-sdk/client-iotthingsgraph` | 3.1081.0 |
+| `@aws-sdk/client-iottwinmaker` | 3.1081.0 |
+| `@aws-sdk/client-ivs` | latest |
+| `@aws-sdk/client-ivschat` | latest |
+| `@aws-sdk/client-kafka` | 3.1087.0 |
+| `@aws-sdk/client-kafkaconnect` | 3.1080.0 |
+| `@aws-sdk/client-kendra` | latest |
+| `@aws-sdk/client-kendra-ranking` | latest |
+| `@aws-sdk/client-keyspaces` | 3.1081.0 |
+| `@aws-sdk/client-kinesis` | 3.1078.0 |
+| `@aws-sdk/client-kinesis-analytics` | 3.1083.0 |
+| `@aws-sdk/client-kinesis-analytics-v2` | latest |
+| `@aws-sdk/client-kinesis-video` | latest |
+| `@aws-sdk/client-kinesis-video-archived-media` | latest |
+| `@aws-sdk/client-kinesis-video-media` | latest |
+| `@aws-sdk/client-kinesis-video-signaling` | 3.1094.0 |
+| `@aws-sdk/client-kinesis-video-webrtc-storage` | latest |
+| `@aws-sdk/client-kms` | 3.1098.0 |
+| `@aws-sdk/client-lakeformation` | latest |
+| `@aws-sdk/client-lambda` | latest |
+| `@aws-sdk/client-lex-model-building-service` | 3.1087.0 |
+| `@aws-sdk/client-lex-models-v2` | latest |
+| `@aws-sdk/client-lex-runtime-service` | latest |
+| `@aws-sdk/client-lex-runtime-v2` | 3.1086.0 |
+| `@aws-sdk/client-license-manager` | 3.1080.0 |
+| `@aws-sdk/client-license-manager-linux-subscriptions` | 3.1081.0 |
+| `@aws-sdk/client-license-manager-user-subscriptions` | 3.1083.0 |
+| `@aws-sdk/client-lightsail` | latest |
+| `@aws-sdk/client-location` | 3.1092.0 |
+| `@aws-sdk/client-lookoutequipment` | 3.1081.0 |
+| `@aws-sdk/client-lookoutmetrics` | latest |
+| `@aws-sdk/client-lookoutvision` | 3.918.0 |
+| `@aws-sdk/client-m2` | 3.1081.0 |
+| `@aws-sdk/client-machine-learning` | 3.1081.0 |
+| `@aws-sdk/client-macie` | 3.451.0 |
+| `@aws-sdk/client-macie2` | 3.1085.0 |
+| `@aws-sdk/client-managedblockchain` | 3.1083.0 |
+| `@aws-sdk/client-marketplace-agreement` | latest |
+| `@aws-sdk/client-marketplace-catalog` | 3.1087.0 |
+| `@aws-sdk/client-marketplace-commerce-analytics` | latest |
+| `@aws-sdk/client-marketplace-entitlement-service` | latest |
+| `@aws-sdk/client-marketplace-metering` | latest |
+| `@aws-sdk/client-mediaconnect` | 3.1081.0 |
+| `@aws-sdk/client-mediaconvert` | 3.1086.0 |
+| `@aws-sdk/client-medialive` | latest |
+| `@aws-sdk/client-mediapackage` | latest |
+| `@aws-sdk/client-mediapackage-vod` | latest |
+| `@aws-sdk/client-mediastore` | 3.1080.0 |
+| `@aws-sdk/client-mediastore-data` | 3.1083.0 |
+| `@aws-sdk/client-mediatailor` | 3.1081.0 |
+| `@aws-sdk/client-memorydb` | latest |
+| `@aws-sdk/client-mgn` | 3.1081.0 |
+| `@aws-sdk/client-migration-hub` | 3.1083.0 |
+| `@aws-sdk/client-migration-hub-refactor-spaces` | 3.1083.0 |
+| `@aws-sdk/client-migrationhub-config` | 3.1080.0 |
+| `@aws-sdk/client-migrationhuborchestrator` | 3.1083.0 |
+| `@aws-sdk/client-migrationhubstrategy` | 3.1081.0 |
+| `@aws-sdk/client-mq` | latest |
+| `@aws-sdk/client-mturk` | 3.1081.0 |
+| `@aws-sdk/client-mwaa` | 3.1093.0 |
+| `@aws-sdk/client-neptune` | latest |
+| `@aws-sdk/client-network-firewall` | latest |
+| `@aws-sdk/client-networkmanager` | latest |
+| `@aws-sdk/client-oam` | 3.1081.0 |
+| `@aws-sdk/client-omics` | 3.1081.0 |
+| `@aws-sdk/client-opensearch` | 3.1086.0 |
+| `@aws-sdk/client-opensearchserverless` | 3.1087.0 |
+| `@aws-sdk/client-opsworks` | latest |
+| `@aws-sdk/client-opsworkscm` | latest |
+| `@aws-sdk/client-organizations` | 3.1087.0 |
+| `@aws-sdk/client-outposts` | 3.1087.0 |
+| `@aws-sdk/client-panorama` | 3.1076.0 |
+| `@aws-sdk/client-personalize` | latest |
+| `@aws-sdk/client-personalize-events` | 3.1079.0 |
+| `@aws-sdk/client-personalize-runtime` | 3.1094.0 |
+| `@aws-sdk/client-pi` | latest |
+| `@aws-sdk/client-pinpoint` | 3.1086.0 |
+| `@aws-sdk/client-pinpoint-email` | latest |
+| `@aws-sdk/client-pinpoint-sms-voice` | 3.1081.0 |
+| `@aws-sdk/client-pinpoint-sms-voice-v2` | 3.1088.0 |
+| `@aws-sdk/client-pipes` | latest |
+| `@aws-sdk/client-polly` | 3.1098.0 |
+| `@aws-sdk/client-pricing` | latest |
+| `@aws-sdk/client-privatenetworks` | latest |
+| `@aws-sdk/client-qldb` | latest |
+| `@aws-sdk/client-qldb-session` | latest |
+| `@aws-sdk/client-quicksight` | 3.1092.0 |
+| `@aws-sdk/client-ram` | 3.1088.0 |
+| `@aws-sdk/client-rbin` | 3.1081.0 |
+| `@aws-sdk/client-rds` | 3.1080.0 |
+| `@aws-sdk/client-rds-data` | 3.1092.0 |
+| `@aws-sdk/client-redshift` | 3.1087.0 |
+| `@aws-sdk/client-redshift-data` | 3.1086.0 |
+| `@aws-sdk/client-redshift-serverless` | latest |
+| `@aws-sdk/client-rekognition` | 3.1092.0 |
+| `@aws-sdk/client-rekognitionstreaming` | 3.1088.0 |
+| `@aws-sdk/client-resiliencehub` | latest |
+| `@aws-sdk/client-resource-explorer-2` | 3.1087.0 |
+| `@aws-sdk/client-resource-groups` | 3.1087.0 |
+| `@aws-sdk/client-resource-groups-tagging-api` | 3.1087.0 |
+| `@aws-sdk/client-robomaker` | 3.918.0 |
+| `@aws-sdk/client-rolesanywhere` | 3.1081.0 |
+| `@aws-sdk/client-route-53` | 3.1080.0 |
+| `@aws-sdk/client-route-53-domains` | 3.1087.0 |
+| `@aws-sdk/client-route53-recovery-cluster` | latest |
+| `@aws-sdk/client-route53-recovery-control-config` | 3.1081.0 |
+| `@aws-sdk/client-route53-recovery-readiness` | 3.1080.0 |
+| `@aws-sdk/client-route53resolver` | latest |
+| `@aws-sdk/client-rum` | latest |
+| `@aws-sdk/client-s3` | 3.1098.0 |
+| `@aws-sdk/client-s3-control` | 3.1086.0 |
+| `@aws-sdk/client-s3outposts` | 3.1081.0 |
+| `@aws-sdk/client-s3vectors` | latest |
+| `@aws-sdk/client-sagemaker` | 3.1091.0 |
+| `@aws-sdk/client-sagemaker-featurestore-runtime` | latest |
+| `@aws-sdk/client-sagemaker-geospatial` | 3.1081.0 |
+| `@aws-sdk/client-sagemaker-metrics` | 3.1081.0 |
+| `@aws-sdk/client-sagemaker-runtime` | 3.1086.0 |
+| `@aws-sdk/client-savingsplans` | 3.1088.0 |
+| `@aws-sdk/client-scheduler` | latest |
+| `@aws-sdk/client-schemas` | latest |
+| `@aws-sdk/client-securityhub` | latest |
+| `@aws-sdk/client-securitylake` | latest |
+| `@aws-sdk/client-serverlessapplicationrepository` | latest |
+| `@aws-sdk/client-service-catalog` | 3.1088.0 |
+| `@aws-sdk/client-service-catalog-appregistry` | 3.1080.0 |
+| `@aws-sdk/client-service-quotas` | 3.1087.0 |
+| `@aws-sdk/client-servicediscovery` | latest |
+| `@aws-sdk/client-ses` | latest |
+| `@aws-sdk/client-sesv2` | 3.1079.0 |
+| `@aws-sdk/client-sfn` | latest |
+| `@aws-sdk/client-shield` | 3.1087.0 |
+| `@aws-sdk/client-signer` | latest |
+| `@aws-sdk/client-simspaceweaver` | 3.1076.0 |
+| `@aws-sdk/client-sms` | 3.879.0 |
+| `@aws-sdk/client-snow-device-management` | 3.1083.0 |
+| `@aws-sdk/client-snowball` | 3.1081.0 |
+| `@aws-sdk/client-sns` | latest |
+| `@aws-sdk/client-sqs` | latest |
+| `@aws-sdk/client-ssm` | latest |
+| `@aws-sdk/client-ssm-contacts` | 3.1081.0 |
+| `@aws-sdk/client-ssm-incidents` | latest |
+| `@aws-sdk/client-ssm-sap` | 3.1083.0 |
+| `@aws-sdk/client-sso` | latest |
+| `@aws-sdk/client-sso-admin` | 3.1087.0 |
+| `@aws-sdk/client-sso-oidc` | latest |
+| `@aws-sdk/client-storage-gateway` | 3.1080.0 |
+| `@aws-sdk/client-sts` | latest |
+| `@aws-sdk/client-support` | latest |
+| `@aws-sdk/client-support-app` | 3.1083.0 |
+| `@aws-sdk/client-swf` | latest |
+| `@aws-sdk/client-synthetics` | 3.1095.0 |
+| `@aws-sdk/client-textract` | 3.1085.0 |
+| `@aws-sdk/client-timestream-query` | latest |
+| `@aws-sdk/client-timestream-write` | latest |
+| `@aws-sdk/client-tnb` | 3.1083.0 |
+| `@aws-sdk/client-transcribe` | 3.1087.0 |
+| `@aws-sdk/client-transcribe-streaming` | latest |
+| `@aws-sdk/client-transfer` | 3.1087.0 |
+| `@aws-sdk/client-translate` | latest |
+| `@aws-sdk/client-verifiedpermissions` | 3.1081.0 |
+| `@aws-sdk/client-voice-id` | 3.1083.0 |
+| `@aws-sdk/client-waf` | latest |
+| `@aws-sdk/client-waf-regional` | latest |
+| `@aws-sdk/client-wafv2` | 3.1086.0 |
+| `@aws-sdk/client-wellarchitected` | 3.1080.0 |
+| `@aws-sdk/client-wisdom` | 3.1083.0 |
+| `@aws-sdk/client-workdocs` | 3.1080.0 |
+| `@aws-sdk/client-worklink` | 3.658.1 |
+| `@aws-sdk/client-workmail` | latest |
+| `@aws-sdk/client-workmailmessageflow` | 3.1080.0 |
+| `@aws-sdk/client-workspaces` | 3.1081.0 |
+| `@aws-sdk/client-workspaces-web` | 3.1080.0 |
+| `@aws-sdk/client-xray` | 3.1087.0 |
+| `@aws-sdk/cloudfront-signer` | latest |
+| `@aws-sdk/config-resolver` | latest |
+| `@aws-sdk/core` | latest |
+| `@aws-sdk/crc64-nvme-crt` | latest |
+| `@aws-sdk/credential-provider-cognito-identity` | latest |
+| `@aws-sdk/credential-provider-env` | latest |
+| `@aws-sdk/credential-provider-http` | latest |
+| `@aws-sdk/credential-provider-imds` | latest |
+| `@aws-sdk/credential-provider-ini` | latest |
+| `@aws-sdk/credential-provider-node` | latest |
+| `@aws-sdk/credential-provider-process` | latest |
+| `@aws-sdk/credential-provider-sso` | latest |
+| `@aws-sdk/credential-provider-web-identity` | latest |
+| `@aws-sdk/credential-providers` | latest |
+| `@aws-sdk/ec2-metadata-service` | latest |
+| `@aws-sdk/endpoint-cache` | latest |
+| `@aws-sdk/eventstream-codec` | 3.374.0 |
+| `@aws-sdk/eventstream-handler-node` | 3.972.25 |
+| `@aws-sdk/eventstream-marshaller` | 3.120.0 |
+| `@aws-sdk/eventstream-serde-browser` | 3.374.0 |
+| `@aws-sdk/eventstream-serde-config-resolver` | 3.374.0 |
+| `@aws-sdk/eventstream-serde-node` | 3.374.0 |
+| `@aws-sdk/eventstream-serde-universal` | 3.374.0 |
+| `@aws-sdk/fetch-http-handler` | latest |
+| `@aws-sdk/hash-blob-browser` | 3.374.0 |
+| `@aws-sdk/hash-node` | latest |
+| `@aws-sdk/hash-stream-node` | 3.374.0 |
+| `@aws-sdk/invalid-dependency` | latest |
+| `@aws-sdk/is-array-buffer` | latest |
+| `@aws-sdk/lib-dynamodb` | latest |
+| `@aws-sdk/lib-storage` | latest |
+| `@aws-sdk/md5-js` | 3.374.0 |
+| `@aws-sdk/middleware-apply-body-checksum` | 3.374.0 |
+| `@aws-sdk/middleware-bucket-endpoint` | latest |
+| `@aws-sdk/middleware-content-length` | latest |
+| `@aws-sdk/middleware-endpoint` | 3.374.0 |
+| `@aws-sdk/middleware-endpoint-discovery` | latest |
+| `@aws-sdk/middleware-eventstream` | 3.972.21 |
+| `@aws-sdk/middleware-expect-continue` | latest |
+| `@aws-sdk/middleware-flexible-checksums` | latest |
+| `@aws-sdk/middleware-header-default` | 3.110.0 |
+| `@aws-sdk/middleware-host-header` | latest |
+| `@aws-sdk/middleware-location-constraint` | latest |
+| `@aws-sdk/middleware-logger` | latest |
+| `@aws-sdk/middleware-recursion-detection` | latest |
+| `@aws-sdk/middleware-retry` | latest |
+| `@aws-sdk/middleware-sdk-api-gateway` | 3.972.21 |
+| `@aws-sdk/middleware-sdk-ec2` | 3.972.41 |
+| `@aws-sdk/middleware-sdk-glacier` | 3.972.22 |
+| `@aws-sdk/middleware-sdk-machinelearning` | 3.972.21 |
+| `@aws-sdk/middleware-sdk-rds` | 3.972.42 |
+| `@aws-sdk/middleware-sdk-route53` | 3.972.19 |
+| `@aws-sdk/middleware-sdk-s3` | latest |
+| `@aws-sdk/middleware-sdk-s3-control` | 3.972.37 |
+| `@aws-sdk/middleware-sdk-sqs` | latest |
+| `@aws-sdk/middleware-sdk-sts` | latest |
+| `@aws-sdk/middleware-sdk-transcribe-streaming` | 3.972.26 |
+| `@aws-sdk/middleware-serde` | latest |
+| `@aws-sdk/middleware-signing` | latest |
+| `@aws-sdk/middleware-ssec` | latest |
+| `@aws-sdk/middleware-stack` | latest |
+| `@aws-sdk/middleware-user-agent` | latest |
+| `@aws-sdk/middleware-websocket` | 3.972.36 |
+| `@aws-sdk/nested-clients` | latest |
+| `@aws-sdk/node-config-provider` | latest |
+| `@aws-sdk/node-http-handler` | latest |
+| `@aws-sdk/property-provider` | latest |
+| `@aws-sdk/protocol-http` | latest |
+| `@aws-sdk/querystring-builder` | latest |
+| `@aws-sdk/querystring-parser` | latest |
+| `@aws-sdk/rds-signer` | latest |
+| `@aws-sdk/region-config-resolver` | latest |
+| `@aws-sdk/s3-presigned-post` | latest |
+| `@aws-sdk/s3-request-presigner` | 3.1097.0 |
+| `@aws-sdk/service-error-classification` | latest |
+| `@aws-sdk/sha256-tree-hash` | latest |
+| `@aws-sdk/shared-ini-file-loader` | latest |
+| `@aws-sdk/signature-v4` | latest |
+| `@aws-sdk/signature-v4-multi-region` | latest |
+| `@aws-sdk/signature-v4a` | 3.1082.0 |
+| `@aws-sdk/smithy-client` | latest |
+| `@aws-sdk/token-providers` | latest |
+| `@aws-sdk/types` | latest |
+| `@aws-sdk/url-parser` | latest |
+| `@aws-sdk/url-parser-native` | latest |
+| `@aws-sdk/url-parser-node` | latest |
+| `@aws-sdk/util-arn-parser` | latest |
+| `@aws-sdk/util-base64` | 3.374.0 |
+| `@aws-sdk/util-base64-browser` | 3.209.0 |
+| `@aws-sdk/util-base64-node` | 3.209.0 |
+| `@aws-sdk/util-body-length-browser` | latest |
+| `@aws-sdk/util-body-length-node` | latest |
+| `@aws-sdk/util-buffer-from` | latest |
+| `@aws-sdk/util-config-provider` | 3.374.0 |
+| `@aws-sdk/util-create-request` | latest |
+| `@aws-sdk/util-credentials` | 3.56.0 |
+| `@aws-sdk/util-defaults-mode-browser` | 3.374.0 |
+| `@aws-sdk/util-defaults-mode-node` | 3.374.0 |
+| `@aws-sdk/util-dynamodb` | latest |
+| `@aws-sdk/util-endpoints` | latest |
+| `@aws-sdk/util-format-url` | latest |
+| `@aws-sdk/util-hex-encoding` | latest |
+| `@aws-sdk/util-locate-window` | latest |
+| `@aws-sdk/util-middleware` | 3.374.0 |
+| `@aws-sdk/util-retry` | 3.374.0 |
+| `@aws-sdk/util-stream` | 3.374.0 |
+| `@aws-sdk/util-stream-browser` | latest |
+| `@aws-sdk/util-stream-node` | 3.374.0 |
+| `@aws-sdk/util-uri-escape` | latest |
+| `@aws-sdk/util-user-agent-browser` | latest |
+| `@aws-sdk/util-user-agent-node` | latest |
+| `@aws-sdk/util-utf8` | 3.374.0 |
+| `@aws-sdk/util-utf8-browser` | latest |
+| `@aws-sdk/util-utf8-node` | latest |
+| `@aws-sdk/util-waiter` | 3.374.0 |
+| `@aws-sdk/xhr-http-handler` | 3.1098.0 |
+| `@aws-sdk/xml-builder` | latest |
+| `aws-serverless-express` | 3.4.0 |
+| `aws-ses-v2-local` | latest |
+| `aws-sign` | latest |
+| `aws-sign2` | latest |
+| `aws-sigv4-fetch` | latest |
+| `aws-sigv4-sign` | 1.2.1 |
+| `@aws-solutions-constructs/aws-cloudfront-s3` | 2.103.0 |
+| `@aws-solutions-constructs/core` | 2.103.0 |
+| `@aws-solutions-constructs/resources` | 2.103.0 |
+| `aws-ssl-profiles` | latest |
+| `aws-xray-sdk` | latest |
+| `aws-xray-sdk-core` | 3.12.0 |
+| `aws-xray-sdk-express` | latest |
+| `aws-xray-sdk-mysql` | latest |
+| `aws-xray-sdk-postgres` | latest |
+| `@aws/amazon-location-utilities-auth-helper` | 1.3.3 |
+| `@aws/aws-distro-opentelemetry-node-autoinstrumentation` | 0.12.0 |
+| `@aws/codecatalyst-adk` | 1.0.20 |
+| `@aws/codecatalyst-adk-model-parser` | 1.0.20 |
+| `@aws/codecatalyst-adk-utils` | 1.0.20 |
+| `@aws/dynamodb-auto-marshaller` | 0.7.1 |
+| `@aws/dynamodb-batch-iterator` | latest |
+| `@aws/dynamodb-data-mapper` | latest |
+| `@aws/dynamodb-data-mapper-annotations` | 0.7.3 |
+| `@aws/dynamodb-data-marshaller` | latest |
+| `@aws/dynamodb-expressions` | 0.7.3 |
+| `@aws/dynamodb-query-iterator` | latest |
+| `@aws/lambda-invoke-store` | latest |
+| `aws4` | latest |
+| `aws4-axios` | 3.4.0 |
+| `aws4fetch` | 1.0.20 |
+| `awscdk-resources-mongodbatlas` | 4.0.0 |
+| `@awsui/components-react` | latest |
+| `@ax-llm/ax` | 23.0.1 |
+| `@axa-fr/oidc-client` | latest |
+| `@axa-fr/oidc-client-service-worker` | latest |
+| `axax` | 0.2.2 |
+| `axe-core` | 4.12.1 |
+| `@axe-core/cli` | latest |
+| `@axe-core/puppeteer` | 4.12.1 |
+| `@axe-core/react` | 4.12.1 |
+| `@axe-core/watcher` | 4.5.0 |
+| `@axe-core/webdriverio` | latest |
+| `@axe-core/webdriverjs` | latest |
+| `axe-html-reporter` | 2.2.11 |
+| `axe-puppeteer` | 1.1.1 |
+| `axe-reporter-html` | 2.0.0 |
+| `axe-sarif-converter` | 3.1.0 |
+| `@axelar-network/axelar-gmp-sdk-solidity` | 6.2.0 |
+| `@axinom/mosaic-messages` | 0.67.0 |
+| `@axiomhq/js` | 1.8.0 |
+| `@axiomhq/logging` | 0.3.0 |
+| `@axiomhq/pino` | latest |
+| `@axiomhq/winston` | latest |
+| `axios` | latest |
+| `axios-auth-refresh` | 5.0.2 |
+| `axios-better-stacktrace` | 2.1.7 |
+| `axios-cache-adapter` | latest |
+| `axios-cache-interceptor` | 1.12.0 |
+| `axios-cached-dns-resolve` | 3.3.0 |
+| `axios-case-converter` | 1.1.1 |
+| `axios-concurrency` | 1.0.4 |
+| `axios-cookiejar-support` | latest |
+| `axios-curlirize` | latest |
+| `axios-ddos-guard-bypass` | 1.0.3 |
+| `axios-debug-log` | 1.0.0 |
+| `axios-error` | 1.0.4 |
+| `axios-extensions` | latest |
+| `axios-hooks` | latest |
+| `axios-http2-adapter` | 1.0.3 |
+| `axios-https-proxy-fix` | 0.17.1 |
+| `axios-jsonp` | 1.0.4 |
+| `axios-logger` | 2.8.1 |
+| `axios-mock-adapter` | latest |
+| `axios-ntlm` | 1.4.6 |
+| `axios-oauth-1.0a` | 0.4.1 |
+| `axios-oauth-client` | latest |
+| `axios-observable` | 2.1.0 |
+| `axios-proxy-builder` | 0.1.2 |
+| `axios-rate-limit` | 1.9.0 |
+| `axios-retry` | latest |
+| `axios-token-interceptor` | latest |
+| `axobject-query` | latest |
+| `@azu/format-text` | latest |
+| `@azu/style-format` | latest |
+| `azure` | 2.3.1-preview |
+| `azure-arm-authorization` | 8.3.1 |
+| `azure-arm-batch` | 7.0.0 |
+| `azure-arm-cdn` | 4.2.0 |
+| `azure-arm-commerce` | 2.1.0 |
+| `azure-arm-compute` | 10.0.0 |
+| `azure-arm-datalake-analytics` | 3.1.0-preview |
+| `azure-arm-datalake-store` | 3.1.2-preview |
+| `azure-arm-devtestlabs` | 3.2.0 |
+| `azure-arm-dns` | 3.2.0 |
+| `azure-arm-hdinsight` | 0.13.0 |
+| `azure-arm-hdinsight-jobs` | 0.1.1 |
+| `azure-arm-insights` | 1.0.2-preview |
+| `azure-arm-iothub` | 2.1.0 |
+| `azure-arm-keyvault` | 1.2.0 |
+| `azure-arm-network` | 13.0.0 |
+| `azure-arm-notificationhubs` | 1.2.0 |
+| `azure-arm-powerbiembedded` | 1.2.0-preview |
+| `azure-arm-rediscache` | 3.0.0 |
+| `azure-arm-resource` | 7.4.0 |
+| `azure-arm-sb` | 3.2.0 |
+| `azure-arm-servermanagement` | 1.1.0 |
+| `azure-arm-servicefabric` | 2.1.0-preview |
+| `azure-arm-storage` | 8.1.0 |
+| `azure-arm-trafficmanager` | 4.1.0 |
+| `azure-arm-website` | 5.7.0 |
+| `azure-asm-compute` | 0.18.0 |
+| `azure-asm-hdinsight` | 0.10.3 |
+| `azure-asm-mgmt` | 0.10.2 |
+| `azure-asm-network` | 0.13.1 |
+| `azure-asm-sb` | 0.10.2 |
+| `azure-asm-scheduler` | 0.10.2 |
+| `azure-asm-sql` | 0.10.3 |
+| `azure-asm-storage` | 0.12.1 |
+| `azure-asm-store` | 0.10.2 |
+| `azure-asm-subscription` | 0.11.0 |
+| `azure-asm-trafficmanager` | 0.10.4 |
+| `azure-asm-website` | 0.10.7 |
+| `azure-batch` | 9.0.0 |
+| `azure-common` | latest |
+| `azure-devops-extension-sdk` | 5.0.0 |
+| `azure-devops-node-api` | 15.1.2 |
+| `@azure-devops/mcp` | 2.8.1 |
+| `azure-functions-core-tools` | latest |
+| `azure-functions-ts-essentials` | 1.3.2 |
+| `azure-gallery` | 2.0.0-pre.20 |
+| `azure-graph` | 4.3.0 |
+| `azure-iot-common` | 1.13.3 |
+| `azure-iot-device` | 1.18.4 |
+| `azure-iot-http-base` | 1.12.3 |
+| `azure-keyvault` | 3.0.5 |
+| `azure-kusto-data` | 7.2.0 |
+| `azure-kusto-ingest` | latest |
+| `azure-maps-control` | latest |
+| `azure-monitoring` | 0.10.6 |
+| `azure-pipelines-task-lib` | latest |
+| `@azure-rest/ai-content-safety` | 1.0.1 |
+| `@azure-rest/ai-document-intelligence` | latest |
+| `@azure-rest/ai-inference` | 1.0.0-beta.6 |
+| `@azure-rest/ai-translation-text` | latest |
+| `@azure-rest/core-client` | latest |
+| `azure-sb` | 0.11.2 |
+| `azure-scheduler` | 0.10.4 |
+| `azure-storage` | 2.10.7 |
+| `@azure-tools/async-io` | 3.0.254 |
+| `@azure-tools/azcopy-node` | 3.4.15 |
+| `@azure-tools/codegen` | 2.10.1 |
+| `@azure-tools/json` | latest |
+| `@azure-tools/jsonschema` | 1.3.1 |
+| `@azure-tools/openapi` | 3.6.1 |
+| `@azure-tools/openapi-tools-common` | latest |
+| `@azure-tools/tasks` | 3.0.255 |
+| `@azure-tools/test-recorder` | 3.5.2 |
+| `@azure-tools/test-utils-vitest` | 1.0.0 |
+| `@azure-tools/typespec-apiview` | latest |
+| `@azure-tools/typespec-autorest` | 0.70.0 |
+| `@azure-tools/typespec-azure-core` | 0.70.0 |
+| `@azure-tools/typespec-azure-portal-core` | latest |
+| `@azure-tools/typespec-azure-resource-manager` | latest |
+| `@azure-tools/typespec-azure-rulesets` | 0.70.0 |
+| `@azure-tools/typespec-client-generator-cli` | 0.33.1 |
+| `@azure-tools/typespec-client-generator-core` | 0.70.0 |
+| `@azure-tools/typespec-liftr-base` | 0.14.0 |
+| `@azure-tools/uri` | 3.1.1 |
+| `@azure/abort-controller` | latest |
+| `@azure/ai-agents` | 1.1.0 |
+| `@azure/ai-form-recognizer` | latest |
+| `@azure/ai-projects` | 2.3.1 |
+| `@azure/app-configuration` | 1.12.1 |
+| `@azure/app-configuration-provider` | latest |
+| `@azure/arm-apimanagement` | 10.0.0 |
+| `@azure/arm-appcontainers` | latest |
+| `@azure/arm-appservice` | 19.0.0 |
+| `@azure/arm-authorization` | 9.0.0 |
+| `@azure/arm-automation` | latest |
+| `@azure/arm-botservice` | 4.0.0 |
+| `@azure/arm-cognitiveservices` | latest |
+| `@azure/arm-compute` | 24.1.0 |
+| `@azure/arm-containerinstance` | 9.1.0 |
+| `@azure/arm-containerregistry` | 12.0.0 |
+| `@azure/arm-containerservice` | 25.3.0 |
+| `@azure/arm-cosmosdb` | 17.0.0 |
+| `@azure/arm-cosmosdbforpostgresql` | 1.0.0 |
+| `@azure/arm-eventhub` | latest |
+| `@azure/arm-fabric` | 1.0.0 |
+| `@azure/arm-features` | 3.1.0 |
+| `@azure/arm-keyvault` | 5.0.0 |
+| `@azure/arm-locks` | 2.1.0 |
+| `@azure/arm-logic` | latest |
+| `@azure/arm-machinelearning` | 3.0.0 |
+| `@azure/arm-managementgroups` | 2.0.2 |
+| `@azure/arm-mariadb` | latest |
+| `@azure/arm-monitor` | 7.0.0 |
+| `@azure/arm-mysql` | latest |
+| `@azure/arm-mysql-flexible` | latest |
+| `@azure/arm-network` | 37.0.0 |
+| `@azure/arm-postgresql` | latest |
+| `@azure/arm-privatedns` | 4.0.0 |
+| `@azure/arm-recoveryservices` | 7.1.0 |
+| `@azure/arm-rediscache` | 8.2.0 |
+| `@azure/arm-resourcegraph` | 4.2.1 |
+| `@azure/arm-resources` | 7.0.0 |
+| `@azure/arm-resources-subscriptions` | 2.1.0 |
+| `@azure/arm-security` | 5.0.0 |
+| `@azure/arm-servicebus` | latest |
+| `@azure/arm-sql` | 11.0.0 |
+| `@azure/arm-sqlvirtualmachine` | latest |
+| `@azure/arm-storage` | 20.1.0 |
+| `@azure/arm-subscriptions` | 6.0.0 |
+| `@azure/arm-synapse` | latest |
+| `@azure/arm-webpubsub` | 1.2.0 |
+| `@azure/avocado` | 0.11.0 |
+| `@azure/cognitiveservices-computervision` | 8.2.0 |
+| `@azure/communication-chat` | 1.6.0 |
+| `@azure/communication-common` | 2.4.2 |
+| `@azure/communication-email` | 1.1.0 |
+| `@azure/communication-identity` | latest |
+| `@azure/communication-react` | 1.32.0 |
+| `@azure/communication-signaling` | 1.0.0-beta.34 |
+| `@azure/communication-sms` | 1.2.0-beta.4 |
+| `@azure/core-amqp` | latest |
+| `@azure/core-asynciterator-polyfill` | 1.0.2 |
+| `@azure/core-auth` | latest |
+| `@azure/core-client` | latest |
+| `@azure/core-http` | 3.0.5 |
+| `@azure/core-http-compat` | latest |
+| `@azure/core-lro` | latest |
+| `@azure/core-paging` | 1.7.0 |
+| `@azure/core-rest-pipeline` | latest |
+| `@azure/core-sse` | 2.4.0 |
+| `@azure/core-tracing` | latest |
+| `@azure/core-util` | latest |
+| `@azure/core-xml` | latest |
+| `@azure/cosmos` | 4.9.3 |
+| `@azure/data-tables` | latest |
+| `@azure/event-hubs` | 6.0.4 |
+| `@azure/eventgrid` | latest |
+| `@azure/eventhubs-checkpointstore-blob` | latest |
+| `@azure/functions` | latest |
+| `@azure/identity` | 4.13.1 |
+| `@azure/keyvault-certificates` | 4.10.3 |
+| `@azure/keyvault-common` | latest |
+| `@azure/keyvault-keys` | latest |
+| `@azure/keyvault-secrets` | 4.11.2 |
+| `@azure/logger` | latest |
+| `@azure/maps-common` | 1.0.0-beta.2 |
+| `@azure/microsoft-playwright-testing` | 1.0.0-beta.9 |
+| `@azure/monitor-ingestion` | 1.2.0 |
+| `@azure/monitor-opentelemetry` | 1.18.2 |
+| `@azure/monitor-opentelemetry-exporter` | 1.0.0-beta.32 |
+| `@azure/monitor-query` | latest |
+| `@azure/ms-rest-azure-env` | 2.0.0 |
+| `@azure/ms-rest-azure-js` | 2.1.0 |
+| `@azure/ms-rest-js` | 2.7.0 |
+| `@azure/ms-rest-nodeauth` | 3.1.1 |
+| `@azure/msal` | latest |
+| `@azure/msal-angular` | 6.0.0 |
+| `@azure/msal-common` | latest |
+| `@azure/msal-node` | 5.4.3 |
+| `@azure/msal-react` | 5.5.4 |
+| `@azure/oad` | latest |
+| `@azure/openai` | 2.0.0 |
+| `@azure/openai-assistants` | latest |
+| `@azure/openapi-markdown` | 0.9.4 |
+| `@azure/schema-registry` | 1.3.0 |
+| `@azure/search-documents` | 13.0.0 |
+| `@azure/service-bus` | 7.9.5 |
+| `@azure/storage-blob` | 12.33.0 |
+| `@azure/storage-common` | 12.4.1 |
+| `@azure/storage-file-datalake` | 12.31.0 |
+| `@azure/storage-file-share` | 12.32.0 |
+| `@azure/storage-queue` | 12.31.0 |
+| `@azure/swagger-validation-common` | 0.1.2 |
+| `@azure/template` | 1.0.11 |
+| `@azure/web-pubsub` | 1.2.0 |
+| `@azure/web-pubsub-client` | latest |
+| `azurite` | latest |

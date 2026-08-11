@@ -1,443 +1,426 @@
-# 字母 K 开头的兼容包（437 个）
+# 字母 K 开头的兼容包（420 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `k-bucket` | 5.1.0 | ✅ |
-| `k-rpc` | 5.1.0 | ✅ |
-| `k-rpc-socket` | 1.11.1 | ✅ |
-| `@k88/pipe-compose` | 2.5.0 | ✅ |
-| `kafka-node` | 5.0.0 | ✅ |
-| `kafkajs` | latest | ✅ |
-| `kafkajs-lz4` | 2.0.0-beta.0 | ✅ |
-| `kafkajs-snappy` | 1.1.0 | ✅ |
-| `@kafkajs/confluent-schema-registry` | latest | ✅ |
-| `kaiser` | latest | ✅ |
-| `@kaizen/button` | 3.0.6 | ✅ |
-| `@kaizen/component-base` | 1.1.7 | ✅ |
-| `@kaizen/component-library` | 16.11.0 | ✅ |
-| `@kaizen/components` | 3.3.3 | ✅ |
-| `@kaizen/deprecated-component-library-helpers` | 2.5.8 | ✅ |
-| `@kaizen/design-tokens` | 11.0.13 | ✅ |
-| `@kaizen/draft-badge` | 1.13.13 | ✅ |
-| `@kaizen/draft-divider` | 2.2.12 | ✅ |
-| `@kaizen/draft-form` | 10.5.2 | ✅ |
-| `@kaizen/hosted-assets` | 2.1.1 | ✅ |
-| `@kaizen/loading-spinner` | 2.3.12 | ✅ |
-| `@kaizen/responsive` | 1.8.11 | ✅ |
-| `@kaizen/tailwind` | latest | ✅ |
-| `@kaizen/typography` | 2.4.0 | ✅ |
-| `@kameleoon/javascript-sdk-core` | 5.25.2 | ✅ |
-| `@kamilkisiela/fast-url-parser` | 1.1.4 | ✅ |
-| `@kamilkisiela/graphql-tools` | latest | ✅ |
-| `kanel` | 4.0.2 | ✅ |
-| `kanel-knex` | 4.0.0 | ✅ |
-| `kanel-kysely` | 4.0.0 | ✅ |
-| `kapellmeister` | latest | ✅ |
-| `kapsule` | 1.16.3 | ✅ |
-| `kareem` | latest | ✅ |
-| `karin-plugin-kkk` | 2.40.1 | ✅ |
-| `@kariudo/ng2-pdfjs-viewer` | latest | ✅ |
-| `karma-babel-preprocessor` | 8.0.2 | ✅ |
-| `karma-browserify` | 8.1.0 | ✅ |
-| `karma-browserstack-launcher` | 1.6.0 | ✅ |
-| `karma-chai` | 0.1.0 | ✅ |
-| `karma-cli` | 2.0.0 | ✅ |
-| `karma-cljs-test` | 0.1.0 | ✅ |
-| `karma-coffee-preprocessor` | 1.0.1 | ✅ |
-| `karma-coverage` | latest | ✅ |
-| `karma-coverage-istanbul-reporter` | 3.0.3 | ✅ |
-| `karma-coveralls` | 2.1.0 | ✅ |
-| `karma-detect-browsers` | latest | ✅ |
-| `karma-edge-launcher` | latest | ✅ |
-| `karma-env-preprocessor` | 0.1.1 | ✅ |
-| `karma-es5-shim` | 0.0.4 | ✅ |
-| `karma-fixture` | 0.2.6 | ✅ |
-| `karma-html-reporter` | 0.2.7 | ✅ |
-| `karma-html2js-preprocessor` | latest | ✅ |
-| `karma-htmlfile-reporter` | 0.3.8 | ✅ |
-| `karma-ie-launcher` | 1.0.0 | ✅ |
-| `karma-jasmine-ajax` | 0.1.13 | ✅ |
-| `karma-jasmine-html-reporter` | latest | ✅ |
-| `karma-jasmine-matchers` | 5.0.0 | ✅ |
-| `karma-jasmine-order-reporter` | 1.2.0 | ✅ |
-| `karma-jasmine-seed-reporter` | 0.2.0 | ✅ |
-| `karma-jquery` | 0.2.4 | ✅ |
-| `karma-jsdom-launcher` | 21.0.0 | ✅ |
-| `karma-junit-reporter` | 2.0.1 | ✅ |
-| `karma-mocha` | 2.0.1 | ✅ |
-| `karma-mocha-reporter` | latest | ✅ |
-| `karma-ng-html2js-preprocessor` | latest | ✅ |
-| `karma-opera-launcher` | 1.0.0 | ✅ |
-| `karma-phantomjs-shim` | 1.5.0 | ✅ |
-| `karma-qunit` | 4.2.1 | ✅ |
-| `karma-remap-coverage` | 0.1.5 | ✅ |
-| `karma-remap-istanbul` | 0.6.0 | ✅ |
-| `karma-requirejs` | latest | ✅ |
-| `karma-rollup-preprocessor` | latest | ✅ |
-| `karma-sabarivka-reporter` | 3.3.1 | ✅ |
-| `karma-safaritechpreview-launcher` | latest | ✅ |
-| `karma-sauce-launcher` | latest | ✅ |
-| `karma-script-launcher` | 1.0.0 | ✅ |
-| `karma-sinon` | 1.0.5 | ✅ |
-| `karma-sinon-chai` | 2.0.2 | ✅ |
-| `karma-sonarqube-reporter` | latest | ✅ |
-| `karma-sonarqube-unit-reporter` | latest | ✅ |
-| `karma-source-map-support` | latest | ✅ |
-| `karma-sourcemap-loader` | 0.4.0 | ✅ |
-| `karma-spec-reporter` | 0.0.36 | ✅ |
-| `karma-teamcity-reporter` | 1.1.0 | ✅ |
-| `karma-typescript` | latest | ✅ |
-| `karma-typescript-es6-transform` | 5.5.4 | ✅ |
-| `karma-ui5` | latest | ✅ |
-| `karma-verbose-reporter` | latest | ✅ |
-| `karma-viewport` | 1.0.9 | ✅ |
-| `karma-webdriver-launcher` | latest | ✅ |
-| `karma-webpack` | 5.0.1 | ✅ |
-| `kasi` | 2.0.1 | ✅ |
-| `katex` | latest | ✅ |
-| `@katoid/angular-grid-layout` | 3.1.0 | ✅ |
-| `@kayahr/jest-electron-runner` | 29.15.0 | ✅ |
-| `@kayahr/text-encoding` | latest | ✅ |
-| `@kazupon/vue-i18n-loader` | 0.5.0 | ✅ |
-| `kbar` | 0.1.0-beta.48 | ✅ |
-| `kcd-scripts` | 17.0.0 | ✅ |
-| `kcors` | latest | ✅ |
-| `kd-tree-javascript` | 1.0.3 | ✅ |
-| `kdbush` | latest | ✅ |
-| `@kdf/salt` | 2.0.1 | ✅ |
-| `kea` | 3.1.7 | ✅ |
-| `kebab-case` | latest | ✅ |
-| `kebab-hash` | latest | ✅ |
-| `keccak` | 3.0.4 | ✅ |
-| `keccak256` | 1.0.6 | ✅ |
-| `keccakjs` | 0.2.3 | ✅ |
-| `keen-core` | 0.2.0 | ✅ |
-| `keen-slider` | 6.8.6 | ✅ |
-| `keep-a-changelog` | 3.0.5 | ✅ |
-| `keep-alive-agent` | latest | ✅ |
-| `keep-func-props` | 7.1.1 | ✅ |
-| `kefir` | 3.8.8 | ✅ |
-| `kefir-cast` | 3.3.0 | ✅ |
-| `@kejistan/enum` | latest | ✅ |
-| `kendo-ui-core` | 2026.2.520 | ✅ |
-| `@kenjiuno/decompressrtf` | 0.1.4 | ✅ |
-| `@kenjiuno/msgreader` | 1.28.0 | ✅ |
-| `@keplr-wallet/common` | latest | ✅ |
-| `@keplr-wallet/cosmos` | 0.13.39 | ✅ |
-| `@keplr-wallet/crypto` | 0.13.39 | ✅ |
-| `@keplr-wallet/proto-types` | latest | ✅ |
-| `@keplr-wallet/router` | 0.13.40 | ✅ |
-| `@keplr-wallet/simple-fetch` | 0.13.40 | ✅ |
-| `@keplr-wallet/types` | 0.13.40 | ✅ |
-| `@keplr-wallet/unit` | latest | ✅ |
-| `@kesills/eslint-config-airbnb-typescript` | 20.0.0 | ✅ |
-| `@kessler/tableify` | latest | ✅ |
-| `kew` | latest | ✅ |
-| `key-encoder` | latest | ✅ |
-| `key-tree-store` | latest | ✅ |
-| `keybase-ecurve` | 1.0.1 | ✅ |
-| `keyboard-key` | 1.1.0 | ✅ |
-| `keyboardevent-from-electron-accelerator` | latest | ✅ |
-| `keyboardevent-key-polyfill` | 1.1.0 | ✅ |
-| `keyboardevents-areequal` | latest | ✅ |
-| `keyboardjs` | 2.7.0 | ✅ |
-| `keyborg` | 3.0.0 | ✅ |
-| `keychain` | latest | ✅ |
-| `keycharm` | 0.4.0 | ✅ |
-| `keycloak-angular` | 22.0.0 | ✅ |
-| `keycloak-connect` | 26.1.1 | ✅ |
-| `keycloak-js` | 26.2.4 | ✅ |
-| `@keycloak/keycloak-admin-client` | 26.7.0 | ✅ |
-| `keycloakify` | latest | ✅ |
-| `keycode` | 2.2.1 | ✅ |
-| `keycode-js` | 3.1.0 | ✅ |
-| `keycon` | 1.4.0 | ✅ |
-| `keyframe-resample` | 0.1.0 | ✅ |
-| `keygrip` | latest | ✅ |
-| `keymaster` | latest | ✅ |
-| `keymirror` | 0.1.1 | ✅ |
-| `keypair` | 1.0.4 | ✅ |
-| `keypairs` | 1.2.14 | ✅ |
-| `keypather` | latest | ✅ |
-| `keypress` | 0.2.1 | ✅ |
-| `@keystar/ui` | 0.7.22 | ✅ |
-| `@keystatic/core` | 0.5.51 | ✅ |
-| `@keystatic/next` | 5.0.4 | ✅ |
-| `@keystonehq/alias-sampling` | 0.1.2 | ✅ |
-| `@keystonehq/bc-ur-registry` | latest | ✅ |
-| `@keystonehq/bc-ur-registry-eth` | 0.22.1 | ✅ |
-| `@keystonehq/bc-ur-registry-sol` | 0.9.5 | ✅ |
-| `@keystonehq/sdk` | 0.22.1 | ✅ |
-| `@keystonehq/sol-keyring` | 0.20.0 | ✅ |
-| `@keystonehq/ur-decoder` | latest | ✅ |
-| `keyux` | 0.11.5 | ✅ |
-| `keyv` | latest | ✅ |
-| `keyv-file` | latest | ✅ |
-| `@keyv/bigmap` | 1.3.1 | ✅ |
-| `@keyv/postgres` | 2.2.3 | ✅ |
-| `@keyv/redis` | 5.1.6 | ✅ |
-| `@keyv/serialize` | latest | ✅ |
-| `@keyv/sqlite` | 4.0.8 | ✅ |
-| `@keyv/valkey` | 1.0.11 | ✅ |
-| `keyvaluestorage-interface` | 1.0.0 | ✅ |
-| `@keyvhq/core` | latest | ✅ |
-| `@keyvhq/memoize` | latest | ✅ |
-| `keyword-extractor` | 0.0.28 | ✅ |
-| `@khanacademy/kas` | 2.2.3 | ✅ |
-| `@khanacademy/keypad-context` | 3.2.74 | ✅ |
-| `@khanacademy/kmath` | 2.4.32 | ✅ |
-| `@khanacademy/math-input` | 26.6.5 | ✅ |
-| `@khanacademy/perseus` | 80.0.1 | ✅ |
-| `@khanacademy/perseus-core` | latest | ✅ |
-| `@khanacademy/perseus-editor` | 35.0.0 | ✅ |
-| `@khanacademy/perseus-linter` | 5.1.14 | ✅ |
-| `@khanacademy/perseus-score` | 8.12.5 | ✅ |
-| `@khanacademy/perseus-utils` | 2.1.5 | ✅ |
-| `@khanacademy/pure-markdown` | 2.3.0 | ✅ |
-| `@khanacademy/simple-markdown` | 2.2.3 | ✅ |
-| `@khanacademy/wonder-blocks-dropdown` | 10.11.7 | ✅ |
-| `@khmyznikov/pwa-install` | 0.6.4 | ✅ |
-| `khroma` | latest | ✅ |
-| `@kichiyaki/react-native-barcode-generator` | 0.6.7 | ✅ |
-| `@kie/act-js` | 2.6.2 | ✅ |
-| `@kie/mock-github` | latest | ✅ |
-| `@kikobeats/time-span` | 1.0.13 | ✅ |
-| `kill-port-process` | latest | ✅ |
-| `killable` | latest | ✅ |
-| `kilt` | 2.0.2 | ✅ |
-| `@kiltprotocol/type-definitions` | latest | ✅ |
-| `kind-of` | latest | ✅ |
-| `@kinde-oss/kinde-auth-nextjs` | 2.13.0 | ✅ |
-| `@kinde-oss/kinde-typescript-sdk` | 2.14.0 | ✅ |
-| `@kinde/js-utils` | 0.31.0 | ✅ |
-| `@kinde/jwt-decoder` | 0.2.4 | ✅ |
-| `@kinde/jwt-validator` | 0.4.4 | ✅ |
-| `kinesis-local` | 0.6.2 | ✅ |
-| `@kingstinct/react-native-healthkit` | 14.0.2 | ✅ |
-| `@kintone/plugin-manifest-validator` | 11.3.0 | ✅ |
-| `@kintone/rest-api-client` | 6.2.1 | ✅ |
-| `@kitajs/html` | 4.2.13 | ✅ |
-| `@kitajs/ts-html-plugin` | 4.1.4 | ✅ |
-| `@kitql/helpers` | 0.8.15 | ✅ |
-| `kitsu-core` | 11.1.0 | ✅ |
-| `@kitware/vtk.js` | 36.5.2 | ✅ |
-| `kitx` | latest | ✅ |
-| `@kiwicom/orbit-components` | 27.7.1-alpha.0 | ✅ |
-| `klaviyo-api` | 22.0.1 | ✅ |
-| `klaw` | latest | ✅ |
-| `klaw-sync` | latest | ✅ |
-| `klayjs` | 0.4.1 | ✅ |
-| `kld-affine` | latest | ✅ |
-| `kld-intersections` | 0.7.0 | ✅ |
-| `kld-path-parser` | 0.2.1 | ✅ |
-| `kld-polynomial` | latest | ✅ |
-| `kleur` | 4.1.5 | ✅ |
-| `kliedz` | latest | ✅ |
-| `klona` | latest | ✅ |
-| `@knapsack-pro/core` | latest | ✅ |
-| `@knapsack-pro/cypress` | 10.0.0 | ✅ |
-| `@knapsack-pro/jest` | latest | ✅ |
-| `@knapsack-pro/vitest` | 0.4.0 | ✅ |
-| `@knapsack/app` | latest | ✅ |
-| `@knapsack/app-client-api` | latest | ✅ |
-| `@knapsack/babel-config` | latest | ✅ |
-| `@knapsack/babel-config-starter` | 4.96.5 | ✅ |
-| `@knapsack/browserslist-config` | 4.96.4 | ✅ |
-| `@knapsack/color-utils` | 4.96.4 | ✅ |
-| `@knapsack/core` | latest | ✅ |
-| `@knapsack/creator-utils` | 4.96.4 | ✅ |
-| `@knapsack/design-token-utils` | 4.96.4 | ✅ |
-| `@knapsack/docs-generator` | latest | ✅ |
-| `@knapsack/esbuild-tool` | 4.96.4 | ✅ |
-| `@knapsack/eslint-config-starter` | 4.96.5 | ✅ |
-| `@knapsack/file-utils` | 4.96.4 | ✅ |
-| `@knapsack/https` | 4.80.13 | ✅ |
-| `@knapsack/monorepo-tools` | 4.96.4 | ✅ |
-| `@knapsack/plugin-changelog-md` | 4.96.0 | ✅ |
-| `@knapsack/postcss-config-starter` | latest | ✅ |
-| `@knapsack/prettier-config` | 4.96.4 | ✅ |
-| `@knapsack/renderer-angular` | 4.96.4 | ✅ |
-| `@knapsack/renderer-client` | latest | ✅ |
-| `@knapsack/renderer-hbs` | 4.97.0 | ✅ |
-| `@knapsack/renderer-html` | 4.96.4 | ✅ |
-| `@knapsack/renderer-react` | 4.96.7 | ✅ |
-| `@knapsack/renderer-twig` | 4.96.4 | ✅ |
-| `@knapsack/renderer-vue` | latest | ✅ |
-| `@knapsack/renderer-web-components` | 4.96.7 | ✅ |
-| `@knapsack/renderer-webpack-base` | latest | ✅ |
-| `@knapsack/rollup-config-starter` | 4.96.4 | ✅ |
-| `@knapsack/schema-utils` | 4.96.4 | ✅ |
-| `@knapsack/test-ava` | 4.92.24 | ✅ |
-| `@knapsack/types` | 4.96.4 | ✅ |
-| `@knapsack/typescript-config-starter` | 4.96.7 | ✅ |
-| `@knapsack/utils` | 4.96.4 | ✅ |
-| `knex` | latest | ✅ |
-| `knex-cleaner` | latest | ✅ |
-| `knex-dynamic-connection` | latest | ✅ |
-| `knex-mock-client` | latest | ✅ |
-| `knex-paginate` | 3.2.0 | ✅ |
-| `knex-pglite` | 0.14.0 | ✅ |
-| `knex-postgis` | 0.14.3 | ✅ |
-| `knex-stringcase` | 1.6.0 | ✅ |
-| `knitwork` | 1.3.0 | ✅ |
-| `@knocklabs/client` | 0.21.15 | ✅ |
-| `@knocklabs/node` | 1.34.0 | ✅ |
-| `@knocklabs/react` | 0.12.0 | ✅ |
-| `@knocklabs/react-core` | 0.14.0 | ✅ |
-| `@knocklabs/types` | 0.1.5-rc-5.0 | ✅ |
-| `knockout` | 3.5.3 | ✅ |
-| `knockout-mapping` | 2.6.0 | ✅ |
-| `knockout-sortable` | 1.3.0 | ✅ |
-| `knockout.validation` | 2.0.4 | ✅ |
-| `know-your-http-well` | 0.5.0 | ✅ |
-| `known-css-properties` | latest | ✅ |
-| `knox` | 0.9.2 | ✅ |
-| `knuth-shuffle-seeded` | 1.0.6 | ✅ |
-| `ko-sleep` | latest | ✅ |
-| `koa` | latest | ✅ |
-| `koa-basic-auth` | 4.0.0 | ✅ |
-| `koa-body` | latest | ✅ |
-| `koa-cache-control` | 2.0.0 | ✅ |
-| `koa-compose` | latest | ✅ |
-| `koa-compress` | latest | ✅ |
-| `koa-conditional-get` | 3.0.0 | ✅ |
-| `koa-connect` | 2.1.1 | ✅ |
-| `koa-convert` | latest | ✅ |
-| `koa-cors` | 0.0.16 | ✅ |
-| `koa-etag` | 5.0.0 | ✅ |
-| `koa-favicon` | 2.1.0 | ✅ |
-| `koa-helmet` | 9.0.0 | ✅ |
-| `koa-i18n` | 2.1.0 | ✅ |
-| `koa-ip` | 2.1.4 | ✅ |
-| `koa-is-json` | 1.0.0 | ✅ |
-| `koa-joi-router` | 8.0.0 | ✅ |
-| `koa-json` | 2.0.2 | ✅ |
-| `koa-jwt` | 4.0.4 | ✅ |
-| `koa-locale` | 1.3.0 | ✅ |
-| `koa-locales` | latest | ✅ |
-| `koa-logger` | 4.0.0 | ✅ |
-| `koa-lusca` | 2.2.0 | ✅ |
-| `koa-morgan` | 1.0.1 | ✅ |
-| `koa-mount` | 4.2.0 | ✅ |
-| `koa-multer` | 1.0.2 | ✅ |
-| `koa-onerror` | latest | ✅ |
-| `koa-override` | latest | ✅ |
-| `koa-passport` | 6.0.0 | ✅ |
-| `koa-pino-logger` | 5.0.0 | ✅ |
-| `koa-proxies` | 0.12.4 | ✅ |
-| `koa-proxy` | 1.0.0-alpha.3 | ✅ |
-| `koa-qs` | latest | ✅ |
-| `koa-range` | latest | ✅ |
-| `koa-ratelimit` | 6.0.0 | ✅ |
-| `koa-redis` | 4.0.1 | ✅ |
-| `koa-route` | 4.0.1 | ✅ |
-| `koa-router` | latest | ✅ |
-| `koa-send` | 5.0.1 | ✅ |
-| `koa-session` | 7.0.2 | ✅ |
-| `koa-static` | 5.0.0 | ✅ |
-| `koa-static-cache` | latest | ✅ |
-| `koa-static-resolver` | 1.0.6 | ✅ |
-| `koa-unless` | 1.0.7 | ✅ |
-| `koa-useragent` | 4.1.0 | ✅ |
-| `koa-views` | 8.1.0 | ✅ |
-| `koa-webpack` | 6.0.0 | ✅ |
-| `koa-websocket` | 7.0.0 | ✅ |
-| `@koa/bodyparser` | 6.1.0 | ✅ |
-| `@koa/cors` | 5.0.0 | ✅ |
-| `@koa/ejs` | 5.1.0 | ✅ |
-| `@koa/multer` | 4.0.0 | ✅ |
-| `@koa/router` | 15.7.0 | ✅ |
-| `koa2-cors` | 2.0.6 | ✅ |
-| `koa2-ratelimit` | 1.1.3 | ✅ |
-| `koa2-swagger-ui` | latest | ✅ |
-| `koalas` | latest | ✅ |
-| `@koale/useworker` | 4.1.2 | ✅ |
-| `@kobalte/core` | 0.13.12 | ✅ |
-| `@kobalte/utils` | 0.9.2 | ✅ |
-| `koffi` | latest | ✅ |
-| `@koj/config` | latest | ✅ |
-| `@kolkov/angular-editor` | 3.0.5 | ✅ |
-| `kolorist` | latest | ✅ |
-| `@komaci/common-shared` | latest | ✅ |
-| `@komaci/esm-generator` | 264.5.0 | ✅ |
-| `@komaci/static-analyzer` | latest | ✅ |
-| `@kombo-api/connect` | 1.3.0 | ✅ |
-| `komito-analytics` | 1.0.6 | ✅ |
-| `konan` | latest | ✅ |
-| `@kong/kongponents` | 9.61.4 | ✅ |
-| `@kontent-ai/core-sdk` | 11.0.2 | ✅ |
-| `@kontent-ai/delivery-sdk` | 16.4.4 | ✅ |
-| `@kontur.candy/engine` | 5.125.0 | ✅ |
-| `@kontur.candy/generator` | 6.32.0 | ✅ |
-| `konva` | 10.3.0 | ✅ |
-| `@korzio/djv-draft-04` | 2.0.1 | ✅ |
-| `kotlin-web-helpers` | latest | ✅ |
-| `@kount/kount-web-client-sdk` | latest | ✅ |
-| `@krakentech/eslint-config` | 1.2.1 | ✅ |
-| `@kristiandupont/recase` | 1.4.1 | ✅ |
-| `kruptein` | 3.4.0 | ✅ |
-| `krustykrab` | latest | ✅ |
-| `kss` | 3.1.0 | ✅ |
-| `ksuid` | 3.0.0 | ✅ |
-| `kt-maplibre-gl` | 4.3.4 | ✅ |
-| `@ktibow/iconset-material-symbols` | 0.0.1764827375 | ✅ |
-| `ktx-parse` | 1.1.0 | ✅ |
-| `@kubb/cli` | latest | ✅ |
-| `@kubb/core` | latest | ✅ |
-| `@kubb/fs` | 3.10.6 | ✅ |
-| `@kubb/oas` | 4.39.2 | ✅ |
-| `@kubb/parser-ts` | 5.0.0-beta.35 | ✅ |
-| `@kubb/plugin-client` | latest | ✅ |
-| `@kubb/plugin-faker` | 4.39.2 | ✅ |
-| `@kubb/plugin-oas` | 4.39.2 | ✅ |
-| `@kubb/plugin-react-query` | 4.39.2 | ✅ |
-| `@kubb/plugin-ts` | latest | ✅ |
-| `@kubb/plugin-zod` | latest | ✅ |
-| `@kubb/react` | latest | ✅ |
-| `@kubb/swagger-ts` | 2.28.4 | ✅ |
-| `@kubb/types` | 3.10.0 | ✅ |
-| `@kubb/ui` | latest | ✅ |
-| `kube-service-bindings` | latest | ✅ |
-| `kubebox` | 0.10.0 | ✅ |
-| `kubernetes-client` | 9.0.0 | ✅ |
-| `kubernetes-fluent-client` | 3.11.7 | ✅ |
-| `kubernetes-models` | 5.1.0 | ✅ |
-| `@kubernetes-models/apimachinery` | 3.0.2 | ✅ |
-| `@kubernetes-models/argo-rollouts` | 2.0.0 | ✅ |
-| `@kubernetes-models/base` | latest | ✅ |
-| `@kubernetes-models/gke` | 5.0.1 | ✅ |
-| `@kubernetes-models/validate` | latest | ✅ |
-| `kubernetes-types` | 1.30.0 | ✅ |
-| `@kubernetes/client-node` | 1.4.0 | ✅ |
-| `kubo-rpc-client` | latest | ✅ |
-| `kue` | 0.11.6 | ✅ |
-| `kuler` | latest | ✅ |
-| `@kunukn/react-collapse` | 3.0.15 | ✅ |
-| `@kurkle/color` | latest | ✅ |
-| `kurly` | 2.0.0-beta.3 | ✅ |
-| `kuromoji` | 0.1.2 | ✅ |
-| `kuromojin` | latest | ✅ |
-| `@kusto/language-service` | latest | ✅ |
-| `@kusto/language-service-next` | latest | ✅ |
-| `@kusto/monaco-kusto` | latest | ✅ |
-| `kuuid` | 3.0.1 | ✅ |
-| `@kvs/env` | 2.2.2 | ✅ |
-| `@kvs/indexeddb` | 2.2.2 | ✅ |
-| `@kvs/node-localstorage` | 2.2.2 | ✅ |
-| `@kvs/storage` | 2.2.2 | ✅ |
-| `@kvs/types` | 2.2.2 | ✅ |
-| `@kwsites/file-exists` | latest | ✅ |
-| `@kwsites/math-sum` | 2.5.0 | ✅ |
-| `@kwsites/promise-deferred` | latest | ✅ |
-| `ky` | latest | ✅ |
-| `ky-universal` | 0.12.0 | ✅ |
-| `@kyleshockey/object-assign-deep` | 0.4.2 | ✅ |
-| `@kyleshockey/xml` | 1.0.2 | ✅ |
-| `kysely` | 0.29.4 | ✅ |
-| `kysely-codegen` | 0.20.0 | ✅ |
-| `kysely-ctl` | 0.21.0 | ✅ |
-| `kysely-data-api` | latest | ✅ |
-| `kysely-postgres-js` | latest | ✅ |
-| `@kyvg/vue3-notification` | 3.4.2 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `k-bucket` | 5.1.0 |
+| `k-rpc` | 5.1.0 |
+| `k-rpc-socket` | 1.11.1 |
+| `@k88/pipe-compose` | 2.5.0 |
+| `kafka-node` | 5.0.0 |
+| `kafkajs` | latest |
+| `kafkajs-lz4` | 2.0.0-beta.0 |
+| `kafkajs-snappy` | 1.1.0 |
+| `@kafkajs/confluent-schema-registry` | latest |
+| `kaiser` | latest |
+| `@kaizen/button` | 3.0.6 |
+| `@kaizen/component-base` | 1.1.7 |
+| `@kaizen/components` | 3.3.3 |
+| `@kaizen/deprecated-component-library-helpers` | 2.5.8 |
+| `@kaizen/design-tokens` | 11.0.13 |
+| `@kaizen/draft-badge` | 1.13.13 |
+| `@kaizen/draft-divider` | 2.2.12 |
+| `@kaizen/draft-form` | 10.5.2 |
+| `@kaizen/hosted-assets` | 2.1.1 |
+| `@kaizen/loading-spinner` | 2.3.12 |
+| `@kaizen/responsive` | 1.8.11 |
+| `@kaizen/tailwind` | latest |
+| `@kaizen/typography` | 2.4.0 |
+| `@kameleoon/javascript-sdk-core` | 5.25.2 |
+| `@kamilkisiela/fast-url-parser` | 1.1.4 |
+| `@kamilkisiela/graphql-tools` | latest |
+| `kanel` | 4.0.2 |
+| `kanel-knex` | 4.0.0 |
+| `kapellmeister` | latest |
+| `kapsule` | 1.16.3 |
+| `kareem` | latest |
+| `@kariudo/ng2-pdfjs-viewer` | latest |
+| `karma-babel-preprocessor` | 8.0.2 |
+| `karma-browserify` | 8.1.0 |
+| `karma-browserstack-launcher` | 1.6.0 |
+| `karma-chai` | 0.1.0 |
+| `karma-cli` | 2.0.0 |
+| `karma-cljs-test` | 0.1.0 |
+| `karma-coffee-preprocessor` | 1.0.1 |
+| `karma-coverage` | latest |
+| `karma-coverage-istanbul-reporter` | 3.0.3 |
+| `karma-coveralls` | 2.1.0 |
+| `karma-detect-browsers` | latest |
+| `karma-edge-launcher` | latest |
+| `karma-env-preprocessor` | 0.1.1 |
+| `karma-es5-shim` | 0.0.4 |
+| `karma-fixture` | 0.2.6 |
+| `karma-html-reporter` | 0.2.7 |
+| `karma-html2js-preprocessor` | latest |
+| `karma-htmlfile-reporter` | 0.3.8 |
+| `karma-ie-launcher` | 1.0.0 |
+| `karma-jasmine-ajax` | 0.1.13 |
+| `karma-jasmine-html-reporter` | latest |
+| `karma-jasmine-matchers` | 5.0.0 |
+| `karma-jasmine-order-reporter` | 1.2.0 |
+| `karma-jasmine-seed-reporter` | 0.2.0 |
+| `karma-jquery` | 0.2.4 |
+| `karma-jsdom-launcher` | 21.0.0 |
+| `karma-junit-reporter` | 2.0.1 |
+| `karma-mocha` | 2.0.1 |
+| `karma-mocha-reporter` | latest |
+| `karma-ng-html2js-preprocessor` | latest |
+| `karma-opera-launcher` | 1.0.0 |
+| `karma-phantomjs-shim` | 1.5.0 |
+| `karma-qunit` | 4.2.1 |
+| `karma-remap-istanbul` | 0.6.0 |
+| `karma-requirejs` | latest |
+| `karma-rollup-preprocessor` | latest |
+| `karma-sabarivka-reporter` | 3.3.1 |
+| `karma-safaritechpreview-launcher` | latest |
+| `karma-sauce-launcher` | latest |
+| `karma-script-launcher` | 1.0.0 |
+| `karma-sinon` | 1.0.5 |
+| `karma-sinon-chai` | 2.0.2 |
+| `karma-sonarqube-reporter` | latest |
+| `karma-sonarqube-unit-reporter` | latest |
+| `karma-source-map-support` | latest |
+| `karma-sourcemap-loader` | 0.4.0 |
+| `karma-spec-reporter` | 0.0.36 |
+| `karma-teamcity-reporter` | 1.1.0 |
+| `karma-typescript` | latest |
+| `karma-typescript-es6-transform` | 5.5.4 |
+| `karma-ui5` | latest |
+| `karma-verbose-reporter` | latest |
+| `karma-viewport` | 1.0.9 |
+| `karma-webdriver-launcher` | latest |
+| `karma-webpack` | 5.0.1 |
+| `kasi` | 2.0.1 |
+| `katex` | latest |
+| `@katoid/angular-grid-layout` | 3.1.0 |
+| `@kayahr/jest-electron-runner` | 29.15.0 |
+| `@kayahr/text-encoding` | latest |
+| `@kazupon/vue-i18n-loader` | 0.5.0 |
+| `kbar` | 0.1.0-beta.48 |
+| `kcd-scripts` | 17.0.0 |
+| `kcors` | latest |
+| `kd-tree-javascript` | 1.0.3 |
+| `kdbush` | latest |
+| `@kdf/salt` | 2.0.1 |
+| `kea` | 3.1.7 |
+| `kebab-case` | latest |
+| `kebab-hash` | latest |
+| `keccak` | 3.0.4 |
+| `keccak256` | 1.0.6 |
+| `keen-core` | 0.2.0 |
+| `keen-slider` | 6.8.6 |
+| `keep-a-changelog` | 3.0.5 |
+| `keep-alive-agent` | latest |
+| `keep-func-props` | 7.1.1 |
+| `kefir` | 3.8.8 |
+| `kefir-cast` | 3.3.0 |
+| `@kejistan/enum` | latest |
+| `kendo-ui-core` | 2026.2.520 |
+| `@kenjiuno/decompressrtf` | 0.1.4 |
+| `@kenjiuno/msgreader` | 1.28.0 |
+| `@keplr-wallet/common` | latest |
+| `@keplr-wallet/cosmos` | 0.13.39 |
+| `@keplr-wallet/crypto` | 0.13.39 |
+| `@keplr-wallet/proto-types` | latest |
+| `@keplr-wallet/router` | 0.13.40 |
+| `@keplr-wallet/simple-fetch` | 0.13.40 |
+| `@keplr-wallet/types` | 0.13.40 |
+| `@keplr-wallet/unit` | latest |
+| `@kesills/eslint-config-airbnb-typescript` | 20.0.0 |
+| `@kessler/tableify` | latest |
+| `kew` | latest |
+| `key-encoder` | latest |
+| `key-tree-store` | latest |
+| `keybase-ecurve` | 1.0.1 |
+| `keyboard-key` | 1.1.0 |
+| `keyboardevent-from-electron-accelerator` | latest |
+| `keyboardevent-key-polyfill` | 1.1.0 |
+| `keyboardevents-areequal` | latest |
+| `keyboardjs` | 2.7.0 |
+| `keyborg` | 3.0.0 |
+| `keychain` | latest |
+| `keycharm` | 0.4.0 |
+| `keycloak-angular` | 22.0.0 |
+| `keycloak-connect` | 26.1.1 |
+| `keycloak-js` | 26.2.4 |
+| `@keycloak/keycloak-admin-client` | 26.7.0 |
+| `keycloakify` | latest |
+| `keycode` | 2.2.1 |
+| `keycode-js` | 3.1.0 |
+| `keycon` | 1.4.0 |
+| `keygrip` | latest |
+| `keymaster` | latest |
+| `keymirror` | 0.1.1 |
+| `keypair` | 1.0.4 |
+| `keypairs` | 1.2.14 |
+| `keypather` | latest |
+| `keypress` | 0.2.1 |
+| `@keystar/ui` | 0.7.22 |
+| `@keystatic/core` | 0.5.51 |
+| `@keystonehq/alias-sampling` | 0.1.2 |
+| `@keystonehq/bc-ur-registry` | latest |
+| `@keystonehq/bc-ur-registry-eth` | 0.22.1 |
+| `@keystonehq/bc-ur-registry-sol` | 0.9.5 |
+| `@keystonehq/sdk` | 0.22.1 |
+| `@keystonehq/sol-keyring` | 0.20.0 |
+| `@keystonehq/ur-decoder` | latest |
+| `keyux` | 0.11.5 |
+| `keyv` | latest |
+| `keyv-file` | latest |
+| `@keyv/bigmap` | 1.3.1 |
+| `@keyv/postgres` | 2.2.3 |
+| `@keyv/redis` | 5.1.6 |
+| `@keyv/serialize` | latest |
+| `@keyv/sqlite` | 4.0.8 |
+| `@keyv/valkey` | 1.0.11 |
+| `keyvaluestorage-interface` | 1.0.0 |
+| `@keyvhq/core` | latest |
+| `@keyvhq/memoize` | latest |
+| `keyword-extractor` | 0.0.28 |
+| `@khanacademy/kas` | 2.2.3 |
+| `@khanacademy/keypad-context` | 3.2.74 |
+| `@khanacademy/kmath` | 2.4.32 |
+| `@khanacademy/perseus` | 80.0.1 |
+| `@khanacademy/perseus-core` | latest |
+| `@khanacademy/perseus-editor` | 35.0.0 |
+| `@khanacademy/perseus-linter` | 5.1.14 |
+| `@khanacademy/perseus-score` | 8.12.5 |
+| `@khanacademy/perseus-utils` | 2.1.5 |
+| `@khanacademy/pure-markdown` | 2.3.0 |
+| `@khanacademy/simple-markdown` | 2.2.3 |
+| `@khanacademy/wonder-blocks-dropdown` | 10.11.7 |
+| `@khmyznikov/pwa-install` | 0.6.4 |
+| `khroma` | latest |
+| `@kichiyaki/react-native-barcode-generator` | 0.6.7 |
+| `@kie/act-js` | 2.6.2 |
+| `@kie/mock-github` | latest |
+| `@kikobeats/time-span` | 1.0.13 |
+| `kill-port-process` | latest |
+| `killable` | latest |
+| `kilt` | 2.0.2 |
+| `@kiltprotocol/type-definitions` | latest |
+| `kind-of` | latest |
+| `@kinde-oss/kinde-auth-nextjs` | 2.13.0 |
+| `@kinde-oss/kinde-typescript-sdk` | 2.14.0 |
+| `@kinde/js-utils` | 0.31.0 |
+| `@kinde/jwt-decoder` | 0.2.4 |
+| `@kinde/jwt-validator` | 0.4.4 |
+| `kinesis-local` | 0.6.2 |
+| `@kintone/plugin-manifest-validator` | 11.3.0 |
+| `@kintone/rest-api-client` | 6.2.1 |
+| `@kitajs/html` | 4.2.13 |
+| `@kitajs/ts-html-plugin` | 4.1.4 |
+| `@kitql/helpers` | 0.8.15 |
+| `kitsu-core` | 11.1.0 |
+| `@kitware/vtk.js` | 36.5.2 |
+| `kitx` | latest |
+| `@kiwicom/orbit-components` | 27.7.1-alpha.0 |
+| `klaviyo-api` | 22.0.1 |
+| `klaw` | latest |
+| `klaw-sync` | latest |
+| `klayjs` | 0.4.1 |
+| `kld-affine` | latest |
+| `kld-intersections` | 0.7.0 |
+| `kld-path-parser` | 0.2.1 |
+| `kld-polynomial` | latest |
+| `kleur` | 4.1.5 |
+| `kliedz` | latest |
+| `klona` | latest |
+| `@knapsack-pro/core` | latest |
+| `@knapsack-pro/cypress` | 10.0.0 |
+| `@knapsack-pro/jest` | latest |
+| `@knapsack-pro/vitest` | 0.4.0 |
+| `@knapsack/app` | latest |
+| `@knapsack/app-client-api` | latest |
+| `@knapsack/babel-config` | latest |
+| `@knapsack/babel-config-starter` | 4.96.5 |
+| `@knapsack/browserslist-config` | 4.96.4 |
+| `@knapsack/color-utils` | 4.96.4 |
+| `@knapsack/core` | latest |
+| `@knapsack/creator-utils` | 4.96.4 |
+| `@knapsack/design-token-utils` | 4.96.4 |
+| `@knapsack/docs-generator` | latest |
+| `@knapsack/esbuild-tool` | 4.96.4 |
+| `@knapsack/eslint-config-starter` | 4.96.5 |
+| `@knapsack/file-utils` | 4.96.4 |
+| `@knapsack/monorepo-tools` | 4.96.4 |
+| `@knapsack/plugin-changelog-md` | 4.96.0 |
+| `@knapsack/postcss-config-starter` | latest |
+| `@knapsack/prettier-config` | 4.96.4 |
+| `@knapsack/renderer-angular` | 4.96.4 |
+| `@knapsack/renderer-client` | latest |
+| `@knapsack/renderer-hbs` | 4.97.0 |
+| `@knapsack/renderer-html` | 4.96.4 |
+| `@knapsack/renderer-twig` | 4.96.4 |
+| `@knapsack/renderer-vue` | latest |
+| `@knapsack/renderer-web-components` | 4.96.7 |
+| `@knapsack/renderer-webpack-base` | latest |
+| `@knapsack/rollup-config-starter` | 4.96.4 |
+| `@knapsack/schema-utils` | 4.96.4 |
+| `@knapsack/test-ava` | 4.92.24 |
+| `@knapsack/types` | 4.96.4 |
+| `@knapsack/typescript-config-starter` | 4.96.7 |
+| `@knapsack/utils` | 4.96.4 |
+| `knex` | latest |
+| `knex-cleaner` | latest |
+| `knex-dynamic-connection` | latest |
+| `knex-mock-client` | latest |
+| `knex-paginate` | 3.2.0 |
+| `knex-pglite` | 0.14.0 |
+| `knex-postgis` | 0.14.3 |
+| `knex-stringcase` | 1.6.0 |
+| `knitwork` | 1.3.0 |
+| `@knocklabs/client` | 0.21.15 |
+| `@knocklabs/node` | 1.34.0 |
+| `@knocklabs/react` | 0.12.0 |
+| `@knocklabs/react-core` | 0.14.0 |
+| `@knocklabs/types` | 0.1.5-rc-5.0 |
+| `knockout` | 3.5.3 |
+| `knockout-mapping` | 2.6.0 |
+| `knockout-sortable` | 1.3.0 |
+| `knockout.validation` | 2.0.4 |
+| `know-your-http-well` | 0.5.0 |
+| `known-css-properties` | latest |
+| `knox` | 0.9.2 |
+| `knuth-shuffle-seeded` | 1.0.6 |
+| `ko-sleep` | latest |
+| `koa` | latest |
+| `koa-basic-auth` | 4.0.0 |
+| `koa-body` | latest |
+| `koa-cache-control` | 2.0.0 |
+| `koa-compose` | latest |
+| `koa-compress` | latest |
+| `koa-conditional-get` | 3.0.0 |
+| `koa-connect` | 2.1.1 |
+| `koa-convert` | latest |
+| `koa-cors` | 0.0.16 |
+| `koa-etag` | 5.0.0 |
+| `koa-favicon` | 2.1.0 |
+| `koa-helmet` | 9.0.0 |
+| `koa-i18n` | 2.1.0 |
+| `koa-ip` | 2.1.4 |
+| `koa-is-json` | 1.0.0 |
+| `koa-joi-router` | 8.0.0 |
+| `koa-json` | 2.0.2 |
+| `koa-jwt` | 4.0.4 |
+| `koa-locale` | 1.3.0 |
+| `koa-locales` | latest |
+| `koa-logger` | 4.0.0 |
+| `koa-lusca` | 2.2.0 |
+| `koa-morgan` | 1.0.1 |
+| `koa-mount` | 4.2.0 |
+| `koa-multer` | 1.0.2 |
+| `koa-onerror` | latest |
+| `koa-override` | latest |
+| `koa-passport` | 6.0.0 |
+| `koa-pino-logger` | 5.0.0 |
+| `koa-proxies` | 0.12.4 |
+| `koa-proxy` | 1.0.0-alpha.3 |
+| `koa-qs` | latest |
+| `koa-range` | latest |
+| `koa-ratelimit` | 6.0.0 |
+| `koa-redis` | 4.0.1 |
+| `koa-route` | 4.0.1 |
+| `koa-router` | latest |
+| `koa-send` | 5.0.1 |
+| `koa-session` | 7.0.2 |
+| `koa-static` | 5.0.0 |
+| `koa-static-cache` | latest |
+| `koa-static-resolver` | 1.0.6 |
+| `koa-unless` | 1.0.7 |
+| `koa-useragent` | 4.1.0 |
+| `koa-views` | 8.1.0 |
+| `koa-webpack` | 6.0.0 |
+| `koa-websocket` | 7.0.0 |
+| `@koa/bodyparser` | 6.1.0 |
+| `@koa/cors` | 5.0.0 |
+| `@koa/ejs` | 5.1.0 |
+| `@koa/multer` | 4.0.0 |
+| `@koa/router` | 15.7.0 |
+| `koa2-cors` | 2.0.6 |
+| `koa2-ratelimit` | 1.1.3 |
+| `koa2-swagger-ui` | latest |
+| `koalas` | latest |
+| `@koale/useworker` | 4.1.2 |
+| `@kobalte/core` | 0.13.12 |
+| `@kobalte/utils` | 0.9.2 |
+| `koffi` | latest |
+| `@koj/config` | latest |
+| `@kolkov/angular-editor` | 3.0.5 |
+| `kolorist` | latest |
+| `@komaci/common-shared` | latest |
+| `@komaci/esm-generator` | 264.5.0 |
+| `@komaci/static-analyzer` | latest |
+| `@kombo-api/connect` | 1.3.0 |
+| `komito-analytics` | 1.0.6 |
+| `konan` | latest |
+| `@kong/kongponents` | 9.61.4 |
+| `@kontent-ai/core-sdk` | 11.0.2 |
+| `@kontent-ai/delivery-sdk` | 16.4.4 |
+| `@kontur.candy/engine` | 5.125.0 |
+| `@kontur.candy/generator` | 6.32.0 |
+| `konva` | 10.3.0 |
+| `@korzio/djv-draft-04` | 2.0.1 |
+| `kotlin-web-helpers` | latest |
+| `@kount/kount-web-client-sdk` | latest |
+| `@krakentech/eslint-config` | 1.2.1 |
+| `@kristiandupont/recase` | 1.4.1 |
+| `kruptein` | 3.4.0 |
+| `krustykrab` | latest |
+| `kss` | 3.1.0 |
+| `ksuid` | 3.0.0 |
+| `@ktibow/iconset-material-symbols` | 0.0.1764827375 |
+| `ktx-parse` | 1.1.0 |
+| `@kubb/cli` | latest |
+| `@kubb/core` | latest |
+| `@kubb/fs` | 3.10.6 |
+| `@kubb/oas` | 4.39.2 |
+| `@kubb/parser-ts` | 5.0.0-beta.35 |
+| `@kubb/plugin-client` | latest |
+| `@kubb/plugin-faker` | 4.39.2 |
+| `@kubb/plugin-oas` | 4.39.2 |
+| `@kubb/plugin-react-query` | 4.39.2 |
+| `@kubb/plugin-ts` | latest |
+| `@kubb/plugin-zod` | latest |
+| `@kubb/react` | latest |
+| `@kubb/swagger-ts` | 2.28.4 |
+| `@kubb/types` | 3.10.0 |
+| `@kubb/ui` | latest |
+| `kube-service-bindings` | latest |
+| `kubebox` | 0.10.0 |
+| `kubernetes-client` | 9.0.0 |
+| `kubernetes-fluent-client` | 3.11.7 |
+| `kubernetes-models` | 5.1.0 |
+| `@kubernetes-models/apimachinery` | 3.0.2 |
+| `@kubernetes-models/argo-rollouts` | 2.0.0 |
+| `@kubernetes-models/base` | latest |
+| `@kubernetes-models/gke` | 5.0.1 |
+| `@kubernetes-models/validate` | latest |
+| `kubernetes-types` | 1.30.0 |
+| `@kubernetes/client-node` | 1.4.0 |
+| `kubo-rpc-client` | latest |
+| `kue` | 0.11.6 |
+| `kuler` | latest |
+| `@kurkle/color` | latest |
+| `kurly` | 2.0.0-beta.3 |
+| `kuromoji` | 0.1.2 |
+| `kuromojin` | latest |
+| `@kusto/language-service` | latest |
+| `@kusto/language-service-next` | latest |
+| `@kusto/monaco-kusto` | latest |
+| `kuuid` | 3.0.1 |
+| `@kvs/env` | 2.2.2 |
+| `@kwsites/file-exists` | latest |
+| `@kwsites/math-sum` | 2.5.0 |
+| `@kwsites/promise-deferred` | latest |
+| `ky` | latest |
+| `ky-universal` | 0.12.0 |
+| `@kyleshockey/object-assign-deep` | 0.4.2 |
+| `@kyleshockey/xml` | 1.0.2 |
+| `kysely` | 0.29.4 |
+| `kysely-codegen` | 0.20.0 |
+| `kysely-ctl` | 0.21.0 |
+| `kysely-data-api` | latest |
+| `kysely-postgres-js` | latest |
+| `@kyvg/vue3-notification` | 3.4.2 |

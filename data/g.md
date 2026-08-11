@@ -1,1739 +1,1666 @@
-# 字母 G 开头的兼容包（1733 个）
+# 字母 G 开头的兼容包（1660 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `g` | 2.0.1 | ✅ |
-| `g-i-s` | latest | ✅ |
-| `g-status` | 2.0.2 | ✅ |
-| `ga-gtag` | 1.2.0 | ✅ |
-| `@gadgetinc/api-client-core` | 0.15.46 | ✅ |
-| `@gadgetinc/core` | 0.15.1 | ✅ |
-| `@gadgetinc/react` | 0.25.1 | ✅ |
-| `galactus` | latest | ✅ |
-| `gals` | 1.0.2 | ✅ |
-| `gamedig` | latest | ✅ |
-| `gamma` | latest | ✅ |
-| `ganache` | 7.9.2 | ✅ |
-| `ganache-cli` | latest | ✅ |
-| `ganache-core` | latest | ✅ |
-| `@ganache/ethereum-address` | 0.9.2 | ✅ |
-| `@ganache/ethereum-options` | 0.9.2 | ✅ |
-| `@ganache/ethereum-utils` | 0.9.2 | ✅ |
-| `@ganache/options` | 0.9.2 | ✅ |
-| `@ganache/rlp` | 0.9.2 | ✅ |
-| `@ganache/utils` | 0.9.2 | ✅ |
-| `gantt-task-react` | latest | ✅ |
-| `gapi` | 0.0.3 | ✅ |
-| `gapi-script` | latest | ✅ |
-| `gar` | 1.0.4 | ✅ |
-| `@gar/promisify` | latest | ✅ |
-| `garnish` | latest | ✅ |
-| `@gatekeeper_technology/rollbar-utils` | 1.2.5 | ✅ |
-| `gather-stream` | 1.0.0 | ✅ |
-| `gatsby` | latest | ✅ |
-| `gatsby-adapter-netlify` | latest | ✅ |
-| `gatsby-cli` | latest | ✅ |
-| `gatsby-core-utils` | 4.16.0 | ✅ |
-| `gatsby-graphiql-explorer` | latest | ✅ |
-| `gatsby-image` | 3.11.0 | ✅ |
-| `gatsby-legacy-polyfills` | latest | ✅ |
-| `gatsby-link` | latest | ✅ |
-| `gatsby-node-helpers` | 1.2.1 | ✅ |
-| `gatsby-page-utils` | latest | ✅ |
-| `gatsby-parcel-config` | 1.16.0 | ✅ |
-| `gatsby-plugin-advanced-sitemap` | 2.1.0 | ✅ |
-| `gatsby-plugin-algolia` | 1.0.3 | ✅ |
-| `gatsby-plugin-alias-imports` | 1.0.5 | ✅ |
-| `gatsby-plugin-anchor-links` | 1.2.1 | ✅ |
-| `gatsby-plugin-canonical-urls` | 5.16.0 | ✅ |
-| `gatsby-plugin-catch-links` | latest | ✅ |
-| `gatsby-plugin-client-side-redirect` | 1.1.0 | ✅ |
-| `gatsby-plugin-compile-es6-packages` | 2.1.1 | ✅ |
-| `gatsby-plugin-create-client-paths` | 4.9.0 | ✅ |
-| `gatsby-plugin-emotion` | latest | ✅ |
-| `gatsby-plugin-env-variables` | 2.3.0 | ✅ |
-| `gatsby-plugin-eslint` | 4.0.4 | ✅ |
-| `gatsby-plugin-extract-schema` | 0.2.2 | ✅ |
-| `gatsby-plugin-feed` | 5.16.0 | ✅ |
-| `gatsby-plugin-force-trailing-slashes` | 1.0.6 | ✅ |
-| `gatsby-plugin-gatsby-cloud` | 5.14.0 | ✅ |
-| `gatsby-plugin-google-analytics` | 5.16.0 | ✅ |
-| `gatsby-plugin-google-fonts` | 1.0.1 | ✅ |
-| `gatsby-plugin-google-gtag` | latest | ✅ |
-| `gatsby-plugin-google-tagmanager` | latest | ✅ |
-| `gatsby-plugin-graphql-codegen` | 3.1.1 | ✅ |
-| `gatsby-plugin-image` | 3.16.0 | ✅ |
-| `gatsby-plugin-layout` | 4.16.0 | ✅ |
-| `gatsby-plugin-manifest` | 5.16.0 | ✅ |
-| `gatsby-plugin-material-ui` | 4.1.0 | ✅ |
-| `gatsby-plugin-mdx` | latest | ✅ |
-| `gatsby-plugin-meta-redirect` | 1.1.1 | ✅ |
-| `gatsby-plugin-netlify` | latest | ✅ |
-| `gatsby-plugin-no-sourcemaps` | 5.16.0 | ✅ |
-| `gatsby-plugin-nprogress` | 5.16.0 | ✅ |
-| `gatsby-plugin-offline` | 6.16.0 | ✅ |
-| `gatsby-plugin-page-creator` | 5.16.0 | ✅ |
-| `gatsby-plugin-perf-budgets` | 0.0.18 | ✅ |
-| `gatsby-plugin-pnpm` | 1.2.10 | ✅ |
-| `gatsby-plugin-postcss` | latest | ✅ |
-| `gatsby-plugin-react-helmet` | 6.16.0 | ✅ |
-| `gatsby-plugin-react-i18next` | 3.0.1 | ✅ |
-| `gatsby-plugin-react-svg` | latest | ✅ |
-| `gatsby-plugin-remove-serviceworker` | latest | ✅ |
-| `gatsby-plugin-remove-trailing-slashes` | 4.19.0 | ✅ |
-| `gatsby-plugin-robots-txt` | latest | ✅ |
-| `gatsby-plugin-root-import` | 2.0.9 | ✅ |
-| `gatsby-plugin-s3` | 0.4.1 | ✅ |
-| `gatsby-plugin-sass` | 6.16.0 | ✅ |
-| `gatsby-plugin-schema-snapshot` | 4.16.0 | ✅ |
-| `gatsby-plugin-segment-js` | latest | ✅ |
-| `gatsby-plugin-sharp` | 5.16.0 | ✅ |
-| `gatsby-plugin-sitemap` | 6.16.0 | ✅ |
-| `gatsby-plugin-styled-components` | 6.16.0 | ✅ |
-| `gatsby-plugin-svgr` | 2.1.0 | ✅ |
-| `gatsby-plugin-ts-checker` | 1.1.0 | ✅ |
-| `gatsby-plugin-tsconfig-paths` | 1.0.6 | ✅ |
-| `gatsby-plugin-typescript` | latest | ✅ |
-| `gatsby-plugin-utils` | latest | ✅ |
-| `gatsby-plugin-vercel` | 1.0.4 | ✅ |
-| `gatsby-plugin-webpack-bundle-analyser-v2` | latest | ✅ |
-| `gatsby-react-router-scroll` | latest | ✅ |
-| `gatsby-recipes` | latest | ✅ |
-| `gatsby-remark-copy-linked-files` | 6.16.0 | ✅ |
-| `gatsby-remark-find-replace` | 0.3.0 | ✅ |
-| `gatsby-remark-images` | 7.16.0 | ✅ |
-| `gatsby-remark-prismjs` | 7.16.0 | ✅ |
-| `gatsby-script` | 2.16.0 | ✅ |
-| `gatsby-sharp` | 1.16.0 | ✅ |
-| `gatsby-source-contentful` | latest | ✅ |
-| `gatsby-source-filesystem` | 5.16.0 | ✅ |
-| `gatsby-source-graphql` | 5.16.0 | ✅ |
-| `gatsby-source-wordpress` | 7.17.0 | ✅ |
-| `gatsby-telemetry` | 4.14.0 | ✅ |
-| `gatsby-transformer-cloudinary` | 4.7.0 | ✅ |
-| `gatsby-transformer-json` | 5.16.0 | ✅ |
-| `gatsby-transformer-remark` | 6.16.0 | ✅ |
-| `gatsby-transformer-sharp` | 5.16.0 | ✅ |
-| `gatsby-worker` | 2.16.0 | ✅ |
-| `@gatsbyjs/parcel-namer-relative-to-cwd` | 2.16.0 | ✅ |
-| `@gatsbyjs/potrace` | 3.0.0 | ✅ |
-| `@gatsbyjs/reach-router` | 2.0.1 | ✅ |
-| `@gatsbyjs/webpack-hot-middleware` | 2.25.3 | ✅ |
-| `gauge` | latest | ✅ |
-| `gaussian` | latest | ✅ |
-| `gavel` | 10.0.4 | ✅ |
-| `gaxios` | latest | ✅ |
-| `gaze` | latest | ✅ |
-| `gbxremote` | 0.2.1 | ✅ |
-| `gc-hook` | latest | ✅ |
-| `gc-stats` | latest | ✅ |
-| `gcd` | 0.0.1 | ✅ |
-| `gce-images` | latest | ✅ |
-| `@gcornut/valibot-json-schema` | 0.42.0 | ✅ |
-| `gcp-metadata` | latest | ✅ |
-| `gcs-resumable-upload` | 6.0.0 | ✅ |
-| `gcstats.js` | 1.0.0 | ✅ |
-| `gdal-async` | 3.12.3 | ✅ |
-| `gear` | latest | ✅ |
-| `gear-lib` | latest | ✅ |
-| `geckodriver` | 6.1.0 | ✅ |
-| `geist` | 1.7.2 | ✅ |
-| `@geist-ui/core` | 2.3.8 | ✅ |
-| `gel` | latest | ✅ |
-| `gelf-pro` | 1.4.0 | ✅ |
-| `@gem-sdk/components` | latest | ✅ |
-| `@gemini-wallet/core` | 0.3.2 | ✅ |
-| `gemini-zod` | 0.1.2 | ✅ |
-| `gemoji` | latest | ✅ |
-| `gen-css-identifier` | latest | ✅ |
-| `gen-esm-wrapper` | 1.1.3 | ✅ |
-| `generate-api-key` | 1.0.2 | ✅ |
-| `generate-changelog` | 1.8.0 | ✅ |
-| `generate-function` | latest | ✅ |
-| `generate-json-webpack-plugin` | latest | ✅ |
-| `generate-license-file` | latest | ✅ |
-| `generate-object-property` | latest | ✅ |
-| `generate-package-json-webpack-plugin` | latest | ✅ |
-| `generate-password` | latest | ✅ |
-| `generate-password-browser` | latest | ✅ |
-| `generate-password-ts` | latest | ✅ |
-| `generate-robotstxt` | 8.0.3 | ✅ |
-| `generate-schema` | 2.6.0 | ✅ |
-| `generate-template-files` | 3.2.1 | ✅ |
-| `generaterr` | 1.5.0 | ✅ |
-| `@generationsoftware/js-winner-calc` | latest | ✅ |
-| `@generationsoftware/pt-v5-cli` | latest | ✅ |
-| `@generationsoftware/pt-v5-utils-js` | 1.2.6 | ✅ |
-| `generative-bayesian-network` | 2.1.83 | ✅ |
-| `generator-function` | 2.0.1 | ✅ |
-| `generator-jhipster` | latest | ✅ |
-| `generic-names` | latest | ✅ |
-| `generic-pool` | 3.9.0 | ✅ |
-| `generify` | 4.2.0 | ✅ |
-| `generouted` | latest | ✅ |
-| `@generouted/react-router` | latest | ✅ |
-| `@genesislcap/foundation-errors` | 14.489.0 | ✅ |
-| `@genesislcap/foundation-events` | 14.489.0 | ✅ |
-| `@genesislcap/foundation-logger` | 14.472.0 | ✅ |
-| `genfun` | 5.0.0 | ✅ |
-| `genkit` | 1.40.1 | ✅ |
-| `@genkit-ai/ai` | 1.40.1 | ✅ |
-| `@genkit-ai/core` | 1.39.0 | ✅ |
-| `@genkit-ai/firebase` | 1.39.0 | ✅ |
-| `@genkit-ai/google-cloud` | 1.39.0 | ✅ |
-| `@genkit-ai/google-genai` | 1.39.0 | ✅ |
-| `@genkit-ai/googleai` | 1.28.0 | ✅ |
-| `@genkit-ai/next` | 1.39.0 | ✅ |
-| `@genkit-ai/telemetry-server` | 1.40.1 | ✅ |
-| `@genkit-ai/tools-common` | 1.40.1 | ✅ |
-| `@genkit-ai/vertexai` | 1.40.1 | ✅ |
-| `genkit-cli` | 1.39.0 | ✅ |
-| `@genql/cli` | latest | ✅ |
-| `gensequence` | 8.0.8 | ✅ |
-| `genson-js` | latest | ✅ |
-| `gensync` | latest | ✅ |
-| `gentle-fs` | 2.3.1 | ✅ |
-| `genversion` | 3.2.0 | ✅ |
-| `geo-coordinates-parser` | 1.7.4 | ✅ |
-| `geo-distance` | latest | ✅ |
-| `geo-tz` | 8.1.8 | ✅ |
-| `geoaffine` | latest | ✅ |
-| `geoblaze` | latest | ✅ |
-| `geobuf` | 4.0.0 | ✅ |
-| `geodesy` | latest | ✅ |
-| `geofire-common` | latest | ✅ |
-| `geographiclib` | 1.52.2 | ✅ |
-| `geographiclib-geodesic` | 2.2.0 | ✅ |
-| `geoip-country` | 5.0.202607150057 | ✅ |
-| `geoip-lite` | 1.4.10 | ✅ |
-| `geoip2ws` | 3.0.1 | ✅ |
-| `geojson` | 0.5.0 | ✅ |
-| `geojson-antimeridian-cut` | latest | ✅ |
-| `geojson-area` | 0.2.1 | ✅ |
-| `geojson-equality` | latest | ✅ |
-| `geojson-equality-ts` | latest | ✅ |
-| `geojson-flatten` | 1.1.1 | ✅ |
-| `geojson-normalize` | 0.0.1 | ✅ |
-| `geojson-path-finder` | 2.1.0 | ✅ |
-| `geojson-polygon-self-intersections` | latest | ✅ |
-| `geojson-random` | 0.5.0 | ✅ |
-| `geojson-rbush` | 3.2.0 | ✅ |
-| `geojson-rewind` | 0.3.1 | ✅ |
-| `geojson-stream` | 0.1.0 | ✅ |
-| `geojson-types` | 2.0.1 | ✅ |
-| `geojson-utils` | 1.1.0 | ✅ |
-| `geojson-vt` | latest | ✅ |
-| `geokdbush` | latest | ✅ |
-| `geolib` | latest | ✅ |
-| `@geoman-io/leaflet-geoman-free` | 2.20.0 | ✅ |
-| `@geomatico/maplibre-cog-protocol` | 0.9.1 | ✅ |
-| `@geometricpanda/storybook-addon-badges` | latest | ✅ |
-| `geometry-interfaces` | 2.0.0 | ✅ |
-| `@geometryzen/jsxgraph` | latest | ✅ |
-| `geopattern` | 1.2.3 | ✅ |
-| `georaster` | latest | ✅ |
-| `georaster-to-canvas` | latest | ✅ |
-| `@georgeroman/evm-tx-simulator` | 0.0.49 | ✅ |
-| `geostyler` | latest | ✅ |
-| `geostyler-cql-parser` | latest | ✅ |
-| `geostyler-data` | latest | ✅ |
-| `geostyler-geojson-parser` | latest | ✅ |
-| `geostyler-mapbox-parser` | latest | ✅ |
-| `geostyler-openlayers-parser` | latest | ✅ |
-| `geostyler-qgis-parser` | 4.1.0 | ✅ |
-| `geostyler-sld-parser` | latest | ✅ |
-| `geostyler-style` | 12.0.0 | ✅ |
-| `geostyler-wfs-parser` | latest | ✅ |
-| `@geotab/zenith` | 3.13.1 | ✅ |
-| `geotiff` | 3.0.5 | ✅ |
-| `geotiff-palette` | latest | ✅ |
-| `@gera2ld/jsx-dom` | 2.2.2 | ✅ |
-| `@gerhobbelt/gitignore-parser` | 0.2.0-9 | ✅ |
-| `@gerrit0/mini-shiki` | 3.23.0 | ✅ |
-| `gestalt` | 177.0.12 | ✅ |
-| `gesto` | 1.19.4 | ✅ |
-| `get-amd-module-type` | latest | ✅ |
-| `get-assigned-identifiers` | 1.2.0 | ✅ |
-| `get-audio-duration` | 4.0.1 | ✅ |
-| `get-blob-duration` | 1.2.0 | ✅ |
-| `get-browser-rtc` | 1.1.0 | ✅ |
-| `get-caller-file` | latest | ✅ |
-| `get-canvas-context` | latest | ✅ |
-| `get-closest` | 0.0.4 | ✅ |
-| `get-comments` | 1.0.1 | ✅ |
-| `get-css-data` | 2.1.1 | ✅ |
-| `get-current-package` | latest | ✅ |
-| `get-depth` | latest | ✅ |
-| `get-document` | 1.0.0 | ✅ |
-| `get-dom-document` | latest | ✅ |
-| `get-east-asian-width` | latest | ✅ |
-| `get-folder-size` | latest | ✅ |
-| `get-form-data` | latest | ✅ |
-| `get-func-name` | latest | ✅ |
-| `get-github-auth-token` | 0.1.2 | ✅ |
-| `get-graphql-from-jsonschema` | 8.1.0 | ✅ |
-| `get-graphql-schema` | 2.1.2 | ✅ |
-| `get-image-colors` | 4.0.1 | ✅ |
-| `get-imports` | latest | ✅ |
-| `get-installed-path` | 4.0.8 | ✅ |
-| `get-intrinsic` | latest | ✅ |
-| `get-it` | 9.0.1 | ✅ |
-| `get-iterator` | 2.0.1 | ✅ |
-| `get-json` | 1.1.0 | ✅ |
-| `get-jwks` | 11.0.3 | ✅ |
-| `get-latest-version` | 6.0.1 | ✅ |
-| `get-monorepo-packages` | 1.3.0 | ✅ |
-| `get-node` | 15.0.4 | ✅ |
-| `get-node-dimensions` | 1.2.1 | ✅ |
-| `get-nonce` | latest | ✅ |
-| `get-npm-tarball-url` | 2.1.0 | ✅ |
-| `get-object` | 0.2.0 | ✅ |
-| `get-orientation` | 1.1.2 | ✅ |
-| `get-os-info` | 1.0.2 | ✅ |
-| `get-own-enumerable-keys` | latest | ✅ |
-| `get-own-enumerable-property-symbols` | latest | ✅ |
-| `get-own-property-symbols` | 0.9.7 | ✅ |
-| `get-package-info` | 1.0.0 | ✅ |
-| `get-package-name` | latest | ✅ |
-| `get-package-type` | latest | ✅ |
-| `get-params` | 0.1.2 | ✅ |
-| `get-paths` | 0.0.7 | ✅ |
-| `get-pixels` | 3.3.3 | ✅ |
-| `get-pkg-repo` | latest | ✅ |
-| `get-port` | latest | ✅ |
-| `get-port-cli` | 3.0.0 | ✅ |
-| `get-port-please` | latest | ✅ |
-| `get-ports` | latest | ✅ |
-| `get-prefix` | latest | ✅ |
-| `get-prop` | 0.0.10 | ✅ |
-| `get-proto` | latest | ✅ |
-| `get-prototype-chain` | latest | ✅ |
-| `get-prototype-of` | 0.0.0 | ✅ |
-| `get-proxy` | latest | ✅ |
-| `get-random-values` | 5.0.0 | ✅ |
-| `get-random-values-esm` | 1.0.2 | ✅ |
-| `get-ready` | latest | ✅ |
-| `get-relative-path` | 1.0.2 | ✅ |
-| `get-rgba-palette` | 2.0.1 | ✅ |
-| `get-root-path` | 3.0.1 | ✅ |
-| `get-set-props` | latest | ✅ |
-| `get-size` | latest | ✅ |
-| `get-source` | 2.0.12 | ✅ |
-| `get-src` | 1.0.1 | ✅ |
-| `get-stack-trace` | latest | ✅ |
-| `get-starknet-core` | 3.3.5 | ✅ |
-| `get-stdin` | latest | ✅ |
-| `get-stream` | latest | ✅ |
-| `get-svg-colors` | 2.0.1 | ✅ |
-| `get-symbol-description` | latest | ✅ |
-| `get-symbol-from-current-process-h` | latest | ✅ |
-| `get-system-fonts` | latest | ✅ |
-| `get-them-args` | 1.3.2 | ✅ |
-| `get-tsconfig` | latest | ✅ |
-| `get-uri` | latest | ✅ |
-| `get-url-origin` | 1.0.1 | ✅ |
-| `get-urls` | latest | ✅ |
-| `get-user-locale` | 3.0.0 | ✅ |
-| `get-uv-event-loop-napi-h` | latest | ✅ |
-| `get-value` | latest | ✅ |
-| `get-video-id` | 4.2.0 | ✅ |
-| `get-view` | latest | ✅ |
-| `get-window` | 1.1.2 | ✅ |
-| `get-workspaces` | 1.0.11 | ✅ |
-| `get-xpath` | 3.3.0 | ✅ |
-| `get-yarn-workspaces` | 1.0.2 | ✅ |
-| `get-youtube-id` | 1.0.1 | ✅ |
-| `@getbrevo/brevo` | latest | ✅ |
-| `getenv` | latest | ✅ |
-| `getmac` | 6.6.0 | ✅ |
-| `@getmocha/users-service` | 0.0.4 | ✅ |
-| `@getmocha/vite-plugins` | 3.0.19 | ✅ |
-| `getnpmregistry` | 1.0.1 | ✅ |
-| `getobject` | 1.1.1 | ✅ |
-| `getopts` | latest | ✅ |
-| `getos` | 3.2.1 | ✅ |
-| `getpass` | latest | ✅ |
-| `getroot` | 1.0.0 | ✅ |
-| `getstream` | latest | ✅ |
-| `gettemporaryfilepath` | 1.0.1 | ✅ |
-| `gettext-converter` | 1.3.3 | ✅ |
-| `gettext-extractor` | 4.0.6 | ✅ |
-| `gettext-parser` | 9.1.1 | ✅ |
-| `gettext-to-messageformat` | 0.4.0 | ✅ |
-| `gettyimages-api` | 6.5.5 | ✅ |
-| `@getzep/zep-cloud` | 3.24.0 | ✅ |
-| `@getzep/zep-js` | 2.0.2 | ✅ |
-| `gfm-code-block-regex` | 1.0.0 | ✅ |
-| `gfm-code-blocks` | latest | ✅ |
-| `@gfx/zopfli` | latest | ✅ |
-| `ggit` | 2.4.12 | ✅ |
-| `gh` | 2.8.9 | ✅ |
-| `gh-got` | latest | ✅ |
-| `gh-pages` | 6.3.0 | ✅ |
-| `gh-release` | 8.1.0 | ✅ |
-| `gh-release-fetch` | 4.0.3 | ✅ |
-| `@ghaiklor/x509` | 1.1.0 | ✅ |
-| `ghauth` | 7.0.8 | ✅ |
-| `gherkin` | 9.0.0 | ✅ |
-| `gherkin-assembler` | 2.0.1 | ✅ |
-| `gherkin-ast` | latest | ✅ |
-| `gherkin-formatter` | 1.2.2 | ✅ |
-| `gherkin-io` | 1.3.0 | ✅ |
-| `gherkin-lint` | 4.2.4 | ✅ |
-| `gherkin-parse` | 1.0.12 | ✅ |
-| `gherkin-testcafe` | 7.4.0 | ✅ |
-| `gherking` | 2.4.0 | ✅ |
-| `ghooks` | latest | ✅ |
-| `ghost-cursor` | 1.4.2 | ✅ |
-| `ghost-testrpc` | 0.0.2 | ✅ |
-| `@ghostery/adblocker` | 2.18.1 | ✅ |
-| `@ghostery/adblocker-content` | 2.18.1 | ✅ |
-| `@ghostery/adblocker-extended-selectors` | 2.18.1 | ✅ |
-| `@ghostery/adblocker-puppeteer` | 2.18.1 | ✅ |
-| `@ghostery/url-parser` | 1.3.1 | ✅ |
-| `ghreleases` | latest | ✅ |
-| `ghrepos` | latest | ✅ |
-| `ghutils` | latest | ✅ |
-| `gif-encoder` | 0.7.2 | ✅ |
-| `gif.js` | 0.2.0 | ✅ |
-| `gifenc` | 1.0.3 | ✅ |
-| `gifencoder` | latest | ✅ |
-| `gifsicle` | 7.0.1 | ✅ |
-| `gift` | 0.10.2 | ✅ |
-| `gifted-charts-core` | 0.1.81 | ✅ |
-| `gifuct-js` | 2.1.2 | ✅ |
-| `gifwrap` | 0.10.1 | ✅ |
-| `giget` | latest | ✅ |
-| `@gilbarbara/deep-equal` | 0.4.1 | ✅ |
-| `@gilbarbara/helpers` | latest | ✅ |
-| `@gilbarbara/hooks` | latest | ✅ |
-| `@gilbarbara/types` | 0.2.2 | ✅ |
-| `gill` | 0.14.0 | ✅ |
-| `@giphy/colors` | latest | ✅ |
-| `@giphy/js-analytics` | 5.0.0 | ✅ |
-| `@giphy/js-brand` | 3.0.0 | ✅ |
-| `@giphy/js-fetch-api` | latest | ✅ |
-| `@giphy/js-types` | 5.1.0 | ✅ |
-| `@giphy/js-util` | latest | ✅ |
-| `@giphy/react-components` | 10.1.2 | ✅ |
-| `@giphy/react-native-sdk` | 6.0.2 | ✅ |
-| `giscus` | 1.6.0 | ✅ |
-| `@giscus/react` | 3.1.0 | ✅ |
-| `git` | 0.1.5 | ✅ |
-| `git-branch` | latest | ✅ |
-| `git-branch-is` | 5.0.0 | ✅ |
-| `git-client` | 1.12.1 | ✅ |
-| `git-cliff` | 2.13.1 | ✅ |
-| `git-cliff-linux-x64` | 2.13.1 | ✅ |
-| `git-clone` | 0.2.0 | ✅ |
-| `git-commit-info` | 2.0.2 | ✅ |
-| `git-commit-msg-linter` | latest | ✅ |
-| `git-config-path` | 2.0.0 | ✅ |
-| `git-cz` | 4.9.0 | ✅ |
-| `git-describe` | latest | ✅ |
-| `git-diff` | 2.0.7 | ✅ |
-| `git-diff-tree` | latest | ✅ |
-| `@git-diff-view/core` | latest | ✅ |
-| `@git-diff-view/file` | 0.1.7 | ✅ |
-| `@git-diff-view/lowlight` | latest | ✅ |
-| `@git-diff-view/react` | latest | ✅ |
-| `git-fetch-pack` | latest | ✅ |
-| `git-format-staged` | latest | ✅ |
-| `git-head` | latest | ✅ |
-| `git-hooks-list` | latest | ✅ |
-| `git-last-commit` | 1.0.1 | ✅ |
-| `git-latest-semver-tag` | 1.0.2 | ✅ |
-| `git-local-info` | latest | ✅ |
-| `git-log-parser` | latest | ✅ |
-| `git-node-fs` | 1.0.0 | ✅ |
-| `git-package-json` | latest | ✅ |
-| `git-packed-ref-parse` | latest | ✅ |
-| `git-parse` | 3.0.1 | ✅ |
-| `git-promise` | 1.0.0 | ✅ |
-| `git-raw-commits` | latest | ✅ |
-| `git-read-pkt-line` | latest | ✅ |
-| `git-refs` | latest | ✅ |
-| `git-remote-origin-url` | latest | ✅ |
-| `git-repo-info` | 2.1.1 | ✅ |
-| `git-repo-name` | latest | ✅ |
-| `git-repo-version` | 1.0.2 | ✅ |
-| `git-rev` | 0.2.1 | ✅ |
-| `git-rev-sync` | 3.0.2 | ✅ |
-| `git-revision-webpack-plugin` | 5.0.0 | ✅ |
-| `git-semver-tags` | latest | ✅ |
-| `git-sha1` | 0.1.2 | ✅ |
-| `git-source` | latest | ✅ |
-| `git-spawned-stream` | 1.0.1 | ✅ |
-| `git-state` | 4.1.0 | ✅ |
-| `git-tags-remote` | 1.0.5 | ✅ |
-| `git-tools` | latest | ✅ |
-| `git-transport-protocol` | 0.1.0 | ✅ |
-| `git-up` | latest | ✅ |
-| `git-url-parse` | latest | ✅ |
-| `git-user-info` | 2.0.3 | ✅ |
-| `git-username` | latest | ✅ |
-| `git-validate` | 2.2.4 | ✅ |
-| `git-write-pkt-line` | 0.1.0 | ✅ |
-| `@gitbeaker/core` | 43.8.0 | ✅ |
-| `@gitbeaker/node` | 35.8.1 | ✅ |
-| `@gitbeaker/requester-utils` | 43.8.0 | ✅ |
-| `@gitbeaker/rest` | 43.8.0 | ✅ |
-| `gitbook-plugin-github` | 3.0.0 | ✅ |
-| `gitconfiglocal` | latest | ✅ |
-| `gitdiff-parser` | 0.3.1 | ✅ |
-| `github-actions-ctrf` | 0.0.58 | ✅ |
-| `github-api` | 3.4.0 | ✅ |
-| `github-base` | 1.0.0 | ✅ |
-| `github-build` | latest | ✅ |
-| `github-buttons` | 2.33.0 | ✅ |
-| `github-cherry-pick` | 1.1.0 | ✅ |
-| `github-codeowners` | latest | ✅ |
-| `github-contributors` | 0.4.1 | ✅ |
-| `github-from-package` | latest | ✅ |
-| `github-markdown-css` | 5.9.0 | ✅ |
-| `github-rebase` | 1.1.0 | ✅ |
-| `github-release-from-changelog` | 3.0.0 | ✅ |
-| `github-slugger` | latest | ✅ |
-| `github-url-from-git` | latest | ✅ |
-| `github-url-from-username-repo` | latest | ✅ |
-| `github-url-to-object` | latest | ✅ |
-| `github-username` | 9.0.0 | ✅ |
-| `@github/auto-check-element` | latest | ✅ |
-| `@github/auto-complete-element` | latest | ✅ |
-| `@github/axe-github` | latest | ✅ |
-| `@github/browserslist-config` | 1.0.0 | ✅ |
-| `@github/catalyst` | latest | ✅ |
-| `@github/combobox-nav` | latest | ✅ |
-| `@github/details-menu-element` | latest | ✅ |
-| `@github/hotkey` | 3.1.4 | ✅ |
-| `@github/image-crop-element` | latest | ✅ |
-| `@github/include-fragment-element` | latest | ✅ |
-| `@github/local-action` | 7.0.1 | ✅ |
-| `@github/markdown-toolbar-element` | 2.2.3 | ✅ |
-| `@github/markdownlint-github` | 0.8.3 | ✅ |
-| `@github/mini-throttle` | 2.1.1 | ✅ |
-| `@github/paste-markdown` | 1.5.3 | ✅ |
-| `@github/prettier-config` | 0.0.6 | ✅ |
-| `@github/relative-time-element` | latest | ✅ |
-| `@github/remote-input-element` | 0.4.0 | ✅ |
-| `@github/spark` | 0.46.15 | ✅ |
-| `@github/tab-container-element` | 4.8.2 | ✅ |
-| `@github/webauthn-json` | latest | ✅ |
-| `gitignore-parser` | latest | ✅ |
-| `gitignore-to-glob` | 0.3.0 | ✅ |
-| `gitlab` | 14.2.2 | ✅ |
-| `@gitlab/web-ide` | latest | ✅ |
-| `gitleaks` | 1.0.0 | ✅ |
-| `gitlog` | 5.1.0 | ✅ |
-| `gitmoji-cli` | 9.7.0 | ✅ |
-| `@gitmoji/commit-types` | 1.1.5 | ✅ |
-| `@gitmoji/gitmoji-regex` | 1.0.0 | ✅ |
-| `@gitmoji/parser-opts` | latest | ✅ |
-| `gitmojis` | 3.15.0 | ✅ |
-| `@gitpod/gitpod-protocol` | 0.1.5-test.4 | ✅ |
-| `@gitpod/ide-metrics-api-grpc` | 0.0.1-pd-ide-metrics.34 | ✅ |
-| `@gitpod/ide-metrics-api-grpcweb` | 0.0.1-pd-ide-metrics.34 | ✅ |
-| `@gitpod/local-app-api-grpcweb` | latest | ✅ |
-| `@gitpod/public-api` | 0.1.5-mp-public-api-publish-npm.8 | ✅ |
-| `@gitpod/supervisor-api-grpc` | 0.1.5-cw-supervisor-api-clients.2 | ✅ |
-| `@gitpod/supervisor-api-grpcweb` | 0.1.5-ak-vscode-tunnel-provider.9 | ✅ |
-| `@gitstart/gitslice-ignore` | 1.1.4 | ✅ |
-| `gittar` | latest | ✅ |
-| `giturl` | 2.0.0 | ✅ |
-| `given2` | 2.1.7 | ✅ |
-| `givens` | 1.3.9 | ✅ |
-| `gl-axes3d` | 1.7.1 | ✅ |
-| `gl-buffer` | latest | ✅ |
-| `gl-cone3d` | 1.6.1 | ✅ |
-| `gl-constants` | latest | ✅ |
-| `gl-contour2d` | 1.1.7 | ✅ |
-| `gl-error3d` | latest | ✅ |
-| `gl-fbo` | latest | ✅ |
-| `gl-format-compiler-error` | latest | ✅ |
-| `gl-heatmap2d` | latest | ✅ |
-| `gl-line3d` | latest | ✅ |
-| `gl-mat2` | latest | ✅ |
-| `gl-mat3` | latest | ✅ |
-| `gl-mat4` | latest | ✅ |
-| `gl-matrix` | latest | ✅ |
-| `gl-mesh3d` | latest | ✅ |
-| `gl-plot2d` | latest | ✅ |
-| `gl-plot3d` | 2.4.7 | ✅ |
-| `gl-pointcloud2d` | latest | ✅ |
-| `gl-preserve-state` | 1.0.0 | ✅ |
-| `gl-quat` | latest | ✅ |
-| `gl-scatter3d` | latest | ✅ |
-| `gl-select-box` | latest | ✅ |
-| `gl-select-static` | latest | ✅ |
-| `gl-shader` | latest | ✅ |
-| `gl-spikes2d` | latest | ✅ |
-| `gl-spikes3d` | latest | ✅ |
-| `gl-state` | latest | ✅ |
-| `gl-streamtube3d` | latest | ✅ |
-| `gl-surface3d` | latest | ✅ |
-| `gl-texture2d` | latest | ✅ |
-| `gl-util` | latest | ✅ |
-| `gl-vao` | latest | ✅ |
-| `gl-vec2` | 1.3.0 | ✅ |
-| `gl-vec3` | latest | ✅ |
-| `gl-vec4` | latest | ✅ |
-| `glam` | latest | ✅ |
-| `glamor` | 2.20.40 | ✅ |
-| `glamorous` | 4.13.1 | ✅ |
-| `@gleam-lang/highlight.js-gleam` | latest | ✅ |
-| `gleap` | 16.3.3 | ✅ |
-| `@glen/jest-raw-loader` | latest | ✅ |
-| `glibc-version` | latest | ✅ |
-| `@glideapps/glide-data-grid` | 6.0.3 | ✅ |
-| `@glideapps/glide-data-grid-cells` | 6.0.3 | ✅ |
-| `@glideapps/glide-data-grid-source` | 6.0.3 | ✅ |
-| `@glideapps/ts-necessities` | 2.4.0 | ✅ |
-| `@glidejs/glide` | 3.7.1 | ✅ |
-| `glider-js` | 1.7.10 | ✅ |
-| `glightbox` | 3.3.1 | ✅ |
-| `@glimmer/compiler` | 0.94.11 | ✅ |
-| `@glimmer/component` | 2.1.1 | ✅ |
-| `@glimmer/debug` | latest | ✅ |
-| `@glimmer/destroyable` | latest | ✅ |
-| `@glimmer/di` | 0.2.1 | ✅ |
-| `@glimmer/encoder` | 0.93.8 | ✅ |
-| `@glimmer/env` | 0.1.7 | ✅ |
-| `@glimmer/global-context` | 0.93.4 | ✅ |
-| `@glimmer/interfaces` | 0.94.6 | ✅ |
-| `@glimmer/low-level` | latest | ✅ |
-| `@glimmer/manager` | latest | ✅ |
-| `@glimmer/node` | latest | ✅ |
-| `@glimmer/opcode-compiler` | latest | ✅ |
-| `@glimmer/owner` | latest | ✅ |
-| `@glimmer/program` | 0.94.10 | ✅ |
-| `@glimmer/reference` | 0.94.9 | ✅ |
-| `@glimmer/resolver` | latest | ✅ |
-| `@glimmer/runtime` | 0.94.11 | ✅ |
-| `@glimmer/syntax` | latest | ✅ |
-| `@glimmer/tracking` | 1.1.2 | ✅ |
-| `@glimmer/util` | 0.94.8 | ✅ |
-| `@glimmer/validator` | latest | ✅ |
-| `@glimmer/vm` | 0.94.8 | ✅ |
-| `@glimmer/vm-babel-plugins` | 0.93.5 | ✅ |
-| `@glimmer/wire-format` | 0.94.8 | ✅ |
-| `@glint/core` | latest | ✅ |
-| `@glint/ember-tsc` | 1.8.14 | ✅ |
-| `@glint/environment-ember-loose` | latest | ✅ |
-| `@glint/environment-ember-template-imports` | latest | ✅ |
-| `@glint/template` | latest | ✅ |
-| `glize` | 22.7.25 | ✅ |
-| `glob` | latest | ✅ |
-| `glob-all` | latest | ✅ |
-| `glob-base` | latest | ✅ |
-| `glob-escape` | latest | ✅ |
-| `glob-gitignore` | 1.0.15 | ✅ |
-| `glob-hasher` | 1.4.2 | ✅ |
-| `glob-hasher-win32-x64-msvc` | 1.4.2 | ✅ |
-| `glob-import-loader` | latest | ✅ |
-| `glob-option-error` | latest | ✅ |
-| `glob-parent` | latest | ✅ |
-| `glob-promise` | latest | ✅ |
-| `glob-regex` | 0.3.2 | ✅ |
-| `glob-slash` | 1.0.0 | ✅ |
-| `glob-slasher` | 1.0.1 | ✅ |
-| `glob-stream` | latest | ✅ |
-| `glob-to-regex.js` | latest | ✅ |
-| `glob-to-regexp` | latest | ✅ |
-| `glob-watcher` | latest | ✅ |
-| `glob2base` | latest | ✅ |
-| `global` | 4.4.0 | ✅ |
-| `global-agent` | latest | ✅ |
-| `global-box` | latest | ✅ |
-| `global-cache` | latest | ✅ |
-| `global-cache-dir` | latest | ✅ |
-| `global-directory` | latest | ✅ |
-| `global-dirs` | latest | ✅ |
-| `global-jsdom` | 29.0.0 | ✅ |
-| `global-modules` | latest | ✅ |
-| `global-modules-path` | 3.0.0 | ✅ |
-| `global-object` | latest | ✅ |
-| `global-prefix` | latest | ✅ |
-| `global-tunnel-ng` | 2.7.1 | ✅ |
-| `@globalart/nestcord` | latest | ✅ |
-| `@globalart/nestjs-logger` | latest | ✅ |
-| `@globalart/nestjs-swagger` | latest | ✅ |
-| `globalize` | 1.7.1 | ✅ |
-| `globals` | latest | ✅ |
-| `globals-docs` | 2.4.1 | ✅ |
-| `globalthis` | latest | ✅ |
-| `globalyzer` | 0.1.4 | ✅ |
-| `globby` | 16.2.0 | ✅ |
-| `globe.gl` | latest | ✅ |
-| `globify-gitignore` | 1.0.3 | ✅ |
-| `globjoin` | latest | ✅ |
-| `globl` | 0.3.0 | ✅ |
-| `globo` | latest | ✅ |
-| `globrex` | latest | ✅ |
-| `globs` | latest | ✅ |
-| `globs-to-files` | 1.0.0 | ✅ |
-| `globule` | latest | ✅ |
-| `glogg` | latest | ✅ |
-| `glossy` | latest | ✅ |
-| `glsl-aastep` | 1.0.1 | ✅ |
-| `glsl-blend-soft-light` | 1.0.5 | ✅ |
-| `glsl-film-grain` | 1.0.4 | ✅ |
-| `glsl-inject-defines` | latest | ✅ |
-| `glsl-inverse` | latest | ✅ |
-| `glsl-noise` | 0.0.0 | ✅ |
-| `glsl-out-of-range` | latest | ✅ |
-| `glsl-resolve` | latest | ✅ |
-| `glsl-shader-name` | latest | ✅ |
-| `glsl-specular-beckmann` | latest | ✅ |
-| `glsl-specular-cook-torrance` | latest | ✅ |
-| `glsl-token-assignments` | latest | ✅ |
-| `glsl-token-defines` | latest | ✅ |
-| `glsl-token-depth` | latest | ✅ |
-| `glsl-token-descope` | latest | ✅ |
-| `glsl-token-functions` | 1.0.1 | ✅ |
-| `glsl-token-inject-block` | latest | ✅ |
-| `glsl-token-properties` | latest | ✅ |
-| `glsl-token-scope` | latest | ✅ |
-| `glsl-token-string` | latest | ✅ |
-| `glsl-token-whitespace-trim` | latest | ✅ |
-| `glsl-tokenizer` | 2.1.5 | ✅ |
-| `glslify` | latest | ✅ |
-| `glslify-bundle` | latest | ✅ |
-| `glslify-deps` | latest | ✅ |
-| `glslify-loader` | 2.0.0 | ✅ |
-| `@gltf-transform/core` | latest | ✅ |
-| `@gltf-transform/extensions` | latest | ✅ |
-| `@gltf-transform/functions` | latest | ✅ |
-| `gltf-validator` | 2.0.0-dev.3.10 | ✅ |
-| `gluegun` | 5.2.2 | ✅ |
-| `@gluestack-style/animation-resolver` | latest | ✅ |
-| `@gluestack-style/legend-motion-animation-driver` | latest | ✅ |
-| `@gluestack-style/react` | latest | ✅ |
-| `@gluestack-ui/accordion` | latest | ✅ |
-| `@gluestack-ui/actionsheet` | latest | ✅ |
-| `@gluestack-ui/alert` | latest | ✅ |
-| `@gluestack-ui/alert-dialog` | latest | ✅ |
-| `@gluestack-ui/avatar` | latest | ✅ |
-| `@gluestack-ui/button` | latest | ✅ |
-| `@gluestack-ui/checkbox` | 0.1.39 | ✅ |
-| `@gluestack-ui/config` | 1.1.20 | ✅ |
-| `@gluestack-ui/core` | 5.0.15 | ✅ |
-| `@gluestack-ui/divider` | 0.1.10 | ✅ |
-| `@gluestack-ui/fab` | latest | ✅ |
-| `@gluestack-ui/form-control` | 0.1.19 | ✅ |
-| `@gluestack-ui/hooks` | 0.1.13 | ✅ |
-| `@gluestack-ui/icon` | latest | ✅ |
-| `@gluestack-ui/image` | latest | ✅ |
-| `@gluestack-ui/input` | latest | ✅ |
-| `@gluestack-ui/link` | latest | ✅ |
-| `@gluestack-ui/menu` | latest | ✅ |
-| `@gluestack-ui/modal` | 0.1.41 | ✅ |
-| `@gluestack-ui/nativewind-utils` | latest | ✅ |
-| `@gluestack-ui/overlay` | 0.1.22 | ✅ |
-| `@gluestack-ui/popover` | latest | ✅ |
-| `@gluestack-ui/pressable` | 0.1.23 | ✅ |
-| `@gluestack-ui/progress` | latest | ✅ |
-| `@gluestack-ui/provider` | latest | ✅ |
-| `@gluestack-ui/radio` | latest | ✅ |
-| `@gluestack-ui/react-native-aria` | latest | ✅ |
-| `@gluestack-ui/select` | 0.1.31 | ✅ |
-| `@gluestack-ui/slider` | latest | ✅ |
-| `@gluestack-ui/spinner` | latest | ✅ |
-| `@gluestack-ui/switch` | 0.1.29 | ✅ |
-| `@gluestack-ui/tabs` | latest | ✅ |
-| `@gluestack-ui/textarea` | latest | ✅ |
-| `@gluestack-ui/themed` | latest | ✅ |
-| `@gluestack-ui/toast` | 1.0.9 | ✅ |
-| `@gluestack-ui/tooltip` | latest | ✅ |
-| `@gluestack-ui/transitions` | 0.1.11 | ✅ |
-| `@gluestack-ui/utils` | 5.0.6 | ✅ |
-| `glur` | 2.0.0 | ✅ |
-| `gm` | 1.25.1 | ✅ |
-| `gmail-api-parse-message` | 2.1.2 | ✅ |
-| `gmail-getter` | 2.4.0 | ✅ |
-| `gmail-send` | 1.8.14 | ✅ |
-| `gmaps` | 0.4.25 | ✅ |
-| `@gnaudio/jabra-js` | 4.4.6 | ✅ |
-| `gnode` | 0.1.2 | ✅ |
-| `@gnosis.pm/safe-apps-provider` | 0.15.1 | ✅ |
-| `@gnosis.pm/safe-apps-sdk` | 7.8.0 | ✅ |
-| `@gnosis.pm/safe-contracts` | 1.3.0 | ✅ |
-| `go-git-it` | 5.1.7 | ✅ |
-| `@go-task/cli` | 3.52.0 | ✅ |
-| `@go-task/go-npm` | 0.2.0 | ✅ |
-| `@goauthentik/api` | 2026.5.5 | ✅ |
-| `@goauthentik/prettier-config` | 4.0.2 | ✅ |
-| `gocardless-nodejs` | 8.4.0 | ✅ |
-| `@godaddy/terminus` | 4.12.1 | ✅ |
-| `gojs` | latest | ✅ |
-| `gojs-angular` | 20.0.0 | ✅ |
-| `golden-fleece` | latest | ✅ |
-| `golden-layout` | 2.6.0 | ✅ |
-| `@golevelup/nestjs-common` | 6.0.1 | ✅ |
-| `@golevelup/nestjs-discovery` | 7.0.3 | ✅ |
-| `@golevelup/nestjs-graphql-request` | 5.0.0 | ✅ |
-| `@golevelup/nestjs-modules` | latest | ✅ |
-| `@golevelup/nestjs-rabbitmq` | 9.0.2 | ✅ |
-| `@golevelup/nestjs-stripe` | 3.0.0 | ✅ |
-| `@golevelup/nestjs-webhooks` | 2.0.0 | ✅ |
-| `@golevelup/ts-jest` | latest | ✅ |
-| `@golevelup/ts-sinon` | latest | ✅ |
-| `@golevelup/ts-vitest` | 4.0.0 | ✅ |
-| `@gomomento/generated-types` | 0.133.0 | ✅ |
-| `@gomomento/sdk-core` | 1.118.0 | ✅ |
-| `gomplate` | 4.1.0 | ✅ |
-| `gonzales-pe` | latest | ✅ |
-| `gonzales-pe-sl` | latest | ✅ |
-| `goober` | latest | ✅ |
-| `good` | 8.1.2 | ✅ |
-| `good-console` | 8.0.0 | ✅ |
-| `good-enough-parser` | 1.1.23 | ✅ |
-| `good-http` | 6.1.3 | ✅ |
-| `good-listener` | latest | ✅ |
-| `good-squeeze` | 5.1.0 | ✅ |
-| `@gooddata/api-client-tiger` | 11.48.0 | ✅ |
-| `@gooddata/mock-handling` | 11.36.0 | ✅ |
-| `@gooddata/reference-workspace` | 11.50.0 | ✅ |
-| `@gooddata/sdk-backend-base` | 11.47.0 | ✅ |
-| `@gooddata/sdk-backend-spi` | 11.46.0 | ✅ |
-| `@gooddata/sdk-backend-tiger` | 11.47.0 | ✅ |
-| `@gooddata/sdk-embedding` | 11.48.0 | ✅ |
-| `@gooddata/sdk-model` | 11.47.0 | ✅ |
-| `@gooddata/sdk-ui` | 11.47.0 | ✅ |
-| `@gooddata/sdk-ui-charts` | 11.47.0 | ✅ |
-| `@gooddata/sdk-ui-dashboard` | 11.47.0 | ✅ |
-| `@gooddata/sdk-ui-ext` | latest | ✅ |
-| `@gooddata/sdk-ui-filters` | latest | ✅ |
-| `@gooddata/sdk-ui-geo` | 11.48.0 | ✅ |
-| `@gooddata/sdk-ui-kit` | latest | ✅ |
-| `@gooddata/sdk-ui-pivot` | 11.46.0 | ✅ |
-| `@gooddata/sdk-ui-theme-provider` | 11.47.0 | ✅ |
-| `@gooddata/sdk-ui-vis-commons` | 11.49.0 | ✅ |
-| `@gooddata/util` | 11.47.0 | ✅ |
-| `google-ads-api` | 24.1.0 | ✅ |
-| `google-ads-node` | latest | ✅ |
-| `@google-ai/generativelanguage` | 3.7.1 | ✅ |
-| `@google-analytics/data` | latest | ✅ |
-| `google-artifactregistry-auth` | 3.5.0 | ✅ |
-| `google-auth-library` | 10.9.1 | ✅ |
-| `google-auto-auth` | 0.10.1 | ✅ |
-| `@google-automations/git-file-utils` | 3.0.1 | ✅ |
-| `google-cdn-data` | latest | ✅ |
-| `google-closure-compiler-java` | 20260719.0.0 | ✅ |
-| `google-closure-compiler-js` | latest | ✅ |
-| `google-closure-compiler-linux` | 20260720.0.0 | ✅ |
-| `google-closure-compiler-windows` | 20260720.0.0 | ✅ |
-| `google-closure-deps` | 20230802.0.0 | ✅ |
-| `google-closure-library` | 20230802.0.0 | ✅ |
-| `@google-cloud/aiplatform` | 6.0.0 | ✅ |
-| `@google-cloud/apikeys` | 2.2.2 | ✅ |
-| `@google-cloud/appengine-admin` | latest | ✅ |
-| `@google-cloud/artifact-registry` | 4.7.1 | ✅ |
-| `@google-cloud/bigquery` | 8.3.1 | ✅ |
-| `@google-cloud/bigquery-data-transfer` | 5.1.3 | ✅ |
-| `@google-cloud/bigquery-storage` | latest | ✅ |
-| `@google-cloud/bigtable` | latest | ✅ |
-| `@google-cloud/billing` | 5.1.2 | ✅ |
-| `@google-cloud/cloud-sql-connector` | 1.11.2 | ✅ |
-| `@google-cloud/cloudbuild` | 5.6.0 | ✅ |
-| `@google-cloud/common` | latest | ✅ |
-| `@google-cloud/compute` | latest | ✅ |
-| `@google-cloud/container` | 6.10.0 | ✅ |
-| `@google-cloud/containeranalysis` | 6.8.0 | ✅ |
-| `@google-cloud/datastore` | 10.1.1 | ✅ |
-| `@google-cloud/debug-agent` | 9.0.1 | ✅ |
-| `@google-cloud/dialogflow-cx` | 5.8.2 | ✅ |
-| `@google-cloud/discoveryengine` | 2.8.0 | ✅ |
-| `@google-cloud/dlp` | latest | ✅ |
-| `@google-cloud/dns` | 5.3.2 | ✅ |
-| `@google-cloud/documentai` | latest | ✅ |
-| `@google-cloud/error-reporting` | latest | ✅ |
-| `@google-cloud/essential-contacts` | 4.2.2 | ✅ |
-| `@google-cloud/firestore` | latest | ✅ |
-| `@google-cloud/functions` | 4.2.2 | ✅ |
-| `@google-cloud/functions-framework` | 5.0.5 | ✅ |
-| `@google-cloud/grafeas` | 6.1.2 | ✅ |
-| `@google-cloud/iam-credentials` | latest | ✅ |
-| `@google-cloud/ids` | 4.2.2 | ✅ |
-| `@google-cloud/kms` | 5.6.0 | ✅ |
-| `@google-cloud/language` | latest | ✅ |
-| `@google-cloud/local-auth` | 3.0.1 | ✅ |
-| `@google-cloud/logging` | latest | ✅ |
-| `@google-cloud/logging-bunyan` | latest | ✅ |
-| `@google-cloud/logging-min` | 11.2.2 | ✅ |
-| `@google-cloud/logging-winston` | latest | ✅ |
-| `@google-cloud/monitoring` | 5.4.0 | ✅ |
-| `@google-cloud/opentelemetry-cloud-monitoring-exporter` | latest | ✅ |
-| `@google-cloud/opentelemetry-cloud-trace-exporter` | 3.0.0 | ✅ |
-| `@google-cloud/opentelemetry-cloud-trace-propagator` | 0.21.0 | ✅ |
-| `@google-cloud/opentelemetry-resource-util` | 3.0.0 | ✅ |
-| `@google-cloud/paginator` | latest | ✅ |
-| `@google-cloud/pino-logging-gcp-config` | 1.3.5 | ✅ |
-| `@google-cloud/precise-date` | latest | ✅ |
-| `@google-cloud/profiler` | 7.0.0 | ✅ |
-| `@google-cloud/projectify` | latest | ✅ |
-| `@google-cloud/promisify` | latest | ✅ |
-| `@google-cloud/recaptcha-enterprise` | 6.4.2 | ✅ |
-| `@google-cloud/recaptcha-enterprise-react-native` | 18.9.1 | ✅ |
-| `@google-cloud/resource-manager` | latest | ✅ |
-| `@google-cloud/run` | 3.3.0 | ✅ |
-| `@google-cloud/scheduler` | 5.4.0 | ✅ |
-| `@google-cloud/secret-manager` | 6.2.0 | ✅ |
-| `@google-cloud/service-usage` | 4.2.2 | ✅ |
-| `@google-cloud/spanner` | 8.8.1 | ✅ |
-| `@google-cloud/speech` | latest | ✅ |
-| `@google-cloud/sql` | 0.25.0 | ✅ |
-| `@google-cloud/storage` | 7.21.0 | ✅ |
-| `@google-cloud/tasks` | latest | ✅ |
-| `@google-cloud/text-to-speech` | latest | ✅ |
-| `@google-cloud/trace-agent` | 8.0.0 | ✅ |
-| `@google-cloud/translate` | 9.4.2 | ✅ |
-| `@google-cloud/vertexai` | latest | ✅ |
-| `@google-cloud/video-transcoder` | 4.4.3 | ✅ |
-| `@google-cloud/vision` | 5.3.7 | ✅ |
-| `@google-cloud/web-risk` | latest | ✅ |
-| `@google-cloud/workflows` | latest | ✅ |
-| `google-code-prettify` | 1.0.5 | ✅ |
-| `google-discovery-to-swagger` | latest | ✅ |
-| `google-docs-mustaches` | latest | ✅ |
-| `google-fonts-helper` | latest | ✅ |
-| `google-gax` | latest | ✅ |
-| `google-it` | latest | ✅ |
-| `google-libphonenumber` | 3.2.44 | ✅ |
-| `google-logging-utils` | latest | ✅ |
-| `google-map-react` | latest | ✅ |
-| `google-maps` | 4.3.3 | ✅ |
-| `google-maps-api-loader` | 1.1.1 | ✅ |
-| `google-maps-infobox` | 2.0.0 | ✅ |
-| `google-maps-react` | latest | ✅ |
-| `google-maps-react-markers` | 2.0.15 | ✅ |
-| `google-p12-pem` | 5.0.0 | ✅ |
-| `google-palette` | 1.1.1 | ✅ |
-| `@google-pay/button-react` | 4.0.1 | ✅ |
-| `google-polyline` | 1.0.3 | ✅ |
-| `google-proto-files` | 5.0.2 | ✅ |
-| `google-protobuf` | 4.0.2 | ✅ |
-| `google-spreadsheet` | 5.3.0 | ✅ |
-| `google-translate-api-browser` | 5.0.0 | ✅ |
-| `google-translate-api-x` | latest | ✅ |
-| `google-trends-api` | 4.9.2 | ✅ |
-| `google-tts-api` | latest | ✅ |
-| `@google/clasp` | latest | ✅ |
-| `@google/events` | 5.4.0 | ✅ |
-| `@google/gemini-cli` | 0.53.0 | ✅ |
-| `@google/gemini-cli-core` | 0.50.0 | ✅ |
-| `@google/generative-ai` | 0.24.1 | ✅ |
-| `@google/maps` | latest | ✅ |
-| `@google/markerclusterer` | 2.0.9 | ✅ |
-| `@google/markerclustererplus` | latest | ✅ |
-| `@google/model-viewer` | 4.3.1 | ✅ |
-| `googleapis` | 173.0.0 | ✅ |
-| `googleapis-common` | latest | ✅ |
-| `@googleapis/admin` | 31.0.0 | ✅ |
-| `@googleapis/androidpublisher` | latest | ✅ |
-| `@googleapis/calendar` | 15.0.0 | ✅ |
-| `@googleapis/chat` | latest | ✅ |
-| `@googleapis/customsearch` | 7.0.1 | ✅ |
-| `@googleapis/docs` | 9.3.0 | ✅ |
-| `@googleapis/drive` | 20.2.0 | ✅ |
-| `@googleapis/gmail` | latest | ✅ |
-| `@googleapis/healthcare` | 26.0.0 | ✅ |
-| `@googleapis/iam` | latest | ✅ |
-| `@googleapis/oauth2` | 5.0.1 | ✅ |
-| `@googleapis/people` | 7.0.1 | ✅ |
-| `@googleapis/sheets` | 13.0.2 | ✅ |
-| `@googleapis/slides` | 5.0.1 | ✅ |
-| `@googleapis/sqladmin` | 37.0.0 | ✅ |
-| `@googleapis/youtube` | latest | ✅ |
-| `googlemaps` | 1.12.0 | ✅ |
-| `@googlemaps/addressvalidation` | latest | ✅ |
-| `@googlemaps/google-maps-services-js` | latest | ✅ |
-| `@googlemaps/jest-mocks` | 2.22.8 | ✅ |
-| `@googlemaps/js-api-loader` | latest | ✅ |
-| `@googlemaps/markerclusterer` | 2.6.2 | ✅ |
-| `@googlemaps/markerclustererplus` | latest | ✅ |
-| `@googlemaps/places` | 2.5.0 | ✅ |
-| `@googlemaps/polyline-codec` | latest | ✅ |
-| `@googlemaps/react-wrapper` | 1.2.0 | ✅ |
-| `@googlemaps/typescript-guards` | 2.0.3 | ✅ |
-| `@googlemaps/url-signature` | latest | ✅ |
-| `gopd` | latest | ✅ |
-| `@gorhom/bottom-sheet` | 5.2.14 | ✅ |
-| `@gorhom/portal` | 1.0.14 | ✅ |
-| `@gorules/zen-engine` | 0.54.0 | ✅ |
-| `@gorules/zen-engine-linux-x64-gnu` | 1.0.0-beta.11 | ✅ |
-| `@gorules/zen-engine-linux-x64-musl` | 1.0.0-beta.12 | ✅ |
-| `got` | latest | ✅ |
-| `got-cjs` | 12.5.4 | ✅ |
-| `got-fetch` | latest | ✅ |
-| `got-scraping` | latest | ✅ |
-| `@goto-bus-stop/common-shake` | latest | ✅ |
-| `gotrue-js` | latest | ✅ |
-| `@gouch/to-title-case` | 2.2.1 | ✅ |
-| `@gouvfr/dsfr` | latest | ✅ |
-| `govuk-colours` | 1.1.0 | ✅ |
-| `govuk-frontend` | 6.3.0 | ✅ |
-| `@govuk-prototype-kit/task-list` | 2.0.0 | ✅ |
-| `@govuk-react/constants` | 0.10.7 | ✅ |
-| `govuk_frontend_toolkit` | 9.0.1 | ✅ |
-| `gpc-for-loop` | 1.1.1 | ✅ |
-| `gpg` | 0.6.0 | ✅ |
-| `gpt-3-encoder` | latest | ✅ |
-| `gpt-tokenizer` | 3.4.0 | ✅ |
-| `gpt-tokens` | 1.3.14 | ✅ |
-| `gpt3-tokenizer` | latest | ✅ |
-| `gql-generator` | 2.0.0 | ✅ |
-| `gql-query-builder` | latest | ✅ |
-| `gql.tada` | latest | ✅ |
-| `@gql.tada/cli-utils` | latest | ✅ |
-| `@gql.tada/internal` | 1.2.1 | ✅ |
-| `@gquittet/graceful-server` | latest | ✅ |
-| `graceful` | latest | ✅ |
-| `graceful-cluster` | latest | ✅ |
-| `graceful-fs` | latest | ✅ |
-| `graceful-git` | 5.0.0 | ✅ |
-| `graceful-process` | latest | ✅ |
-| `graceful-readlink` | latest | ✅ |
-| `grad-school` | 0.0.5 | ✅ |
-| `gradient-parser` | 1.2.0 | ✅ |
-| `gradient-path` | latest | ✅ |
-| `gradient-string` | 3.0.0 | ✅ |
-| `@gradio/client` | 2.3.1 | ✅ |
-| `gradle-semantic-release-plugin` | 1.10.3 | ✅ |
-| `gradle-to-js` | latest | ✅ |
-| `gradstop` | 2.2.3 | ✅ |
-| `@grafana/alerting` | 13.1.1 | ✅ |
-| `@grafana/assistant` | 0.1.25 | ✅ |
-| `@grafana/async-query-data` | latest | ✅ |
-| `@grafana/aws-sdk` | 0.12.0 | ✅ |
-| `@grafana/azure-sdk` | 0.1.0 | ✅ |
-| `@grafana/data` | 13.1.0 | ✅ |
-| `@grafana/e2e` | 10.4.12 | ✅ |
-| `@grafana/e2e-selectors` | 13.1.0 | ✅ |
-| `@grafana/eslint-config` | latest | ✅ |
-| `@grafana/faro-bundlers-shared` | 0.11.0 | ✅ |
-| `@grafana/faro-core` | 2.8.2 | ✅ |
-| `@grafana/faro-react` | latest | ✅ |
-| `@grafana/faro-rollup-plugin` | 0.11.0 | ✅ |
-| `@grafana/faro-web-sdk` | latest | ✅ |
-| `@grafana/faro-web-tracing` | 2.8.2 | ✅ |
-| `@grafana/faro-webpack-plugin` | 0.12.1 | ✅ |
-| `@grafana/flamegraph` | latest | ✅ |
-| `@grafana/i18n` | latest | ✅ |
-| `@grafana/lezer-logql` | latest | ✅ |
-| `@grafana/lezer-traceql` | latest | ✅ |
-| `@grafana/llm` | latest | ✅ |
-| `@grafana/monaco-logql` | latest | ✅ |
-| `@grafana/plugin-ui` | latest | ✅ |
-| `@grafana/prometheus` | 13.1.7 | ✅ |
-| `@grafana/runtime` | 13.1.0 | ✅ |
-| `@grafana/scenes` | latest | ✅ |
-| `@grafana/scenes-react` | 8.13.4 | ✅ |
-| `@grafana/schema` | 13.1.0 | ✅ |
-| `@grafana/tsconfig` | 2.2.0 | ✅ |
-| `@grafana/ui` | 13.1.0 | ✅ |
-| `grammex` | latest | ✅ |
-| `grammy` | 1.45.1 | ✅ |
-| `@grammyjs/types` | 3.28.0 | ✅ |
-| `grant` | latest | ✅ |
-| `grant-koa` | 5.4.8 | ✅ |
-| `@grapecity/spread-sheets` | 18.2.5 | ✅ |
-| `@grapecity/wijmo.chart` | 5.20261.52 | ✅ |
-| `@grapecity/wijmo.chart.analytics` | 5.20261.52 | ✅ |
-| `@grapecity/wijmo.grid` | 5.20261.52 | ✅ |
-| `@grapecity/wijmo.input` | 5.20261.52 | ✅ |
-| `@grapecity/wijmo.styles` | 5.20261.52 | ✅ |
-| `grapesjs` | 0.23.2 | ✅ |
-| `grapesjs-blocks-basic` | latest | ✅ |
-| `grapesjs-plugin-export` | 1.0.12 | ✅ |
-| `grapesjs-plugin-forms` | 2.0.6 | ✅ |
-| `grapesjs-preset-newsletter` | 1.0.2 | ✅ |
-| `grapesjs-preset-webpage` | 1.0.3 | ✅ |
-| `@grapesjs/react` | 2.0.0 | ✅ |
-| `graph-cycles` | 3.0.0 | ✅ |
-| `graph-data-structure` | latest | ✅ |
-| `grapheme-breaker` | latest | ✅ |
-| `grapheme-splitter` | latest | ✅ |
-| `graphemer` | latest | ✅ |
-| `graphemesplit` | 2.6.0 | ✅ |
-| `graphics-debug` | 0.0.96 | ✅ |
-| `graphile-build` | latest | ✅ |
-| `graphile-build-pg` | 5.1.0 | ✅ |
-| `graphile-config` | 1.1.0 | ✅ |
-| `@graphile-contrib/pg-simplify-inflector` | latest | ✅ |
-| `graphile-migrate` | 1.4.1 | ✅ |
-| `graphile-utils` | latest | ✅ |
-| `graphile-worker` | 0.17.3 | ✅ |
-| `@graphile/logger` | 0.3.0 | ✅ |
-| `@graphile/lru` | latest | ✅ |
-| `graphiql` | 5.2.4 | ✅ |
-| `graphiql-explorer` | 0.9.0 | ✅ |
-| `@graphiql/plugin-doc-explorer` | 0.4.2 | ✅ |
-| `@graphiql/plugin-explorer` | latest | ✅ |
-| `@graphiql/plugin-history` | 0.4.2 | ✅ |
-| `@graphiql/react` | latest | ✅ |
-| `@graphiql/toolkit` | latest | ✅ |
-| `graphlib` | latest | ✅ |
-| `graphlib-dot` | 0.6.4 | ✅ |
-| `graphmatch` | 1.1.1 | ✅ |
-| `graphology` | 0.26.0 | ✅ |
-| `graphology-communities-louvain` | 2.0.2 | ✅ |
-| `graphology-components` | 1.5.4 | ✅ |
-| `graphology-dag` | latest | ✅ |
-| `graphology-indices` | latest | ✅ |
-| `graphology-layout` | latest | ✅ |
-| `graphology-layout-force` | 0.2.4 | ✅ |
-| `graphology-layout-forceatlas2` | latest | ✅ |
-| `graphology-layout-noverlap` | 0.4.2 | ✅ |
-| `graphology-metrics` | latest | ✅ |
-| `graphology-operators` | latest | ✅ |
-| `graphology-shortest-path` | 2.1.0 | ✅ |
-| `graphology-simple-path` | latest | ✅ |
-| `graphology-traversal` | latest | ✅ |
-| `graphology-types` | 0.24.8 | ✅ |
-| `graphology-utils` | latest | ✅ |
-| `@graphprotocol/graph-cli` | 0.98.1 | ✅ |
-| `@graphprotocol/graph-ts` | 0.38.2 | ✅ |
-| `graphql` | 17.0.2 | ✅ |
-| `graphql-2-json-schema` | 0.10.0 | ✅ |
-| `graphql-anywhere` | 4.2.8 | ✅ |
-| `graphql-ast-types` | 1.0.2 | ✅ |
-| `graphql-auth-transformer` | 7.2.82 | ✅ |
-| `graphql-cli` | latest | ✅ |
-| `@graphql-cli/codegen` | 3.0.4 | ✅ |
-| `@graphql-cli/common` | latest | ✅ |
-| `@graphql-cli/init` | 4.1.0 | ✅ |
-| `graphql-codegen` | 0.4.0 | ✅ |
-| `graphql-codegen-core` | latest | ✅ |
-| `graphql-codegen-plugin-helpers` | 0.18.2 | ✅ |
-| `graphql-codegen-typescript-common` | 0.18.2 | ✅ |
-| `graphql-codegen-typescript-mock-data` | 5.1.2 | ✅ |
-| `graphql-codegen-typescript-operation-types` | latest | ✅ |
-| `graphql-codegen-typescript-validation-schema` | 0.19.0 | ✅ |
-| `@graphql-codegen/add` | latest | ✅ |
-| `@graphql-codegen/cli` | latest | ✅ |
-| `@graphql-codegen/client-preset` | latest | ✅ |
-| `@graphql-codegen/core` | latest | ✅ |
-| `@graphql-codegen/flow` | latest | ✅ |
-| `@graphql-codegen/flow-operations` | latest | ✅ |
-| `@graphql-codegen/flow-resolvers` | latest | ✅ |
-| `@graphql-codegen/fragment-matcher` | 7.1.0 | ✅ |
-| `@graphql-codegen/gql-tag-operations` | latest | ✅ |
-| `@graphql-codegen/gql-tag-operations-preset` | 2.1.0 | ✅ |
-| `@graphql-codegen/graphql-modules-preset` | latest | ✅ |
-| `@graphql-codegen/import-types-preset` | 4.0.1 | ✅ |
-| `@graphql-codegen/introspection` | 6.0.1 | ✅ |
-| `@graphql-codegen/java` | latest | ✅ |
-| `@graphql-codegen/java-apollo-android` | 4.0.1 | ✅ |
-| `@graphql-codegen/java-common` | latest | ✅ |
-| `@graphql-codegen/java-resolvers` | 4.0.1 | ✅ |
-| `@graphql-codegen/kotlin` | 4.0.1 | ✅ |
-| `@graphql-codegen/named-operations-object` | 4.0.1 | ✅ |
-| `@graphql-codegen/near-operation-file-preset` | 5.2.1 | ✅ |
-| `@graphql-codegen/plugin-helpers` | latest | ✅ |
-| `@graphql-codegen/schema-ast` | latest | ✅ |
-| `@graphql-codegen/testing` | 5.0.1 | ✅ |
-| `@graphql-codegen/time` | 7.1.0 | ✅ |
-| `@graphql-codegen/typed-document-node` | latest | ✅ |
-| `@graphql-codegen/typescript` | latest | ✅ |
-| `@graphql-codegen/typescript-apollo-angular` | 5.0.1 | ✅ |
-| `@graphql-codegen/typescript-apollo-client-helpers` | 4.0.1 | ✅ |
-| `@graphql-codegen/typescript-compatibility` | latest | ✅ |
-| `@graphql-codegen/typescript-document-nodes` | 6.1.0 | ✅ |
-| `@graphql-codegen/typescript-generic-sdk` | 5.0.1 | ✅ |
-| `@graphql-codegen/typescript-graphql-files-modules` | 4.0.1 | ✅ |
-| `@graphql-codegen/typescript-graphql-request` | 7.1.0 | ✅ |
-| `@graphql-codegen/typescript-mongodb` | latest | ✅ |
-| `@graphql-codegen/typescript-msw` | latest | ✅ |
-| `@graphql-codegen/typescript-operations` | latest | ✅ |
-| `@graphql-codegen/typescript-react-apollo` | 4.4.2 | ✅ |
-| `@graphql-codegen/typescript-react-query` | 7.0.5 | ✅ |
-| `@graphql-codegen/typescript-resolvers` | 6.0.2 | ✅ |
-| `@graphql-codegen/typescript-rtk-query` | 4.0.4 | ✅ |
-| `@graphql-codegen/typescript-stencil-apollo` | latest | ✅ |
-| `@graphql-codegen/typescript-type-graphql` | 3.0.1 | ✅ |
-| `@graphql-codegen/typescript-urql` | 5.0.1 | ✅ |
-| `@graphql-codegen/typescript-urql-graphcache` | 4.0.2 | ✅ |
-| `@graphql-codegen/typescript-vue-apollo` | latest | ✅ |
-| `@graphql-codegen/urql-introspection` | latest | ✅ |
-| `@graphql-codegen/visitor-plugin-common` | latest | ✅ |
-| `graphql-compose` | latest | ✅ |
-| `graphql-config` | latest | ✅ |
-| `graphql-config-extension-prisma` | 0.3.0 | ✅ |
-| `graphql-connection-transformer` | 5.2.80 | ✅ |
-| `graphql-constraint-directive` | latest | ✅ |
-| `graphql-depth-limit` | 1.1.0 | ✅ |
-| `graphql-document-collector` | 0.2.2 | ✅ |
-| `graphql-dynamodb-transformer` | 7.2.80 | ✅ |
-| `graphql-elasticsearch-transformer` | 5.2.81 | ✅ |
-| `@graphql-eslint/eslint-plugin` | 4.4.0 | ✅ |
-| `graphql-executor` | 0.0.23 | ✅ |
-| `graphql-extensions` | latest | ✅ |
-| `graphql-fields` | 2.0.3 | ✅ |
-| `graphql-fields-list` | latest | ✅ |
-| `graphql-function-transformer` | 3.3.71 | ✅ |
-| `graphql-helix` | latest | ✅ |
-| `@graphql-hive/cli` | 0.60.2 | ✅ |
-| `@graphql-hive/client` | 0.32.0 | ✅ |
-| `@graphql-hive/core` | latest | ✅ |
-| `@graphql-hive/gateway` | latest | ✅ |
-| `@graphql-hive/gateway-abort-signal-any` | 0.0.3 | ✅ |
-| `@graphql-hive/gateway-runtime` | latest | ✅ |
-| `@graphql-hive/importer` | 2.0.0 | ✅ |
-| `@graphql-hive/logger` | 1.1.1 | ✅ |
-| `@graphql-hive/logger-json` | 0.0.8 | ✅ |
-| `@graphql-hive/plugin-aws-sigv4` | 2.0.53 | ✅ |
-| `@graphql-hive/pubsub` | latest | ✅ |
-| `@graphql-hive/signal` | latest | ✅ |
-| `@graphql-hive/yoga` | 0.48.2 | ✅ |
-| `graphql-hooks` | 8.2.0 | ✅ |
-| `graphql-http` | 1.22.4 | ✅ |
-| `graphql-http-transformer` | 5.2.80 | ✅ |
-| `graphql-import` | 1.0.2 | ✅ |
-| `graphql-import-macro` | latest | ✅ |
-| `graphql-import-node` | 0.0.5 | ✅ |
-| `@graphql-inspector/audit-command` | 5.0.20 | ✅ |
-| `@graphql-inspector/ci` | 5.0.7 | ✅ |
-| `@graphql-inspector/cli` | 6.0.8 | ✅ |
-| `@graphql-inspector/code-loader` | 5.0.1 | ✅ |
-| `@graphql-inspector/commands` | 6.0.0 | ✅ |
-| `@graphql-inspector/config` | 4.0.2 | ✅ |
-| `@graphql-inspector/core` | latest | ✅ |
-| `@graphql-inspector/coverage-command` | 6.1.14 | ✅ |
-| `@graphql-inspector/diff-command` | 6.0.8 | ✅ |
-| `@graphql-inspector/docs-command` | 5.0.5 | ✅ |
-| `@graphql-inspector/git-loader` | 5.0.1 | ✅ |
-| `@graphql-inspector/github-loader` | 5.0.1 | ✅ |
-| `@graphql-inspector/graphql-loader` | 5.0.1 | ✅ |
-| `@graphql-inspector/introspect-command` | 5.0.20 | ✅ |
-| `@graphql-inspector/json-loader` | 5.0.1 | ✅ |
-| `@graphql-inspector/loaders` | 4.1.0 | ✅ |
-| `@graphql-inspector/logger` | 5.0.1 | ✅ |
-| `@graphql-inspector/serve-command` | 5.0.7 | ✅ |
-| `@graphql-inspector/similar-command` | 5.0.20 | ✅ |
-| `@graphql-inspector/url-loader` | 5.0.1 | ✅ |
-| `@graphql-inspector/validate-command` | 5.0.20 | ✅ |
-| `graphql-iso-date` | 3.6.1 | ✅ |
-| `graphql-jit` | 0.8.8 | ✅ |
-| `graphql-js-tree` | 3.0.4 | ✅ |
-| `graphql-key-transformer` | 3.2.80 | ✅ |
-| `graphql-language-service` | 5.5.2 | ✅ |
-| `graphql-language-service-interface` | 2.10.2 | ✅ |
-| `graphql-language-service-parser` | 1.10.4 | ✅ |
-| `graphql-language-service-types` | latest | ✅ |
-| `graphql-language-service-utils` | 2.7.1 | ✅ |
-| `graphql-let` | 0.18.6 | ✅ |
-| `graphql-list-fields` | latest | ✅ |
-| `graphql-mapping-template` | 5.0.2 | ✅ |
-| `@graphql-mesh/cache-cfw-kv` | 0.105.37 | ✅ |
-| `@graphql-mesh/cache-inmemory-lru` | 0.8.38 | ✅ |
-| `@graphql-mesh/cache-localforage` | latest | ✅ |
-| `@graphql-mesh/cache-redis` | latest | ✅ |
-| `@graphql-mesh/cache-upstash-redis` | 0.1.33 | ✅ |
-| `@graphql-mesh/cli` | 0.100.53 | ✅ |
-| `@graphql-mesh/compose-cli` | 1.5.33 | ✅ |
-| `@graphql-mesh/config` | latest | ✅ |
-| `@graphql-mesh/cross-helpers` | 0.4.14 | ✅ |
-| `@graphql-mesh/fusion-composition` | 0.8.49 | ✅ |
-| `@graphql-mesh/fusion-runtime` | 1.10.9 | ✅ |
-| `@graphql-mesh/graphql` | 0.104.40 | ✅ |
-| `@graphql-mesh/grpc` | latest | ✅ |
-| `@graphql-mesh/hmac-upstream-signature` | 2.0.12 | ✅ |
-| `@graphql-mesh/http` | latest | ✅ |
-| `@graphql-mesh/include` | 0.3.40 | ✅ |
-| `@graphql-mesh/json-schema` | latest | ✅ |
-| `@graphql-mesh/merger-bare` | 0.105.39 | ✅ |
-| `@graphql-mesh/merger-federation` | 0.102.11 | ✅ |
-| `@graphql-mesh/merger-stitching` | 0.105.39 | ✅ |
-| `@graphql-mesh/mongoose` | 0.104.38 | ✅ |
-| `@graphql-mesh/neo4j` | 0.107.41 | ✅ |
-| `@graphql-mesh/odata` | 0.106.46 | ✅ |
-| `@graphql-mesh/openapi` | 0.109.54 | ✅ |
-| `@graphql-mesh/plugin-http-cache` | 0.105.39 | ✅ |
-| `@graphql-mesh/plugin-jit` | 0.2.38 | ✅ |
-| `@graphql-mesh/plugin-jwt-auth` | 2.0.11 | ✅ |
-| `@graphql-mesh/plugin-live-query` | 0.104.39 | ✅ |
-| `@graphql-mesh/plugin-mock` | 0.105.39 | ✅ |
-| `@graphql-mesh/plugin-opentelemetry` | latest | ✅ |
-| `@graphql-mesh/plugin-prometheus` | 2.1.51 | ✅ |
-| `@graphql-mesh/plugin-rate-limit` | 0.106.16 | ✅ |
-| `@graphql-mesh/plugin-response-cache` | latest | ✅ |
-| `@graphql-mesh/plugin-snapshot` | 0.104.38 | ✅ |
-| `@graphql-mesh/postgraphile` | 0.104.40 | ✅ |
-| `@graphql-mesh/raml` | 0.109.43 | ✅ |
-| `@graphql-mesh/runtime` | latest | ✅ |
-| `@graphql-mesh/serve-cli` | 1.4.0 | ✅ |
-| `@graphql-mesh/soap` | 0.107.47 | ✅ |
-| `@graphql-mesh/store` | 0.104.39 | ✅ |
-| `@graphql-mesh/string-interpolation` | 0.5.17 | ✅ |
-| `@graphql-mesh/thrift` | 0.106.41 | ✅ |
-| `@graphql-mesh/transform-cache` | 0.105.38 | ✅ |
-| `@graphql-mesh/transform-federation` | 0.104.38 | ✅ |
-| `@graphql-mesh/transform-filter-schema` | 0.104.38 | ✅ |
-| `@graphql-mesh/transform-naming-convention` | 0.105.38 | ✅ |
-| `@graphql-mesh/transform-prefix` | 0.105.38 | ✅ |
-| `@graphql-mesh/transform-rename` | 0.105.38 | ✅ |
-| `@graphql-mesh/transform-resolvers-composition` | 0.104.37 | ✅ |
-| `@graphql-mesh/transform-type-merging` | 0.104.37 | ✅ |
-| `@graphql-mesh/transport-common` | 1.0.17 | ✅ |
-| `@graphql-mesh/transport-grpc` | latest | ✅ |
-| `@graphql-mesh/transport-http` | latest | ✅ |
-| `@graphql-mesh/transport-http-callback` | 1.0.21 | ✅ |
-| `@graphql-mesh/transport-rest` | 0.9.40 | ✅ |
-| `@graphql-mesh/transport-ws` | 2.0.21 | ✅ |
-| `@graphql-mesh/types` | 0.104.29 | ✅ |
-| `@graphql-mesh/utils` | 0.104.37 | ✅ |
-| `graphql-middleware` | 6.1.35 | ✅ |
-| `graphql-mocks` | latest | ✅ |
-| `graphql-modules` | 3.1.2 | ✅ |
-| `@graphql-modules/core` | 0.7.17 | ✅ |
-| `@graphql-modules/di` | 0.7.17 | ✅ |
-| `graphql-no-alias` | 3.0.3 | ✅ |
-| `graphql-paper` | 0.6.0 | ✅ |
-| `graphql-parse-resolve-info` | 4.14.1 | ✅ |
-| `graphql-playground-html` | 1.6.30 | ✅ |
-| `graphql-playground-middleware-express` | 1.7.23 | ✅ |
-| `graphql-playground-middleware-koa` | latest | ✅ |
-| `graphql-playground-middleware-lambda` | 1.7.24 | ✅ |
-| `graphql-predictions-transformer` | 3.2.80 | ✅ |
-| `graphql-query-complexity` | latest | ✅ |
-| `graphql-query-compress` | 1.2.4 | ✅ |
-| `graphql-rate-limit` | latest | ✅ |
-| `graphql-rate-limit-directive` | latest | ✅ |
-| `graphql-redis-subscriptions` | 2.7.0 | ✅ |
-| `graphql-relational-schema-transformer` | latest | ✅ |
-| `graphql-relay` | 0.10.2 | ✅ |
-| `graphql-request` | 7.4.0 | ✅ |
-| `graphql-ruby-client` | latest | ✅ |
-| `graphql-scalars` | 1.25.0 | ✅ |
-| `graphql-schema-linter` | latest | ✅ |
-| `graphql-schema-utilities` | 1.1.8 | ✅ |
-| `graphql-shield` | 7.6.5 | ✅ |
-| `graphql-sse` | 2.6.0 | ✅ |
-| `graphql-subscriptions` | 3.0.0 | ✅ |
-| `graphql-subscriptions-client` | 0.16.4 | ✅ |
-| `graphql-tag` | latest | ✅ |
-| `graphql-tag-pluck` | 0.8.7 | ✅ |
-| `graphql-tool-utilities` | 3.1.1 | ✅ |
-| `graphql-toolkit` | latest | ✅ |
-| `@graphql-toolkit/code-file-loader` | latest | ✅ |
-| `@graphql-toolkit/common` | 0.10.7 | ✅ |
-| `@graphql-toolkit/core` | latest | ✅ |
-| `@graphql-toolkit/file-loading` | 0.10.7 | ✅ |
-| `@graphql-toolkit/git-loader` | 0.10.7 | ✅ |
-| `@graphql-toolkit/github-loader` | 0.10.7 | ✅ |
-| `@graphql-toolkit/graphql-file-loader` | latest | ✅ |
-| `@graphql-toolkit/graphql-tag-pluck` | latest | ✅ |
-| `@graphql-toolkit/json-file-loader` | latest | ✅ |
-| `@graphql-toolkit/relay-operation-optimizer` | 0.10.7 | ✅ |
-| `@graphql-toolkit/schema-merging` | 0.10.7 | ✅ |
-| `@graphql-toolkit/url-loader` | latest | ✅ |
-| `graphql-tools` | 9.0.30 | ✅ |
-| `graphql-tools-fork` | 9.0.1 | ✅ |
-| `@graphql-tools/apollo-engine-loader` | latest | ✅ |
-| `@graphql-tools/batch-delegate` | latest | ✅ |
-| `@graphql-tools/batch-execute` | latest | ✅ |
-| `@graphql-tools/code-file-loader` | latest | ✅ |
-| `@graphql-tools/delegate` | latest | ✅ |
-| `@graphql-tools/documents` | latest | ✅ |
-| `@graphql-tools/executor` | latest | ✅ |
-| `@graphql-tools/executor-common` | latest | ✅ |
-| `@graphql-tools/executor-graphql-ws` | latest | ✅ |
-| `@graphql-tools/executor-http` | latest | ✅ |
-| `@graphql-tools/executor-legacy-ws` | latest | ✅ |
-| `@graphql-tools/federation` | 4.4.8 | ✅ |
-| `@graphql-tools/git-loader` | latest | ✅ |
-| `@graphql-tools/github-loader` | latest | ✅ |
-| `@graphql-tools/graphql-file-loader` | latest | ✅ |
-| `@graphql-tools/graphql-tag-pluck` | latest | ✅ |
-| `@graphql-tools/import` | latest | ✅ |
-| `@graphql-tools/jest-transform` | 2.0.1 | ✅ |
-| `@graphql-tools/json-file-loader` | latest | ✅ |
-| `@graphql-tools/links` | 10.0.10 | ✅ |
-| `@graphql-tools/load` | latest | ✅ |
-| `@graphql-tools/load-files` | latest | ✅ |
-| `@graphql-tools/merge` | latest | ✅ |
-| `@graphql-tools/mock` | 9.1.8 | ✅ |
-| `@graphql-tools/module-loader` | latest | ✅ |
-| `@graphql-tools/optimize` | latest | ✅ |
-| `@graphql-tools/prisma-loader` | latest | ✅ |
-| `@graphql-tools/relay-operation-optimizer` | latest | ✅ |
-| `@graphql-tools/resolvers-composition` | latest | ✅ |
-| `@graphql-tools/schema` | latest | ✅ |
-| `@graphql-tools/stitch` | 10.2.0 | ✅ |
-| `@graphql-tools/stitching-directives` | 4.0.24 | ✅ |
-| `@graphql-tools/url-loader` | latest | ✅ |
-| `@graphql-tools/utils` | latest | ✅ |
-| `@graphql-tools/webpack-loader` | 7.0.0 | ✅ |
-| `@graphql-tools/webpack-loader-runtime` | 7.0.0 | ✅ |
-| `@graphql-tools/wrap` | latest | ✅ |
-| `graphql-transformer-common` | latest | ✅ |
-| `graphql-transformer-core` | latest | ✅ |
-| `graphql-type-json` | 0.3.2 | ✅ |
-| `graphql-type-long` | 0.1.1 | ✅ |
-| `graphql-typed` | latest | ✅ |
-| `@graphql-typed-document-node/core` | latest | ✅ |
-| `graphql-upload` | latest | ✅ |
-| `graphql-upload-minimal` | latest | ✅ |
-| `graphql-upload-ts` | latest | ✅ |
-| `graphql-validation-complexity` | 0.4.2 | ✅ |
-| `graphql-versioned-transformer` | 5.2.80 | ✅ |
-| `graphql-voyager` | latest | ✅ |
-| `graphql-ws` | 6.2.0 | ✅ |
-| `graphql-yoga` | 5.21.2 | ✅ |
-| `@graphql-yoga/common` | latest | ✅ |
-| `@graphql-yoga/graphiql` | 4.4.4 | ✅ |
-| `@graphql-yoga/logger` | 2.0.1 | ✅ |
-| `@graphql-yoga/nestjs` | latest | ✅ |
-| `@graphql-yoga/node` | latest | ✅ |
-| `@graphql-yoga/plugin-apollo-inline-trace` | latest | ✅ |
-| `@graphql-yoga/plugin-apollo-usage-report` | 0.16.2 | ✅ |
-| `@graphql-yoga/plugin-csrf-prevention` | latest | ✅ |
-| `@graphql-yoga/plugin-defer-stream` | latest | ✅ |
-| `@graphql-yoga/plugin-disable-introspection` | latest | ✅ |
-| `@graphql-yoga/plugin-graphql-sse` | 3.21.2 | ✅ |
-| `@graphql-yoga/plugin-jwt` | 3.15.2 | ✅ |
-| `@graphql-yoga/plugin-persisted-operations` | latest | ✅ |
-| `@graphql-yoga/plugin-prometheus` | latest | ✅ |
-| `@graphql-yoga/plugin-response-cache` | latest | ✅ |
-| `@graphql-yoga/redis-event-target` | 3.0.3 | ✅ |
-| `@graphql-yoga/render-graphiql` | 5.21.2 | ✅ |
-| `@graphql-yoga/subscription` | 5.0.5 | ✅ |
-| `@graphql-yoga/typed-event-target` | 3.0.2 | ✅ |
-| `graphql-zeus` | 7.2.1 | ✅ |
-| `graphql-zeus-core` | 7.2.1 | ✅ |
-| `graphql.macro` | latest | ✅ |
-| `graphqurl` | 2.0.0 | ✅ |
-| `graphre` | 0.1.3 | ✅ |
-| `graphviz` | 0.0.9 | ✅ |
-| `graphviz-mit` | 0.0.9 | ✅ |
-| `graphviz-react` | 1.2.5 | ✅ |
-| `grapoi` | 1.2.0 | ✅ |
-| `gravatar` | latest | ✅ |
-| `gravatar-url` | 4.0.2 | ✅ |
-| `gray-matter` | 4.0.3 | ✅ |
-| `gray-percentage` | 2.0.0 | ✅ |
-| `graylog2` | 0.2.1 | ✅ |
-| `greedy-interval-packer` | latest | ✅ |
-| `greenlock` | 2.8.9 | ✅ |
-| `greenlock-store-fs` | 3.2.2 | ✅ |
-| `gremlin` | latest | ✅ |
-| `grid-index` | latest | ✅ |
-| `grid-layout-plus` | 1.1.1 | ✅ |
-| `grid-template-parser` | 0.3.2 | ✅ |
-| `gridfs-stream` | 1.1.1 | ✅ |
-| `gridicons` | 3.4.3 | ✅ |
-| `gridjs` | latest | ✅ |
-| `gridplus-sdk` | latest | ✅ |
-| `gridstack` | 12.6.0 | ✅ |
-| `@griffel/core` | latest | ✅ |
-| `@griffel/react` | 1.7.6 | ✅ |
-| `@griffel/style-types` | 1.4.2 | ✅ |
-| `grizzly` | 6.1.0 | ✅ |
-| `grommet` | latest | ✅ |
-| `grommet-icons` | latest | ✅ |
-| `grommet-styles` | 0.2.0 | ✅ |
-| `groq` | 6.5.0 | ✅ |
-| `groq-js` | 1.30.3 | ✅ |
-| `groq-sdk` | latest | ✅ |
-| `groqd` | 1.7.1 | ✅ |
-| `group-args` | latest | ✅ |
-| `group-array` | 1.0.0 | ✅ |
-| `grouped-queue` | 2.1.0 | ✅ |
-| `growl` | 1.10.5 | ✅ |
-| `growly` | 1.3.0 | ✅ |
-| `@growthbook/growthbook` | latest | ✅ |
-| `@growthbook/growthbook-react` | 1.6.5 | ✅ |
-| `grpc` | 1.24.11 | ✅ |
-| `grpc-caller` | 0.14.0 | ✅ |
-| `grpc-create-metadata` | 4.0.1 | ✅ |
-| `grpc-gcp` | 1.1.1 | ✅ |
-| `grpc-health-check` | latest | ✅ |
-| `grpc-inspect` | 0.6.0 | ✅ |
-| `grpc-js-reflection-client` | 1.4.1 | ✅ |
-| `grpc-reflection-js` | latest | ✅ |
-| `grpc-tools` | 1.13.1 | ✅ |
-| `grpc-web` | 2.0.2 | ✅ |
-| `@grpc/grpc-js` | latest | ✅ |
-| `@grpc/proto-loader` | latest | ✅ |
-| `@grpc/reflection` | 1.0.4 | ✅ |
-| `grpc_tools_node_protoc_ts` | 5.3.3 | ✅ |
-| `grunt` | 1.6.2 | ✅ |
-| `grunt-angular-templates` | latest | ✅ |
-| `grunt-autoprefixer` | latest | ✅ |
-| `grunt-available-tasks` | latest | ✅ |
-| `grunt-babel` | latest | ✅ |
-| `grunt-banner` | latest | ✅ |
-| `grunt-bower-task` | 0.6.2 | ✅ |
-| `grunt-browser-sync` | 2.2.0 | ✅ |
-| `grunt-browserify` | latest | ✅ |
-| `grunt-bump` | 0.8.0 | ✅ |
-| `grunt-cli` | 1.5.0 | ✅ |
-| `grunt-compare-size` | 0.4.2 | ✅ |
-| `grunt-concurrent` | 3.0.0 | ✅ |
-| `grunt-contrib-clean` | latest | ✅ |
-| `grunt-contrib-coffee` | latest | ✅ |
-| `grunt-contrib-compass` | 1.1.1 | ✅ |
-| `grunt-contrib-compress` | 2.0.0 | ✅ |
-| `grunt-contrib-concat` | 2.1.0 | ✅ |
-| `grunt-contrib-connect` | 5.0.1 | ✅ |
-| `grunt-contrib-copy` | latest | ✅ |
-| `grunt-contrib-csslint` | 2.0.0 | ✅ |
-| `grunt-contrib-cssmin` | 5.0.0 | ✅ |
-| `grunt-contrib-handlebars` | 3.0.0 | ✅ |
-| `grunt-contrib-htmlmin` | latest | ✅ |
-| `grunt-contrib-imagemin` | latest | ✅ |
-| `grunt-contrib-jade` | 1.0.0 | ✅ |
-| `grunt-contrib-jasmine` | latest | ✅ |
-| `grunt-contrib-jshint` | 3.2.0 | ✅ |
-| `grunt-contrib-jst` | 2.0.0 | ✅ |
-| `grunt-contrib-less` | 3.0.0 | ✅ |
-| `grunt-contrib-nodeunit` | latest | ✅ |
-| `grunt-contrib-qunit` | latest | ✅ |
-| `grunt-contrib-requirejs` | 1.0.0 | ✅ |
-| `grunt-contrib-sass` | latest | ✅ |
-| `grunt-contrib-symlink` | 1.0.0 | ✅ |
-| `grunt-contrib-uglify` | latest | ✅ |
-| `grunt-contrib-watch` | latest | ✅ |
-| `grunt-env` | latest | ✅ |
-| `grunt-eslint` | 26.0.0 | ✅ |
-| `grunt-exec` | 3.0.0 | ✅ |
-| `grunt-express-server` | 0.5.4 | ✅ |
-| `grunt-file-append` | 0.0.7 | ✅ |
-| `grunt-filerev` | 2.3.1 | ✅ |
-| `grunt-git` | 1.1.1 | ✅ |
-| `grunt-git-authors` | 3.2.0 | ✅ |
-| `grunt-html2js` | 0.9.0 | ✅ |
-| `grunt-jscs` | latest | ✅ |
-| `grunt-jsdoc` | 2.4.1 | ✅ |
-| `grunt-jsonlint` | 3.0.0 | ✅ |
-| `grunt-karma` | latest | ✅ |
-| `grunt-known-options` | 2.0.0 | ✅ |
-| `grunt-legacy-log` | 3.0.1 | ✅ |
-| `grunt-legacy-log-utils` | 2.1.3 | ✅ |
-| `grunt-legacy-util` | 2.0.2 | ✅ |
-| `grunt-lib-contrib` | latest | ✅ |
-| `grunt-lib-phantomjs` | latest | ✅ |
-| `grunt-mkdir` | latest | ✅ |
-| `grunt-mocha-istanbul` | 5.0.2 | ✅ |
-| `grunt-mocha-test` | latest | ✅ |
-| `grunt-newer` | latest | ✅ |
-| `grunt-ng-annotate` | latest | ✅ |
-| `grunt-notify` | 0.4.5 | ✅ |
-| `grunt-openui5` | 0.18.4 | ✅ |
-| `grunt-patch-wordpress` | 4.0.0 | ✅ |
-| `grunt-peg` | latest | ✅ |
-| `grunt-postcss` | latest | ✅ |
-| `grunt-replace` | latest | ✅ |
-| `grunt-replace-lts` | 1.1.0 | ✅ |
-| `grunt-retro` | 0.7.0 | ✅ |
-| `grunt-rollup` | latest | ✅ |
-| `grunt-rtlcss` | 2.0.2 | ✅ |
-| `grunt-run` | 0.8.1 | ✅ |
-| `grunt-sails-linker` | 1.0.4 | ✅ |
-| `grunt-sass` | 4.1.0 | ✅ |
-| `grunt-shell` | latest | ✅ |
-| `grunt-string-replace` | 1.3.3 | ✅ |
-| `grunt-svgmin` | 7.0.0 | ✅ |
-| `grunt-svgstore` | 2.0.0 | ✅ |
-| `grunt-sync` | 0.8.2 | ✅ |
-| `grunt-template` | 1.0.0 | ✅ |
-| `grunt-terser` | 2.0.0 | ✅ |
-| `grunt-text-replace` | latest | ✅ |
-| `grunt-ts` | 6.0.0-beta.22 | ✅ |
-| `grunt-usemin` | latest | ✅ |
-| `grunt-webpack` | 8.0.0 | ✅ |
-| `grunt-wiredep` | 3.0.1 | ✅ |
-| `gruntfile-editor` | 1.2.1 | ✅ |
-| `gry` | latest | ✅ |
-| `gsap` | 3.15.0 | ✅ |
-| `@gsap/react` | 2.1.2 | ✅ |
-| `gtag` | 1.0.1 | ✅ |
-| `gtin` | 1.0.2 | ✅ |
-| `@gtm-support/core` | 3.0.1 | ✅ |
-| `@gtm-support/vue-gtm` | 3.2.0 | ✅ |
-| `@gtm-support/vue2-gtm` | 2.0.0 | ✅ |
-| `gtoken` | latest | ✅ |
-| `gts` | 7.0.0 | ✅ |
-| `guacamole-common-js` | 1.5.0 | ✅ |
-| `@guardian/eslint-config` | 16.0.0 | ✅ |
-| `@guardian/eslint-config-typescript` | 12.0.0 | ✅ |
-| `gubu` | 9.0.0 | ✅ |
-| `gud` | latest | ✅ |
-| `guess-image-layout` | 0.1.0 | ✅ |
-| `guess-json-indent` | latest | ✅ |
-| `guess-parser` | 0.4.22 | ✅ |
-| `guess-terminal` | 1.0.0 | ✅ |
-| `guid` | 0.0.12 | ✅ |
-| `guid-typescript` | latest | ✅ |
-| `@guidepup/virtual-screen-reader` | 0.32.1 | ✅ |
-| `gulp` | latest | ✅ |
-| `gulp-angular-filesort` | 1.2.1 | ✅ |
-| `gulp-angular-templatecache` | 3.0.1 | ✅ |
-| `gulp-append-prepend` | 1.0.9 | ✅ |
-| `gulp-autoprefixer` | 10.0.0 | ✅ |
-| `gulp-awspublish` | latest | ✅ |
-| `gulp-azure-storage` | 0.12.1 | ✅ |
-| `gulp-babel` | 8.1.0 | ✅ |
-| `gulp-batch` | 1.0.5 | ✅ |
-| `gulp-beautify` | 3.0.0 | ✅ |
-| `gulp-bom` | 5.0.0 | ✅ |
-| `gulp-brotli` | 3.0.0 | ✅ |
-| `gulp-browserify` | 0.5.1 | ✅ |
-| `gulp-buffer` | 0.0.2 | ✅ |
-| `gulp-bump` | latest | ✅ |
-| `gulp-cache` | 1.1.3 | ✅ |
-| `gulp-cached` | latest | ✅ |
-| `gulp-changed` | latest | ✅ |
-| `gulp-cheerio` | 1.0.0 | ✅ |
-| `gulp-chmod` | latest | ✅ |
-| `gulp-choose-files` | 2.0.0 | ✅ |
-| `gulp-clean` | 0.4.0 | ✅ |
-| `gulp-clean-css` | 4.3.0 | ✅ |
-| `gulp-cli` | latest | ✅ |
-| `gulp-clone` | latest | ✅ |
-| `gulp-concat` | latest | ✅ |
-| `gulp-concat-css` | latest | ✅ |
-| `gulp-connect` | latest | ✅ |
-| `gulp-consolidate` | 0.2.0 | ✅ |
-| `gulp-conventional-changelog` | 5.0.0 | ✅ |
-| `gulp-copy` | latest | ✅ |
-| `gulp-cssmin` | 0.2.0 | ✅ |
-| `gulp-cssnano` | latest | ✅ |
-| `gulp-csso` | latest | ✅ |
-| `gulp-dart-sass` | latest | ✅ |
-| `gulp-data` | 1.3.1 | ✅ |
-| `gulp-debug` | latest | ✅ |
-| `gulp-decompress` | latest | ✅ |
-| `gulp-dedupe` | 0.0.2 | ✅ |
-| `gulp-esbuild` | 0.15.0 | ✅ |
-| `gulp-eslint` | 6.0.0 | ✅ |
-| `gulp-eslint-new` | 2.6.2 | ✅ |
-| `gulp-exclude-gitignore` | latest | ✅ |
-| `gulp-exec` | 5.0.0 | ✅ |
-| `gulp-execa` | 8.0.1 | ✅ |
-| `gulp-file` | latest | ✅ |
-| `gulp-file-include` | 2.3.0 | ✅ |
-| `gulp-filter` | 10.0.0 | ✅ |
-| `gulp-flatmap` | latest | ✅ |
-| `gulp-flatten` | 0.4.0 | ✅ |
-| `gulp-footer` | 2.1.0 | ✅ |
-| `gulp-format-md` | latest | ✅ |
-| `gulp-git` | 2.11.0 | ✅ |
-| `gulp-gunzip` | 1.1.0 | ✅ |
-| `gulp-gzip` | 1.4.2 | ✅ |
-| `gulp-header` | latest | ✅ |
-| `gulp-help` | 1.6.1 | ✅ |
-| `gulp-html-replace` | 1.6.2 | ✅ |
-| `gulp-htmlmin` | 5.0.1 | ✅ |
-| `gulp-iconfont` | latest | ✅ |
-| `gulp-iconfont-css` | 3.0.0 | ✅ |
-| `gulp-if` | latest | ✅ |
-| `gulp-ignore` | 3.0.0 | ✅ |
-| `gulp-imagemin` | latest | ✅ |
-| `gulp-inject` | 5.0.5 | ✅ |
-| `gulp-inject-string` | 1.1.2 | ✅ |
-| `gulp-insert` | latest | ✅ |
-| `gulp-install` | 1.1.0 | ✅ |
-| `gulp-istanbul` | latest | ✅ |
-| `gulp-jasmine` | 4.0.0 | ✅ |
-| `gulp-js-escape` | 1.0.1 | ✅ |
-| `gulp-jscs` | 4.1.0 | ✅ |
-| `gulp-jshint` | latest | ✅ |
-| `gulp-json-editor` | latest | ✅ |
-| `gulp-less` | 5.0.0 | ✅ |
-| `gulp-live-server` | 0.0.31 | ✅ |
-| `gulp-livereload` | 4.0.2 | ✅ |
-| `gulp-load-plugins` | 2.0.8 | ✅ |
-| `gulp-match` | latest | ✅ |
-| `gulp-merge-json` | latest | ✅ |
-| `gulp-minify` | latest | ✅ |
-| `gulp-minify-css` | latest | ✅ |
-| `gulp-minify-html` | 1.0.6 | ✅ |
-| `gulp-mocha` | latest | ✅ |
-| `gulp-multi-process` | 1.4.0 | ✅ |
-| `gulp-mustache` | 5.0.0 | ✅ |
-| `gulp-newer` | latest | ✅ |
-| `gulp-ng-annotate` | latest | ✅ |
-| `gulp-nodemon` | latest | ✅ |
-| `gulp-notify` | latest | ✅ |
-| `gulp-open` | 3.0.1 | ✅ |
-| `gulp-order` | 1.2.0 | ✅ |
-| `gulp-plugin-extras` | latest | ✅ |
-| `gulp-plumber` | 1.2.1 | ✅ |
-| `gulp-postcss` | 10.0.0 | ✅ |
-| `gulp-prettier` | latest | ✅ |
-| `gulp-print` | latest | ✅ |
-| `gulp-protractor` | 4.1.1 | ✅ |
-| `gulp-pug` | 5.0.0 | ✅ |
-| `gulp-rename` | 2.1.0 | ✅ |
-| `gulp-replace` | latest | ✅ |
-| `gulp-reporter` | 2.10.0 | ✅ |
-| `gulp-rev` | 12.0.0 | ✅ |
-| `gulp-rev-all` | 5.1.0 | ✅ |
-| `gulp-rev-replace` | latest | ✅ |
-| `gulp-rimraf` | 1.0.0 | ✅ |
-| `gulp-rtlcss` | latest | ✅ |
-| `gulp-run` | 1.7.1 | ✅ |
-| `gulp-run-command` | 0.0.10 | ✅ |
-| `gulp-sass` | latest | ✅ |
-| `gulp-sass-glob` | 1.1.0 | ✅ |
-| `gulp-sass-lint` | 1.4.0 | ✅ |
-| `gulp-sequence` | 1.0.0 | ✅ |
-| `gulp-shell` | 0.8.0 | ✅ |
-| `gulp-size` | latest | ✅ |
-| `gulp-sort` | 2.0.0 | ✅ |
-| `gulp-sourcemaps` | 3.0.0 | ✅ |
-| `@gulp-sourcemaps/identity-map` | latest | ✅ |
-| `@gulp-sourcemaps/map-sources` | 1.0.0 | ✅ |
-| `gulp-spawn` | latest | ✅ |
-| `gulp-string-replace` | 1.1.2 | ✅ |
-| `gulp-strip-code` | latest | ✅ |
-| `gulp-strip-comments` | 2.6.0 | ✅ |
-| `gulp-stylelint` | 13.0.0 | ✅ |
-| `gulp-stylus` | 3.0.1 | ✅ |
-| `gulp-svg-sprite` | latest | ✅ |
-| `gulp-svg2ttf` | latest | ✅ |
-| `gulp-svgicons2svgfont` | latest | ✅ |
-| `gulp-svgmin` | 4.1.0 | ✅ |
-| `gulp-svgstore` | latest | ✅ |
-| `gulp-symdest` | 1.3.0 | ✅ |
-| `gulp-tag-version` | 1.3.1 | ✅ |
-| `gulp-tap` | latest | ✅ |
-| `gulp-template` | 6.1.0 | ✅ |
-| `gulp-terser` | 2.1.0 | ✅ |
-| `gulp-transform` | 3.0.5 | ✅ |
-| `gulp-tslint` | latest | ✅ |
-| `gulp-ttf2eot` | latest | ✅ |
-| `gulp-ttf2woff` | latest | ✅ |
-| `gulp-ttf2woff2` | latest | ✅ |
-| `gulp-typescript` | 5.0.1 | ✅ |
-| `gulp-uglify` | latest | ✅ |
-| `gulp-uglifycss` | 1.1.0 | ✅ |
-| `gulp-untar` | 0.0.8 | ✅ |
-| `gulp-useref` | latest | ✅ |
-| `gulp-util` | 3.0.8 | ✅ |
-| `gulp-vinyl-zip` | latest | ✅ |
-| `gulp-watch` | 5.0.1 | ✅ |
-| `gulp-webserver` | 0.9.1 | ✅ |
-| `gulp-wrap` | latest | ✅ |
-| `gulp-zip` | 6.1.0 | ✅ |
-| `gulp.spritesmith` | 6.13.1 | ✅ |
-| `gulp4-run-sequence` | 1.0.2 | ✅ |
-| `gulpclass` | 0.2.0 | ✅ |
-| `@gulpjs/messages` | latest | ✅ |
-| `@gulpjs/to-absolute-glob` | 4.0.0 | ✅ |
-| `gulplog` | latest | ✅ |
-| `gunzip-file` | 0.1.1 | ✅ |
-| `gunzip-maybe` | latest | ✅ |
-| `@guolao/vue-monaco-editor` | 1.6.0 | ✅ |
-| `@gusmano/reext` | latest | ✅ |
-| `@gustavnikolaj/async-main-wrap` | 4.0.0 | ✅ |
-| `@gwhitney/detect-indent` | latest | ✅ |
-| `gyp-parser` | 1.0.4 | ✅ |
-| `gzip-js` | latest | ✅ |
-| `gzip-size` | latest | ✅ |
-| `gzip-size-cli` | 5.1.0 | ✅ |
-| `gzipme` | 1.0.0 | ✅ |
-| `gzipper` | latest | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `g` | 2.0.1 |
+| `g-i-s` | latest |
+| `g-status` | 2.0.2 |
+| `ga-gtag` | 1.2.0 |
+| `@gadgetinc/api-client-core` | 0.15.46 |
+| `@gadgetinc/core` | 0.15.1 |
+| `@gadgetinc/react` | 0.25.1 |
+| `galactus` | latest |
+| `gals` | 1.0.2 |
+| `gamedig` | latest |
+| `gamma` | latest |
+| `ganache-cli` | latest |
+| `ganache-core` | latest |
+| `@ganache/ethereum-address` | 0.9.2 |
+| `@ganache/ethereum-options` | 0.9.2 |
+| `@ganache/ethereum-utils` | 0.9.2 |
+| `@ganache/options` | 0.9.2 |
+| `@ganache/rlp` | 0.9.2 |
+| `gantt-task-react` | latest |
+| `gapi` | 0.0.3 |
+| `gapi-script` | latest |
+| `gar` | 1.0.4 |
+| `@gar/promisify` | latest |
+| `garnish` | latest |
+| `@gatekeeper_technology/rollbar-utils` | 1.2.5 |
+| `gather-stream` | 1.0.0 |
+| `gatsby` | latest |
+| `gatsby-adapter-netlify` | latest |
+| `gatsby-cli` | latest |
+| `gatsby-graphiql-explorer` | latest |
+| `gatsby-image` | 3.11.0 |
+| `gatsby-legacy-polyfills` | latest |
+| `gatsby-link` | latest |
+| `gatsby-node-helpers` | 1.2.1 |
+| `gatsby-page-utils` | latest |
+| `gatsby-parcel-config` | 1.16.0 |
+| `gatsby-plugin-advanced-sitemap` | 2.1.0 |
+| `gatsby-plugin-algolia` | 1.0.3 |
+| `gatsby-plugin-alias-imports` | 1.0.5 |
+| `gatsby-plugin-anchor-links` | 1.2.1 |
+| `gatsby-plugin-canonical-urls` | 5.16.0 |
+| `gatsby-plugin-catch-links` | latest |
+| `gatsby-plugin-client-side-redirect` | 1.1.0 |
+| `gatsby-plugin-compile-es6-packages` | 2.1.1 |
+| `gatsby-plugin-create-client-paths` | 4.9.0 |
+| `gatsby-plugin-emotion` | latest |
+| `gatsby-plugin-env-variables` | 2.3.0 |
+| `gatsby-plugin-eslint` | 4.0.4 |
+| `gatsby-plugin-extract-schema` | 0.2.2 |
+| `gatsby-plugin-feed` | 5.16.0 |
+| `gatsby-plugin-force-trailing-slashes` | 1.0.6 |
+| `gatsby-plugin-gatsby-cloud` | 5.14.0 |
+| `gatsby-plugin-google-analytics` | 5.16.0 |
+| `gatsby-plugin-google-fonts` | 1.0.1 |
+| `gatsby-plugin-google-gtag` | latest |
+| `gatsby-plugin-google-tagmanager` | latest |
+| `gatsby-plugin-graphql-codegen` | 3.1.1 |
+| `gatsby-plugin-image` | 3.16.0 |
+| `gatsby-plugin-layout` | 4.16.0 |
+| `gatsby-plugin-manifest` | 5.16.0 |
+| `gatsby-plugin-material-ui` | 4.1.0 |
+| `gatsby-plugin-mdx` | latest |
+| `gatsby-plugin-meta-redirect` | 1.1.1 |
+| `gatsby-plugin-netlify` | latest |
+| `gatsby-plugin-no-sourcemaps` | 5.16.0 |
+| `gatsby-plugin-nprogress` | 5.16.0 |
+| `gatsby-plugin-offline` | 6.16.0 |
+| `gatsby-plugin-page-creator` | 5.16.0 |
+| `gatsby-plugin-perf-budgets` | 0.0.18 |
+| `gatsby-plugin-pnpm` | 1.2.10 |
+| `gatsby-plugin-postcss` | latest |
+| `gatsby-plugin-react-helmet` | 6.16.0 |
+| `gatsby-plugin-react-i18next` | 3.0.1 |
+| `gatsby-plugin-react-svg` | latest |
+| `gatsby-plugin-remove-serviceworker` | latest |
+| `gatsby-plugin-remove-trailing-slashes` | 4.19.0 |
+| `gatsby-plugin-robots-txt` | latest |
+| `gatsby-plugin-root-import` | 2.0.9 |
+| `gatsby-plugin-s3` | 0.4.1 |
+| `gatsby-plugin-sass` | 6.16.0 |
+| `gatsby-plugin-schema-snapshot` | 4.16.0 |
+| `gatsby-plugin-segment-js` | latest |
+| `gatsby-plugin-sitemap` | 6.16.0 |
+| `gatsby-plugin-styled-components` | 6.16.0 |
+| `gatsby-plugin-svgr` | 2.1.0 |
+| `gatsby-plugin-ts-checker` | 1.1.0 |
+| `gatsby-plugin-tsconfig-paths` | 1.0.6 |
+| `gatsby-plugin-typescript` | latest |
+| `gatsby-plugin-utils` | latest |
+| `gatsby-plugin-vercel` | 1.0.4 |
+| `gatsby-plugin-webpack-bundle-analyser-v2` | latest |
+| `gatsby-react-router-scroll` | latest |
+| `gatsby-recipes` | latest |
+| `gatsby-remark-copy-linked-files` | 6.16.0 |
+| `gatsby-remark-find-replace` | 0.3.0 |
+| `gatsby-remark-prismjs` | 7.16.0 |
+| `gatsby-script` | 2.16.0 |
+| `gatsby-source-contentful` | latest |
+| `gatsby-source-filesystem` | 5.16.0 |
+| `gatsby-source-graphql` | 5.16.0 |
+| `gatsby-source-wordpress` | 7.17.0 |
+| `gatsby-telemetry` | 4.14.0 |
+| `gatsby-transformer-cloudinary` | 4.7.0 |
+| `gatsby-transformer-json` | 5.16.0 |
+| `gatsby-transformer-remark` | 6.16.0 |
+| `gatsby-worker` | 2.16.0 |
+| `@gatsbyjs/parcel-namer-relative-to-cwd` | 2.16.0 |
+| `@gatsbyjs/potrace` | 3.0.0 |
+| `@gatsbyjs/reach-router` | 2.0.1 |
+| `@gatsbyjs/webpack-hot-middleware` | 2.25.3 |
+| `gauge` | latest |
+| `gaussian` | latest |
+| `gavel` | 10.0.4 |
+| `gaxios` | latest |
+| `gaze` | latest |
+| `gbxremote` | 0.2.1 |
+| `gc-hook` | latest |
+| `gc-stats` | latest |
+| `gcd` | 0.0.1 |
+| `gce-images` | latest |
+| `@gcornut/valibot-json-schema` | 0.42.0 |
+| `gcp-metadata` | latest |
+| `gcs-resumable-upload` | 6.0.0 |
+| `gcstats.js` | 1.0.0 |
+| `gear` | latest |
+| `gear-lib` | latest |
+| `geckodriver` | 6.1.0 |
+| `geist` | 1.7.2 |
+| `@geist-ui/core` | 2.3.8 |
+| `gel` | latest |
+| `gelf-pro` | 1.4.0 |
+| `@gem-sdk/components` | latest |
+| `@gemini-wallet/core` | 0.3.2 |
+| `gemini-zod` | 0.1.2 |
+| `gemoji` | latest |
+| `gen-css-identifier` | latest |
+| `gen-esm-wrapper` | 1.1.3 |
+| `generate-api-key` | 1.0.2 |
+| `generate-changelog` | 1.8.0 |
+| `generate-function` | latest |
+| `generate-json-webpack-plugin` | latest |
+| `generate-license-file` | latest |
+| `generate-object-property` | latest |
+| `generate-package-json-webpack-plugin` | latest |
+| `generate-password` | latest |
+| `generate-password-browser` | latest |
+| `generate-password-ts` | latest |
+| `generate-robotstxt` | 8.0.3 |
+| `generate-schema` | 2.6.0 |
+| `generate-template-files` | 3.2.1 |
+| `generaterr` | 1.5.0 |
+| `@generationsoftware/js-winner-calc` | latest |
+| `@generationsoftware/pt-v5-cli` | latest |
+| `@generationsoftware/pt-v5-utils-js` | 1.2.6 |
+| `generative-bayesian-network` | 2.1.83 |
+| `generator-function` | 2.0.1 |
+| `generator-jhipster` | latest |
+| `generic-names` | latest |
+| `generic-pool` | 3.9.0 |
+| `generify` | 4.2.0 |
+| `generouted` | latest |
+| `@generouted/react-router` | latest |
+| `@genesislcap/foundation-errors` | 14.489.0 |
+| `@genesislcap/foundation-events` | 14.489.0 |
+| `@genesislcap/foundation-logger` | 14.472.0 |
+| `genfun` | 5.0.0 |
+| `@genkit-ai/core` | 1.39.0 |
+| `@genkit-ai/firebase` | 1.39.0 |
+| `@genkit-ai/google-cloud` | 1.39.0 |
+| `@genkit-ai/google-genai` | 1.39.0 |
+| `@genkit-ai/googleai` | 1.28.0 |
+| `@genkit-ai/next` | 1.39.0 |
+| `@genkit-ai/vertexai` | 1.40.1 |
+| `genkit-cli` | 1.39.0 |
+| `@genql/cli` | latest |
+| `gensequence` | 8.0.8 |
+| `genson-js` | latest |
+| `gensync` | latest |
+| `gentle-fs` | 2.3.1 |
+| `genversion` | 3.2.0 |
+| `geo-coordinates-parser` | 1.7.4 |
+| `geo-distance` | latest |
+| `geo-tz` | 8.1.8 |
+| `geoaffine` | latest |
+| `geoblaze` | latest |
+| `geobuf` | 4.0.0 |
+| `geodesy` | latest |
+| `geofire-common` | latest |
+| `geographiclib` | 1.52.2 |
+| `geographiclib-geodesic` | 2.2.0 |
+| `geoip-country` | 5.0.202607150057 |
+| `geoip2ws` | 3.0.1 |
+| `geojson` | 0.5.0 |
+| `geojson-antimeridian-cut` | latest |
+| `geojson-area` | 0.2.1 |
+| `geojson-equality` | latest |
+| `geojson-equality-ts` | latest |
+| `geojson-flatten` | 1.1.1 |
+| `geojson-normalize` | 0.0.1 |
+| `geojson-path-finder` | 2.1.0 |
+| `geojson-polygon-self-intersections` | latest |
+| `geojson-random` | 0.5.0 |
+| `geojson-rbush` | 3.2.0 |
+| `geojson-rewind` | 0.3.1 |
+| `geojson-stream` | 0.1.0 |
+| `geojson-types` | 2.0.1 |
+| `geojson-utils` | 1.1.0 |
+| `geojson-vt` | latest |
+| `geokdbush` | latest |
+| `geolib` | latest |
+| `@geoman-io/leaflet-geoman-free` | 2.20.0 |
+| `@geomatico/maplibre-cog-protocol` | 0.9.1 |
+| `@geometricpanda/storybook-addon-badges` | latest |
+| `geometry-interfaces` | 2.0.0 |
+| `@geometryzen/jsxgraph` | latest |
+| `geopattern` | 1.2.3 |
+| `georaster` | latest |
+| `georaster-to-canvas` | latest |
+| `@georgeroman/evm-tx-simulator` | 0.0.49 |
+| `geostyler` | latest |
+| `geostyler-cql-parser` | latest |
+| `geostyler-data` | latest |
+| `geostyler-geojson-parser` | latest |
+| `geostyler-mapbox-parser` | latest |
+| `geostyler-openlayers-parser` | latest |
+| `geostyler-qgis-parser` | 4.1.0 |
+| `geostyler-sld-parser` | latest |
+| `geostyler-style` | 12.0.0 |
+| `geostyler-wfs-parser` | latest |
+| `@geotab/zenith` | 3.13.1 |
+| `geotiff` | 3.0.5 |
+| `geotiff-palette` | latest |
+| `@gera2ld/jsx-dom` | 2.2.2 |
+| `@gerhobbelt/gitignore-parser` | 0.2.0-9 |
+| `@gerrit0/mini-shiki` | 3.23.0 |
+| `gestalt` | 177.0.12 |
+| `gesto` | 1.19.4 |
+| `get-amd-module-type` | latest |
+| `get-assigned-identifiers` | 1.2.0 |
+| `get-audio-duration` | 4.0.1 |
+| `get-blob-duration` | 1.2.0 |
+| `get-browser-rtc` | 1.1.0 |
+| `get-caller-file` | latest |
+| `get-canvas-context` | latest |
+| `get-closest` | 0.0.4 |
+| `get-comments` | 1.0.1 |
+| `get-css-data` | 2.1.1 |
+| `get-current-package` | latest |
+| `get-depth` | latest |
+| `get-document` | 1.0.0 |
+| `get-dom-document` | latest |
+| `get-east-asian-width` | latest |
+| `get-folder-size` | latest |
+| `get-form-data` | latest |
+| `get-func-name` | latest |
+| `get-github-auth-token` | 0.1.2 |
+| `get-graphql-from-jsonschema` | 8.1.0 |
+| `get-graphql-schema` | 2.1.2 |
+| `get-image-colors` | 4.0.1 |
+| `get-imports` | latest |
+| `get-installed-path` | 4.0.8 |
+| `get-intrinsic` | latest |
+| `get-it` | 9.0.1 |
+| `get-iterator` | 2.0.1 |
+| `get-json` | 1.1.0 |
+| `get-latest-version` | 6.0.1 |
+| `get-monorepo-packages` | 1.3.0 |
+| `get-node` | 15.0.4 |
+| `get-nonce` | latest |
+| `get-npm-tarball-url` | 2.1.0 |
+| `get-object` | 0.2.0 |
+| `get-orientation` | 1.1.2 |
+| `get-os-info` | 1.0.2 |
+| `get-own-enumerable-keys` | latest |
+| `get-own-enumerable-property-symbols` | latest |
+| `get-own-property-symbols` | 0.9.7 |
+| `get-package-info` | 1.0.0 |
+| `get-package-name` | latest |
+| `get-package-type` | latest |
+| `get-params` | 0.1.2 |
+| `get-paths` | 0.0.7 |
+| `get-pixels` | 3.3.3 |
+| `get-pkg-repo` | latest |
+| `get-port` | latest |
+| `get-port-cli` | 3.0.0 |
+| `get-port-please` | latest |
+| `get-ports` | latest |
+| `get-prefix` | latest |
+| `get-prop` | 0.0.10 |
+| `get-proto` | latest |
+| `get-prototype-chain` | latest |
+| `get-prototype-of` | 0.0.0 |
+| `get-proxy` | latest |
+| `get-random-values` | 5.0.0 |
+| `get-random-values-esm` | 1.0.2 |
+| `get-ready` | latest |
+| `get-relative-path` | 1.0.2 |
+| `get-rgba-palette` | 2.0.1 |
+| `get-root-path` | 3.0.1 |
+| `get-set-props` | latest |
+| `get-size` | latest |
+| `get-source` | 2.0.12 |
+| `get-src` | 1.0.1 |
+| `get-stack-trace` | latest |
+| `get-starknet-core` | 3.3.5 |
+| `get-stdin` | latest |
+| `get-stream` | latest |
+| `get-svg-colors` | 2.0.1 |
+| `get-symbol-description` | latest |
+| `get-symbol-from-current-process-h` | latest |
+| `get-system-fonts` | latest |
+| `get-them-args` | 1.3.2 |
+| `get-tsconfig` | latest |
+| `get-uri` | latest |
+| `get-url-origin` | 1.0.1 |
+| `get-urls` | latest |
+| `get-user-locale` | 3.0.0 |
+| `get-uv-event-loop-napi-h` | latest |
+| `get-value` | latest |
+| `get-video-id` | 4.2.0 |
+| `get-view` | latest |
+| `get-window` | 1.1.2 |
+| `get-workspaces` | 1.0.11 |
+| `get-xpath` | 3.3.0 |
+| `get-yarn-workspaces` | 1.0.2 |
+| `get-youtube-id` | 1.0.1 |
+| `@getbrevo/brevo` | latest |
+| `getenv` | latest |
+| `getmac` | 6.6.0 |
+| `@getmocha/users-service` | 0.0.4 |
+| `@getmocha/vite-plugins` | 3.0.19 |
+| `getnpmregistry` | 1.0.1 |
+| `getobject` | 1.1.1 |
+| `getopts` | latest |
+| `getos` | 3.2.1 |
+| `getpass` | latest |
+| `getroot` | 1.0.0 |
+| `getstream` | latest |
+| `gettemporaryfilepath` | 1.0.1 |
+| `gettext-converter` | 1.3.3 |
+| `gettext-extractor` | 4.0.6 |
+| `gettext-parser` | 9.1.1 |
+| `gettext-to-messageformat` | 0.4.0 |
+| `gettyimages-api` | 6.5.5 |
+| `@getzep/zep-cloud` | 3.24.0 |
+| `@getzep/zep-js` | 2.0.2 |
+| `gfm-code-blocks` | latest |
+| `@gfx/zopfli` | latest |
+| `ggit` | 2.4.12 |
+| `gh` | 2.8.9 |
+| `gh-got` | latest |
+| `gh-pages` | 6.3.0 |
+| `gh-release` | 8.1.0 |
+| `gh-release-fetch` | 4.0.3 |
+| `ghauth` | 7.0.8 |
+| `gherkin` | 9.0.0 |
+| `gherkin-assembler` | 2.0.1 |
+| `gherkin-ast` | latest |
+| `gherkin-formatter` | 1.2.2 |
+| `gherkin-io` | 1.3.0 |
+| `gherkin-lint` | 4.2.4 |
+| `gherkin-parse` | 1.0.12 |
+| `gherkin-testcafe` | 7.4.0 |
+| `gherking` | 2.4.0 |
+| `ghooks` | latest |
+| `ghost-cursor` | 1.4.2 |
+| `ghost-testrpc` | 0.0.2 |
+| `@ghostery/adblocker` | 2.18.1 |
+| `@ghostery/adblocker-content` | 2.18.1 |
+| `@ghostery/adblocker-extended-selectors` | 2.18.1 |
+| `@ghostery/adblocker-puppeteer` | 2.18.1 |
+| `@ghostery/url-parser` | 1.3.1 |
+| `ghreleases` | latest |
+| `ghrepos` | latest |
+| `ghutils` | latest |
+| `gif-encoder` | 0.7.2 |
+| `gif.js` | 0.2.0 |
+| `gifenc` | 1.0.3 |
+| `gifencoder` | latest |
+| `gift` | 0.10.2 |
+| `gifted-charts-core` | 0.1.81 |
+| `gifuct-js` | 2.1.2 |
+| `gifwrap` | 0.10.1 |
+| `giget` | latest |
+| `@gilbarbara/deep-equal` | 0.4.1 |
+| `@gilbarbara/helpers` | latest |
+| `@gilbarbara/hooks` | latest |
+| `@gilbarbara/types` | 0.2.2 |
+| `gill` | 0.14.0 |
+| `@giphy/colors` | latest |
+| `@giphy/js-analytics` | 5.0.0 |
+| `@giphy/js-brand` | 3.0.0 |
+| `@giphy/js-fetch-api` | latest |
+| `@giphy/js-types` | 5.1.0 |
+| `@giphy/js-util` | latest |
+| `@giphy/react-components` | 10.1.2 |
+| `@giphy/react-native-sdk` | 6.0.2 |
+| `giscus` | 1.6.0 |
+| `@giscus/react` | 3.1.0 |
+| `git` | 0.1.5 |
+| `git-branch` | latest |
+| `git-branch-is` | 5.0.0 |
+| `git-client` | 1.12.1 |
+| `git-clone` | 0.2.0 |
+| `git-commit-info` | 2.0.2 |
+| `git-commit-msg-linter` | latest |
+| `git-config-path` | 2.0.0 |
+| `git-cz` | 4.9.0 |
+| `git-describe` | latest |
+| `git-diff-tree` | latest |
+| `@git-diff-view/core` | latest |
+| `@git-diff-view/file` | 0.1.7 |
+| `@git-diff-view/lowlight` | latest |
+| `@git-diff-view/react` | latest |
+| `git-fetch-pack` | latest |
+| `git-format-staged` | latest |
+| `git-head` | latest |
+| `git-hooks-list` | latest |
+| `git-last-commit` | 1.0.1 |
+| `git-latest-semver-tag` | 1.0.2 |
+| `git-local-info` | latest |
+| `git-log-parser` | latest |
+| `git-node-fs` | 1.0.0 |
+| `git-package-json` | latest |
+| `git-packed-ref-parse` | latest |
+| `git-parse` | 3.0.1 |
+| `git-promise` | 1.0.0 |
+| `git-raw-commits` | latest |
+| `git-read-pkt-line` | latest |
+| `git-refs` | latest |
+| `git-remote-origin-url` | latest |
+| `git-repo-info` | 2.1.1 |
+| `git-repo-name` | latest |
+| `git-repo-version` | 1.0.2 |
+| `git-rev` | 0.2.1 |
+| `git-rev-sync` | 3.0.2 |
+| `git-revision-webpack-plugin` | 5.0.0 |
+| `git-semver-tags` | latest |
+| `git-sha1` | 0.1.2 |
+| `git-source` | latest |
+| `git-spawned-stream` | 1.0.1 |
+| `git-state` | 4.1.0 |
+| `git-tags-remote` | 1.0.5 |
+| `git-tools` | latest |
+| `git-up` | latest |
+| `git-url-parse` | latest |
+| `git-user-info` | 2.0.3 |
+| `git-username` | latest |
+| `git-validate` | 2.2.4 |
+| `git-write-pkt-line` | 0.1.0 |
+| `@gitbeaker/core` | 43.8.0 |
+| `@gitbeaker/node` | 35.8.1 |
+| `@gitbeaker/requester-utils` | 43.8.0 |
+| `@gitbeaker/rest` | 43.8.0 |
+| `gitbook-plugin-github` | 3.0.0 |
+| `gitconfiglocal` | latest |
+| `gitdiff-parser` | 0.3.1 |
+| `github-actions-ctrf` | 0.0.58 |
+| `github-api` | 3.4.0 |
+| `github-base` | 1.0.0 |
+| `github-build` | latest |
+| `github-cherry-pick` | 1.1.0 |
+| `github-codeowners` | latest |
+| `github-contributors` | 0.4.1 |
+| `github-from-package` | latest |
+| `github-markdown-css` | 5.9.0 |
+| `github-rebase` | 1.1.0 |
+| `github-release-from-changelog` | 3.0.0 |
+| `github-slugger` | latest |
+| `github-url-from-git` | latest |
+| `github-url-from-username-repo` | latest |
+| `github-url-to-object` | latest |
+| `github-username` | 9.0.0 |
+| `@github/auto-check-element` | latest |
+| `@github/auto-complete-element` | latest |
+| `@github/axe-github` | latest |
+| `@github/browserslist-config` | 1.0.0 |
+| `@github/catalyst` | latest |
+| `@github/combobox-nav` | latest |
+| `@github/details-menu-element` | latest |
+| `@github/hotkey` | 3.1.4 |
+| `@github/image-crop-element` | latest |
+| `@github/include-fragment-element` | latest |
+| `@github/markdown-toolbar-element` | 2.2.3 |
+| `@github/markdownlint-github` | 0.8.3 |
+| `@github/mini-throttle` | 2.1.1 |
+| `@github/paste-markdown` | 1.5.3 |
+| `@github/prettier-config` | 0.0.6 |
+| `@github/relative-time-element` | latest |
+| `@github/spark` | 0.46.15 |
+| `@github/tab-container-element` | 4.8.2 |
+| `@github/webauthn-json` | latest |
+| `gitignore-parser` | latest |
+| `gitignore-to-glob` | 0.3.0 |
+| `gitlab` | 14.2.2 |
+| `@gitlab/web-ide` | latest |
+| `gitleaks` | 1.0.0 |
+| `gitlog` | 5.1.0 |
+| `gitmoji-cli` | 9.7.0 |
+| `@gitmoji/commit-types` | 1.1.5 |
+| `@gitmoji/gitmoji-regex` | 1.0.0 |
+| `@gitmoji/parser-opts` | latest |
+| `gitmojis` | 3.15.0 |
+| `@gitpod/gitpod-protocol` | 0.1.5-test.4 |
+| `@gitpod/ide-metrics-api-grpc` | 0.0.1-pd-ide-metrics.34 |
+| `@gitpod/ide-metrics-api-grpcweb` | 0.0.1-pd-ide-metrics.34 |
+| `@gitpod/local-app-api-grpcweb` | latest |
+| `@gitpod/public-api` | 0.1.5-mp-public-api-publish-npm.8 |
+| `@gitpod/supervisor-api-grpcweb` | 0.1.5-ak-vscode-tunnel-provider.9 |
+| `@gitstart/gitslice-ignore` | 1.1.4 |
+| `gittar` | latest |
+| `giturl` | 2.0.0 |
+| `given2` | 2.1.7 |
+| `givens` | 1.3.9 |
+| `gl-axes3d` | 1.7.1 |
+| `gl-buffer` | latest |
+| `gl-constants` | latest |
+| `gl-contour2d` | 1.1.7 |
+| `gl-error3d` | latest |
+| `gl-fbo` | latest |
+| `gl-format-compiler-error` | latest |
+| `gl-heatmap2d` | latest |
+| `gl-line3d` | latest |
+| `gl-mat2` | latest |
+| `gl-mat3` | latest |
+| `gl-mat4` | latest |
+| `gl-matrix` | latest |
+| `gl-mesh3d` | latest |
+| `gl-plot2d` | latest |
+| `gl-pointcloud2d` | latest |
+| `gl-preserve-state` | 1.0.0 |
+| `gl-quat` | latest |
+| `gl-scatter3d` | latest |
+| `gl-select-box` | latest |
+| `gl-select-static` | latest |
+| `gl-shader` | latest |
+| `gl-spikes2d` | latest |
+| `gl-spikes3d` | latest |
+| `gl-state` | latest |
+| `gl-streamtube3d` | latest |
+| `gl-surface3d` | latest |
+| `gl-texture2d` | latest |
+| `gl-util` | latest |
+| `gl-vao` | latest |
+| `gl-vec2` | 1.3.0 |
+| `gl-vec3` | latest |
+| `gl-vec4` | latest |
+| `glam` | latest |
+| `glamor` | 2.20.40 |
+| `glamorous` | 4.13.1 |
+| `@gleam-lang/highlight.js-gleam` | latest |
+| `@glen/jest-raw-loader` | latest |
+| `glibc-version` | latest |
+| `@glideapps/glide-data-grid` | 6.0.3 |
+| `@glideapps/glide-data-grid-cells` | 6.0.3 |
+| `@glideapps/glide-data-grid-source` | 6.0.3 |
+| `@glideapps/ts-necessities` | 2.4.0 |
+| `@glidejs/glide` | 3.7.1 |
+| `glider-js` | 1.7.10 |
+| `glightbox` | 3.3.1 |
+| `@glimmer/compiler` | 0.94.11 |
+| `@glimmer/debug` | latest |
+| `@glimmer/destroyable` | latest |
+| `@glimmer/di` | 0.2.1 |
+| `@glimmer/encoder` | 0.93.8 |
+| `@glimmer/env` | 0.1.7 |
+| `@glimmer/global-context` | 0.93.4 |
+| `@glimmer/interfaces` | 0.94.6 |
+| `@glimmer/low-level` | latest |
+| `@glimmer/manager` | latest |
+| `@glimmer/node` | latest |
+| `@glimmer/opcode-compiler` | latest |
+| `@glimmer/owner` | latest |
+| `@glimmer/program` | 0.94.10 |
+| `@glimmer/reference` | 0.94.9 |
+| `@glimmer/resolver` | latest |
+| `@glimmer/runtime` | 0.94.11 |
+| `@glimmer/syntax` | latest |
+| `@glimmer/tracking` | 1.1.2 |
+| `@glimmer/util` | 0.94.8 |
+| `@glimmer/validator` | latest |
+| `@glimmer/vm` | 0.94.8 |
+| `@glimmer/vm-babel-plugins` | 0.93.5 |
+| `@glimmer/wire-format` | 0.94.8 |
+| `@glint/core` | latest |
+| `@glint/ember-tsc` | 1.8.14 |
+| `@glint/environment-ember-loose` | latest |
+| `@glint/environment-ember-template-imports` | latest |
+| `@glint/template` | latest |
+| `glize` | 22.7.25 |
+| `glob` | latest |
+| `glob-all` | latest |
+| `glob-base` | latest |
+| `glob-escape` | latest |
+| `glob-gitignore` | 1.0.15 |
+| `glob-import-loader` | latest |
+| `glob-option-error` | latest |
+| `glob-parent` | latest |
+| `glob-promise` | latest |
+| `glob-regex` | 0.3.2 |
+| `glob-slash` | 1.0.0 |
+| `glob-slasher` | 1.0.1 |
+| `glob-stream` | latest |
+| `glob-to-regex.js` | latest |
+| `glob-to-regexp` | latest |
+| `glob-watcher` | latest |
+| `glob2base` | latest |
+| `global` | 4.4.0 |
+| `global-agent` | latest |
+| `global-box` | latest |
+| `global-cache` | latest |
+| `global-cache-dir` | latest |
+| `global-directory` | latest |
+| `global-dirs` | latest |
+| `global-jsdom` | 29.0.0 |
+| `global-modules` | latest |
+| `global-object` | latest |
+| `global-prefix` | latest |
+| `global-tunnel-ng` | 2.7.1 |
+| `@globalart/nestcord` | latest |
+| `@globalart/nestjs-logger` | latest |
+| `@globalart/nestjs-swagger` | latest |
+| `globalize` | 1.7.1 |
+| `globals` | latest |
+| `globals-docs` | 2.4.1 |
+| `globalthis` | latest |
+| `globalyzer` | 0.1.4 |
+| `globby` | 16.2.0 |
+| `globe.gl` | latest |
+| `globify-gitignore` | 1.0.3 |
+| `globjoin` | latest |
+| `globl` | 0.3.0 |
+| `globo` | latest |
+| `globrex` | latest |
+| `globs` | latest |
+| `globs-to-files` | 1.0.0 |
+| `globule` | latest |
+| `glogg` | latest |
+| `glossy` | latest |
+| `glsl-aastep` | 1.0.1 |
+| `glsl-film-grain` | 1.0.4 |
+| `glsl-inject-defines` | latest |
+| `glsl-inverse` | latest |
+| `glsl-noise` | 0.0.0 |
+| `glsl-out-of-range` | latest |
+| `glsl-resolve` | latest |
+| `glsl-shader-name` | latest |
+| `glsl-specular-beckmann` | latest |
+| `glsl-specular-cook-torrance` | latest |
+| `glsl-token-assignments` | latest |
+| `glsl-token-defines` | latest |
+| `glsl-token-depth` | latest |
+| `glsl-token-descope` | latest |
+| `glsl-token-functions` | 1.0.1 |
+| `glsl-token-inject-block` | latest |
+| `glsl-token-properties` | latest |
+| `glsl-token-scope` | latest |
+| `glsl-token-string` | latest |
+| `glsl-token-whitespace-trim` | latest |
+| `glsl-tokenizer` | 2.1.5 |
+| `glslify` | latest |
+| `glslify-bundle` | latest |
+| `glslify-deps` | latest |
+| `glslify-loader` | 2.0.0 |
+| `@gltf-transform/core` | latest |
+| `@gltf-transform/extensions` | latest |
+| `@gltf-transform/functions` | latest |
+| `gltf-validator` | 2.0.0-dev.3.10 |
+| `gluegun` | 5.2.2 |
+| `@gluestack-style/animation-resolver` | latest |
+| `@gluestack-style/legend-motion-animation-driver` | latest |
+| `@gluestack-style/react` | latest |
+| `@gluestack-ui/accordion` | latest |
+| `@gluestack-ui/actionsheet` | latest |
+| `@gluestack-ui/alert` | latest |
+| `@gluestack-ui/alert-dialog` | latest |
+| `@gluestack-ui/avatar` | latest |
+| `@gluestack-ui/button` | latest |
+| `@gluestack-ui/checkbox` | 0.1.39 |
+| `@gluestack-ui/core` | 5.0.15 |
+| `@gluestack-ui/divider` | 0.1.10 |
+| `@gluestack-ui/fab` | latest |
+| `@gluestack-ui/form-control` | 0.1.19 |
+| `@gluestack-ui/icon` | latest |
+| `@gluestack-ui/image` | latest |
+| `@gluestack-ui/input` | latest |
+| `@gluestack-ui/link` | latest |
+| `@gluestack-ui/menu` | latest |
+| `@gluestack-ui/modal` | 0.1.41 |
+| `@gluestack-ui/nativewind-utils` | latest |
+| `@gluestack-ui/overlay` | 0.1.22 |
+| `@gluestack-ui/popover` | latest |
+| `@gluestack-ui/progress` | latest |
+| `@gluestack-ui/provider` | latest |
+| `@gluestack-ui/radio` | latest |
+| `@gluestack-ui/react-native-aria` | latest |
+| `@gluestack-ui/select` | 0.1.31 |
+| `@gluestack-ui/slider` | latest |
+| `@gluestack-ui/spinner` | latest |
+| `@gluestack-ui/switch` | 0.1.29 |
+| `@gluestack-ui/tabs` | latest |
+| `@gluestack-ui/textarea` | latest |
+| `@gluestack-ui/themed` | latest |
+| `@gluestack-ui/toast` | 1.0.9 |
+| `@gluestack-ui/tooltip` | latest |
+| `@gluestack-ui/transitions` | 0.1.11 |
+| `glur` | 2.0.0 |
+| `gm` | 1.25.1 |
+| `gmail-api-parse-message` | 2.1.2 |
+| `gmail-getter` | 2.4.0 |
+| `gmail-send` | 1.8.14 |
+| `gmaps` | 0.4.25 |
+| `@gnaudio/jabra-js` | 4.4.6 |
+| `gnode` | 0.1.2 |
+| `@gnosis.pm/safe-apps-provider` | 0.15.1 |
+| `@gnosis.pm/safe-apps-sdk` | 7.8.0 |
+| `@gnosis.pm/safe-contracts` | 1.3.0 |
+| `go-git-it` | 5.1.7 |
+| `@goauthentik/api` | 2026.5.5 |
+| `gocardless-nodejs` | 8.4.0 |
+| `@godaddy/terminus` | 4.12.1 |
+| `gojs` | latest |
+| `gojs-angular` | 20.0.0 |
+| `golden-fleece` | latest |
+| `golden-layout` | 2.6.0 |
+| `@golevelup/nestjs-common` | 6.0.1 |
+| `@golevelup/nestjs-discovery` | 7.0.3 |
+| `@golevelup/nestjs-graphql-request` | 5.0.0 |
+| `@golevelup/nestjs-modules` | latest |
+| `@golevelup/nestjs-rabbitmq` | 9.0.2 |
+| `@golevelup/nestjs-stripe` | 3.0.0 |
+| `@golevelup/nestjs-webhooks` | 2.0.0 |
+| `@golevelup/ts-jest` | latest |
+| `@golevelup/ts-sinon` | latest |
+| `@golevelup/ts-vitest` | 4.0.0 |
+| `@gomomento/generated-types` | 0.133.0 |
+| `@gomomento/sdk-core` | 1.118.0 |
+| `gonzales-pe` | latest |
+| `gonzales-pe-sl` | latest |
+| `goober` | latest |
+| `good` | 8.1.2 |
+| `good-console` | 8.0.0 |
+| `good-enough-parser` | 1.1.23 |
+| `good-http` | 6.1.3 |
+| `good-listener` | latest |
+| `good-squeeze` | 5.1.0 |
+| `@gooddata/api-client-tiger` | 11.48.0 |
+| `@gooddata/mock-handling` | 11.36.0 |
+| `@gooddata/reference-workspace` | 11.50.0 |
+| `@gooddata/sdk-backend-base` | 11.47.0 |
+| `@gooddata/sdk-backend-spi` | 11.46.0 |
+| `@gooddata/sdk-backend-tiger` | 11.47.0 |
+| `@gooddata/sdk-model` | 11.47.0 |
+| `@gooddata/sdk-ui` | 11.47.0 |
+| `@gooddata/sdk-ui-charts` | 11.47.0 |
+| `@gooddata/sdk-ui-dashboard` | 11.47.0 |
+| `@gooddata/sdk-ui-ext` | latest |
+| `@gooddata/sdk-ui-filters` | latest |
+| `@gooddata/sdk-ui-geo` | 11.48.0 |
+| `@gooddata/sdk-ui-kit` | latest |
+| `@gooddata/sdk-ui-pivot` | 11.46.0 |
+| `@gooddata/sdk-ui-theme-provider` | 11.47.0 |
+| `@gooddata/sdk-ui-vis-commons` | 11.49.0 |
+| `@gooddata/util` | 11.47.0 |
+| `google-ads-api` | 24.1.0 |
+| `google-ads-node` | latest |
+| `@google-ai/generativelanguage` | 3.7.1 |
+| `@google-analytics/data` | latest |
+| `google-artifactregistry-auth` | 3.5.0 |
+| `google-auth-library` | 10.9.1 |
+| `google-auto-auth` | 0.10.1 |
+| `@google-automations/git-file-utils` | 3.0.1 |
+| `google-cdn-data` | latest |
+| `google-closure-compiler-js` | latest |
+| `google-closure-deps` | 20230802.0.0 |
+| `@google-cloud/aiplatform` | 6.0.0 |
+| `@google-cloud/apikeys` | 2.2.2 |
+| `@google-cloud/appengine-admin` | latest |
+| `@google-cloud/artifact-registry` | 4.7.1 |
+| `@google-cloud/bigquery` | 8.3.1 |
+| `@google-cloud/bigquery-data-transfer` | 5.1.3 |
+| `@google-cloud/bigquery-storage` | latest |
+| `@google-cloud/bigtable` | latest |
+| `@google-cloud/billing` | 5.1.2 |
+| `@google-cloud/cloud-sql-connector` | 1.11.2 |
+| `@google-cloud/cloudbuild` | 5.6.0 |
+| `@google-cloud/common` | latest |
+| `@google-cloud/compute` | latest |
+| `@google-cloud/container` | 6.10.0 |
+| `@google-cloud/containeranalysis` | 6.8.0 |
+| `@google-cloud/datastore` | 10.1.1 |
+| `@google-cloud/debug-agent` | 9.0.1 |
+| `@google-cloud/dialogflow-cx` | 5.8.2 |
+| `@google-cloud/discoveryengine` | 2.8.0 |
+| `@google-cloud/dlp` | latest |
+| `@google-cloud/dns` | 5.3.2 |
+| `@google-cloud/documentai` | latest |
+| `@google-cloud/error-reporting` | latest |
+| `@google-cloud/essential-contacts` | 4.2.2 |
+| `@google-cloud/firestore` | latest |
+| `@google-cloud/functions` | 4.2.2 |
+| `@google-cloud/functions-framework` | 5.0.5 |
+| `@google-cloud/grafeas` | 6.1.2 |
+| `@google-cloud/iam-credentials` | latest |
+| `@google-cloud/ids` | 4.2.2 |
+| `@google-cloud/kms` | 5.6.0 |
+| `@google-cloud/language` | latest |
+| `@google-cloud/local-auth` | 3.0.1 |
+| `@google-cloud/logging` | latest |
+| `@google-cloud/logging-bunyan` | latest |
+| `@google-cloud/logging-min` | 11.2.2 |
+| `@google-cloud/logging-winston` | latest |
+| `@google-cloud/monitoring` | 5.4.0 |
+| `@google-cloud/opentelemetry-cloud-monitoring-exporter` | latest |
+| `@google-cloud/opentelemetry-cloud-trace-exporter` | 3.0.0 |
+| `@google-cloud/opentelemetry-cloud-trace-propagator` | 0.21.0 |
+| `@google-cloud/opentelemetry-resource-util` | 3.0.0 |
+| `@google-cloud/paginator` | latest |
+| `@google-cloud/pino-logging-gcp-config` | 1.3.5 |
+| `@google-cloud/precise-date` | latest |
+| `@google-cloud/projectify` | latest |
+| `@google-cloud/promisify` | latest |
+| `@google-cloud/recaptcha-enterprise` | 6.4.2 |
+| `@google-cloud/resource-manager` | latest |
+| `@google-cloud/run` | 3.3.0 |
+| `@google-cloud/scheduler` | 5.4.0 |
+| `@google-cloud/secret-manager` | 6.2.0 |
+| `@google-cloud/service-usage` | 4.2.2 |
+| `@google-cloud/spanner` | 8.8.1 |
+| `@google-cloud/speech` | latest |
+| `@google-cloud/sql` | 0.25.0 |
+| `@google-cloud/storage` | 7.21.0 |
+| `@google-cloud/tasks` | latest |
+| `@google-cloud/text-to-speech` | latest |
+| `@google-cloud/trace-agent` | 8.0.0 |
+| `@google-cloud/translate` | 9.4.2 |
+| `@google-cloud/vertexai` | latest |
+| `@google-cloud/video-transcoder` | 4.4.3 |
+| `@google-cloud/vision` | 5.3.7 |
+| `@google-cloud/web-risk` | latest |
+| `@google-cloud/workflows` | latest |
+| `google-code-prettify` | 1.0.5 |
+| `google-discovery-to-swagger` | latest |
+| `google-docs-mustaches` | latest |
+| `google-fonts-helper` | latest |
+| `google-gax` | latest |
+| `google-it` | latest |
+| `google-libphonenumber` | 3.2.44 |
+| `google-logging-utils` | latest |
+| `google-map-react` | latest |
+| `google-maps-api-loader` | 1.1.1 |
+| `google-maps-infobox` | 2.0.0 |
+| `google-maps-react` | latest |
+| `google-maps-react-markers` | 2.0.15 |
+| `google-p12-pem` | 5.0.0 |
+| `google-palette` | 1.1.1 |
+| `@google-pay/button-react` | 4.0.1 |
+| `google-polyline` | 1.0.3 |
+| `google-proto-files` | 5.0.2 |
+| `google-protobuf` | 4.0.2 |
+| `google-spreadsheet` | 5.3.0 |
+| `google-translate-api-browser` | 5.0.0 |
+| `google-translate-api-x` | latest |
+| `google-trends-api` | 4.9.2 |
+| `google-tts-api` | latest |
+| `@google/clasp` | latest |
+| `@google/events` | 5.4.0 |
+| `@google/gemini-cli` | 0.53.0 |
+| `@google/gemini-cli-core` | 0.50.0 |
+| `@google/generative-ai` | 0.24.1 |
+| `@google/maps` | latest |
+| `@google/markerclusterer` | 2.0.9 |
+| `@google/markerclustererplus` | latest |
+| `@google/model-viewer` | 4.3.1 |
+| `googleapis` | 173.0.0 |
+| `googleapis-common` | latest |
+| `@googleapis/admin` | 31.0.0 |
+| `@googleapis/androidpublisher` | latest |
+| `@googleapis/calendar` | 15.0.0 |
+| `@googleapis/chat` | latest |
+| `@googleapis/customsearch` | 7.0.1 |
+| `@googleapis/docs` | 9.3.0 |
+| `@googleapis/drive` | 20.2.0 |
+| `@googleapis/gmail` | latest |
+| `@googleapis/healthcare` | 26.0.0 |
+| `@googleapis/iam` | latest |
+| `@googleapis/oauth2` | 5.0.1 |
+| `@googleapis/people` | 7.0.1 |
+| `@googleapis/sheets` | 13.0.2 |
+| `@googleapis/slides` | 5.0.1 |
+| `@googleapis/sqladmin` | 37.0.0 |
+| `@googleapis/youtube` | latest |
+| `googlemaps` | 1.12.0 |
+| `@googlemaps/addressvalidation` | latest |
+| `@googlemaps/google-maps-services-js` | latest |
+| `@googlemaps/jest-mocks` | 2.22.8 |
+| `@googlemaps/js-api-loader` | latest |
+| `@googlemaps/markerclusterer` | 2.6.2 |
+| `@googlemaps/markerclustererplus` | latest |
+| `@googlemaps/places` | 2.5.0 |
+| `@googlemaps/polyline-codec` | latest |
+| `@googlemaps/react-wrapper` | 1.2.0 |
+| `@googlemaps/typescript-guards` | 2.0.3 |
+| `@googlemaps/url-signature` | latest |
+| `gopd` | latest |
+| `@gorhom/bottom-sheet` | 5.2.14 |
+| `@gorhom/portal` | 1.0.14 |
+| `got` | latest |
+| `got-cjs` | 12.5.4 |
+| `got-fetch` | latest |
+| `got-scraping` | latest |
+| `@goto-bus-stop/common-shake` | latest |
+| `gotrue-js` | latest |
+| `@gouch/to-title-case` | 2.2.1 |
+| `@gouvfr/dsfr` | latest |
+| `govuk-colours` | 1.1.0 |
+| `govuk-frontend` | 6.3.0 |
+| `@govuk-prototype-kit/task-list` | 2.0.0 |
+| `@govuk-react/constants` | 0.10.7 |
+| `govuk_frontend_toolkit` | 9.0.1 |
+| `gpc-for-loop` | 1.1.1 |
+| `gpt-3-encoder` | latest |
+| `gpt-tokenizer` | 3.4.0 |
+| `gpt-tokens` | 1.3.14 |
+| `gpt3-tokenizer` | latest |
+| `gql-generator` | 2.0.0 |
+| `gql-query-builder` | latest |
+| `gql.tada` | latest |
+| `@gql.tada/cli-utils` | latest |
+| `@gql.tada/internal` | 1.2.1 |
+| `@gquittet/graceful-server` | latest |
+| `graceful` | latest |
+| `graceful-cluster` | latest |
+| `graceful-fs` | latest |
+| `graceful-git` | 5.0.0 |
+| `graceful-process` | latest |
+| `graceful-readlink` | latest |
+| `grad-school` | 0.0.5 |
+| `gradient-parser` | 1.2.0 |
+| `gradient-path` | latest |
+| `gradient-string` | 3.0.0 |
+| `@gradio/client` | 2.3.1 |
+| `gradle-semantic-release-plugin` | 1.10.3 |
+| `gradle-to-js` | latest |
+| `gradstop` | 2.2.3 |
+| `@grafana/assistant` | 0.1.25 |
+| `@grafana/async-query-data` | latest |
+| `@grafana/aws-sdk` | 0.12.0 |
+| `@grafana/azure-sdk` | 0.1.0 |
+| `@grafana/data` | 13.1.0 |
+| `@grafana/e2e` | 10.4.12 |
+| `@grafana/e2e-selectors` | 13.1.0 |
+| `@grafana/eslint-config` | latest |
+| `@grafana/faro-bundlers-shared` | 0.11.0 |
+| `@grafana/faro-core` | 2.8.2 |
+| `@grafana/faro-react` | latest |
+| `@grafana/faro-rollup-plugin` | 0.11.0 |
+| `@grafana/faro-web-sdk` | latest |
+| `@grafana/faro-web-tracing` | 2.8.2 |
+| `@grafana/faro-webpack-plugin` | 0.12.1 |
+| `@grafana/flamegraph` | latest |
+| `@grafana/i18n` | latest |
+| `@grafana/lezer-logql` | latest |
+| `@grafana/lezer-traceql` | latest |
+| `@grafana/llm` | latest |
+| `@grafana/monaco-logql` | latest |
+| `@grafana/plugin-ui` | latest |
+| `@grafana/runtime` | 13.1.0 |
+| `@grafana/scenes` | latest |
+| `@grafana/schema` | 13.1.0 |
+| `@grafana/tsconfig` | 2.2.0 |
+| `@grafana/ui` | 13.1.0 |
+| `grammex` | latest |
+| `grammy` | 1.45.1 |
+| `@grammyjs/types` | 3.28.0 |
+| `grant` | latest |
+| `grant-koa` | 5.4.8 |
+| `@grapecity/spread-sheets` | 18.2.5 |
+| `@grapecity/wijmo.chart` | 5.20261.52 |
+| `@grapecity/wijmo.chart.analytics` | 5.20261.52 |
+| `@grapecity/wijmo.grid` | 5.20261.52 |
+| `@grapecity/wijmo.input` | 5.20261.52 |
+| `@grapecity/wijmo.styles` | 5.20261.52 |
+| `grapesjs` | 0.23.2 |
+| `grapesjs-blocks-basic` | latest |
+| `grapesjs-plugin-export` | 1.0.12 |
+| `grapesjs-plugin-forms` | 2.0.6 |
+| `grapesjs-preset-newsletter` | 1.0.2 |
+| `grapesjs-preset-webpage` | 1.0.3 |
+| `@grapesjs/react` | 2.0.0 |
+| `graph-cycles` | 3.0.0 |
+| `graph-data-structure` | latest |
+| `grapheme-breaker` | latest |
+| `grapheme-splitter` | latest |
+| `graphemer` | latest |
+| `graphemesplit` | 2.6.0 |
+| `graphics-debug` | 0.0.96 |
+| `graphile-build` | latest |
+| `graphile-build-pg` | 5.1.0 |
+| `graphile-config` | 1.1.0 |
+| `@graphile-contrib/pg-simplify-inflector` | latest |
+| `graphile-migrate` | 1.4.1 |
+| `graphile-utils` | latest |
+| `graphile-worker` | 0.17.3 |
+| `@graphile/logger` | 0.3.0 |
+| `@graphile/lru` | latest |
+| `graphiql-explorer` | 0.9.0 |
+| `@graphiql/plugin-doc-explorer` | 0.4.2 |
+| `@graphiql/plugin-explorer` | latest |
+| `@graphiql/plugin-history` | 0.4.2 |
+| `@graphiql/react` | latest |
+| `@graphiql/toolkit` | latest |
+| `graphlib` | latest |
+| `graphlib-dot` | 0.6.4 |
+| `graphmatch` | 1.1.1 |
+| `graphology` | 0.26.0 |
+| `graphology-communities-louvain` | 2.0.2 |
+| `graphology-components` | 1.5.4 |
+| `graphology-dag` | latest |
+| `graphology-indices` | latest |
+| `graphology-layout` | latest |
+| `graphology-layout-force` | 0.2.4 |
+| `graphology-layout-forceatlas2` | latest |
+| `graphology-layout-noverlap` | 0.4.2 |
+| `graphology-metrics` | latest |
+| `graphology-operators` | latest |
+| `graphology-shortest-path` | 2.1.0 |
+| `graphology-simple-path` | latest |
+| `graphology-traversal` | latest |
+| `graphology-types` | 0.24.8 |
+| `graphology-utils` | latest |
+| `@graphprotocol/graph-cli` | 0.98.1 |
+| `graphql` | 17.0.2 |
+| `graphql-2-json-schema` | 0.10.0 |
+| `graphql-anywhere` | 4.2.8 |
+| `graphql-ast-types` | 1.0.2 |
+| `graphql-auth-transformer` | 7.2.82 |
+| `graphql-cli` | latest |
+| `@graphql-cli/codegen` | 3.0.4 |
+| `@graphql-cli/common` | latest |
+| `@graphql-cli/init` | 4.1.0 |
+| `graphql-codegen` | 0.4.0 |
+| `graphql-codegen-core` | latest |
+| `graphql-codegen-plugin-helpers` | 0.18.2 |
+| `graphql-codegen-typescript-common` | 0.18.2 |
+| `graphql-codegen-typescript-mock-data` | 5.1.2 |
+| `graphql-codegen-typescript-operation-types` | latest |
+| `graphql-codegen-typescript-validation-schema` | 0.19.0 |
+| `@graphql-codegen/add` | latest |
+| `@graphql-codegen/cli` | latest |
+| `@graphql-codegen/client-preset` | latest |
+| `@graphql-codegen/core` | latest |
+| `@graphql-codegen/flow` | latest |
+| `@graphql-codegen/flow-operations` | latest |
+| `@graphql-codegen/flow-resolvers` | latest |
+| `@graphql-codegen/fragment-matcher` | 7.1.0 |
+| `@graphql-codegen/gql-tag-operations` | latest |
+| `@graphql-codegen/gql-tag-operations-preset` | 2.1.0 |
+| `@graphql-codegen/graphql-modules-preset` | latest |
+| `@graphql-codegen/import-types-preset` | 4.0.1 |
+| `@graphql-codegen/introspection` | 6.0.1 |
+| `@graphql-codegen/java` | latest |
+| `@graphql-codegen/java-apollo-android` | 4.0.1 |
+| `@graphql-codegen/java-common` | latest |
+| `@graphql-codegen/java-resolvers` | 4.0.1 |
+| `@graphql-codegen/kotlin` | 4.0.1 |
+| `@graphql-codegen/named-operations-object` | 4.0.1 |
+| `@graphql-codegen/near-operation-file-preset` | 5.2.1 |
+| `@graphql-codegen/plugin-helpers` | latest |
+| `@graphql-codegen/schema-ast` | latest |
+| `@graphql-codegen/testing` | 5.0.1 |
+| `@graphql-codegen/time` | 7.1.0 |
+| `@graphql-codegen/typed-document-node` | latest |
+| `@graphql-codegen/typescript` | latest |
+| `@graphql-codegen/typescript-apollo-angular` | 5.0.1 |
+| `@graphql-codegen/typescript-apollo-client-helpers` | 4.0.1 |
+| `@graphql-codegen/typescript-compatibility` | latest |
+| `@graphql-codegen/typescript-document-nodes` | 6.1.0 |
+| `@graphql-codegen/typescript-generic-sdk` | 5.0.1 |
+| `@graphql-codegen/typescript-graphql-files-modules` | 4.0.1 |
+| `@graphql-codegen/typescript-graphql-request` | 7.1.0 |
+| `@graphql-codegen/typescript-mongodb` | latest |
+| `@graphql-codegen/typescript-msw` | latest |
+| `@graphql-codegen/typescript-operations` | latest |
+| `@graphql-codegen/typescript-react-apollo` | 4.4.2 |
+| `@graphql-codegen/typescript-react-query` | 7.0.5 |
+| `@graphql-codegen/typescript-resolvers` | 6.0.2 |
+| `@graphql-codegen/typescript-rtk-query` | 4.0.4 |
+| `@graphql-codegen/typescript-stencil-apollo` | latest |
+| `@graphql-codegen/typescript-type-graphql` | 3.0.1 |
+| `@graphql-codegen/typescript-urql` | 5.0.1 |
+| `@graphql-codegen/typescript-urql-graphcache` | 4.0.2 |
+| `@graphql-codegen/typescript-vue-apollo` | latest |
+| `@graphql-codegen/urql-introspection` | latest |
+| `@graphql-codegen/visitor-plugin-common` | latest |
+| `graphql-compose` | latest |
+| `graphql-config` | latest |
+| `graphql-config-extension-prisma` | 0.3.0 |
+| `graphql-connection-transformer` | 5.2.80 |
+| `graphql-constraint-directive` | latest |
+| `graphql-depth-limit` | 1.1.0 |
+| `graphql-document-collector` | 0.2.2 |
+| `graphql-dynamodb-transformer` | 7.2.80 |
+| `@graphql-eslint/eslint-plugin` | 4.4.0 |
+| `graphql-executor` | 0.0.23 |
+| `graphql-extensions` | latest |
+| `graphql-fields` | 2.0.3 |
+| `graphql-fields-list` | latest |
+| `graphql-function-transformer` | 3.3.71 |
+| `graphql-helix` | latest |
+| `@graphql-hive/cli` | 0.60.2 |
+| `@graphql-hive/client` | 0.32.0 |
+| `@graphql-hive/core` | latest |
+| `@graphql-hive/gateway` | latest |
+| `@graphql-hive/gateway-abort-signal-any` | 0.0.3 |
+| `@graphql-hive/gateway-runtime` | latest |
+| `@graphql-hive/importer` | 2.0.0 |
+| `@graphql-hive/logger` | 1.1.1 |
+| `@graphql-hive/logger-json` | 0.0.8 |
+| `@graphql-hive/plugin-aws-sigv4` | 2.0.53 |
+| `@graphql-hive/pubsub` | latest |
+| `@graphql-hive/signal` | latest |
+| `@graphql-hive/yoga` | 0.48.2 |
+| `graphql-hooks` | 8.2.0 |
+| `graphql-http` | 1.22.4 |
+| `graphql-http-transformer` | 5.2.80 |
+| `graphql-import` | 1.0.2 |
+| `graphql-import-macro` | latest |
+| `graphql-import-node` | 0.0.5 |
+| `@graphql-inspector/audit-command` | 5.0.20 |
+| `@graphql-inspector/ci` | 5.0.7 |
+| `@graphql-inspector/cli` | 6.0.8 |
+| `@graphql-inspector/code-loader` | 5.0.1 |
+| `@graphql-inspector/commands` | 6.0.0 |
+| `@graphql-inspector/config` | 4.0.2 |
+| `@graphql-inspector/core` | latest |
+| `@graphql-inspector/coverage-command` | 6.1.14 |
+| `@graphql-inspector/docs-command` | 5.0.5 |
+| `@graphql-inspector/git-loader` | 5.0.1 |
+| `@graphql-inspector/github-loader` | 5.0.1 |
+| `@graphql-inspector/graphql-loader` | 5.0.1 |
+| `@graphql-inspector/introspect-command` | 5.0.20 |
+| `@graphql-inspector/json-loader` | 5.0.1 |
+| `@graphql-inspector/loaders` | 4.1.0 |
+| `@graphql-inspector/logger` | 5.0.1 |
+| `@graphql-inspector/serve-command` | 5.0.7 |
+| `@graphql-inspector/similar-command` | 5.0.20 |
+| `@graphql-inspector/url-loader` | 5.0.1 |
+| `@graphql-inspector/validate-command` | 5.0.20 |
+| `graphql-iso-date` | 3.6.1 |
+| `graphql-jit` | 0.8.8 |
+| `graphql-js-tree` | 3.0.4 |
+| `graphql-key-transformer` | 3.2.80 |
+| `graphql-language-service` | 5.5.2 |
+| `graphql-language-service-interface` | 2.10.2 |
+| `graphql-language-service-parser` | 1.10.4 |
+| `graphql-language-service-types` | latest |
+| `graphql-language-service-utils` | 2.7.1 |
+| `graphql-let` | 0.18.6 |
+| `graphql-list-fields` | latest |
+| `graphql-mapping-template` | 5.0.2 |
+| `@graphql-mesh/cache-cfw-kv` | 0.105.37 |
+| `@graphql-mesh/cache-inmemory-lru` | 0.8.38 |
+| `@graphql-mesh/cache-localforage` | latest |
+| `@graphql-mesh/cache-redis` | latest |
+| `@graphql-mesh/cache-upstash-redis` | 0.1.33 |
+| `@graphql-mesh/cli` | 0.100.53 |
+| `@graphql-mesh/compose-cli` | 1.5.33 |
+| `@graphql-mesh/config` | latest |
+| `@graphql-mesh/cross-helpers` | 0.4.14 |
+| `@graphql-mesh/fusion-composition` | 0.8.49 |
+| `@graphql-mesh/fusion-runtime` | 1.10.9 |
+| `@graphql-mesh/graphql` | 0.104.40 |
+| `@graphql-mesh/grpc` | latest |
+| `@graphql-mesh/hmac-upstream-signature` | 2.0.12 |
+| `@graphql-mesh/http` | latest |
+| `@graphql-mesh/include` | 0.3.40 |
+| `@graphql-mesh/json-schema` | latest |
+| `@graphql-mesh/merger-bare` | 0.105.39 |
+| `@graphql-mesh/merger-federation` | 0.102.11 |
+| `@graphql-mesh/merger-stitching` | 0.105.39 |
+| `@graphql-mesh/mongoose` | 0.104.38 |
+| `@graphql-mesh/neo4j` | 0.107.41 |
+| `@graphql-mesh/odata` | 0.106.46 |
+| `@graphql-mesh/openapi` | 0.109.54 |
+| `@graphql-mesh/plugin-http-cache` | 0.105.39 |
+| `@graphql-mesh/plugin-jit` | 0.2.38 |
+| `@graphql-mesh/plugin-jwt-auth` | 2.0.11 |
+| `@graphql-mesh/plugin-live-query` | 0.104.39 |
+| `@graphql-mesh/plugin-mock` | 0.105.39 |
+| `@graphql-mesh/plugin-opentelemetry` | latest |
+| `@graphql-mesh/plugin-prometheus` | 2.1.51 |
+| `@graphql-mesh/plugin-rate-limit` | 0.106.16 |
+| `@graphql-mesh/plugin-response-cache` | latest |
+| `@graphql-mesh/plugin-snapshot` | 0.104.38 |
+| `@graphql-mesh/postgraphile` | 0.104.40 |
+| `@graphql-mesh/raml` | 0.109.43 |
+| `@graphql-mesh/runtime` | latest |
+| `@graphql-mesh/serve-cli` | 1.4.0 |
+| `@graphql-mesh/soap` | 0.107.47 |
+| `@graphql-mesh/store` | 0.104.39 |
+| `@graphql-mesh/string-interpolation` | 0.5.17 |
+| `@graphql-mesh/thrift` | 0.106.41 |
+| `@graphql-mesh/transform-cache` | 0.105.38 |
+| `@graphql-mesh/transform-federation` | 0.104.38 |
+| `@graphql-mesh/transform-filter-schema` | 0.104.38 |
+| `@graphql-mesh/transform-naming-convention` | 0.105.38 |
+| `@graphql-mesh/transform-prefix` | 0.105.38 |
+| `@graphql-mesh/transform-rename` | 0.105.38 |
+| `@graphql-mesh/transform-resolvers-composition` | 0.104.37 |
+| `@graphql-mesh/transform-type-merging` | 0.104.37 |
+| `@graphql-mesh/transport-common` | 1.0.17 |
+| `@graphql-mesh/transport-grpc` | latest |
+| `@graphql-mesh/transport-http` | latest |
+| `@graphql-mesh/transport-http-callback` | 1.0.21 |
+| `@graphql-mesh/transport-rest` | 0.9.40 |
+| `@graphql-mesh/transport-ws` | 2.0.21 |
+| `@graphql-mesh/types` | 0.104.29 |
+| `@graphql-mesh/utils` | 0.104.37 |
+| `graphql-middleware` | 6.1.35 |
+| `graphql-mocks` | latest |
+| `graphql-modules` | 3.1.2 |
+| `@graphql-modules/core` | 0.7.17 |
+| `@graphql-modules/di` | 0.7.17 |
+| `graphql-no-alias` | 3.0.3 |
+| `graphql-paper` | 0.6.0 |
+| `graphql-parse-resolve-info` | 4.14.1 |
+| `graphql-playground-html` | 1.6.30 |
+| `graphql-playground-middleware-express` | 1.7.23 |
+| `graphql-playground-middleware-koa` | latest |
+| `graphql-playground-middleware-lambda` | 1.7.24 |
+| `graphql-query-complexity` | latest |
+| `graphql-query-compress` | 1.2.4 |
+| `graphql-rate-limit` | latest |
+| `graphql-rate-limit-directive` | latest |
+| `graphql-redis-subscriptions` | 2.7.0 |
+| `graphql-relational-schema-transformer` | latest |
+| `graphql-relay` | 0.10.2 |
+| `graphql-request` | 7.4.0 |
+| `graphql-ruby-client` | latest |
+| `graphql-scalars` | 1.25.0 |
+| `graphql-schema-linter` | latest |
+| `graphql-schema-utilities` | 1.1.8 |
+| `graphql-sse` | 2.6.0 |
+| `graphql-subscriptions` | 3.0.0 |
+| `graphql-subscriptions-client` | 0.16.4 |
+| `graphql-tag` | latest |
+| `graphql-tag-pluck` | 0.8.7 |
+| `graphql-tool-utilities` | 3.1.1 |
+| `graphql-toolkit` | latest |
+| `@graphql-toolkit/code-file-loader` | latest |
+| `@graphql-toolkit/common` | 0.10.7 |
+| `@graphql-toolkit/core` | latest |
+| `@graphql-toolkit/file-loading` | 0.10.7 |
+| `@graphql-toolkit/git-loader` | 0.10.7 |
+| `@graphql-toolkit/github-loader` | 0.10.7 |
+| `@graphql-toolkit/graphql-file-loader` | latest |
+| `@graphql-toolkit/graphql-tag-pluck` | latest |
+| `@graphql-toolkit/json-file-loader` | latest |
+| `@graphql-toolkit/relay-operation-optimizer` | 0.10.7 |
+| `@graphql-toolkit/schema-merging` | 0.10.7 |
+| `@graphql-toolkit/url-loader` | latest |
+| `graphql-tools` | 9.0.30 |
+| `graphql-tools-fork` | 9.0.1 |
+| `@graphql-tools/apollo-engine-loader` | latest |
+| `@graphql-tools/batch-delegate` | latest |
+| `@graphql-tools/batch-execute` | latest |
+| `@graphql-tools/code-file-loader` | latest |
+| `@graphql-tools/delegate` | latest |
+| `@graphql-tools/documents` | latest |
+| `@graphql-tools/executor` | latest |
+| `@graphql-tools/executor-common` | latest |
+| `@graphql-tools/executor-graphql-ws` | latest |
+| `@graphql-tools/executor-http` | latest |
+| `@graphql-tools/executor-legacy-ws` | latest |
+| `@graphql-tools/federation` | 4.4.8 |
+| `@graphql-tools/git-loader` | latest |
+| `@graphql-tools/github-loader` | latest |
+| `@graphql-tools/graphql-file-loader` | latest |
+| `@graphql-tools/graphql-tag-pluck` | latest |
+| `@graphql-tools/import` | latest |
+| `@graphql-tools/jest-transform` | 2.0.1 |
+| `@graphql-tools/json-file-loader` | latest |
+| `@graphql-tools/links` | 10.0.10 |
+| `@graphql-tools/load` | latest |
+| `@graphql-tools/load-files` | latest |
+| `@graphql-tools/merge` | latest |
+| `@graphql-tools/mock` | 9.1.8 |
+| `@graphql-tools/module-loader` | latest |
+| `@graphql-tools/optimize` | latest |
+| `@graphql-tools/prisma-loader` | latest |
+| `@graphql-tools/relay-operation-optimizer` | latest |
+| `@graphql-tools/resolvers-composition` | latest |
+| `@graphql-tools/schema` | latest |
+| `@graphql-tools/stitch` | 10.2.0 |
+| `@graphql-tools/stitching-directives` | 4.0.24 |
+| `@graphql-tools/url-loader` | latest |
+| `@graphql-tools/utils` | latest |
+| `@graphql-tools/webpack-loader` | 7.0.0 |
+| `@graphql-tools/webpack-loader-runtime` | 7.0.0 |
+| `@graphql-tools/wrap` | latest |
+| `graphql-transformer-common` | latest |
+| `graphql-transformer-core` | latest |
+| `graphql-type-json` | 0.3.2 |
+| `graphql-type-long` | 0.1.1 |
+| `graphql-typed` | latest |
+| `@graphql-typed-document-node/core` | latest |
+| `graphql-upload` | latest |
+| `graphql-upload-minimal` | latest |
+| `graphql-upload-ts` | latest |
+| `graphql-validation-complexity` | 0.4.2 |
+| `graphql-voyager` | latest |
+| `graphql-ws` | 6.2.0 |
+| `graphql-yoga` | 5.21.2 |
+| `@graphql-yoga/common` | latest |
+| `@graphql-yoga/graphiql` | 4.4.4 |
+| `@graphql-yoga/logger` | 2.0.1 |
+| `@graphql-yoga/nestjs` | latest |
+| `@graphql-yoga/node` | latest |
+| `@graphql-yoga/plugin-apollo-inline-trace` | latest |
+| `@graphql-yoga/plugin-apollo-usage-report` | 0.16.2 |
+| `@graphql-yoga/plugin-csrf-prevention` | latest |
+| `@graphql-yoga/plugin-defer-stream` | latest |
+| `@graphql-yoga/plugin-disable-introspection` | latest |
+| `@graphql-yoga/plugin-graphql-sse` | 3.21.2 |
+| `@graphql-yoga/plugin-jwt` | 3.15.2 |
+| `@graphql-yoga/plugin-persisted-operations` | latest |
+| `@graphql-yoga/plugin-prometheus` | latest |
+| `@graphql-yoga/plugin-response-cache` | latest |
+| `@graphql-yoga/redis-event-target` | 3.0.3 |
+| `@graphql-yoga/render-graphiql` | 5.21.2 |
+| `@graphql-yoga/subscription` | 5.0.5 |
+| `@graphql-yoga/typed-event-target` | 3.0.2 |
+| `graphql-zeus` | 7.2.1 |
+| `graphql-zeus-core` | 7.2.1 |
+| `graphql.macro` | latest |
+| `graphqurl` | 2.0.0 |
+| `graphre` | 0.1.3 |
+| `graphviz-mit` | 0.0.9 |
+| `graphviz-react` | 1.2.5 |
+| `grapoi` | 1.2.0 |
+| `gravatar` | latest |
+| `gravatar-url` | 4.0.2 |
+| `gray-matter` | 4.0.3 |
+| `gray-percentage` | 2.0.0 |
+| `graylog2` | 0.2.1 |
+| `greedy-interval-packer` | latest |
+| `greenlock` | 2.8.9 |
+| `greenlock-store-fs` | 3.2.2 |
+| `gremlin` | latest |
+| `grid-index` | latest |
+| `grid-layout-plus` | 1.1.1 |
+| `grid-template-parser` | 0.3.2 |
+| `gridfs-stream` | 1.1.1 |
+| `gridicons` | 3.4.3 |
+| `gridjs` | latest |
+| `gridplus-sdk` | latest |
+| `gridstack` | 12.6.0 |
+| `@griffel/core` | latest |
+| `@griffel/react` | 1.7.6 |
+| `@griffel/style-types` | 1.4.2 |
+| `grizzly` | 6.1.0 |
+| `grommet` | latest |
+| `grommet-icons` | latest |
+| `grommet-styles` | 0.2.0 |
+| `groq` | 6.5.0 |
+| `groq-js` | 1.30.3 |
+| `groq-sdk` | latest |
+| `groqd` | 1.7.1 |
+| `group-args` | latest |
+| `group-array` | 1.0.0 |
+| `grouped-queue` | 2.1.0 |
+| `growl` | 1.10.5 |
+| `growly` | 1.3.0 |
+| `@growthbook/growthbook` | latest |
+| `@growthbook/growthbook-react` | 1.6.5 |
+| `grpc-caller` | 0.14.0 |
+| `grpc-create-metadata` | 4.0.1 |
+| `grpc-gcp` | 1.1.1 |
+| `grpc-health-check` | latest |
+| `grpc-inspect` | 0.6.0 |
+| `grpc-js-reflection-client` | 1.4.1 |
+| `grpc-reflection-js` | latest |
+| `@grpc/grpc-js` | latest |
+| `@grpc/proto-loader` | latest |
+| `@grpc/reflection` | 1.0.4 |
+| `grpc_tools_node_protoc_ts` | 5.3.3 |
+| `grunt` | 1.6.2 |
+| `grunt-angular-templates` | latest |
+| `grunt-autoprefixer` | latest |
+| `grunt-available-tasks` | latest |
+| `grunt-babel` | latest |
+| `grunt-banner` | latest |
+| `grunt-bower-task` | 0.6.2 |
+| `grunt-browser-sync` | 2.2.0 |
+| `grunt-browserify` | latest |
+| `grunt-bump` | 0.8.0 |
+| `grunt-cli` | 1.5.0 |
+| `grunt-compare-size` | 0.4.2 |
+| `grunt-concurrent` | 3.0.0 |
+| `grunt-contrib-clean` | latest |
+| `grunt-contrib-coffee` | latest |
+| `grunt-contrib-compass` | 1.1.1 |
+| `grunt-contrib-compress` | 2.0.0 |
+| `grunt-contrib-concat` | 2.1.0 |
+| `grunt-contrib-connect` | 5.0.1 |
+| `grunt-contrib-copy` | latest |
+| `grunt-contrib-csslint` | 2.0.0 |
+| `grunt-contrib-cssmin` | 5.0.0 |
+| `grunt-contrib-handlebars` | 3.0.0 |
+| `grunt-contrib-htmlmin` | latest |
+| `grunt-contrib-imagemin` | latest |
+| `grunt-contrib-jade` | 1.0.0 |
+| `grunt-contrib-jasmine` | latest |
+| `grunt-contrib-jshint` | 3.2.0 |
+| `grunt-contrib-jst` | 2.0.0 |
+| `grunt-contrib-less` | 3.0.0 |
+| `grunt-contrib-nodeunit` | latest |
+| `grunt-contrib-qunit` | latest |
+| `grunt-contrib-requirejs` | 1.0.0 |
+| `grunt-contrib-sass` | latest |
+| `grunt-contrib-symlink` | 1.0.0 |
+| `grunt-contrib-uglify` | latest |
+| `grunt-contrib-watch` | latest |
+| `grunt-env` | latest |
+| `grunt-eslint` | 26.0.0 |
+| `grunt-exec` | 3.0.0 |
+| `grunt-express-server` | 0.5.4 |
+| `grunt-file-append` | 0.0.7 |
+| `grunt-filerev` | 2.3.1 |
+| `grunt-git` | 1.1.1 |
+| `grunt-git-authors` | 3.2.0 |
+| `grunt-html2js` | 0.9.0 |
+| `grunt-jscs` | latest |
+| `grunt-jsdoc` | 2.4.1 |
+| `grunt-jsonlint` | 3.0.0 |
+| `grunt-karma` | latest |
+| `grunt-known-options` | 2.0.0 |
+| `grunt-legacy-log` | 3.0.1 |
+| `grunt-legacy-log-utils` | 2.1.3 |
+| `grunt-legacy-util` | 2.0.2 |
+| `grunt-lib-contrib` | latest |
+| `grunt-lib-phantomjs` | latest |
+| `grunt-mkdir` | latest |
+| `grunt-mocha-istanbul` | 5.0.2 |
+| `grunt-mocha-test` | latest |
+| `grunt-newer` | latest |
+| `grunt-ng-annotate` | latest |
+| `grunt-notify` | 0.4.5 |
+| `grunt-openui5` | 0.18.4 |
+| `grunt-patch-wordpress` | 4.0.0 |
+| `grunt-peg` | latest |
+| `grunt-postcss` | latest |
+| `grunt-replace` | latest |
+| `grunt-replace-lts` | 1.1.0 |
+| `grunt-retro` | 0.7.0 |
+| `grunt-rollup` | latest |
+| `grunt-rtlcss` | 2.0.2 |
+| `grunt-run` | 0.8.1 |
+| `grunt-sails-linker` | 1.0.4 |
+| `grunt-sass` | 4.1.0 |
+| `grunt-shell` | latest |
+| `grunt-string-replace` | 1.3.3 |
+| `grunt-svgmin` | 7.0.0 |
+| `grunt-svgstore` | 2.0.0 |
+| `grunt-sync` | 0.8.2 |
+| `grunt-template` | 1.0.0 |
+| `grunt-terser` | 2.0.0 |
+| `grunt-text-replace` | latest |
+| `grunt-ts` | 6.0.0-beta.22 |
+| `grunt-usemin` | latest |
+| `grunt-webpack` | 8.0.0 |
+| `grunt-wiredep` | 3.0.1 |
+| `gruntfile-editor` | 1.2.1 |
+| `gry` | latest |
+| `gsap` | 3.15.0 |
+| `@gsap/react` | 2.1.2 |
+| `gtag` | 1.0.1 |
+| `gtin` | 1.0.2 |
+| `@gtm-support/core` | 3.0.1 |
+| `@gtm-support/vue-gtm` | 3.2.0 |
+| `@gtm-support/vue2-gtm` | 2.0.0 |
+| `gtoken` | latest |
+| `gts` | 7.0.0 |
+| `guacamole-common-js` | 1.5.0 |
+| `@guardian/eslint-config` | 16.0.0 |
+| `@guardian/eslint-config-typescript` | 12.0.0 |
+| `gubu` | 9.0.0 |
+| `gud` | latest |
+| `guess-image-layout` | 0.1.0 |
+| `guess-json-indent` | latest |
+| `guess-parser` | 0.4.22 |
+| `guess-terminal` | 1.0.0 |
+| `guid` | 0.0.12 |
+| `guid-typescript` | latest |
+| `@guidepup/virtual-screen-reader` | 0.32.1 |
+| `gulp` | latest |
+| `gulp-angular-filesort` | 1.2.1 |
+| `gulp-angular-templatecache` | 3.0.1 |
+| `gulp-append-prepend` | 1.0.9 |
+| `gulp-autoprefixer` | 10.0.0 |
+| `gulp-awspublish` | latest |
+| `gulp-azure-storage` | 0.12.1 |
+| `gulp-babel` | 8.1.0 |
+| `gulp-batch` | 1.0.5 |
+| `gulp-bom` | 5.0.0 |
+| `gulp-brotli` | 3.0.0 |
+| `gulp-buffer` | 0.0.2 |
+| `gulp-bump` | latest |
+| `gulp-cache` | 1.1.3 |
+| `gulp-cached` | latest |
+| `gulp-changed` | latest |
+| `gulp-cheerio` | 1.0.0 |
+| `gulp-chmod` | latest |
+| `gulp-choose-files` | 2.0.0 |
+| `gulp-clean` | 0.4.0 |
+| `gulp-clean-css` | 4.3.0 |
+| `gulp-cli` | latest |
+| `gulp-clone` | latest |
+| `gulp-concat` | latest |
+| `gulp-concat-css` | latest |
+| `gulp-connect` | latest |
+| `gulp-consolidate` | 0.2.0 |
+| `gulp-conventional-changelog` | 5.0.0 |
+| `gulp-copy` | latest |
+| `gulp-cssnano` | latest |
+| `gulp-csso` | latest |
+| `gulp-dart-sass` | latest |
+| `gulp-data` | 1.3.1 |
+| `gulp-debug` | latest |
+| `gulp-decompress` | latest |
+| `gulp-dedupe` | 0.0.2 |
+| `gulp-esbuild` | 0.15.0 |
+| `gulp-eslint` | 6.0.0 |
+| `gulp-eslint-new` | 2.6.2 |
+| `gulp-exclude-gitignore` | latest |
+| `gulp-exec` | 5.0.0 |
+| `gulp-execa` | 8.0.1 |
+| `gulp-file` | latest |
+| `gulp-file-include` | 2.3.0 |
+| `gulp-filter` | 10.0.0 |
+| `gulp-flatmap` | latest |
+| `gulp-flatten` | 0.4.0 |
+| `gulp-footer` | 2.1.0 |
+| `gulp-format-md` | latest |
+| `gulp-git` | 2.11.0 |
+| `gulp-gunzip` | 1.1.0 |
+| `gulp-gzip` | 1.4.2 |
+| `gulp-header` | latest |
+| `gulp-help` | 1.6.1 |
+| `gulp-html-replace` | 1.6.2 |
+| `gulp-htmlmin` | 5.0.1 |
+| `gulp-iconfont` | latest |
+| `gulp-if` | latest |
+| `gulp-ignore` | 3.0.0 |
+| `gulp-imagemin` | latest |
+| `gulp-inject` | 5.0.5 |
+| `gulp-inject-string` | 1.1.2 |
+| `gulp-insert` | latest |
+| `gulp-install` | 1.1.0 |
+| `gulp-istanbul` | latest |
+| `gulp-jasmine` | 4.0.0 |
+| `gulp-js-escape` | 1.0.1 |
+| `gulp-jscs` | 4.1.0 |
+| `gulp-jshint` | latest |
+| `gulp-json-editor` | latest |
+| `gulp-less` | 5.0.0 |
+| `gulp-live-server` | 0.0.31 |
+| `gulp-livereload` | 4.0.2 |
+| `gulp-load-plugins` | 2.0.8 |
+| `gulp-match` | latest |
+| `gulp-merge-json` | latest |
+| `gulp-minify` | latest |
+| `gulp-minify-css` | latest |
+| `gulp-minify-html` | 1.0.6 |
+| `gulp-mocha` | latest |
+| `gulp-multi-process` | 1.4.0 |
+| `gulp-mustache` | 5.0.0 |
+| `gulp-newer` | latest |
+| `gulp-ng-annotate` | latest |
+| `gulp-nodemon` | latest |
+| `gulp-notify` | latest |
+| `gulp-open` | 3.0.1 |
+| `gulp-order` | 1.2.0 |
+| `gulp-plugin-extras` | latest |
+| `gulp-plumber` | 1.2.1 |
+| `gulp-postcss` | 10.0.0 |
+| `gulp-prettier` | latest |
+| `gulp-print` | latest |
+| `gulp-protractor` | 4.1.1 |
+| `gulp-pug` | 5.0.0 |
+| `gulp-rename` | 2.1.0 |
+| `gulp-replace` | latest |
+| `gulp-reporter` | 2.10.0 |
+| `gulp-rev` | 12.0.0 |
+| `gulp-rev-all` | 5.1.0 |
+| `gulp-rev-replace` | latest |
+| `gulp-rimraf` | 1.0.0 |
+| `gulp-rtlcss` | latest |
+| `gulp-run` | 1.7.1 |
+| `gulp-run-command` | 0.0.10 |
+| `gulp-sass` | latest |
+| `gulp-sass-glob` | 1.1.0 |
+| `gulp-sass-lint` | 1.4.0 |
+| `gulp-sequence` | 1.0.0 |
+| `gulp-shell` | 0.8.0 |
+| `gulp-size` | latest |
+| `gulp-sort` | 2.0.0 |
+| `gulp-sourcemaps` | 3.0.0 |
+| `@gulp-sourcemaps/identity-map` | latest |
+| `@gulp-sourcemaps/map-sources` | 1.0.0 |
+| `gulp-spawn` | latest |
+| `gulp-string-replace` | 1.1.2 |
+| `gulp-strip-code` | latest |
+| `gulp-strip-comments` | 2.6.0 |
+| `gulp-stylelint` | 13.0.0 |
+| `gulp-stylus` | 3.0.1 |
+| `gulp-svg-sprite` | latest |
+| `gulp-svg2ttf` | latest |
+| `gulp-svgicons2svgfont` | latest |
+| `gulp-svgmin` | 4.1.0 |
+| `gulp-svgstore` | latest |
+| `gulp-symdest` | 1.3.0 |
+| `gulp-tag-version` | 1.3.1 |
+| `gulp-tap` | latest |
+| `gulp-template` | 6.1.0 |
+| `gulp-terser` | 2.1.0 |
+| `gulp-transform` | 3.0.5 |
+| `gulp-tslint` | latest |
+| `gulp-ttf2eot` | latest |
+| `gulp-ttf2woff` | latest |
+| `gulp-ttf2woff2` | latest |
+| `gulp-uglify` | latest |
+| `gulp-uglifycss` | 1.1.0 |
+| `gulp-untar` | 0.0.8 |
+| `gulp-useref` | latest |
+| `gulp-util` | 3.0.8 |
+| `gulp-vinyl-zip` | latest |
+| `gulp-watch` | 5.0.1 |
+| `gulp-webserver` | 0.9.1 |
+| `gulp-wrap` | latest |
+| `gulp-zip` | 6.1.0 |
+| `gulp.spritesmith` | 6.13.1 |
+| `gulp4-run-sequence` | 1.0.2 |
+| `gulpclass` | 0.2.0 |
+| `@gulpjs/messages` | latest |
+| `@gulpjs/to-absolute-glob` | 4.0.0 |
+| `gulplog` | latest |
+| `gunzip-file` | 0.1.1 |
+| `gunzip-maybe` | latest |
+| `@guolao/vue-monaco-editor` | 1.6.0 |
+| `@gusmano/reext` | latest |
+| `@gustavnikolaj/async-main-wrap` | 4.0.0 |
+| `@gwhitney/detect-indent` | latest |
+| `gyp-parser` | 1.0.4 |
+| `gzip-js` | latest |
+| `gzip-size` | latest |
+| `gzip-size-cli` | 5.1.0 |
+| `gzipme` | 1.0.0 |
+| `gzipper` | latest |

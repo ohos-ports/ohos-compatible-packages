@@ -1,1169 +1,1121 @@
-# 字母 J 开头的兼容包（1163 个）
+# 字母 J 开头的兼容包（1115 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `j` | 1.0.0 | ✅ |
-| `j2m` | 1.1.0 | ✅ |
-| `@jaames/iro` | latest | ✅ |
-| `jabber` | 1.5.3 | ✅ |
-| `@jackfranklin/test-data-bot` | latest | ✅ |
-| `jackpot` | 0.0.6 | ✅ |
-| `jackspeak` | latest | ✅ |
-| `jacoco-parse` | 2.0.1 | ✅ |
-| `jade` | 1.11.0 | ✅ |
-| `jade-loader` | latest | ✅ |
-| `jaeger-client` | 3.19.0 | ✅ |
-| `jail-monkey` | 3.0.0 | ✅ |
-| `jake` | latest | ✅ |
-| `@jakub.knejzlik/ts-query` | 0.14.1 | ✅ |
-| `jalaali-js` | latest | ✅ |
-| `jalali-plugin-dayjs` | latest | ✅ |
-| `@jam.dev/sdk` | 1.0.1 | ✅ |
-| `@jambit/eslint-plugin-typed-redux-saga` | 0.4.0 | ✅ |
-| `@jamescoyle/vue-icon` | 0.1.2 | ✅ |
-| `@japa/api-client` | latest | ✅ |
-| `@japa/assert` | latest | ✅ |
-| `@japa/core` | latest | ✅ |
-| `@japa/errors-printer` | latest | ✅ |
-| `@japa/plugin-adonisjs` | latest | ✅ |
-| `@japa/runner` | latest | ✅ |
-| `@japa/spec-reporter` | 1.3.3 | ✅ |
-| `japanese-holidays` | 1.0.10 | ✅ |
-| `japanese-numerals-to-number` | latest | ✅ |
-| `jarallax` | 3.0.1 | ✅ |
-| `jarle` | 3.4.0 | ✅ |
-| `jaro-winkler` | latest | ✅ |
-| `jasmine` | latest | ✅ |
-| `jasmine-ajax` | 5.0.0 | ✅ |
-| `jasmine-allure-reporter` | 1.0.2 | ✅ |
-| `jasmine-auto-spies` | 8.0.1 | ✅ |
-| `jasmine-browser-runner` | latest | ✅ |
-| `jasmine-check` | 1.0.0-rc.0 | ✅ |
-| `jasmine-console-reporter` | 3.1.0 | ✅ |
-| `jasmine-core` | 6.3.0 | ✅ |
-| `jasmine-data-provider` | 2.2.0 | ✅ |
-| `jasmine-diff` | 0.1.3 | ✅ |
-| `jasmine-expect` | latest | ✅ |
-| `jasmine-growl-reporter` | latest | ✅ |
-| `jasmine-jquery` | latest | ✅ |
-| `jasmine-marbles` | 0.9.2 | ✅ |
-| `jasmine-node` | latest | ✅ |
-| `jasmine-reporters` | 2.5.2 | ✅ |
-| `jasmine-spec-reporter` | 7.0.0 | ✅ |
-| `jasmine-terminal-reporter` | 1.0.3 | ✅ |
-| `jasmine-ts` | 0.4.0 | ✅ |
-| `jasminewd2` | 2.2.0 | ✅ |
-| `java-caller` | 5.0.0 | ✅ |
-| `java-invoke-local` | latest | ✅ |
-| `java-lint` | 0.3.0 | ✅ |
-| `java-parser` | 3.0.1 | ✅ |
-| `java-properties` | latest | ✅ |
-| `javascript-detect-element-resize` | 0.5.3 | ✅ |
-| `javascript-lp-solver` | latest | ✅ |
-| `javascript-natural-sort` | latest | ✅ |
-| `javascript-obfuscator` | 5.5.0 | ✅ |
-| `@javascript-obfuscator/escodegen` | 2.4.2 | ✅ |
-| `@javascript-obfuscator/estraverse` | 5.4.0 | ✅ |
-| `javascript-state-machine` | 3.1.0 | ✅ |
-| `javascript-stringify` | latest | ✅ |
-| `javy` | 0.1.2 | ✅ |
-| `jay-peg` | 1.1.1 | ✅ |
-| `jayson` | 4.3.0 | ✅ |
-| `jazelle` | 0.0.0-standalone.105 | ✅ |
-| `jclass` | 1.2.1 | ✅ |
-| `@jclem/logfmt2` | latest | ✅ |
-| `jdataview` | 2.5.0 | ✅ |
-| `jdenticon` | 3.3.0 | ✅ |
-| `jdk-utils` | 0.7.0 | ✅ |
-| `jed` | 1.1.1 | ✅ |
-| `@jedmao/location` | 3.0.0 | ✅ |
-| `jeep-sqlite` | 2.8.0 | ✅ |
-| `jenkins` | 1.1.0 | ✅ |
-| `jenkins-mocha` | 11.0.0 | ✅ |
-| `@jercle/yargonaut` | 1.1.5 | ✅ |
-| `jerrypick` | 1.1.2 | ✅ |
-| `jessie.js` | latest | ✅ |
-| `jessy` | 5.0.1 | ✅ |
-| `jest-allure` | latest | ✅ |
-| `jest-allure2-reporter` | 2.3.0 | ✅ |
-| `jest-auto-spies` | 3.0.1 | ✅ |
-| `jest-axe` | 11.0.0 | ✅ |
-| `jest-bench` | 29.7.1 | ✅ |
-| `jest-canvas-mock` | latest | ✅ |
-| `jest-chain` | latest | ✅ |
-| `jest-chain-transform` | 0.0.8 | ✅ |
-| `jest-changed-files` | latest | ✅ |
-| `jest-chrome` | 0.8.0 | ✅ |
-| `jest-circus` | latest | ✅ |
-| `jest-cli` | latest | ✅ |
-| `jest-config` | latest | ✅ |
-| `jest-coverage-badges` | latest | ✅ |
-| `jest-coverage-thresholds-bumper` | 1.1.0 | ✅ |
-| `jest-create-mock-instance` | latest | ✅ |
-| `jest-createspyobj` | 2.0.0 | ✅ |
-| `jest-css-modules` | 2.1.0 | ✅ |
-| `jest-css-modules-transform` | 4.4.2 | ✅ |
-| `jest-ctrf-json-reporter` | latest | ✅ |
-| `jest-cucumber` | 4.5.0 | ✅ |
-| `jest-date` | 1.1.6 | ✅ |
-| `jest-date-mock` | 1.0.10 | ✅ |
-| `jest-dev-server` | latest | ✅ |
-| `jest-diff` | latest | ✅ |
-| `jest-docblock` | latest | ✅ |
-| `jest-dom` | 4.0.0 | ✅ |
-| `jest-dynalite` | 3.6.1 | ✅ |
-| `jest-each` | latest | ✅ |
-| `jest-editor-support` | latest | ✅ |
-| `jest-emotion` | 11.0.0 | ✅ |
-| `jest-environment-emit` | latest | ✅ |
-| `jest-environment-enzyme` | 7.1.2 | ✅ |
-| `jest-environment-jsdom` | latest | ✅ |
-| `jest-environment-jsdom-fifteen` | 1.0.2 | ✅ |
-| `jest-environment-jsdom-fourteen` | 1.0.1 | ✅ |
-| `jest-environment-jsdom-global` | 4.0.0 | ✅ |
-| `jest-environment-jsdom-sixteen` | 2.0.0 | ✅ |
-| `jest-environment-miniflare` | 2.14.4 | ✅ |
-| `jest-environment-node` | latest | ✅ |
-| `jest-environment-node-single-context` | 29.4.0 | ✅ |
-| `jest-environment-puppeteer` | 11.0.0 | ✅ |
-| `jest-environment-steps` | 1.1.1 | ✅ |
-| `jest-enzyme` | 7.1.2 | ✅ |
-| `jest-esbuild` | 0.4.0 | ✅ |
-| `jest-esm-transformer` | latest | ✅ |
-| `jest-expect-message` | latest | ✅ |
-| `jest-express` | latest | ✅ |
-| `jest-extended` | 7.0.0 | ✅ |
-| `jest-fail-on-console` | latest | ✅ |
-| `jest-fetch-mock` | 4.2.0 | ✅ |
-| `jest-file-exists` | latest | ✅ |
-| `jest-file-loader` | 1.0.3 | ✅ |
-| `jest-file-snapshot` | latest | ✅ |
-| `jest-fixed-jsdom` | latest | ✅ |
-| `jest-get-type` | latest | ✅ |
-| `jest-github-actions-reporter` | 1.0.3 | ✅ |
-| `jest-google-maps-mock` | 1.0.7 | ✅ |
-| `jest-haste-map` | latest | ✅ |
-| `jest-html-loader` | 1.0.0 | ✅ |
-| `jest-html-reporter` | latest | ✅ |
-| `jest-html-reporters` | 3.1.7 | ✅ |
-| `jest-image-snapshot` | 6.5.2 | ✅ |
-| `jest-immutable-matchers` | 3.0.0 | ✅ |
-| `jest-in-case` | latest | ✅ |
-| `jest-it-up` | 4.0.1 | ✅ |
-| `jest-jasmine2` | latest | ✅ |
-| `jest-jquery-matchers` | 2.1.1 | ✅ |
-| `jest-json` | latest | ✅ |
-| `jest-json-reporter` | latest | ✅ |
-| `jest-json-schema` | 6.1.0 | ✅ |
-| `jest-junit` | latest | ✅ |
-| `jest-junit-reporter` | 1.1.0 | ✅ |
-| `jest-launchdarkly-mock` | 2.2.1 | ✅ |
-| `jest-leak-detector` | latest | ✅ |
-| `jest-light-runner` | 0.8.1 | ✅ |
-| `jest-localstorage-mock` | latest | ✅ |
-| `jest-location-mock` | 4.0.1 | ✅ |
-| `jest-marbles` | latest | ✅ |
-| `jest-markdown-expand-reporter` | 0.1.2-beta | ✅ |
-| `jest-matcher-deep-close-to` | 3.0.2 | ✅ |
-| `jest-matcher-specific-error` | 1.0.0 | ✅ |
-| `jest-matcher-utils` | latest | ✅ |
-| `jest-matchers` | 20.0.3 | ✅ |
-| `jest-matchmedia-mock` | 1.1.0 | ✅ |
-| `jest-message-util` | latest | ✅ |
-| `jest-metadata` | 1.6.0 | ✅ |
-| `jest-mock` | latest | ✅ |
-| `jest-mock-axios` | 4.9.0 | ✅ |
-| `jest-mock-console` | 2.0.0 | ✅ |
-| `jest-mock-extended` | 4.0.1 | ✅ |
-| `jest-mock-promise` | 2.0.2 | ✅ |
-| `jest-mock-random` | 1.1.1 | ✅ |
-| `jest-mock-server` | 0.1.0 | ✅ |
-| `jest-mock-vscode` | latest | ✅ |
-| `@jest-mock/express` | 3.0.0 | ✅ |
-| `jest-monocart-coverage` | latest | ✅ |
-| `jest-next-dynamic` | 1.0.2 | ✅ |
-| `jest-node-exports-resolver` | 1.1.6 | ✅ |
-| `jest-node-http` | latest | ✅ |
-| `jest-offline` | 1.0.1 | ✅ |
-| `jest-openapi` | latest | ✅ |
-| `jest-pact` | 0.13.0 | ✅ |
-| `@jest-performance-reporter/core` | 2.1.3 | ✅ |
-| `jest-performance-testing` | 1.0.0 | ✅ |
-| `jest-playwright-preset` | latest | ✅ |
-| `jest-plugin-context` | latest | ✅ |
-| `jest-pnp-resolver` | latest | ✅ |
-| `jest-preset-angular` | 17.0.0 | ✅ |
-| `jest-preset-preact` | 4.1.1 | ✅ |
-| `jest-preset-stylelint` | latest | ✅ |
-| `jest-preview` | 0.3.3 | ✅ |
-| `jest-process-manager` | latest | ✅ |
-| `jest-progress-bar-reporter` | 1.0.25 | ✅ |
-| `jest-prop-type-error` | 1.1.0 | ✅ |
-| `jest-puppeteer` | 11.0.0 | ✅ |
-| `jest-raw-loader` | 1.0.1 | ✅ |
-| `jest-react-hooks-shallow` | latest | ✅ |
-| `jest-react-native` | 18.0.0 | ✅ |
-| `jest-regex-util` | latest | ✅ |
-| `jest-resolve` | latest | ✅ |
-| `jest-resolve-dependencies` | latest | ✅ |
-| `jest-runner` | latest | ✅ |
-| `jest-runner-eslint` | 2.3.0 | ✅ |
-| `jest-runner-groups` | 2.2.0 | ✅ |
-| `jest-runner-tsd` | 6.0.0 | ✅ |
-| `jest-runtime` | latest | ✅ |
-| `jest-scss-transform` | 1.0.4 | ✅ |
-| `jest-sentry-environment` | 3.0.0 | ✅ |
-| `jest-serial-runner` | 1.2.2 | ✅ |
-| `jest-serializer` | latest | ✅ |
-| `jest-serializer-ansi-escapes` | 5.0.0 | ✅ |
-| `jest-serializer-html` | 7.1.0 | ✅ |
-| `jest-serializer-path` | latest | ✅ |
-| `jest-serializer-vue` | latest | ✅ |
-| `jest-serializer-vue-tjw` | 4.0.0 | ✅ |
-| `jest-silent-reporter` | 0.6.0 | ✅ |
-| `jest-simple-dot-reporter` | 1.0.5 | ✅ |
-| `jest-sinon` | 1.1.0 | ✅ |
-| `jest-slow-test-reporter` | 1.0.0 | ✅ |
-| `jest-snapshot` | latest | ✅ |
-| `jest-snapshot-serializer-ansi` | 2.2.1 | ✅ |
-| `jest-snapshot-serializer-raw` | latest | ✅ |
-| `jest-sonar` | 0.2.16 | ✅ |
-| `jest-sonar-reporter` | 2.0.0 | ✅ |
-| `jest-sorted` | 1.0.15 | ✅ |
-| `jest-specific-snapshot` | 8.0.0 | ✅ |
-| `jest-standard-reporter` | 2.0.0 | ✅ |
-| `jest-stare` | 2.5.3 | ✅ |
-| `jest-styled-components` | 7.4.0 | ✅ |
-| `jest-summary-reporter` | 0.0.2 | ✅ |
-| `jest-svg-transformer` | 1.0.0 | ✅ |
-| `jest-teamcity` | 1.12.0 | ✅ |
-| `jest-teamcity-reporter` | 0.9.0 | ✅ |
-| `jest-text-transformer` | latest | ✅ |
-| `jest-transform-css` | 6.0.3 | ✅ |
-| `jest-transform-graphql` | 2.1.0 | ✅ |
-| `jest-transform-stub` | 2.0.0 | ✅ |
-| `jest-transform-yaml` | 1.2.0 | ✅ |
-| `jest-transformer-svg` | 2.1.0 | ✅ |
-| `jest-trx-results-processor` | 3.0.2 | ✅ |
-| `jest-ts-auto-mock` | latest | ✅ |
-| `jest-ts-webcompat-resolver` | 1.0.1 | ✅ |
-| `jest-useragent-mock` | latest | ✅ |
-| `jest-util` | latest | ✅ |
-| `jest-validate` | latest | ✅ |
-| `jest-watch-select-projects` | 2.0.0 | ✅ |
-| `jest-watch-typeahead` | latest | ✅ |
-| `jest-watcher` | latest | ✅ |
-| `jest-webextension-mock` | latest | ✅ |
-| `jest-webgl-canvas-mock` | latest | ✅ |
-| `jest-websocket-mock` | 2.5.0 | ✅ |
-| `jest-when` | 4.0.3 | ✅ |
-| `jest-worker` | latest | ✅ |
-| `@jest/console` | latest | ✅ |
-| `@jest/core` | latest | ✅ |
-| `@jest/create-cache-key-function` | latest | ✅ |
-| `@jest/diff-sequences` | latest | ✅ |
-| `@jest/environment` | latest | ✅ |
-| `@jest/environment-jsdom-abstract` | latest | ✅ |
-| `@jest/expect` | latest | ✅ |
-| `@jest/expect-utils` | latest | ✅ |
-| `@jest/fake-timers` | latest | ✅ |
-| `@jest/get-type` | latest | ✅ |
-| `@jest/pattern` | latest | ✅ |
-| `@jest/reporters` | latest | ✅ |
-| `@jest/schemas` | latest | ✅ |
-| `@jest/snapshot-utils` | latest | ✅ |
-| `@jest/source-map` | latest | ✅ |
-| `@jest/test-result` | latest | ✅ |
-| `@jest/test-sequencer` | latest | ✅ |
-| `@jest/transform` | latest | ✅ |
-| `@jest/types` | latest | ✅ |
-| `jest_workaround` | 0.79.19 | ✅ |
-| `jet-logger` | latest | ✅ |
-| `@jetbrains/icons` | 5.23.0 | ✅ |
-| `jetifier` | latest | ✅ |
-| `jetpack-id` | latest | ✅ |
-| `jets` | latest | ✅ |
-| `jexl` | 2.3.0 | ✅ |
-| `jgexml` | 0.4.4 | ✅ |
-| `@jgoz/esbuild-plugin-livereload` | 2.1.4 | ✅ |
-| `@jgoz/esbuild-plugin-typecheck` | 4.0.4 | ✅ |
-| `jgrowl` | latest | ✅ |
-| `jiff` | 0.7.3 | ✅ |
-| `jimp` | latest | ✅ |
-| `jimp-compact` | latest | ✅ |
-| `@jimp/bmp` | 0.22.12 | ✅ |
-| `@jimp/core` | 1.6.1 | ✅ |
-| `@jimp/custom` | 0.22.12 | ✅ |
-| `@jimp/diff` | latest | ✅ |
-| `@jimp/file-ops` | latest | ✅ |
-| `@jimp/gif` | 0.22.12 | ✅ |
-| `@jimp/jpeg` | 0.22.12 | ✅ |
-| `@jimp/js-bmp` | latest | ✅ |
-| `@jimp/js-gif` | latest | ✅ |
-| `@jimp/js-jpeg` | latest | ✅ |
-| `@jimp/js-png` | latest | ✅ |
-| `@jimp/js-tiff` | latest | ✅ |
-| `@jimp/plugin-blit` | 1.6.1 | ✅ |
-| `@jimp/plugin-blur` | 1.6.1 | ✅ |
-| `@jimp/plugin-circle` | 1.6.1 | ✅ |
-| `@jimp/plugin-color` | 1.6.1 | ✅ |
-| `@jimp/plugin-contain` | 1.6.1 | ✅ |
-| `@jimp/plugin-cover` | 1.6.1 | ✅ |
-| `@jimp/plugin-crop` | 1.6.1 | ✅ |
-| `@jimp/plugin-displace` | 1.6.1 | ✅ |
-| `@jimp/plugin-dither` | 1.6.1 | ✅ |
-| `@jimp/plugin-fisheye` | 1.6.1 | ✅ |
-| `@jimp/plugin-flip` | 1.6.1 | ✅ |
-| `@jimp/plugin-gaussian` | 0.22.12 | ✅ |
-| `@jimp/plugin-hash` | 1.6.1 | ✅ |
-| `@jimp/plugin-invert` | 0.22.12 | ✅ |
-| `@jimp/plugin-mask` | 1.6.1 | ✅ |
-| `@jimp/plugin-normalize` | 0.22.12 | ✅ |
-| `@jimp/plugin-print` | 1.6.1 | ✅ |
-| `@jimp/plugin-quantize` | latest | ✅ |
-| `@jimp/plugin-resize` | 1.6.1 | ✅ |
-| `@jimp/plugin-rotate` | 1.6.1 | ✅ |
-| `@jimp/plugin-scale` | 0.22.12 | ✅ |
-| `@jimp/plugin-shadow` | 1.6.1 | ✅ |
-| `@jimp/plugin-threshold` | 1.6.1 | ✅ |
-| `@jimp/plugins` | 0.22.12 | ✅ |
-| `@jimp/png` | 0.22.12 | ✅ |
-| `@jimp/tiff` | 0.22.12 | ✅ |
-| `@jimp/types` | 1.6.1 | ✅ |
-| `@jimp/utils` | 1.6.1 | ✅ |
-| `@jimp/wasm-avif` | 1.6.1 | ✅ |
-| `@jimp/wasm-jpeg` | 1.6.1 | ✅ |
-| `@jimp/wasm-png` | 1.6.1 | ✅ |
-| `@jimp/wasm-webp` | 1.6.1 | ✅ |
-| `jinja-js` | 0.1.8 | ✅ |
-| `jintr` | latest | ✅ |
-| `jira-client` | 8.2.2 | ✅ |
-| `jira-connector` | 3.1.0 | ✅ |
-| `jira-prepare-commit-msg` | latest | ✅ |
-| `jira.js` | 5.4.0 | ✅ |
-| `jira2md` | 3.0.1 | ✅ |
-| `jison` | 0.4.18 | ✅ |
-| `jison-lex` | latest | ✅ |
-| `jit-grunt` | latest | ✅ |
-| `@jitl/quickjs-ffi-types` | 0.32.0 | ✅ |
-| `@jitl/quickjs-wasmfile-debug-asyncify` | 0.32.0 | ✅ |
-| `@jitl/quickjs-wasmfile-debug-sync` | 0.32.0 | ✅ |
-| `@jitl/quickjs-wasmfile-release-asyncify` | 0.32.0 | ✅ |
-| `@jitl/quickjs-wasmfile-release-sync` | 0.32.0 | ✅ |
-| `@jitsi/js-utils` | 6.3.2 | ✅ |
-| `@jitsi/react-sdk` | 1.4.4 | ✅ |
-| `jittered-fractional-indexing` | 1.0.1 | ✅ |
-| `jju` | latest | ✅ |
-| `@jkcfg/std` | 0.4.0 | ✅ |
-| `jkroso-type` | 1.1.1 | ✅ |
-| `jks-js` | latest | ✅ |
-| `@jm18457/kafkajs-msk-iam-authentication-mechanism` | 4.0.0 | ✅ |
-| `jmespath` | 0.16.0 | ✅ |
-| `@jmespath-community/jmespath` | 1.3.0 | ✅ |
-| `@jnwng/walletconnect-solana` | 0.3.0 | ✅ |
-| `@jnxplus/common` | 2.3.0 | ✅ |
-| `@joaomoreno/unique-names-generator` | 5.2.0 | ✅ |
-| `@jobber/jest-a-coverage-slip-detector` | 1.5.0 | ✅ |
-| `jodid25519` | 1.0.2 | ✅ |
-| `jodit` | 4.13.7 | ✅ |
-| `jodit-react` | 5.3.21 | ✅ |
-| `@joeattardi/emoji-button` | 4.6.4 | ✅ |
-| `@johmun/vue-tags-input` | 2.1.0 | ✅ |
-| `@johnsoncodehk/pug-beautify` | latest | ✅ |
-| `joi` | 18.2.3 | ✅ |
-| `joi-browser` | latest | ✅ |
-| `joi-date-extensions` | 1.2.0 | ✅ |
-| `joi-extract-type` | latest | ✅ |
-| `joi-objectid` | latest | ✅ |
-| `joi-phone-number` | 5.1.1 | ✅ |
-| `joi-strict` | 4.0.1 | ✅ |
-| `joi-to-json` | 5.0.5 | ✅ |
-| `joi-to-swagger` | 6.2.0 | ✅ |
-| `joi-to-typescript` | latest | ✅ |
-| `@joi/date` | 2.1.1 | ✅ |
-| `join-async-iterator` | 1.1.1 | ✅ |
-| `join-component` | 1.1.0 | ✅ |
-| `join-images` | 1.4.0 | ✅ |
-| `join-path` | 1.1.1 | ✅ |
-| `@joinsrl/samba-client` | 2.1.5 | ✅ |
-| `@joint/core` | 4.3.0 | ✅ |
-| `jointjs` | 3.7.7 | ✅ |
-| `@jonkemp/package-utils` | 1.0.8 | ✅ |
-| `@jonkoops/matomo-tracker` | latest | ✅ |
-| `@jonkoops/matomo-tracker-react` | 0.7.0 | ✅ |
-| `joplin-turndown-plugin-gfm` | 1.0.12 | ✅ |
-| `@joplin/turndown` | 4.0.85 | ✅ |
-| `@joplin/turndown-plugin-gfm` | latest | ✅ |
-| `jora` | 1.0.0-beta.16 | ✅ |
-| `@jorgebodega/typeorm-seeding` | 7.1.0 | ✅ |
-| `jose` | 6.2.5 | ✅ |
-| `@josephg/resolvable` | 1.0.1 | ✅ |
-| `@joshua.litt/get-ripgrep` | 0.0.3 | ✅ |
-| `@joshwooding/vite-plugin-react-docgen-typescript` | latest | ✅ |
-| `jotai` | latest | ✅ |
-| `jotai-devtools` | 0.14.0 | ✅ |
-| `jotai-eager` | 0.2.6 | ✅ |
-| `jotai-effect` | 2.3.1 | ✅ |
-| `jotai-history` | 0.5.1 | ✅ |
-| `jotai-immer` | latest | ✅ |
-| `jotai-location` | 0.6.2 | ✅ |
-| `jotai-minidb` | latest | ✅ |
-| `jotai-optics` | 0.4.0 | ✅ |
-| `jotai-scope` | latest | ✅ |
-| `jotai-tanstack-query` | latest | ✅ |
-| `jotai-x` | 2.3.4 | ✅ |
-| `@journeyapps/cloudcode` | latest | ✅ |
-| `@journeyapps/cloudcode-build` | latest | ✅ |
-| `@journeyapps/core-date` | latest | ✅ |
-| `@journeyapps/core-xml` | latest | ✅ |
-| `@journeyapps/db` | latest | ✅ |
-| `@journeyapps/domparser` | 0.4.1 | ✅ |
-| `@journeyapps/evaluator` | latest | ✅ |
-| `@journeyapps/parser-common` | latest | ✅ |
-| `@journeyapps/parser-schema` | latest | ✅ |
-| `@journeyapps/pdf-reports` | 2.0.1 | ✅ |
-| `joycon` | latest | ✅ |
-| `jpeg-autorotate` | 9.0.0 | ✅ |
-| `jpeg-exif` | 1.1.4 | ✅ |
-| `jpeg-js` | latest | ✅ |
-| `jpeg-lossless-decoder-js` | 2.1.2 | ✅ |
-| `jpegtran-bin` | 7.0.0 | ✅ |
-| `jpjs` | latest | ✅ |
-| `@jpwilliams/waitgroup` | 2.1.1 | ✅ |
-| `jq.node` | 3.0.0 | ✅ |
-| `jquery` | latest | ✅ |
-| `jquery-autosize` | 1.18.18 | ✅ |
-| `jquery-bar-rating` | 1.2.2 | ✅ |
-| `jquery-color` | 3.0.0 | ✅ |
-| `jquery-colorbox` | 1.6.4 | ✅ |
-| `jquery-contextmenu` | 2.10.1 | ✅ |
-| `jquery-countdown` | 2.2.0 | ✅ |
-| `jquery-datatables-checkboxes` | latest | ✅ |
-| `jquery-datetimepicker` | 2.5.21 | ✅ |
-| `jquery-deferred` | 0.3.1 | ✅ |
-| `jquery-extend` | 2.0.3 | ✅ |
-| `jquery-extendext` | 1.0.0 | ✅ |
-| `jquery-form` | 4.3.0 | ✅ |
-| `jquery-hoverintent` | latest | ✅ |
-| `jquery-i18next` | 1.3.0 | ✅ |
-| `jquery-knob` | 1.2.11 | ✅ |
-| `jquery-knob-chif` | 1.2.13 | ✅ |
-| `jquery-mapael` | 2.2.0 | ✅ |
-| `jquery-mask-plugin` | 1.14.16 | ✅ |
-| `jquery-match-height` | 0.7.2 | ✅ |
-| `jquery-migrate` | 4.0.2 | ✅ |
-| `jquery-mockjax` | 3.0.1 | ✅ |
-| `jquery-modal` | 0.9.2 | ✅ |
-| `jquery-mousewheel` | 3.2.2 | ✅ |
-| `jquery-param` | latest | ✅ |
-| `jquery-pjax` | latest | ✅ |
-| `jquery-placeholder` | 2.3.1 | ✅ |
-| `jQuery-QueryBuilder` | 3.0.0 | ✅ |
-| `jquery-serializejson` | 3.2.1 | ✅ |
-| `jquery-slimscroll` | latest | ✅ |
-| `jquery-sparkline` | latest | ✅ |
-| `jquery-touchswipe` | latest | ✅ |
-| `jquery-ui` | 1.14.2 | ✅ |
-| `jquery-ui-bundle` | 1.12.1-migrate | ✅ |
-| `jquery-ui-dist` | 1.13.3 | ✅ |
-| `jquery-ui-touch-punch` | 0.2.3 | ✅ |
-| `jquery-ujs` | 1.2.3 | ✅ |
-| `jquery-validation` | 1.22.1 | ✅ |
-| `jquery-validation-unobtrusive` | latest | ✅ |
-| `jquery.animate-number` | 0.0.14 | ✅ |
-| `jquery.browser` | latest | ✅ |
-| `jquery.caret` | 0.3.1 | ✅ |
-| `jquery.cookie` | 1.4.1 | ✅ |
-| `jquery.easing` | latest | ✅ |
-| `jquery.fancytree` | 2.38.5 | ✅ |
-| `jquery.flot.tooltip` | 0.9.0 | ✅ |
-| `jquery.growl` | 1.3.5 | ✅ |
-| `jquery.maskedinput` | 1.4.1 | ✅ |
-| `jquery.payment` | 3.0.0 | ✅ |
-| `jquery.repeater` | 1.2.1 | ✅ |
-| `jquery.scrollto` | latest | ✅ |
-| `jqueryui` | 1.11.1 | ✅ |
-| `jqvmap-novulnerability` | 1.5.1 | ✅ |
-| `jqwidgets-framework` | 24.0.1 | ✅ |
-| `@jridgewell/gen-mapping` | latest | ✅ |
-| `@jridgewell/remapping` | latest | ✅ |
-| `@jridgewell/resolve-uri` | latest | ✅ |
-| `@jridgewell/set-array` | latest | ✅ |
-| `@jridgewell/source-map` | latest | ✅ |
-| `@jridgewell/sourcemap-codec` | latest | ✅ |
-| `@jridgewell/trace-mapping` | latest | ✅ |
-| `js` | 0.1.0 | ✅ |
-| `js-base64` | latest | ✅ |
-| `js-beautify` | latest | ✅ |
-| `js-big-decimal` | latest | ✅ |
-| `js-binary-schema-parser` | 2.0.3 | ✅ |
-| `js-cleanup` | latest | ✅ |
-| `js-combinatorics` | latest | ✅ |
-| `js-confetti` | latest | ✅ |
-| `js-confuser` | latest | ✅ |
-| `js-convert-case` | latest | ✅ |
-| `js-cookie` | latest | ✅ |
-| `js-crc` | 0.3.1 | ✅ |
-| `js-crypto-aes` | 1.0.6 | ✅ |
-| `js-crypto-env` | 1.0.5 | ✅ |
-| `js-crypto-hash` | latest | ✅ |
-| `js-crypto-hkdf` | 1.0.7 | ✅ |
-| `js-crypto-hmac` | latest | ✅ |
-| `js-crypto-key-utils` | 1.0.7 | ✅ |
-| `js-crypto-pbkdf` | 1.0.7 | ✅ |
-| `js-crypto-random` | 1.0.5 | ✅ |
-| `js-datepicker` | 5.18.4 | ✅ |
-| `js-encoding-utils` | latest | ✅ |
-| `js-file-download` | 0.4.12 | ✅ |
-| `js-file-downloader` | latest | ✅ |
-| `js-gardener` | 6.0.4 | ✅ |
-| `js-git` | 0.7.8 | ✅ |
-| `js-graph-algorithms` | 1.0.18 | ✅ |
-| `js-green-licenses` | 4.0.0 | ✅ |
-| `js-hcl-parser` | 1.0.1 | ✅ |
-| `js-htmlencode` | 0.3.0 | ✅ |
-| `js-image-generator` | 1.0.4 | ✅ |
-| `js-joda` | latest | ✅ |
-| `@js-joda/core` | latest | ✅ |
-| `@js-joda/locale_en` | latest | ✅ |
-| `@js-joda/locale_en-us` | latest | ✅ |
-| `@js-joda/timezone` | 2.25.2 | ✅ |
-| `js-levenshtein` | latest | ✅ |
-| `js-levenshtein-esm` | 2.0.0 | ✅ |
-| `js-library-detector` | 6.7.0 | ✅ |
-| `js-logger` | 1.6.1 | ✅ |
-| `js-managed-css` | latest | ✅ |
-| `js-md4` | 0.3.2 | ✅ |
-| `js-md5` | latest | ✅ |
-| `js-message` | 2.1.0 | ✅ |
-| `js-nacl` | latest | ✅ |
-| `js-object-utilities` | 2.2.1 | ✅ |
-| `js-polyfills` | 0.1.43 | ✅ |
-| `js-priority-queue` | latest | ✅ |
-| `js-quantities` | 1.8.0 | ✅ |
-| `js-queue` | 2.0.2 | ✅ |
-| `js-reporters` | latest | ✅ |
-| `js-rouge` | latest | ✅ |
-| `js-runtime` | latest | ✅ |
-| `js-sdsl` | latest | ✅ |
-| `@js-sdsl/ordered-map` | latest | ✅ |
-| `js-search` | latest | ✅ |
-| `js-sha1` | 0.7.0 | ✅ |
-| `js-sha256` | 0.11.1 | ✅ |
-| `js-sha3` | 0.12.0 | ✅ |
-| `js-sha512` | 0.9.0 | ✅ |
-| `js-sql-parser` | latest | ✅ |
-| `js-string-escape` | latest | ✅ |
-| `js-stringify` | latest | ✅ |
-| `@js-temporal/polyfill` | latest | ✅ |
-| `js-tiktoken` | 1.0.21 | ✅ |
-| `js-tokens` | latest | ✅ |
-| `js-toml` | 1.2.1 | ✅ |
-| `js-types` | latest | ✅ |
-| `js-untar` | 2.0.0 | ✅ |
-| `js-video-url-parser` | 0.5.1 | ✅ |
-| `js-worker-search` | 2.0.0 | ✅ |
-| `js-xdr` | latest | ✅ |
-| `js-xxhash` | 5.0.1 | ✅ |
-| `js-yaml` | latest | ✅ |
-| `js-yaml-cloudformation-schema` | 1.0.0 | ✅ |
-| `js-yaml-js-types` | 1.0.1 | ✅ |
-| `js-yaml-loader` | 1.2.2 | ✅ |
-| `@js.properties/properties` | latest | ✅ |
-| `js2xmlparser` | latest | ✅ |
-| `js2xmlparser2` | 0.2.0 | ✅ |
-| `@jsamr/counter-style` | latest | ✅ |
-| `@jsamr/react-native-li` | latest | ✅ |
-| `jsan` | 3.1.14 | ✅ |
-| `jsbarcode` | 3.12.3 | ✅ |
-| `jsbi` | 4.3.2 | ✅ |
-| `@jsbits/get-package-version` | 1.0.3 | ✅ |
-| `jsbn` | latest | ✅ |
-| `jsc-android` | 250231.0.0 | ✅ |
-| `jsc-safe-url` | latest | ✅ |
-| `jschardet` | latest | ✅ |
-| `jsck` | 0.3.2 | ✅ |
-| `jscodeshift` | latest | ✅ |
-| `jscodeshift-add-imports` | latest | ✅ |
-| `jscodeshift-find-imports` | latest | ✅ |
-| `jsconfig.json` | 2.3.3 | ✅ |
-| `jscoverage` | 0.6.0 | ✅ |
-| `jscpd` | 5.0.12 | ✅ |
-| `jscpd-sarif-reporter` | 4.2.5 | ✅ |
-| `@jscpd/core` | 4.2.5 | ✅ |
-| `@jscpd/finder` | 4.2.5 | ✅ |
-| `@jscpd/html-reporter` | 4.2.5 | ✅ |
-| `@jscpd/tokenizer` | 4.2.5 | ✅ |
-| `jscrambler` | latest | ✅ |
-| `jscrambler-webpack-plugin` | 8.6.3 | ✅ |
-| `@jscrambler/https-proxy-agent` | 5.0.1 | ✅ |
-| `jscrypto` | latest | ✅ |
-| `jscs` | latest | ✅ |
-| `jscs-jsdoc` | latest | ✅ |
-| `jscs-preset-wikimedia` | latest | ✅ |
-| `@jscutlery/semver` | 7.1.0 | ✅ |
-| `jsdelivr-cdn-data` | latest | ✅ |
-| `@jsdevtools/coverage-istanbul-loader` | 3.0.5 | ✅ |
-| `@jsdevtools/ez-spawn` | 3.0.4 | ✅ |
-| `@jsdevtools/ono` | latest | ✅ |
-| `@jsdevtools/rehype-toc` | 3.0.2 | ✅ |
-| `jsdoc` | latest | ✅ |
-| `jsdoc-75lb` | 3.6.0 | ✅ |
-| `jsdoc-api` | 9.3.6 | ✅ |
-| `jsdoc-babel` | latest | ✅ |
-| `jsdoc-baseline` | latest | ✅ |
-| `jsdoc-fresh` | 5.0.4 | ✅ |
-| `jsdoc-parse` | 6.2.5 | ✅ |
-| `jsdoc-regex` | 1.0.1 | ✅ |
-| `jsdoc-region-tag` | 4.0.1 | ✅ |
-| `jsdoc-route-plugin` | 0.1.0 | ✅ |
-| `jsdoc-to-markdown` | 9.1.3 | ✅ |
-| `jsdoc-tsimport-plugin` | 1.0.5 | ✅ |
-| `jsdoc-type-pratt-parser` | latest | ✅ |
-| `@jsdoc/salty` | latest | ✅ |
-| `jsdoctypeparser` | latest | ✅ |
-| `jsdom` | latest | ✅ |
-| `jsdom-global` | 3.0.2 | ✅ |
-| `jsdom-testing-mocks` | 1.16.0 | ✅ |
-| `jsdom-worker` | latest | ✅ |
-| `jsen` | 0.6.6 | ✅ |
-| `jsencrypt` | 3.5.4 | ✅ |
-| `jsep` | latest | ✅ |
-| `@jsep-plugin/assignment` | latest | ✅ |
-| `@jsep-plugin/object` | 1.2.2 | ✅ |
-| `@jsep-plugin/regex` | latest | ✅ |
-| `@jsep-plugin/ternary` | 1.1.4 | ✅ |
-| `jsesc` | latest | ✅ |
-| `jsforce` | 3.10.19 | ✅ |
-| `@jsforce/jsforce-node` | 3.10.19 | ✅ |
-| `jsftp` | 2.1.3 | ✅ |
-| `jsgrid` | 1.5.3 | ✅ |
-| `jshashes` | latest | ✅ |
-| `jshint` | 2.13.6 | ✅ |
-| `jshint-stylish` | 2.2.1 | ✅ |
-| `jsii` | 6.0.4 | ✅ |
-| `jsii-diff` | latest | ✅ |
-| `jsii-docgen` | 10.12.4 | ✅ |
-| `jsii-pacmak` | latest | ✅ |
-| `jsii-reflect` | latest | ✅ |
-| `jsii-rosetta` | latest | ✅ |
-| `jsii-srcmak` | 0.1.1361 | ✅ |
-| `@jsii/check-node` | 1.138.0 | ✅ |
-| `@jsii/spec` | 1.139.0 | ✅ |
-| `jslib-html5-camera-photo` | latest | ✅ |
-| `jslint` | latest | ✅ |
-| `jsmin` | 1.0.1 | ✅ |
-| `jsmin2` | 1.2.1 | ✅ |
-| `jsmodbus` | 4.0.10 | ✅ |
-| `jsnlog` | 2.30.0 | ✅ |
-| `jsome` | latest | ✅ |
-| `json` | latest | ✅ |
-| `json-2-csv` | 5.5.11 | ✅ |
-| `json-alexander` | 0.1.14 | ✅ |
-| `json-api-normalizer` | 1.0.4 | ✅ |
-| `json-api-serializer` | latest | ✅ |
-| `json-as-xlsx` | latest | ✅ |
-| `json-beautify` | latest | ✅ |
-| `json-bigint` | latest | ✅ |
-| `json-bigint-patch` | 0.0.9 | ✅ |
-| `json-bignum` | 0.0.3 | ✅ |
-| `json-buffer` | latest | ✅ |
-| `json-canonicalize` | latest | ✅ |
-| `json-colorizer` | 3.0.1 | ✅ |
-| `json-content-demux` | latest | ✅ |
-| `json-crawl` | 0.5.3 | ✅ |
-| `json-cst` | latest | ✅ |
-| `json-custom-numbers` | latest | ✅ |
-| `json-cycle` | 1.5.0 | ✅ |
-| `json-diff` | 1.0.6 | ✅ |
-| `json-diff-kit` | 1.0.35 | ✅ |
-| `json-diff-react` | 1.0.1 | ✅ |
-| `json-diff-ts` | 4.10.4 | ✅ |
-| `json-difference` | latest | ✅ |
-| `json-dup-key-validator` | 1.0.3 | ✅ |
-| `json-duplicate-key-handle` | latest | ✅ |
-| `json-e` | 4.8.2 | ✅ |
-| `json-edit-react` | 1.30.2 | ✅ |
-| `json-editor-vue` | latest | ✅ |
-| `@json-editor/json-editor` | latest | ✅ |
-| `json-edm-parser` | 0.1.2 | ✅ |
-| `json-file-plus` | 4.0.1 | ✅ |
-| `json-fixer` | 1.6.15 | ✅ |
-| `json-fn` | 1.1.1 | ✅ |
-| `json-form-data` | 1.7.2 | ✅ |
-| `json-format` | 1.0.1 | ✅ |
-| `json-formatter-js` | latest | ✅ |
-| `json-future` | 2.2.27 | ✅ |
-| `json-in-place` | 1.0.1 | ✅ |
-| `json-joy` | latest | ✅ |
-| `json-keys-sort` | 2.2.0 | ✅ |
-| `json-lexer` | 1.2.0 | ✅ |
-| `json-lines` | latest | ✅ |
-| `json-loader` | latest | ✅ |
-| `json-logic-engine` | 5.0.7 | ✅ |
-| `json-logic-js` | latest | ✅ |
-| `json-machete` | latest | ✅ |
-| `json-markup` | latest | ✅ |
-| `json-mask` | 2.0.0 | ✅ |
-| `json-merge-patch` | 1.0.2 | ✅ |
-| `json-merger` | 3.0.0 | ✅ |
-| `json-nd` | 1.0.0 | ✅ |
-| `json-parse-better-errors` | latest | ✅ |
-| `json-parse-errback` | latest | ✅ |
-| `json-parse-even-better-errors` | latest | ✅ |
-| `json-parse-helpfulerror` | 1.0.3 | ✅ |
-| `json-parser` | latest | ✅ |
-| `json-patch` | 0.7.0 | ✅ |
-| `json-path` | 0.1.3 | ✅ |
-| `json-pointer` | latest | ✅ |
-| `json-promise` | 1.1.8 | ✅ |
-| `json-prune` | 1.2.0 | ✅ |
-| `json-ptr` | 3.1.1 | ✅ |
-| `json-query` | 2.2.2 | ✅ |
-| `json-reduce` | 3.0.0 | ✅ |
-| `json-ref-lite` | 1.1.0 | ✅ |
-| `json-refs` | 3.0.15 | ✅ |
-| `json-rpc-2.0` | 1.7.1 | ✅ |
-| `json-rpc-engine` | 6.1.0 | ✅ |
-| `json-rpc-error` | latest | ✅ |
-| `json-rpc-middleware-stream` | latest | ✅ |
-| `json-rpc-random-id` | 1.0.1 | ✅ |
-| `@json-rpc-tools/provider` | latest | ✅ |
-| `@json-rpc-tools/types` | 1.7.6 | ✅ |
-| `@json-rpc-tools/utils` | 1.7.6 | ✅ |
-| `json-rules-engine` | 7.3.1 | ✅ |
-| `json-schema` | latest | ✅ |
-| `json-schema-compare` | 0.2.2 | ✅ |
-| `json-schema-compatibility` | latest | ✅ |
-| `json-schema-cycles` | latest | ✅ |
-| `json-schema-defaults` | 0.4.0 | ✅ |
-| `json-schema-deref-sync` | latest | ✅ |
-| `json-schema-faker` | 0.6.2 | ✅ |
-| `json-schema-fast-check` | latest | ✅ |
-| `json-schema-generator` | 2.0.6 | ✅ |
-| `json-schema-library` | 11.6.2 | ✅ |
-| `json-schema-merge-allof` | 0.8.1 | ✅ |
-| `json-schema-migrate` | latest | ✅ |
-| `json-schema-migrate-x` | latest | ✅ |
-| `json-schema-ref-parser` | 9.0.9 | ✅ |
-| `json-schema-ref-resolver` | latest | ✅ |
-| `json-schema-resolver` | 3.0.0 | ✅ |
-| `@json-schema-spec/json-pointer` | latest | ✅ |
-| `json-schema-strictly-typed` | latest | ✅ |
-| `json-schema-to-openapi-schema` | 0.4.0 | ✅ |
-| `json-schema-to-ts` | latest | ✅ |
-| `json-schema-to-typescript` | 15.0.4 | ✅ |
-| `json-schema-to-typescript-lite` | latest | ✅ |
-| `json-schema-to-zod` | latest | ✅ |
-| `@json-schema-tools/dereferencer` | 1.6.3 | ✅ |
-| `@json-schema-tools/meta-schema` | 1.8.0 | ✅ |
-| `@json-schema-tools/reference-resolver` | 1.2.6 | ✅ |
-| `@json-schema-tools/traverse` | latest | ✅ |
-| `json-schema-traverse` | latest | ✅ |
-| `json-schema-typed` | latest | ✅ |
-| `json-schema-typescript-generator` | 2.2.7 | ✅ |
-| `json-schema-walker` | 3.3.1 | ✅ |
-| `json-server` | latest | ✅ |
-| `json-size` | 1.0.0 | ✅ |
-| `json-socket` | latest | ✅ |
-| `json-sort-cli` | 4.1.3 | ✅ |
-| `json-sorted-stringify` | latest | ✅ |
-| `json-source-map` | 0.6.1 | ✅ |
-| `json-stable-stringify` | latest | ✅ |
-| `json-stable-stringify-without-jsonify` | latest | ✅ |
-| `json-stream` | 1.0.0 | ✅ |
-| `json-stream-stringify` | 3.1.7 | ✅ |
-| `json-stringify-deterministic` | 1.0.14 | ✅ |
-| `json-stringify-nice` | latest | ✅ |
-| `json-stringify-pretty-compact` | latest | ✅ |
-| `json-stringify-safe` | latest | ✅ |
-| `json-templater` | 1.2.0 | ✅ |
-| `json-templates` | 5.2.0 | ✅ |
-| `json-text-sequence` | 4.0.3 | ✅ |
-| `json-to-ast` | latest | ✅ |
-| `json-to-csv-export` | latest | ✅ |
-| `json-to-graphql-query` | 2.3.0 | ✅ |
-| `json-to-html` | 0.1.2 | ✅ |
-| `json-to-pretty-yaml` | latest | ✅ |
-| `json-to-ts` | latest | ✅ |
-| `json-url` | 4.0.0 | ✅ |
-| `json11` | 3.0.0 | ✅ |
-| `JSON2` | 0.1.0 | ✅ |
-| `json2csv` | 5.0.7 | ✅ |
-| `@json2csv/formatters` | latest | ✅ |
-| `@json2csv/node` | latest | ✅ |
-| `@json2csv/plainjs` | latest | ✅ |
-| `@json2csv/transforms` | 7.0.6 | ✅ |
-| `@json2csv/whatwg` | 7.0.7 | ✅ |
-| `json2jsii` | 0.5.19 | ✅ |
-| `json2md` | 2.0.3 | ✅ |
-| `json2module` | 0.0.3 | ✅ |
-| `json2mq` | latest | ✅ |
-| `json2php` | 0.0.12 | ✅ |
-| `json2typescript` | 1.6.1 | ✅ |
-| `json2xls` | latest | ✅ |
-| `json2xml` | latest | ✅ |
-| `json2yaml` | latest | ✅ |
-| `json3` | latest | ✅ |
-| `json5` | latest | ✅ |
-| `json5-jest` | 2.0.0 | ✅ |
-| `json5-loader` | 4.0.1 | ✅ |
-| `json5-writer` | 0.2.0 | ✅ |
-| `json_` | 3.0.1 | ✅ |
-| `jsona` | 1.14.0 | ✅ |
-| `jsonapi-serializer` | 3.6.9 | ✅ |
-| `jsonata` | 2.2.1 | ✅ |
-| `jsonc` | 2.0.0 | ✅ |
-| `jsonc-eslint-parser` | latest | ✅ |
-| `jsonc-parser` | latest | ✅ |
-| `jsoncrush` | latest | ✅ |
-| `jsondiffpatch` | 0.7.6 | ✅ |
-| `jsoneditor` | 10.4.3 | ✅ |
-| `jsoneditor-react` | latest | ✅ |
-| `jsoneditor-standalone` | 1.0.8 | ✅ |
-| `jsonexport` | 3.2.0 | ✅ |
-| `jsonfile` | latest | ✅ |
-| `jsonfilter` | latest | ✅ |
-| `@jsonforms/core` | 3.8.0 | ✅ |
-| `@jsonforms/material-renderers` | 3.8.0 | ✅ |
-| `@jsonforms/react` | 3.8.0 | ✅ |
-| `@jsonforms/vanilla-renderers` | latest | ✅ |
-| `@jsonforms/vue` | latest | ✅ |
-| `@jsonforms/vue-vanilla` | latest | ✅ |
-| `@jsonhero/path` | latest | ✅ |
-| `jsonic` | latest | ✅ |
-| `jsonify` | latest | ✅ |
-| `jsonist` | latest | ✅ |
-| `jsonito` | 0.2.3 | ✅ |
-| `jsonix` | 3.0.0 | ✅ |
-| `@jsonjoy.com/base64` | latest | ✅ |
-| `@jsonjoy.com/buffers` | latest | ✅ |
-| `@jsonjoy.com/codegen` | latest | ✅ |
-| `@jsonjoy.com/json-pack` | latest | ✅ |
-| `@jsonjoy.com/json-pointer` | latest | ✅ |
-| `@jsonjoy.com/util` | latest | ✅ |
-| `jsonl-parse-stringify` | 1.0.3 | ✅ |
-| `jsonlang-js` | 0.6.5 | ✅ |
-| `@jsonlang/array` | 0.0.13 | ✅ |
-| `@jsonlang/core` | 0.0.14 | ✅ |
-| `@jsonlang/logic` | 0.0.13 | ✅ |
-| `@jsonlang/math` | 0.0.13 | ✅ |
-| `@jsonlang/object` | 0.0.13 | ✅ |
-| `jsonld` | 9.0.0 | ✅ |
-| `jsonld-context-parser` | latest | ✅ |
-| `jsonld-signatures` | 11.6.0 | ✅ |
-| `jsonld-streaming-parser` | latest | ✅ |
-| `jsonlines` | 0.1.1 | ✅ |
-| `jsonlint` | 1.6.3 | ✅ |
-| `jsonlint-lines` | latest | ✅ |
-| `jsonlint-mod` | latest | ✅ |
-| `jsonminify` | latest | ✅ |
-| `jsonml-to-react-element` | 1.1.11 | ✅ |
-| `jsonml.js` | latest | ✅ |
-| `jsonp` | 0.2.1 | ✅ |
-| `jsonp-body` | latest | ✅ |
-| `jsonpack` | 2.0.0 | ✅ |
-| `jsonparse` | latest | ✅ |
-| `jsonpatch` | 3.1.0 | ✅ |
-| `jsonpath` | latest | ✅ |
-| `JSONPath` | latest | ✅ |
-| `jsonpath-plus` | latest | ✅ |
-| `jsonpath-rfc9535` | 1.3.0 | ✅ |
-| `jsonpathly` | 3.0.0 | ✅ |
-| `jsonpointer` | latest | ✅ |
-| `jsonpointer.js` | 0.4.0 | ✅ |
-| `jsonpos` | latest | ✅ |
-| `@jsonquerylang/jsonquery` | latest | ✅ |
-| `jsonref` | 9.0.2 | ✅ |
-| `jsonrepair` | latest | ✅ |
-| `jsonrpc-lite` | 2.2.0 | ✅ |
-| `jsonschema` | latest | ✅ |
-| `jsonschema-draft4` | latest | ✅ |
-| `jsonschema-key-compression` | 1.7.0 | ✅ |
-| `JSONSelect` | latest | ✅ |
-| `JSONStream` | latest | ✅ |
-| `jsonstream-next` | 3.0.0 | ✅ |
-| `jsonstream2` | 3.0.0 | ✅ |
-| `jsontokens` | 4.0.1 | ✅ |
-| `jsontosass` | 0.2.2 | ✅ |
-| `jsontoxml` | 1.0.1 | ✅ |
-| `@jsonurl/jsonurl` | 1.1.8 | ✅ |
-| `jsonwebtoken` | 9.0.3 | ✅ |
-| `jsonwebtoken-esm` | 2.0.1 | ✅ |
-| `jsox` | 1.2.125 | ✅ |
-| `jspath` | latest | ✅ |
-| `jspdf` | latest | ✅ |
-| `jspdf-autotable` | 5.0.8 | ✅ |
-| `jspdf-html2canvas` | 1.6.0 | ✅ |
-| `jsplumb` | latest | ✅ |
-| `@jsplumb/browser-ui` | 6.2.10 | ✅ |
-| `@jsplumb/common` | 5.13.7 | ✅ |
-| `@jsplumb/connector-bezier` | 5.13.7 | ✅ |
-| `@jsplumb/core` | 5.13.7 | ✅ |
-| `@jsplumb/util` | 5.13.7 | ✅ |
-| `jspm` | 4.6.1 | ✅ |
-| `jspm-config` | 0.3.4 | ✅ |
-| `@jspm/core` | latest | ✅ |
-| `@jspm/generator` | 2.16.3 | ✅ |
-| `@jspm/import-map` | 1.5.0 | ✅ |
-| `jspreadsheet-ce` | latest | ✅ |
-| `@jspreadsheet/formula` | latest | ✅ |
-| `jsprim` | latest | ✅ |
-| `jspurefix` | latest | ✅ |
-| `jsqr-es6` | 1.4.0-1 | ✅ |
-| `@jsquash/avif` | 2.1.1 | ✅ |
-| `@jsquash/jpeg` | latest | ✅ |
-| `@jsquash/png` | latest | ✅ |
-| `@jsquash/webp` | 1.5.0 | ✅ |
-| `jsrender` | 1.2.0 | ✅ |
-| `jsrsasign` | 11.1.3 | ✅ |
-| `jsrsasign-reduced` | 8.0.15 | ✅ |
-| `jsrsasign-util` | 1.0.5 | ✅ |
-| `jss` | latest | ✅ |
-| `jss-camel-case` | 6.1.0 | ✅ |
-| `jss-compose` | latest | ✅ |
-| `jss-default-unit` | 8.0.2 | ✅ |
-| `jss-expand` | 5.3.0 | ✅ |
-| `jss-extend` | 6.2.0 | ✅ |
-| `jss-global` | 3.0.0 | ✅ |
-| `jss-isolate` | 5.1.0 | ✅ |
-| `jss-nested` | 6.0.1 | ✅ |
-| `jss-plugin-camel-case` | latest | ✅ |
-| `jss-plugin-compose` | latest | ✅ |
-| `jss-plugin-default-unit` | latest | ✅ |
-| `jss-plugin-expand` | 10.10.0 | ✅ |
-| `jss-plugin-extend` | 10.10.0 | ✅ |
-| `jss-plugin-global` | latest | ✅ |
-| `jss-plugin-isolate` | 10.10.0 | ✅ |
-| `jss-plugin-nested` | latest | ✅ |
-| `jss-plugin-props-sort` | latest | ✅ |
-| `jss-plugin-rule-value-function` | latest | ✅ |
-| `jss-plugin-rule-value-observable` | 10.10.0 | ✅ |
-| `jss-plugin-template` | 10.10.0 | ✅ |
-| `jss-plugin-vendor-prefixer` | latest | ✅ |
-| `jss-preset-default` | latest | ✅ |
-| `jss-props-sort` | 6.0.0 | ✅ |
-| `jss-rtl` | 0.3.0 | ✅ |
-| `jss-template` | 1.0.1 | ✅ |
-| `jss-vendor-prefixer` | 8.0.1 | ✅ |
-| `jssha` | 3.3.2 | ✅ |
-| `jssip` | 3.13.8 | ✅ |
-| `jssoup` | 0.0.15 | ✅ |
-| `jstimezonedetect` | 1.0.7 | ✅ |
-| `jstoxml` | latest | ✅ |
-| `jstransform` | 11.0.3 | ✅ |
-| `jstransformer` | latest | ✅ |
-| `jstransformer-verbatim` | 1.1.1 | ✅ |
-| `jstree` | 3.3.17 | ✅ |
-| `jstreemap` | latest | ✅ |
-| `jsts` | 2.12.1 | ✅ |
-| `jstz` | 2.1.1 | ✅ |
-| `jsum` | 2.0.0-alpha.4 | ✅ |
-| `jsuri` | 1.3.1 | ✅ |
-| `jsurl` | latest | ✅ |
-| `jsurl2` | 2.2.0 | ✅ |
-| `JSV` | latest | ✅ |
-| `jsvat` | 2.5.4 | ✅ |
-| `jsvectormap` | 1.7.0 | ✅ |
-| `jsverify` | latest | ✅ |
-| `@jsverse/angular-utils` | 1.0.0-beta.6 | ✅ |
-| `@jsverse/transloco` | 8.4.0 | ✅ |
-| `@jsverse/transloco-keys-manager` | latest | ✅ |
-| `@jsverse/transloco-locale` | latest | ✅ |
-| `@jsverse/transloco-messageformat` | latest | ✅ |
-| `@jsverse/transloco-optimize` | 8.4.0 | ✅ |
-| `@jsverse/transloco-scoped-libs` | 8.4.0 | ✅ |
-| `@jsverse/transloco-utils` | 8.4.0 | ✅ |
-| `@jsverse/utils` | latest | ✅ |
-| `jsx-ast-utils` | latest | ✅ |
-| `jsx-ast-utils-x` | 0.1.0 | ✅ |
-| `jsx-control-statements` | latest | ✅ |
-| `jsx-dom-cjs` | 8.1.6 | ✅ |
-| `jsx-email` | 3.2.1 | ✅ |
-| `@jsx-email/doiuse-email` | 1.0.4 | ✅ |
-| `@jsx-email/plugin-inline` | 2.0.0 | ✅ |
-| `@jsx-email/plugin-minify` | 2.0.0 | ✅ |
-| `@jsx-email/plugin-pretty` | 2.0.0 | ✅ |
-| `jsx-loader` | 0.13.2 | ✅ |
-| `jsx-slack` | 6.1.2 | ✅ |
-| `jsx-to-string` | 1.4.0 | ✅ |
-| `jszip` | latest | ✅ |
-| `jszip-utils` | 0.1.0 | ✅ |
-| `jtd` | 0.1.1 | ✅ |
-| `@juanelas/base64` | 1.1.5 | ✅ |
-| `@juanger/babel-plugin-rewire-ts` | 1.5.0-beta.1 | ✅ |
-| `@juggle/resize-observer` | latest | ✅ |
-| `juice` | 12.1.1 | ✅ |
-| `@julr/utils` | latest | ✅ |
-| `@julr/vite-plugin-validate-env` | latest | ✅ |
-| `jump.js` | 1.0.2 | ✅ |
-| `@jumpn/utils-array` | latest | ✅ |
-| `@jumpn/utils-composite` | latest | ✅ |
-| `@jumpn/utils-graphql` | latest | ✅ |
-| `junit` | 1.4.9 | ✅ |
-| `junit-merge` | latest | ✅ |
-| `junit-report-builder` | 5.1.2 | ✅ |
-| `junit-report-merger` | 9.0.4 | ✅ |
-| `junit-to-ctrf` | 0.0.14 | ✅ |
-| `junit2json` | latest | ✅ |
-| `junitxml-to-javascript` | 1.1.4 | ✅ |
-| `junk` | latest | ✅ |
-| `@jup-ag/api` | latest | ✅ |
-| `@jupyter-widgets/base` | latest | ✅ |
-| `@jupyter-widgets/jupyterlab-manager` | latest | ✅ |
-| `@jupyter/react-components` | latest | ✅ |
-| `@jupyter/web-components` | 0.17.1 | ✅ |
-| `@jupyter/ydoc` | latest | ✅ |
-| `@jupyterlab/application` | latest | ✅ |
-| `@jupyterlab/application-extension` | latest | ✅ |
-| `@jupyterlab/apputils` | 4.6.10 | ✅ |
-| `@jupyterlab/apputils-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/attachments` | 4.5.10 | ✅ |
-| `@jupyterlab/builder` | latest | ✅ |
-| `@jupyterlab/buildutils` | latest | ✅ |
-| `@jupyterlab/cell-toolbar` | 4.6.2 | ✅ |
-| `@jupyterlab/cell-toolbar-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/cells` | 4.5.10 | ✅ |
-| `@jupyterlab/celltags-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/codeeditor` | latest | ✅ |
-| `@jupyterlab/codemirror` | latest | ✅ |
-| `@jupyterlab/codemirror-extension` | latest | ✅ |
-| `@jupyterlab/completer` | latest | ✅ |
-| `@jupyterlab/completer-extension` | latest | ✅ |
-| `@jupyterlab/console` | latest | ✅ |
-| `@jupyterlab/console-extension` | latest | ✅ |
-| `@jupyterlab/coreutils` | latest | ✅ |
-| `@jupyterlab/csvviewer` | latest | ✅ |
-| `@jupyterlab/csvviewer-extension` | latest | ✅ |
-| `@jupyterlab/debugger` | latest | ✅ |
-| `@jupyterlab/debugger-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/docmanager` | 4.6.1 | ✅ |
-| `@jupyterlab/docmanager-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/docregistry` | 4.6.1 | ✅ |
-| `@jupyterlab/documentsearch` | 4.6.1 | ✅ |
-| `@jupyterlab/documentsearch-extension` | latest | ✅ |
-| `@jupyterlab/filebrowser` | 4.6.1 | ✅ |
-| `@jupyterlab/filebrowser-extension` | latest | ✅ |
-| `@jupyterlab/fileeditor` | 4.5.10 | ✅ |
-| `@jupyterlab/fileeditor-extension` | latest | ✅ |
-| `@jupyterlab/help-extension` | latest | ✅ |
-| `@jupyterlab/htmlviewer` | 4.5.10 | ✅ |
-| `@jupyterlab/htmlviewer-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/hub-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/imageviewer` | latest | ✅ |
-| `@jupyterlab/imageviewer-extension` | latest | ✅ |
-| `@jupyterlab/inspector` | 4.5.10 | ✅ |
-| `@jupyterlab/inspector-extension` | latest | ✅ |
-| `@jupyterlab/javascript-extension` | latest | ✅ |
-| `@jupyterlab/json-extension` | latest | ✅ |
-| `@jupyterlab/launcher` | latest | ✅ |
-| `@jupyterlab/launcher-extension` | latest | ✅ |
-| `@jupyterlab/logconsole` | latest | ✅ |
-| `@jupyterlab/lsp` | latest | ✅ |
-| `@jupyterlab/lsp-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/mainmenu` | 4.6.1 | ✅ |
-| `@jupyterlab/mainmenu-extension` | latest | ✅ |
-| `@jupyterlab/markdownviewer` | latest | ✅ |
-| `@jupyterlab/markdownviewer-extension` | latest | ✅ |
-| `@jupyterlab/markedparser-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/mathjax-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/mermaid` | 4.6.1 | ✅ |
-| `@jupyterlab/metadataform` | 4.6.1 | ✅ |
-| `@jupyterlab/metadataform-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/nbformat` | latest | ✅ |
-| `@jupyterlab/notebook` | 4.6.1 | ✅ |
-| `@jupyterlab/notebook-extension` | latest | ✅ |
-| `@jupyterlab/observables` | latest | ✅ |
-| `@jupyterlab/outputarea` | 4.5.10 | ✅ |
-| `@jupyterlab/pdf-extension` | latest | ✅ |
-| `@jupyterlab/pluginmanager` | 4.6.1 | ✅ |
-| `@jupyterlab/pluginmanager-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/property-inspector` | 4.6.1 | ✅ |
-| `@jupyterlab/rendermime` | 4.5.10 | ✅ |
-| `@jupyterlab/rendermime-extension` | latest | ✅ |
-| `@jupyterlab/rendermime-interfaces` | 3.14.1 | ✅ |
-| `@jupyterlab/running` | latest | ✅ |
-| `@jupyterlab/running-extension` | latest | ✅ |
-| `@jupyterlab/services` | latest | ✅ |
-| `@jupyterlab/services-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/settingeditor` | 4.6.1 | ✅ |
-| `@jupyterlab/settingeditor-extension` | latest | ✅ |
-| `@jupyterlab/settingregistry` | latest | ✅ |
-| `@jupyterlab/shortcuts-extension` | latest | ✅ |
-| `@jupyterlab/statedb` | latest | ✅ |
-| `@jupyterlab/statusbar` | 4.5.10 | ✅ |
-| `@jupyterlab/statusbar-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/terminal` | latest | ✅ |
-| `@jupyterlab/terminal-extension` | latest | ✅ |
-| `@jupyterlab/testing` | 4.6.1 | ✅ |
-| `@jupyterlab/testutils` | 4.6.1 | ✅ |
-| `@jupyterlab/theme-dark-extension` | latest | ✅ |
-| `@jupyterlab/theme-dark-high-contrast-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/theme-light-extension` | latest | ✅ |
-| `@jupyterlab/toc` | 6.6.1 | ✅ |
-| `@jupyterlab/tooltip` | latest | ✅ |
-| `@jupyterlab/tooltip-extension` | latest | ✅ |
-| `@jupyterlab/translation` | latest | ✅ |
-| `@jupyterlab/translation-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/ui-components` | 4.6.1 | ✅ |
-| `@jupyterlab/ui-components-extension` | 4.5.10 | ✅ |
-| `@jupyterlab/vega5-extension` | 4.6.1 | ✅ |
-| `@jupyterlab/workspaces` | 4.6.1 | ✅ |
-| `@jupyterlab/workspaces-extension` | 4.5.10 | ✅ |
-| `just-camel-case` | latest | ✅ |
-| `just-capitalize` | 3.2.0 | ✅ |
-| `just-clone` | 6.2.0 | ✅ |
-| `just-compare` | 2.3.0 | ✅ |
-| `just-curry-it` | 5.3.0 | ✅ |
-| `just-debounce` | latest | ✅ |
-| `just-debounce-it` | 3.2.0 | ✅ |
-| `just-deep-map-values` | latest | ✅ |
-| `just-detect-adblock` | 1.1.0 | ✅ |
-| `just-diff` | latest | ✅ |
-| `just-diff-apply` | latest | ✅ |
-| `just-extend` | latest | ✅ |
-| `just-flatten-it` | 5.2.0 | ✅ |
-| `just-group-by` | 2.2.0 | ✅ |
-| `just-is-empty` | 3.4.1 | ✅ |
-| `just-kebab-case` | 4.2.0 | ✅ |
-| `just-map-values` | 3.2.0 | ✅ |
-| `just-memoize` | 2.2.0 | ✅ |
-| `just-merge` | 3.2.0 | ✅ |
-| `just-omit` | 2.2.0 | ✅ |
-| `just-once` | 2.2.0 | ✅ |
-| `just-performance` | 4.4.0 | ✅ |
-| `just-performance-es6-compat` | latest | ✅ |
-| `just-pick` | latest | ✅ |
-| `just-range` | 4.2.0 | ✅ |
-| `just-reduce-object` | 2.3.0 | ✅ |
-| `just-safe-get` | latest | ✅ |
-| `just-safe-set` | latest | ✅ |
-| `just-scripts` | 2.6.2 | ✅ |
-| `just-scripts-utils` | 2.1.0 | ✅ |
-| `just-snake-case` | 3.2.0 | ✅ |
-| `just-split` | 3.2.0 | ✅ |
-| `just-task` | latest | ✅ |
-| `just-task-logger` | latest | ✅ |
-| `just-throttle` | 4.2.0 | ✅ |
-| `just-typeof` | 3.2.0 | ✅ |
-| `just-unique` | latest | ✅ |
-| `just-zip-it` | 3.2.0 | ✅ |
-| `@justeattakeaway/pie-icons-vue` | 5.21.1 | ✅ |
-| `justified-layout` | 4.1.0 | ✅ |
-| `@justinribeiro/lite-youtube` | 1.9.0 | ✅ |
-| `jvectormap` | 2.0.4 | ✅ |
-| `jvectormap-next` | 3.2.0 | ✅ |
-| `jw-paginate` | latest | ✅ |
-| `jwa` | 2.0.1 | ✅ |
-| `jwerty` | latest | ✅ |
-| `jwk-to-pem` | 2.0.7 | ✅ |
-| `jwks-rsa` | latest | ✅ |
-| `jws` | 4.0.1 | ✅ |
-| `jwt-builder` | 1.1.0 | ✅ |
-| `jwt-decode` | latest | ✅ |
-| `jwt-encode` | 1.0.1 | ✅ |
-| `jwt-js` | 0.5.0 | ✅ |
-| `jwt-simple` | latest | ✅ |
-| `jxLoader` | 0.1.1 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `j2m` | 1.1.0 |
+| `@jaames/iro` | latest |
+| `jabber` | 1.5.3 |
+| `@jackfranklin/test-data-bot` | latest |
+| `jackpot` | 0.0.6 |
+| `jackspeak` | latest |
+| `jacoco-parse` | 2.0.1 |
+| `jade` | 1.11.0 |
+| `jade-loader` | latest |
+| `jaeger-client` | 3.19.0 |
+| `jake` | latest |
+| `@jakub.knejzlik/ts-query` | 0.14.1 |
+| `jalaali-js` | latest |
+| `jalali-plugin-dayjs` | latest |
+| `@jam.dev/sdk` | 1.0.1 |
+| `@jambit/eslint-plugin-typed-redux-saga` | 0.4.0 |
+| `@jamescoyle/vue-icon` | 0.1.2 |
+| `@japa/api-client` | latest |
+| `@japa/assert` | latest |
+| `@japa/core` | latest |
+| `@japa/errors-printer` | latest |
+| `@japa/plugin-adonisjs` | latest |
+| `@japa/runner` | latest |
+| `@japa/spec-reporter` | 1.3.3 |
+| `japanese-holidays` | 1.0.10 |
+| `japanese-numerals-to-number` | latest |
+| `jarallax` | 3.0.1 |
+| `jarle` | 3.4.0 |
+| `jaro-winkler` | latest |
+| `jasmine` | latest |
+| `jasmine-ajax` | 5.0.0 |
+| `jasmine-allure-reporter` | 1.0.2 |
+| `jasmine-auto-spies` | 8.0.1 |
+| `jasmine-browser-runner` | latest |
+| `jasmine-check` | 1.0.0-rc.0 |
+| `jasmine-core` | 6.3.0 |
+| `jasmine-data-provider` | 2.2.0 |
+| `jasmine-diff` | 0.1.3 |
+| `jasmine-expect` | latest |
+| `jasmine-growl-reporter` | latest |
+| `jasmine-jquery` | latest |
+| `jasmine-marbles` | 0.9.2 |
+| `jasmine-node` | latest |
+| `jasmine-reporters` | 2.5.2 |
+| `jasmine-spec-reporter` | 7.0.0 |
+| `jasmine-terminal-reporter` | 1.0.3 |
+| `jasmine-ts` | 0.4.0 |
+| `jasminewd2` | 2.2.0 |
+| `java-invoke-local` | latest |
+| `java-lint` | 0.3.0 |
+| `java-parser` | 3.0.1 |
+| `java-properties` | latest |
+| `javascript-detect-element-resize` | 0.5.3 |
+| `javascript-lp-solver` | latest |
+| `javascript-natural-sort` | latest |
+| `javascript-obfuscator` | 5.5.0 |
+| `@javascript-obfuscator/escodegen` | 2.4.2 |
+| `@javascript-obfuscator/estraverse` | 5.4.0 |
+| `javascript-state-machine` | 3.1.0 |
+| `javascript-stringify` | latest |
+| `javy` | 0.1.2 |
+| `jay-peg` | 1.1.1 |
+| `jayson` | 4.3.0 |
+| `jazelle` | 0.0.0-standalone.105 |
+| `jclass` | 1.2.1 |
+| `@jclem/logfmt2` | latest |
+| `jdataview` | 2.5.0 |
+| `jdenticon` | 3.3.0 |
+| `jdk-utils` | 0.7.0 |
+| `jed` | 1.1.1 |
+| `@jedmao/location` | 3.0.0 |
+| `jeep-sqlite` | 2.8.0 |
+| `jenkins` | 1.1.0 |
+| `@jercle/yargonaut` | 1.1.5 |
+| `jerrypick` | 1.1.2 |
+| `jessie.js` | latest |
+| `jessy` | 5.0.1 |
+| `jest-allure` | latest |
+| `jest-allure2-reporter` | 2.3.0 |
+| `jest-auto-spies` | 3.0.1 |
+| `jest-axe` | 11.0.0 |
+| `jest-bench` | 29.7.1 |
+| `jest-canvas-mock` | latest |
+| `jest-chain` | latest |
+| `jest-chain-transform` | 0.0.8 |
+| `jest-changed-files` | latest |
+| `jest-chrome` | 0.8.0 |
+| `jest-circus` | latest |
+| `jest-cli` | latest |
+| `jest-config` | latest |
+| `jest-coverage-badges` | latest |
+| `jest-coverage-thresholds-bumper` | 1.1.0 |
+| `jest-create-mock-instance` | latest |
+| `jest-createspyobj` | 2.0.0 |
+| `jest-css-modules` | 2.1.0 |
+| `jest-css-modules-transform` | 4.4.2 |
+| `jest-ctrf-json-reporter` | latest |
+| `jest-cucumber` | 4.5.0 |
+| `jest-date` | 1.1.6 |
+| `jest-date-mock` | 1.0.10 |
+| `jest-dev-server` | latest |
+| `jest-diff` | latest |
+| `jest-docblock` | latest |
+| `jest-dom` | 4.0.0 |
+| `jest-dynalite` | 3.6.1 |
+| `jest-each` | latest |
+| `jest-editor-support` | latest |
+| `jest-environment-emit` | latest |
+| `jest-environment-enzyme` | 7.1.2 |
+| `jest-environment-jsdom` | latest |
+| `jest-environment-jsdom-fifteen` | 1.0.2 |
+| `jest-environment-jsdom-fourteen` | 1.0.1 |
+| `jest-environment-jsdom-global` | 4.0.0 |
+| `jest-environment-jsdom-sixteen` | 2.0.0 |
+| `jest-environment-miniflare` | 2.14.4 |
+| `jest-environment-node` | latest |
+| `jest-environment-node-single-context` | 29.4.0 |
+| `jest-environment-puppeteer` | 11.0.0 |
+| `jest-environment-steps` | 1.1.1 |
+| `jest-enzyme` | 7.1.2 |
+| `jest-esbuild` | 0.4.0 |
+| `jest-esm-transformer` | latest |
+| `jest-expect-message` | latest |
+| `jest-express` | latest |
+| `jest-extended` | 7.0.0 |
+| `jest-fail-on-console` | latest |
+| `jest-fetch-mock` | 4.2.0 |
+| `jest-file-exists` | latest |
+| `jest-file-loader` | 1.0.3 |
+| `jest-file-snapshot` | latest |
+| `jest-fixed-jsdom` | latest |
+| `jest-get-type` | latest |
+| `jest-github-actions-reporter` | 1.0.3 |
+| `jest-google-maps-mock` | 1.0.7 |
+| `jest-haste-map` | latest |
+| `jest-html-loader` | 1.0.0 |
+| `jest-html-reporter` | latest |
+| `jest-html-reporters` | 3.1.7 |
+| `jest-image-snapshot` | 6.5.2 |
+| `jest-immutable-matchers` | 3.0.0 |
+| `jest-in-case` | latest |
+| `jest-it-up` | 4.0.1 |
+| `jest-jasmine2` | latest |
+| `jest-jquery-matchers` | 2.1.1 |
+| `jest-json` | latest |
+| `jest-json-reporter` | latest |
+| `jest-json-schema` | 6.1.0 |
+| `jest-junit` | latest |
+| `jest-junit-reporter` | 1.1.0 |
+| `jest-launchdarkly-mock` | 2.2.1 |
+| `jest-leak-detector` | latest |
+| `jest-light-runner` | 0.8.1 |
+| `jest-localstorage-mock` | latest |
+| `jest-location-mock` | 4.0.1 |
+| `jest-marbles` | latest |
+| `jest-markdown-expand-reporter` | 0.1.2-beta |
+| `jest-matcher-deep-close-to` | 3.0.2 |
+| `jest-matcher-specific-error` | 1.0.0 |
+| `jest-matcher-utils` | latest |
+| `jest-matchers` | 20.0.3 |
+| `jest-matchmedia-mock` | 1.1.0 |
+| `jest-message-util` | latest |
+| `jest-metadata` | 1.6.0 |
+| `jest-mock` | latest |
+| `jest-mock-axios` | 4.9.0 |
+| `jest-mock-console` | 2.0.0 |
+| `jest-mock-extended` | 4.0.1 |
+| `jest-mock-promise` | 2.0.2 |
+| `jest-mock-random` | 1.1.1 |
+| `jest-mock-server` | 0.1.0 |
+| `jest-mock-vscode` | latest |
+| `@jest-mock/express` | 3.0.0 |
+| `jest-monocart-coverage` | latest |
+| `jest-next-dynamic` | 1.0.2 |
+| `jest-node-exports-resolver` | 1.1.6 |
+| `jest-node-http` | latest |
+| `jest-offline` | 1.0.1 |
+| `jest-openapi` | latest |
+| `jest-pact` | 0.13.0 |
+| `@jest-performance-reporter/core` | 2.1.3 |
+| `jest-performance-testing` | 1.0.0 |
+| `jest-playwright-preset` | latest |
+| `jest-plugin-context` | latest |
+| `jest-pnp-resolver` | latest |
+| `jest-preset-angular` | 17.0.0 |
+| `jest-preset-preact` | 4.1.1 |
+| `jest-preset-stylelint` | latest |
+| `jest-preview` | 0.3.3 |
+| `jest-process-manager` | latest |
+| `jest-progress-bar-reporter` | 1.0.25 |
+| `jest-prop-type-error` | 1.1.0 |
+| `jest-puppeteer` | 11.0.0 |
+| `jest-raw-loader` | 1.0.1 |
+| `jest-react-hooks-shallow` | latest |
+| `jest-regex-util` | latest |
+| `jest-resolve` | latest |
+| `jest-resolve-dependencies` | latest |
+| `jest-runner` | latest |
+| `jest-runner-eslint` | 2.3.0 |
+| `jest-runner-groups` | 2.2.0 |
+| `jest-runner-tsd` | 6.0.0 |
+| `jest-runtime` | latest |
+| `jest-scss-transform` | 1.0.4 |
+| `jest-serial-runner` | 1.2.2 |
+| `jest-serializer` | latest |
+| `jest-serializer-ansi-escapes` | 5.0.0 |
+| `jest-serializer-html` | 7.1.0 |
+| `jest-serializer-path` | latest |
+| `jest-serializer-vue` | latest |
+| `jest-serializer-vue-tjw` | 4.0.0 |
+| `jest-silent-reporter` | 0.6.0 |
+| `jest-simple-dot-reporter` | 1.0.5 |
+| `jest-slow-test-reporter` | 1.0.0 |
+| `jest-snapshot` | latest |
+| `jest-snapshot-serializer-ansi` | 2.2.1 |
+| `jest-snapshot-serializer-raw` | latest |
+| `jest-sonar` | 0.2.16 |
+| `jest-sonar-reporter` | 2.0.0 |
+| `jest-sorted` | 1.0.15 |
+| `jest-specific-snapshot` | 8.0.0 |
+| `jest-standard-reporter` | 2.0.0 |
+| `jest-stare` | 2.5.3 |
+| `jest-styled-components` | 7.4.0 |
+| `jest-summary-reporter` | 0.0.2 |
+| `jest-svg-transformer` | 1.0.0 |
+| `jest-teamcity` | 1.12.0 |
+| `jest-teamcity-reporter` | 0.9.0 |
+| `jest-text-transformer` | latest |
+| `jest-transform-css` | 6.0.3 |
+| `jest-transform-graphql` | 2.1.0 |
+| `jest-transform-stub` | 2.0.0 |
+| `jest-transform-yaml` | 1.2.0 |
+| `jest-transformer-svg` | 2.1.0 |
+| `jest-trx-results-processor` | 3.0.2 |
+| `jest-ts-auto-mock` | latest |
+| `jest-ts-webcompat-resolver` | 1.0.1 |
+| `jest-useragent-mock` | latest |
+| `jest-util` | latest |
+| `jest-validate` | latest |
+| `jest-watch-select-projects` | 2.0.0 |
+| `jest-watch-typeahead` | latest |
+| `jest-watcher` | latest |
+| `jest-webextension-mock` | latest |
+| `jest-webgl-canvas-mock` | latest |
+| `jest-websocket-mock` | 2.5.0 |
+| `jest-when` | 4.0.3 |
+| `jest-worker` | latest |
+| `@jest/console` | latest |
+| `@jest/core` | latest |
+| `@jest/create-cache-key-function` | latest |
+| `@jest/diff-sequences` | latest |
+| `@jest/environment` | latest |
+| `@jest/environment-jsdom-abstract` | latest |
+| `@jest/expect` | latest |
+| `@jest/expect-utils` | latest |
+| `@jest/fake-timers` | latest |
+| `@jest/get-type` | latest |
+| `@jest/pattern` | latest |
+| `@jest/reporters` | latest |
+| `@jest/schemas` | latest |
+| `@jest/snapshot-utils` | latest |
+| `@jest/source-map` | latest |
+| `@jest/test-result` | latest |
+| `@jest/test-sequencer` | latest |
+| `@jest/transform` | latest |
+| `@jest/types` | latest |
+| `jet-logger` | latest |
+| `@jetbrains/icons` | 5.23.0 |
+| `jetifier` | latest |
+| `jetpack-id` | latest |
+| `jets` | latest |
+| `jexl` | 2.3.0 |
+| `jgexml` | 0.4.4 |
+| `@jgoz/esbuild-plugin-livereload` | 2.1.4 |
+| `@jgoz/esbuild-plugin-typecheck` | 4.0.4 |
+| `jgrowl` | latest |
+| `jiff` | 0.7.3 |
+| `jimp` | latest |
+| `jimp-compact` | latest |
+| `@jimp/bmp` | 0.22.12 |
+| `@jimp/core` | 1.6.1 |
+| `@jimp/custom` | 0.22.12 |
+| `@jimp/diff` | latest |
+| `@jimp/file-ops` | latest |
+| `@jimp/gif` | 0.22.12 |
+| `@jimp/jpeg` | 0.22.12 |
+| `@jimp/js-bmp` | latest |
+| `@jimp/js-gif` | latest |
+| `@jimp/js-jpeg` | latest |
+| `@jimp/js-png` | latest |
+| `@jimp/js-tiff` | latest |
+| `@jimp/plugin-blit` | 1.6.1 |
+| `@jimp/plugin-blur` | 1.6.1 |
+| `@jimp/plugin-circle` | 1.6.1 |
+| `@jimp/plugin-color` | 1.6.1 |
+| `@jimp/plugin-contain` | 1.6.1 |
+| `@jimp/plugin-cover` | 1.6.1 |
+| `@jimp/plugin-crop` | 1.6.1 |
+| `@jimp/plugin-displace` | 1.6.1 |
+| `@jimp/plugin-dither` | 1.6.1 |
+| `@jimp/plugin-fisheye` | 1.6.1 |
+| `@jimp/plugin-flip` | 1.6.1 |
+| `@jimp/plugin-gaussian` | 0.22.12 |
+| `@jimp/plugin-hash` | 1.6.1 |
+| `@jimp/plugin-invert` | 0.22.12 |
+| `@jimp/plugin-mask` | 1.6.1 |
+| `@jimp/plugin-normalize` | 0.22.12 |
+| `@jimp/plugin-print` | 1.6.1 |
+| `@jimp/plugin-quantize` | latest |
+| `@jimp/plugin-resize` | 1.6.1 |
+| `@jimp/plugin-rotate` | 1.6.1 |
+| `@jimp/plugin-scale` | 0.22.12 |
+| `@jimp/plugin-shadow` | 1.6.1 |
+| `@jimp/plugin-threshold` | 1.6.1 |
+| `@jimp/plugins` | 0.22.12 |
+| `@jimp/png` | 0.22.12 |
+| `@jimp/tiff` | 0.22.12 |
+| `@jimp/types` | 1.6.1 |
+| `@jimp/utils` | 1.6.1 |
+| `@jimp/wasm-png` | 1.6.1 |
+| `jinja-js` | 0.1.8 |
+| `jintr` | latest |
+| `jira-client` | 8.2.2 |
+| `jira-connector` | 3.1.0 |
+| `jira-prepare-commit-msg` | latest |
+| `jira.js` | 5.4.0 |
+| `jira2md` | 3.0.1 |
+| `jison-lex` | latest |
+| `jit-grunt` | latest |
+| `@jitl/quickjs-ffi-types` | 0.32.0 |
+| `@jitl/quickjs-wasmfile-debug-sync` | 0.32.0 |
+| `@jitl/quickjs-wasmfile-release-asyncify` | 0.32.0 |
+| `@jitl/quickjs-wasmfile-release-sync` | 0.32.0 |
+| `@jitsi/js-utils` | 6.3.2 |
+| `@jitsi/react-sdk` | 1.4.4 |
+| `jittered-fractional-indexing` | 1.0.1 |
+| `jju` | latest |
+| `jkroso-type` | 1.1.1 |
+| `jks-js` | latest |
+| `@jm18457/kafkajs-msk-iam-authentication-mechanism` | 4.0.0 |
+| `jmespath` | 0.16.0 |
+| `@jmespath-community/jmespath` | 1.3.0 |
+| `@jnwng/walletconnect-solana` | 0.3.0 |
+| `@joaomoreno/unique-names-generator` | 5.2.0 |
+| `jodid25519` | 1.0.2 |
+| `jodit-react` | 5.3.21 |
+| `@joeattardi/emoji-button` | 4.6.4 |
+| `@johmun/vue-tags-input` | 2.1.0 |
+| `@johnsoncodehk/pug-beautify` | latest |
+| `joi` | 18.2.3 |
+| `joi-browser` | latest |
+| `joi-date-extensions` | 1.2.0 |
+| `joi-extract-type` | latest |
+| `joi-objectid` | latest |
+| `joi-phone-number` | 5.1.1 |
+| `joi-strict` | 4.0.1 |
+| `joi-to-json` | 5.0.5 |
+| `joi-to-swagger` | 6.2.0 |
+| `joi-to-typescript` | latest |
+| `@joi/date` | 2.1.1 |
+| `join-async-iterator` | 1.1.1 |
+| `join-component` | 1.1.0 |
+| `join-path` | 1.1.1 |
+| `@joinsrl/samba-client` | 2.1.5 |
+| `@joint/core` | 4.3.0 |
+| `jointjs` | 3.7.7 |
+| `@jonkemp/package-utils` | 1.0.8 |
+| `@jonkoops/matomo-tracker` | latest |
+| `@jonkoops/matomo-tracker-react` | 0.7.0 |
+| `joplin-turndown-plugin-gfm` | 1.0.12 |
+| `@joplin/turndown` | 4.0.85 |
+| `@joplin/turndown-plugin-gfm` | latest |
+| `jora` | 1.0.0-beta.16 |
+| `@jorgebodega/typeorm-seeding` | 7.1.0 |
+| `jose` | 6.2.5 |
+| `@josephg/resolvable` | 1.0.1 |
+| `@joshwooding/vite-plugin-react-docgen-typescript` | latest |
+| `jotai` | latest |
+| `jotai-devtools` | 0.14.0 |
+| `jotai-eager` | 0.2.6 |
+| `jotai-effect` | 2.3.1 |
+| `jotai-history` | 0.5.1 |
+| `jotai-immer` | latest |
+| `jotai-location` | 0.6.2 |
+| `jotai-minidb` | latest |
+| `jotai-optics` | 0.4.0 |
+| `jotai-scope` | latest |
+| `jotai-tanstack-query` | latest |
+| `jotai-x` | 2.3.4 |
+| `@journeyapps/cloudcode` | latest |
+| `@journeyapps/cloudcode-build` | latest |
+| `@journeyapps/core-date` | latest |
+| `@journeyapps/core-xml` | latest |
+| `@journeyapps/db` | latest |
+| `@journeyapps/domparser` | 0.4.1 |
+| `@journeyapps/evaluator` | latest |
+| `@journeyapps/parser-common` | latest |
+| `@journeyapps/parser-schema` | latest |
+| `@journeyapps/pdf-reports` | 2.0.1 |
+| `joycon` | latest |
+| `jpeg-autorotate` | 9.0.0 |
+| `jpeg-exif` | 1.1.4 |
+| `jpeg-js` | latest |
+| `jpeg-lossless-decoder-js` | 2.1.2 |
+| `jpjs` | latest |
+| `@jpwilliams/waitgroup` | 2.1.1 |
+| `jq.node` | 3.0.0 |
+| `jquery` | latest |
+| `jquery-autosize` | 1.18.18 |
+| `jquery-bar-rating` | 1.2.2 |
+| `jquery-color` | 3.0.0 |
+| `jquery-colorbox` | 1.6.4 |
+| `jquery-contextmenu` | 2.10.1 |
+| `jquery-countdown` | 2.2.0 |
+| `jquery-datatables-checkboxes` | latest |
+| `jquery-datetimepicker` | 2.5.21 |
+| `jquery-extend` | 2.0.3 |
+| `jquery-extendext` | 1.0.0 |
+| `jquery-form` | 4.3.0 |
+| `jquery-hoverintent` | latest |
+| `jquery-i18next` | 1.3.0 |
+| `jquery-knob` | 1.2.11 |
+| `jquery-knob-chif` | 1.2.13 |
+| `jquery-mapael` | 2.2.0 |
+| `jquery-mask-plugin` | 1.14.16 |
+| `jquery-match-height` | 0.7.2 |
+| `jquery-migrate` | 4.0.2 |
+| `jquery-mockjax` | 3.0.1 |
+| `jquery-modal` | 0.9.2 |
+| `jquery-mousewheel` | 3.2.2 |
+| `jquery-param` | latest |
+| `jquery-pjax` | latest |
+| `jquery-placeholder` | 2.3.1 |
+| `jQuery-QueryBuilder` | 3.0.0 |
+| `jquery-serializejson` | 3.2.1 |
+| `jquery-slimscroll` | latest |
+| `jquery-sparkline` | latest |
+| `jquery-touchswipe` | latest |
+| `jquery-ui-dist` | 1.13.3 |
+| `jquery-ui-touch-punch` | 0.2.3 |
+| `jquery-ujs` | 1.2.3 |
+| `jquery-validation` | 1.22.1 |
+| `jquery-validation-unobtrusive` | latest |
+| `jquery.animate-number` | 0.0.14 |
+| `jquery.browser` | latest |
+| `jquery.caret` | 0.3.1 |
+| `jquery.cookie` | 1.4.1 |
+| `jquery.easing` | latest |
+| `jquery.fancytree` | 2.38.5 |
+| `jquery.flot.tooltip` | 0.9.0 |
+| `jquery.growl` | 1.3.5 |
+| `jquery.maskedinput` | 1.4.1 |
+| `jquery.payment` | 3.0.0 |
+| `jquery.repeater` | 1.2.1 |
+| `jquery.scrollto` | latest |
+| `jqvmap-novulnerability` | 1.5.1 |
+| `jqwidgets-framework` | 24.0.1 |
+| `@jridgewell/gen-mapping` | latest |
+| `@jridgewell/remapping` | latest |
+| `@jridgewell/resolve-uri` | latest |
+| `@jridgewell/set-array` | latest |
+| `@jridgewell/source-map` | latest |
+| `@jridgewell/sourcemap-codec` | latest |
+| `@jridgewell/trace-mapping` | latest |
+| `js` | 0.1.0 |
+| `js-base64` | latest |
+| `js-beautify` | latest |
+| `js-big-decimal` | latest |
+| `js-binary-schema-parser` | 2.0.3 |
+| `js-cleanup` | latest |
+| `js-combinatorics` | latest |
+| `js-confetti` | latest |
+| `js-confuser` | latest |
+| `js-convert-case` | latest |
+| `js-cookie` | latest |
+| `js-crc` | 0.3.1 |
+| `js-crypto-aes` | 1.0.6 |
+| `js-crypto-env` | 1.0.5 |
+| `js-crypto-hash` | latest |
+| `js-crypto-hkdf` | 1.0.7 |
+| `js-crypto-hmac` | latest |
+| `js-crypto-key-utils` | 1.0.7 |
+| `js-crypto-pbkdf` | 1.0.7 |
+| `js-crypto-random` | 1.0.5 |
+| `js-datepicker` | 5.18.4 |
+| `js-encoding-utils` | latest |
+| `js-file-download` | 0.4.12 |
+| `js-file-downloader` | latest |
+| `js-gardener` | 6.0.4 |
+| `js-git` | 0.7.8 |
+| `js-graph-algorithms` | 1.0.18 |
+| `js-green-licenses` | 4.0.0 |
+| `js-hcl-parser` | 1.0.1 |
+| `js-htmlencode` | 0.3.0 |
+| `js-image-generator` | 1.0.4 |
+| `js-joda` | latest |
+| `@js-joda/core` | latest |
+| `@js-joda/locale_en` | latest |
+| `@js-joda/locale_en-us` | latest |
+| `@js-joda/timezone` | 2.25.2 |
+| `js-levenshtein` | latest |
+| `js-levenshtein-esm` | 2.0.0 |
+| `js-library-detector` | 6.7.0 |
+| `js-logger` | 1.6.1 |
+| `js-managed-css` | latest |
+| `js-md5` | latest |
+| `js-message` | 2.1.0 |
+| `js-nacl` | latest |
+| `js-object-utilities` | 2.2.1 |
+| `js-polyfills` | 0.1.43 |
+| `js-priority-queue` | latest |
+| `js-quantities` | 1.8.0 |
+| `js-queue` | 2.0.2 |
+| `js-reporters` | latest |
+| `js-rouge` | latest |
+| `js-runtime` | latest |
+| `js-sdsl` | latest |
+| `@js-sdsl/ordered-map` | latest |
+| `js-search` | latest |
+| `js-sha1` | 0.7.0 |
+| `js-sha256` | 0.11.1 |
+| `js-sha3` | 0.12.0 |
+| `js-sha512` | 0.9.0 |
+| `js-sql-parser` | latest |
+| `js-string-escape` | latest |
+| `js-stringify` | latest |
+| `@js-temporal/polyfill` | latest |
+| `js-tiktoken` | 1.0.21 |
+| `js-tokens` | latest |
+| `js-toml` | 1.2.1 |
+| `js-types` | latest |
+| `js-untar` | 2.0.0 |
+| `js-video-url-parser` | 0.5.1 |
+| `js-worker-search` | 2.0.0 |
+| `js-xdr` | latest |
+| `js-xxhash` | 5.0.1 |
+| `js-yaml` | latest |
+| `js-yaml-cloudformation-schema` | 1.0.0 |
+| `js-yaml-js-types` | 1.0.1 |
+| `js-yaml-loader` | 1.2.2 |
+| `@js.properties/properties` | latest |
+| `js2xmlparser` | latest |
+| `js2xmlparser2` | 0.2.0 |
+| `@jsamr/counter-style` | latest |
+| `@jsamr/react-native-li` | latest |
+| `jsan` | 3.1.14 |
+| `jsbarcode` | 3.12.3 |
+| `jsbi` | 4.3.2 |
+| `@jsbits/get-package-version` | 1.0.3 |
+| `jsbn` | latest |
+| `jsc-safe-url` | latest |
+| `jschardet` | latest |
+| `jsck` | 0.3.2 |
+| `jscodeshift` | latest |
+| `jscodeshift-add-imports` | latest |
+| `jscodeshift-find-imports` | latest |
+| `jsconfig.json` | 2.3.3 |
+| `jscoverage` | 0.6.0 |
+| `jscpd-sarif-reporter` | 4.2.5 |
+| `@jscpd/core` | 4.2.5 |
+| `@jscpd/finder` | 4.2.5 |
+| `@jscpd/html-reporter` | 4.2.5 |
+| `@jscpd/tokenizer` | 4.2.5 |
+| `jscrambler` | latest |
+| `jscrambler-webpack-plugin` | 8.6.3 |
+| `@jscrambler/https-proxy-agent` | 5.0.1 |
+| `jscrypto` | latest |
+| `jscs` | latest |
+| `jscs-jsdoc` | latest |
+| `jscs-preset-wikimedia` | latest |
+| `@jscutlery/semver` | 7.1.0 |
+| `jsdelivr-cdn-data` | latest |
+| `@jsdevtools/coverage-istanbul-loader` | 3.0.5 |
+| `@jsdevtools/ez-spawn` | 3.0.4 |
+| `@jsdevtools/ono` | latest |
+| `@jsdevtools/rehype-toc` | 3.0.2 |
+| `jsdoc` | latest |
+| `jsdoc-75lb` | 3.6.0 |
+| `jsdoc-api` | 9.3.6 |
+| `jsdoc-babel` | latest |
+| `jsdoc-baseline` | latest |
+| `jsdoc-fresh` | 5.0.4 |
+| `jsdoc-parse` | 6.2.5 |
+| `jsdoc-regex` | 1.0.1 |
+| `jsdoc-region-tag` | 4.0.1 |
+| `jsdoc-route-plugin` | 0.1.0 |
+| `jsdoc-to-markdown` | 9.1.3 |
+| `jsdoc-tsimport-plugin` | 1.0.5 |
+| `jsdoc-type-pratt-parser` | latest |
+| `@jsdoc/salty` | latest |
+| `jsdoctypeparser` | latest |
+| `jsdom` | latest |
+| `jsdom-global` | 3.0.2 |
+| `jsdom-testing-mocks` | 1.16.0 |
+| `jsdom-worker` | latest |
+| `jsencrypt` | 3.5.4 |
+| `jsep` | latest |
+| `@jsep-plugin/assignment` | latest |
+| `@jsep-plugin/object` | 1.2.2 |
+| `@jsep-plugin/regex` | latest |
+| `@jsep-plugin/ternary` | 1.1.4 |
+| `jsesc` | latest |
+| `jsforce` | 3.10.19 |
+| `jsftp` | 2.1.3 |
+| `jsgrid` | 1.5.3 |
+| `jshashes` | latest |
+| `jshint` | 2.13.6 |
+| `jshint-stylish` | 2.2.1 |
+| `jsii` | 6.0.4 |
+| `jsii-diff` | latest |
+| `jsii-docgen` | 10.12.4 |
+| `jsii-pacmak` | latest |
+| `jsii-reflect` | latest |
+| `jsii-rosetta` | latest |
+| `jsii-srcmak` | 0.1.1361 |
+| `@jsii/check-node` | 1.138.0 |
+| `@jsii/spec` | 1.139.0 |
+| `jslib-html5-camera-photo` | latest |
+| `jslint` | latest |
+| `jsmin` | 1.0.1 |
+| `jsmin2` | 1.2.1 |
+| `jsmodbus` | 4.0.10 |
+| `jsnlog` | 2.30.0 |
+| `jsome` | latest |
+| `json` | latest |
+| `json-2-csv` | 5.5.11 |
+| `json-alexander` | 0.1.14 |
+| `json-api-normalizer` | 1.0.4 |
+| `json-api-serializer` | latest |
+| `json-as-xlsx` | latest |
+| `json-beautify` | latest |
+| `json-bigint` | latest |
+| `json-bigint-patch` | 0.0.9 |
+| `json-bignum` | 0.0.3 |
+| `json-buffer` | latest |
+| `json-canonicalize` | latest |
+| `json-colorizer` | 3.0.1 |
+| `json-content-demux` | latest |
+| `json-crawl` | 0.5.3 |
+| `json-cst` | latest |
+| `json-custom-numbers` | latest |
+| `json-cycle` | 1.5.0 |
+| `json-diff` | 1.0.6 |
+| `json-diff-kit` | 1.0.35 |
+| `json-diff-react` | 1.0.1 |
+| `json-diff-ts` | 4.10.4 |
+| `json-difference` | latest |
+| `json-dup-key-validator` | 1.0.3 |
+| `json-duplicate-key-handle` | latest |
+| `json-e` | 4.8.2 |
+| `json-edit-react` | 1.30.2 |
+| `json-editor-vue` | latest |
+| `@json-editor/json-editor` | latest |
+| `json-edm-parser` | 0.1.2 |
+| `json-file-plus` | 4.0.1 |
+| `json-fixer` | 1.6.15 |
+| `json-fn` | 1.1.1 |
+| `json-form-data` | 1.7.2 |
+| `json-format` | 1.0.1 |
+| `json-formatter-js` | latest |
+| `json-future` | 2.2.27 |
+| `json-in-place` | 1.0.1 |
+| `json-joy` | latest |
+| `json-keys-sort` | 2.2.0 |
+| `json-lexer` | 1.2.0 |
+| `json-lines` | latest |
+| `json-loader` | latest |
+| `json-logic-engine` | 5.0.7 |
+| `json-logic-js` | latest |
+| `json-machete` | latest |
+| `json-markup` | latest |
+| `json-mask` | 2.0.0 |
+| `json-merge-patch` | 1.0.2 |
+| `json-merger` | 3.0.0 |
+| `json-nd` | 1.0.0 |
+| `json-parse-better-errors` | latest |
+| `json-parse-errback` | latest |
+| `json-parse-even-better-errors` | latest |
+| `json-parse-helpfulerror` | 1.0.3 |
+| `json-parser` | latest |
+| `json-patch` | 0.7.0 |
+| `json-path` | 0.1.3 |
+| `json-pointer` | latest |
+| `json-promise` | 1.1.8 |
+| `json-prune` | 1.2.0 |
+| `json-ptr` | 3.1.1 |
+| `json-query` | 2.2.2 |
+| `json-reduce` | 3.0.0 |
+| `json-ref-lite` | 1.1.0 |
+| `json-refs` | 3.0.15 |
+| `json-rpc-2.0` | 1.7.1 |
+| `json-rpc-engine` | 6.1.0 |
+| `json-rpc-error` | latest |
+| `json-rpc-middleware-stream` | latest |
+| `json-rpc-random-id` | 1.0.1 |
+| `@json-rpc-tools/provider` | latest |
+| `@json-rpc-tools/types` | 1.7.6 |
+| `@json-rpc-tools/utils` | 1.7.6 |
+| `json-rules-engine` | 7.3.1 |
+| `json-schema` | latest |
+| `json-schema-compare` | 0.2.2 |
+| `json-schema-compatibility` | latest |
+| `json-schema-cycles` | latest |
+| `json-schema-defaults` | 0.4.0 |
+| `json-schema-deref-sync` | latest |
+| `json-schema-faker` | 0.6.2 |
+| `json-schema-fast-check` | latest |
+| `json-schema-generator` | 2.0.6 |
+| `json-schema-library` | 11.6.2 |
+| `json-schema-merge-allof` | 0.8.1 |
+| `json-schema-migrate` | latest |
+| `json-schema-migrate-x` | latest |
+| `json-schema-ref-parser` | 9.0.9 |
+| `json-schema-ref-resolver` | latest |
+| `json-schema-resolver` | 3.0.0 |
+| `@json-schema-spec/json-pointer` | latest |
+| `json-schema-strictly-typed` | latest |
+| `json-schema-to-openapi-schema` | 0.4.0 |
+| `json-schema-to-ts` | latest |
+| `json-schema-to-typescript` | 15.0.4 |
+| `json-schema-to-typescript-lite` | latest |
+| `json-schema-to-zod` | latest |
+| `@json-schema-tools/dereferencer` | 1.6.3 |
+| `@json-schema-tools/meta-schema` | 1.8.0 |
+| `@json-schema-tools/reference-resolver` | 1.2.6 |
+| `@json-schema-tools/traverse` | latest |
+| `json-schema-traverse` | latest |
+| `json-schema-typed` | latest |
+| `json-schema-typescript-generator` | 2.2.7 |
+| `json-schema-walker` | 3.3.1 |
+| `json-server` | latest |
+| `json-size` | 1.0.0 |
+| `json-socket` | latest |
+| `json-sort-cli` | 4.1.3 |
+| `json-sorted-stringify` | latest |
+| `json-source-map` | 0.6.1 |
+| `json-stable-stringify` | latest |
+| `json-stable-stringify-without-jsonify` | latest |
+| `json-stream` | 1.0.0 |
+| `json-stream-stringify` | 3.1.7 |
+| `json-stringify-deterministic` | 1.0.14 |
+| `json-stringify-nice` | latest |
+| `json-stringify-pretty-compact` | latest |
+| `json-stringify-safe` | latest |
+| `json-templater` | 1.2.0 |
+| `json-templates` | 5.2.0 |
+| `json-text-sequence` | 4.0.3 |
+| `json-to-ast` | latest |
+| `json-to-csv-export` | latest |
+| `json-to-graphql-query` | 2.3.0 |
+| `json-to-html` | 0.1.2 |
+| `json-to-pretty-yaml` | latest |
+| `json-to-ts` | latest |
+| `json-url` | 4.0.0 |
+| `json11` | 3.0.0 |
+| `JSON2` | 0.1.0 |
+| `json2csv` | 5.0.7 |
+| `@json2csv/formatters` | latest |
+| `@json2csv/node` | latest |
+| `@json2csv/plainjs` | latest |
+| `@json2csv/whatwg` | 7.0.7 |
+| `json2jsii` | 0.5.19 |
+| `json2md` | 2.0.3 |
+| `json2module` | 0.0.3 |
+| `json2mq` | latest |
+| `json2php` | 0.0.12 |
+| `json2typescript` | 1.6.1 |
+| `json2xls` | latest |
+| `json2xml` | latest |
+| `json2yaml` | latest |
+| `json3` | latest |
+| `json5` | latest |
+| `json5-jest` | 2.0.0 |
+| `json5-loader` | 4.0.1 |
+| `json5-writer` | 0.2.0 |
+| `json_` | 3.0.1 |
+| `jsona` | 1.14.0 |
+| `jsonapi-serializer` | 3.6.9 |
+| `jsonata` | 2.2.1 |
+| `jsonc` | 2.0.0 |
+| `jsonc-eslint-parser` | latest |
+| `jsonc-parser` | latest |
+| `jsoncrush` | latest |
+| `jsondiffpatch` | 0.7.6 |
+| `jsoneditor` | 10.4.3 |
+| `jsoneditor-react` | latest |
+| `jsoneditor-standalone` | 1.0.8 |
+| `jsonexport` | 3.2.0 |
+| `jsonfile` | latest |
+| `jsonfilter` | latest |
+| `@jsonforms/core` | 3.8.0 |
+| `@jsonforms/material-renderers` | 3.8.0 |
+| `@jsonforms/react` | 3.8.0 |
+| `@jsonforms/vanilla-renderers` | latest |
+| `@jsonforms/vue` | latest |
+| `@jsonforms/vue-vanilla` | latest |
+| `@jsonhero/path` | latest |
+| `jsonic` | latest |
+| `jsonify` | latest |
+| `jsonist` | latest |
+| `jsonito` | 0.2.3 |
+| `jsonix` | 3.0.0 |
+| `@jsonjoy.com/base64` | latest |
+| `@jsonjoy.com/buffers` | latest |
+| `@jsonjoy.com/codegen` | latest |
+| `@jsonjoy.com/json-pack` | latest |
+| `@jsonjoy.com/json-pointer` | latest |
+| `@jsonjoy.com/util` | latest |
+| `jsonl-parse-stringify` | 1.0.3 |
+| `jsonlang-js` | 0.6.5 |
+| `@jsonlang/array` | 0.0.13 |
+| `@jsonlang/core` | 0.0.14 |
+| `@jsonlang/logic` | 0.0.13 |
+| `@jsonlang/math` | 0.0.13 |
+| `@jsonlang/object` | 0.0.13 |
+| `jsonld` | 9.0.0 |
+| `jsonld-context-parser` | latest |
+| `jsonld-signatures` | 11.6.0 |
+| `jsonld-streaming-parser` | latest |
+| `jsonlines` | 0.1.1 |
+| `jsonlint` | 1.6.3 |
+| `jsonlint-lines` | latest |
+| `jsonlint-mod` | latest |
+| `jsonminify` | latest |
+| `jsonml-to-react-element` | 1.1.11 |
+| `jsonml.js` | latest |
+| `jsonp` | 0.2.1 |
+| `jsonp-body` | latest |
+| `jsonpack` | 2.0.0 |
+| `jsonparse` | latest |
+| `jsonpatch` | 3.1.0 |
+| `jsonpath` | latest |
+| `JSONPath` | latest |
+| `jsonpath-plus` | latest |
+| `jsonpathly` | 3.0.0 |
+| `jsonpointer` | latest |
+| `jsonpointer.js` | 0.4.0 |
+| `jsonpos` | latest |
+| `@jsonquerylang/jsonquery` | latest |
+| `jsonref` | 9.0.2 |
+| `jsonrepair` | latest |
+| `jsonrpc-lite` | 2.2.0 |
+| `jsonschema` | latest |
+| `jsonschema-draft4` | latest |
+| `jsonschema-key-compression` | 1.7.0 |
+| `JSONSelect` | latest |
+| `JSONStream` | latest |
+| `jsonstream-next` | 3.0.0 |
+| `jsonstream2` | 3.0.0 |
+| `jsontokens` | 4.0.1 |
+| `jsontosass` | 0.2.2 |
+| `jsontoxml` | 1.0.1 |
+| `@jsonurl/jsonurl` | 1.1.8 |
+| `jsonwebtoken` | 9.0.3 |
+| `jsox` | 1.2.125 |
+| `jspath` | latest |
+| `jspdf` | latest |
+| `jspdf-autotable` | 5.0.8 |
+| `jspdf-html2canvas` | 1.6.0 |
+| `jsplumb` | latest |
+| `@jsplumb/common` | 5.13.7 |
+| `@jsplumb/connector-bezier` | 5.13.7 |
+| `@jsplumb/core` | 5.13.7 |
+| `@jsplumb/util` | 5.13.7 |
+| `jspm` | 4.6.1 |
+| `jspm-config` | 0.3.4 |
+| `@jspm/core` | latest |
+| `@jspm/generator` | 2.16.3 |
+| `@jspm/import-map` | 1.5.0 |
+| `jspreadsheet-ce` | latest |
+| `@jspreadsheet/formula` | latest |
+| `jsprim` | latest |
+| `jspurefix` | latest |
+| `jsqr-es6` | 1.4.0-1 |
+| `@jsquash/avif` | 2.1.1 |
+| `@jsquash/jpeg` | latest |
+| `@jsquash/png` | latest |
+| `@jsquash/webp` | 1.5.0 |
+| `jsrender` | 1.2.0 |
+| `jsrsasign` | 11.1.3 |
+| `jsrsasign-reduced` | 8.0.15 |
+| `jsrsasign-util` | 1.0.5 |
+| `jss` | latest |
+| `jss-camel-case` | 6.1.0 |
+| `jss-compose` | latest |
+| `jss-default-unit` | 8.0.2 |
+| `jss-expand` | 5.3.0 |
+| `jss-extend` | 6.2.0 |
+| `jss-global` | 3.0.0 |
+| `jss-isolate` | 5.1.0 |
+| `jss-nested` | 6.0.1 |
+| `jss-plugin-camel-case` | latest |
+| `jss-plugin-compose` | latest |
+| `jss-plugin-default-unit` | latest |
+| `jss-plugin-expand` | 10.10.0 |
+| `jss-plugin-extend` | 10.10.0 |
+| `jss-plugin-global` | latest |
+| `jss-plugin-isolate` | 10.10.0 |
+| `jss-plugin-nested` | latest |
+| `jss-plugin-props-sort` | latest |
+| `jss-plugin-rule-value-function` | latest |
+| `jss-plugin-rule-value-observable` | 10.10.0 |
+| `jss-plugin-template` | 10.10.0 |
+| `jss-plugin-vendor-prefixer` | latest |
+| `jss-preset-default` | latest |
+| `jss-props-sort` | 6.0.0 |
+| `jss-rtl` | 0.3.0 |
+| `jss-template` | 1.0.1 |
+| `jss-vendor-prefixer` | 8.0.1 |
+| `jssha` | 3.3.2 |
+| `jssip` | 3.13.8 |
+| `jssoup` | 0.0.15 |
+| `jstimezonedetect` | 1.0.7 |
+| `jstoxml` | latest |
+| `jstransform` | 11.0.3 |
+| `jstransformer` | latest |
+| `jstransformer-verbatim` | 1.1.1 |
+| `jstree` | 3.3.17 |
+| `jstreemap` | latest |
+| `jsts` | 2.12.1 |
+| `jstz` | 2.1.1 |
+| `jsum` | 2.0.0-alpha.4 |
+| `jsuri` | 1.3.1 |
+| `jsurl` | latest |
+| `jsurl2` | 2.2.0 |
+| `JSV` | latest |
+| `jsvat` | 2.5.4 |
+| `jsverify` | latest |
+| `@jsverse/angular-utils` | 1.0.0-beta.6 |
+| `@jsverse/transloco` | 8.4.0 |
+| `@jsverse/transloco-keys-manager` | latest |
+| `@jsverse/transloco-locale` | latest |
+| `@jsverse/transloco-messageformat` | latest |
+| `@jsverse/transloco-optimize` | 8.4.0 |
+| `@jsverse/transloco-scoped-libs` | 8.4.0 |
+| `@jsverse/transloco-utils` | 8.4.0 |
+| `@jsverse/utils` | latest |
+| `jsx-ast-utils` | latest |
+| `jsx-ast-utils-x` | 0.1.0 |
+| `jsx-control-statements` | latest |
+| `jsx-email` | 3.2.1 |
+| `@jsx-email/doiuse-email` | 1.0.4 |
+| `@jsx-email/plugin-inline` | 2.0.0 |
+| `@jsx-email/plugin-minify` | 2.0.0 |
+| `@jsx-email/plugin-pretty` | 2.0.0 |
+| `jsx-loader` | 0.13.2 |
+| `jsx-slack` | 6.1.2 |
+| `jsx-to-string` | 1.4.0 |
+| `jszip` | latest |
+| `jszip-utils` | 0.1.0 |
+| `jtd` | 0.1.1 |
+| `@juanelas/base64` | 1.1.5 |
+| `@juanger/babel-plugin-rewire-ts` | 1.5.0-beta.1 |
+| `@juggle/resize-observer` | latest |
+| `juice` | 12.1.1 |
+| `@julr/utils` | latest |
+| `@julr/vite-plugin-validate-env` | latest |
+| `jump.js` | 1.0.2 |
+| `@jumpn/utils-array` | latest |
+| `@jumpn/utils-composite` | latest |
+| `@jumpn/utils-graphql` | latest |
+| `junit` | 1.4.9 |
+| `junit-merge` | latest |
+| `junit-report-builder` | 5.1.2 |
+| `junit-report-merger` | 9.0.4 |
+| `junit-to-ctrf` | 0.0.14 |
+| `junit2json` | latest |
+| `junitxml-to-javascript` | 1.1.4 |
+| `junk` | latest |
+| `@jup-ag/api` | latest |
+| `@jupyter-widgets/base` | latest |
+| `@jupyter-widgets/jupyterlab-manager` | latest |
+| `@jupyter/react-components` | latest |
+| `@jupyter/ydoc` | latest |
+| `@jupyterlab/application` | latest |
+| `@jupyterlab/application-extension` | latest |
+| `@jupyterlab/attachments` | 4.5.10 |
+| `@jupyterlab/builder` | latest |
+| `@jupyterlab/buildutils` | latest |
+| `@jupyterlab/cell-toolbar-extension` | 4.6.1 |
+| `@jupyterlab/cells` | 4.5.10 |
+| `@jupyterlab/celltags-extension` | 4.6.1 |
+| `@jupyterlab/codeeditor` | latest |
+| `@jupyterlab/codemirror` | latest |
+| `@jupyterlab/codemirror-extension` | latest |
+| `@jupyterlab/completer` | latest |
+| `@jupyterlab/completer-extension` | latest |
+| `@jupyterlab/console` | latest |
+| `@jupyterlab/console-extension` | latest |
+| `@jupyterlab/coreutils` | latest |
+| `@jupyterlab/csvviewer` | latest |
+| `@jupyterlab/csvviewer-extension` | latest |
+| `@jupyterlab/debugger` | latest |
+| `@jupyterlab/docmanager` | 4.6.1 |
+| `@jupyterlab/docregistry` | 4.6.1 |
+| `@jupyterlab/documentsearch` | 4.6.1 |
+| `@jupyterlab/documentsearch-extension` | latest |
+| `@jupyterlab/filebrowser` | 4.6.1 |
+| `@jupyterlab/filebrowser-extension` | latest |
+| `@jupyterlab/fileeditor` | 4.5.10 |
+| `@jupyterlab/fileeditor-extension` | latest |
+| `@jupyterlab/help-extension` | latest |
+| `@jupyterlab/htmlviewer-extension` | 4.6.1 |
+| `@jupyterlab/hub-extension` | 4.6.1 |
+| `@jupyterlab/imageviewer` | latest |
+| `@jupyterlab/imageviewer-extension` | latest |
+| `@jupyterlab/inspector-extension` | latest |
+| `@jupyterlab/javascript-extension` | latest |
+| `@jupyterlab/json-extension` | latest |
+| `@jupyterlab/launcher` | latest |
+| `@jupyterlab/launcher-extension` | latest |
+| `@jupyterlab/logconsole` | latest |
+| `@jupyterlab/lsp` | latest |
+| `@jupyterlab/mainmenu` | 4.6.1 |
+| `@jupyterlab/mainmenu-extension` | latest |
+| `@jupyterlab/markdownviewer` | latest |
+| `@jupyterlab/markdownviewer-extension` | latest |
+| `@jupyterlab/mathjax-extension` | 4.6.1 |
+| `@jupyterlab/mermaid` | 4.6.1 |
+| `@jupyterlab/metadataform` | 4.6.1 |
+| `@jupyterlab/nbformat` | latest |
+| `@jupyterlab/notebook` | 4.6.1 |
+| `@jupyterlab/notebook-extension` | latest |
+| `@jupyterlab/observables` | latest |
+| `@jupyterlab/outputarea` | 4.5.10 |
+| `@jupyterlab/pdf-extension` | latest |
+| `@jupyterlab/pluginmanager` | 4.6.1 |
+| `@jupyterlab/pluginmanager-extension` | 4.5.10 |
+| `@jupyterlab/property-inspector` | 4.6.1 |
+| `@jupyterlab/rendermime` | 4.5.10 |
+| `@jupyterlab/rendermime-extension` | latest |
+| `@jupyterlab/rendermime-interfaces` | 3.14.1 |
+| `@jupyterlab/running` | latest |
+| `@jupyterlab/running-extension` | latest |
+| `@jupyterlab/services` | latest |
+| `@jupyterlab/services-extension` | 4.6.1 |
+| `@jupyterlab/settingeditor` | 4.6.1 |
+| `@jupyterlab/settingeditor-extension` | latest |
+| `@jupyterlab/settingregistry` | latest |
+| `@jupyterlab/shortcuts-extension` | latest |
+| `@jupyterlab/statedb` | latest |
+| `@jupyterlab/statusbar` | 4.5.10 |
+| `@jupyterlab/statusbar-extension` | 4.6.1 |
+| `@jupyterlab/terminal` | latest |
+| `@jupyterlab/terminal-extension` | latest |
+| `@jupyterlab/testing` | 4.6.1 |
+| `@jupyterlab/testutils` | 4.6.1 |
+| `@jupyterlab/theme-dark-extension` | latest |
+| `@jupyterlab/theme-dark-high-contrast-extension` | 4.6.1 |
+| `@jupyterlab/theme-light-extension` | latest |
+| `@jupyterlab/toc` | 6.6.1 |
+| `@jupyterlab/tooltip` | latest |
+| `@jupyterlab/tooltip-extension` | latest |
+| `@jupyterlab/translation` | latest |
+| `@jupyterlab/translation-extension` | 4.6.1 |
+| `@jupyterlab/ui-components` | 4.6.1 |
+| `@jupyterlab/ui-components-extension` | 4.5.10 |
+| `@jupyterlab/vega5-extension` | 4.6.1 |
+| `@jupyterlab/workspaces` | 4.6.1 |
+| `@jupyterlab/workspaces-extension` | 4.5.10 |
+| `just-camel-case` | latest |
+| `just-capitalize` | 3.2.0 |
+| `just-clone` | 6.2.0 |
+| `just-compare` | 2.3.0 |
+| `just-curry-it` | 5.3.0 |
+| `just-debounce` | latest |
+| `just-debounce-it` | 3.2.0 |
+| `just-deep-map-values` | latest |
+| `just-detect-adblock` | 1.1.0 |
+| `just-diff` | latest |
+| `just-diff-apply` | latest |
+| `just-extend` | latest |
+| `just-flatten-it` | 5.2.0 |
+| `just-group-by` | 2.2.0 |
+| `just-is-empty` | 3.4.1 |
+| `just-kebab-case` | 4.2.0 |
+| `just-map-values` | 3.2.0 |
+| `just-memoize` | 2.2.0 |
+| `just-merge` | 3.2.0 |
+| `just-omit` | 2.2.0 |
+| `just-once` | 2.2.0 |
+| `just-performance` | 4.4.0 |
+| `just-performance-es6-compat` | latest |
+| `just-pick` | latest |
+| `just-range` | 4.2.0 |
+| `just-reduce-object` | 2.3.0 |
+| `just-safe-get` | latest |
+| `just-safe-set` | latest |
+| `just-scripts` | 2.6.2 |
+| `just-scripts-utils` | 2.1.0 |
+| `just-snake-case` | 3.2.0 |
+| `just-split` | 3.2.0 |
+| `just-task` | latest |
+| `just-task-logger` | latest |
+| `just-throttle` | 4.2.0 |
+| `just-typeof` | 3.2.0 |
+| `just-unique` | latest |
+| `just-zip-it` | 3.2.0 |
+| `@justeattakeaway/pie-icons-vue` | 5.21.1 |
+| `justified-layout` | 4.1.0 |
+| `@justinribeiro/lite-youtube` | 1.9.0 |
+| `jvectormap` | 2.0.4 |
+| `jvectormap-next` | 3.2.0 |
+| `jw-paginate` | latest |
+| `jwa` | 2.0.1 |
+| `jwerty` | latest |
+| `jwk-to-pem` | 2.0.7 |
+| `jwks-rsa` | latest |
+| `jws` | 4.0.1 |
+| `jwt-builder` | 1.1.0 |
+| `jwt-decode` | latest |
+| `jwt-encode` | 1.0.1 |
+| `jwt-js` | 0.5.0 |
+| `jwt-simple` | latest |
+| `jxLoader` | 0.1.1 |

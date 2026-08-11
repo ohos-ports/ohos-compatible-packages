@@ -1,1787 +1,1688 @@
-# 字母 L 开头的兼容包（1781 个）
+# 字母 L 开头的兼容包（1682 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `lab` | 18.0.2 | ✅ |
-| `labeled-stream-splicer` | 2.0.2 | ✅ |
-| `ladda` | 2.0.3 | ✅ |
-| `@ladjs/consolidate` | latest | ✅ |
-| `@ladjs/country-language` | 1.0.3 | ✅ |
-| `@ladjs/graceful` | 5.0.0 | ✅ |
-| `@ladjs/i18n` | 10.0.0 | ✅ |
-| `@ladjs/time-require` | 0.1.4 | ✅ |
-| `@ladle/react` | 5.1.1 | ✅ |
-| `@ladle/react-context` | 1.0.1 | ✅ |
-| `lage` | 2.15.17 | ✅ |
-| `lago-javascript-client` | 1.50.0 | ✅ |
-| `@lagunovsky/redux-react-router` | latest | ✅ |
-| `lambda-api` | latest | ✅ |
-| `lambda-event-mock` | 1.5.0 | ✅ |
-| `lambda-leak` | 2.0.0 | ✅ |
-| `lambda-live-debugger` | latest | ✅ |
-| `lambda-local` | 2.2.0 | ✅ |
-| `lambda-log` | 3.1.0 | ✅ |
-| `lambda-multipart-parser` | 1.0.1 | ✅ |
-| `lambda-runtimes` | 3.0.1 | ✅ |
-| `lambda-stream` | latest | ✅ |
-| `lambda-tester` | 4.0.1 | ✅ |
-| `lambda-warmer` | 2.3.0 | ✅ |
-| `lambdafs` | 2.1.1 | ✅ |
-| `lambdatest-cypress-cli` | 3.0.50 | ✅ |
-| `@lambdatest/node-rest-client` | 2.0.2 | ✅ |
-| `@lambdatest/node-tunnel` | 4.0.11 | ✅ |
-| `lamejs` | latest | ✅ |
-| `@laminar/type-definitions` | latest | ✅ |
-| `lan-network` | 0.2.1 | ✅ |
-| `@lancedb/lancedb` | latest | ✅ |
-| `@lancedb/lancedb-linux-x64-gnu` | 0.31.0 | ✅ |
-| `@lancedb/lancedb-linux-x64-musl` | latest | ✅ |
-| `@lancedb/vectordb-linux-arm64-gnu` | 0.21.2 | ✅ |
-| `lang-feel` | 4.0.2 | ✅ |
-| `lang-map` | 0.4.0 | ✅ |
-| `lang.js` | 1.1.14 | ✅ |
-| `langbase` | 1.2.4 | ✅ |
-| `langchain` | 1.5.4 | ✅ |
-| `@langchain/anthropic` | latest | ✅ |
-| `@langchain/aws` | 1.4.3 | ✅ |
-| `@langchain/azure-openai` | 0.0.11 | ✅ |
-| `@langchain/cohere` | 1.1.0 | ✅ |
-| `@langchain/community` | 1.1.29 | ✅ |
-| `@langchain/core` | 1.2.3 | ✅ |
-| `@langchain/deepseek` | 1.1.4 | ✅ |
-| `@langchain/google-common` | 2.2.0 | ✅ |
-| `@langchain/google-gauth` | 2.2.0 | ✅ |
-| `@langchain/google-genai` | 2.2.0 | ✅ |
-| `@langchain/google-vertexai` | 2.2.0 | ✅ |
-| `@langchain/groq` | 1.3.1 | ✅ |
-| `@langchain/langgraph` | 1.4.8 | ✅ |
-| `@langchain/langgraph-api` | latest | ✅ |
-| `@langchain/langgraph-checkpoint` | 1.1.3 | ✅ |
-| `@langchain/langgraph-checkpoint-mongodb` | latest | ✅ |
-| `@langchain/langgraph-checkpoint-postgres` | 1.0.4 | ✅ |
-| `@langchain/langgraph-cli` | latest | ✅ |
-| `@langchain/langgraph-sdk` | 1.9.25 | ✅ |
-| `@langchain/langgraph-supervisor` | 1.1.1 | ✅ |
-| `@langchain/langgraph-ui` | 1.4.3 | ✅ |
-| `@langchain/mcp-adapters` | 1.1.3 | ✅ |
-| `@langchain/mongodb` | 1.3.0 | ✅ |
-| `@langchain/ollama` | 1.3.0 | ✅ |
-| `@langchain/openai` | 1.5.5 | ✅ |
-| `@langchain/pinecone` | 1.0.3 | ✅ |
-| `@langchain/qdrant` | 1.0.3 | ✅ |
-| `@langchain/redis` | 1.1.3 | ✅ |
-| `@langchain/tavily` | 1.2.0 | ✅ |
-| `@langchain/textsplitters` | 1.0.1 | ✅ |
-| `@langchain/weaviate` | latest | ✅ |
-| `@langchain/xai` | latest | ✅ |
-| `langchainhub` | 0.0.11 | ✅ |
-| `langdetect` | 0.2.1 | ✅ |
-| `langfuse` | latest | ✅ |
-| `langfuse-core` | latest | ✅ |
-| `langfuse-langchain` | 3.38.20 | ✅ |
-| `langfuse-vercel` | 3.38.20 | ✅ |
-| `@langfuse/client` | latest | ✅ |
-| `@langfuse/core` | 5.9.1 | ✅ |
-| `@langfuse/otel` | latest | ✅ |
-| `@langfuse/tracing` | latest | ✅ |
-| `@langgraph-js/pure-graph` | 3.3.3 | ✅ |
-| `@langgraph-js/sdk` | 4.6.7 | ✅ |
-| `langium` | 4.3.1 | ✅ |
-| `langmap` | 0.0.16 | ✅ |
-| `langs` | latest | ✅ |
-| `langsmith` | latest | ✅ |
-| `@langtrase/trace-attributes` | 7.5.3 | ✅ |
-| `language-map` | 1.5.0 | ✅ |
-| `language-subtag-registry` | latest | ✅ |
-| `language-tags` | latest | ✅ |
-| `languagedetect` | latest | ✅ |
-| `@lapo/asn1js` | 2.1.3 | ✅ |
-| `laravel-echo` | 2.4.0 | ✅ |
-| `laravel-echo-server` | 1.6.3 | ✅ |
-| `laravel-mix` | 6.0.49 | ✅ |
-| `laravel-mix-merge-manifest` | 2.1.0 | ✅ |
-| `laravel-precognition` | 2.0.0 | ✅ |
-| `laravel-precognition-vue` | 2.0.0 | ✅ |
-| `laravel-vapor` | 0.7.0 | ✅ |
-| `laravel-vite-plugin` | 3.1.0 | ✅ |
-| `laravel-vue-i18n` | 2.8.0 | ✅ |
-| `@laravel/echo-react` | 2.4.0 | ✅ |
-| `@laravel/echo-vue` | 2.4.0 | ✅ |
-| `@laravel/vite-plugin-wayfinder` | 0.1.7 | ✅ |
-| `laravelphp` | latest | ✅ |
-| `lasso-caching-fs` | 1.0.2 | ✅ |
-| `lasso-package-root` | 1.0.1 | ✅ |
-| `last-call-webpack-plugin` | latest | ✅ |
-| `last-commit-log` | 3.4.0 | ✅ |
-| `last-line-stream` | latest | ✅ |
-| `last-one-wins` | 1.0.4 | ✅ |
-| `last-run` | latest | ✅ |
-| `later` | latest | ✅ |
-| `latest` | 0.2.0 | ✅ |
-| `latest-version` | latest | ✅ |
-| `latinize` | latest | ✅ |
-| `@latitude-data/supergateway` | 2.1.4 | ✅ |
-| `latlon-geohash` | 2.0.0 | ✅ |
-| `@latticexyz/store` | 2.2.23 | ✅ |
-| `@latticexyz/world` | 2.2.23 | ✅ |
-| `launch-editor` | latest | ✅ |
-| `launch-editor-middleware` | 2.14.1 | ✅ |
-| `launch-ide` | latest | ✅ |
-| `launchdarkly-api-typescript` | 23.0.0 | ✅ |
-| `launchdarkly-eventsource` | latest | ✅ |
-| `launchdarkly-js-client-sdk` | latest | ✅ |
-| `launchdarkly-js-sdk-common` | latest | ✅ |
-| `launchdarkly-node-client-sdk` | latest | ✅ |
-| `launchdarkly-node-server-sdk` | 7.0.4 | ✅ |
-| `launchdarkly-react-client-sdk` | 3.9.2 | ✅ |
-| `launchdarkly-react-native-client-sdk` | 9.4.2 | ✅ |
-| `launchdarkly-vue-client-sdk` | 2.5.1 | ✅ |
-| `@launchdarkly/cloudflare-server-sdk` | 2.7.27 | ✅ |
-| `@launchdarkly/js-client-sdk` | latest | ✅ |
-| `@launchdarkly/js-client-sdk-common` | 1.29.1 | ✅ |
-| `@launchdarkly/js-sdk-common` | 2.25.1 | ✅ |
-| `@launchdarkly/js-server-sdk-common` | 2.19.2 | ✅ |
-| `@launchdarkly/js-server-sdk-common-edge` | latest | ✅ |
-| `@launchdarkly/node-server-sdk` | 9.12.1 | ✅ |
-| `@launchdarkly/node-server-sdk-dynamodb` | latest | ✅ |
-| `@launchdarkly/node-server-sdk-redis` | latest | ✅ |
-| `@launchdarkly/observability` | 1.1.16 | ✅ |
-| `@launchdarkly/openfeature-node-server` | latest | ✅ |
-| `@launchdarkly/react-native-client-sdk` | latest | ✅ |
-| `@launchdarkly/vercel-server-sdk` | 1.3.50 | ✅ |
-| `@launchpad-ui/tokens` | 0.17.0 | ✅ |
-| `launder` | latest | ✅ |
-| `lavamoat` | latest | ✅ |
-| `lavamoat-browserify` | latest | ✅ |
-| `lavamoat-core` | latest | ✅ |
-| `lavamoat-tofu` | latest | ✅ |
-| `lavamoat-viz` | latest | ✅ |
-| `@lavamoat/aa` | 5.0.1 | ✅ |
-| `@lavamoat/allow-scripts` | 5.1.0 | ✅ |
-| `@lavamoat/git-safe-dependencies` | latest | ✅ |
-| `@lavamoat/lavadome-core` | latest | ✅ |
-| `@lavamoat/lavadome-react` | latest | ✅ |
-| `@lavamoat/lavapack` | latest | ✅ |
-| `@lavamoat/preinstall-always-fail` | 3.0.0 | ✅ |
-| `@lavamoat/react-native-lockdown` | latest | ✅ |
-| `@lavamoat/snow` | latest | ✅ |
-| `@lavamoat/sourcemap-validator` | latest | ✅ |
-| `@lavamoat/types` | 1.0.2 | ✅ |
-| `@lavamoat/webpack` | 2.2.4 | ✅ |
-| `@layer0/angular` | 4.20.0 | ✅ |
-| `@layer0/apollo` | 4.20.0 | ✅ |
-| `@layer0/cli` | 4.20.0 | ✅ |
-| `@layer0/core` | 4.20.0 | ✅ |
-| `@layer0/devtools` | 4.20.0 | ✅ |
-| `@layer0/frontity` | 4.20.0 | ✅ |
-| `@layer0/gatsby` | 4.20.0 | ✅ |
-| `@layer0/next` | 4.20.0 | ✅ |
-| `@layer0/nuxt` | 4.20.0 | ✅ |
-| `@layer0/razzle` | 4.20.0 | ✅ |
-| `@layer0/react` | 4.20.0 | ✅ |
-| `@layer0/spartacus` | 4.20.0 | ✅ |
-| `@layer0/svelte` | 4.20.0 | ✅ |
-| `@layer0/sveltekit` | 4.20.0 | ✅ |
-| `@layer0/vue` | 4.20.0 | ✅ |
-| `@layer0/vue-storefront` | 4.20.0 | ✅ |
-| `layercake` | 10.0.3 | ✅ |
-| `layerchart` | latest | ✅ |
-| `layerr` | 3.0.0 | ✅ |
-| `@layerstack/svelte-actions` | latest | ✅ |
-| `@layerstack/svelte-state` | 0.1.0-next.23 | ✅ |
-| `@layerstack/tailwind` | latest | ✅ |
-| `@layerstack/utils` | latest | ✅ |
-| `@layerzerolabs/lz-core` | 3.0.168 | ✅ |
-| `@layerzerolabs/lz-corekit-solana` | 3.0.168 | ✅ |
-| `@layerzerolabs/lz-definitions` | latest | ✅ |
-| `@layerzerolabs/lz-foundation` | 3.0.168 | ✅ |
-| `@layerzerolabs/lz-serdes` | 3.0.168 | ✅ |
-| `@layerzerolabs/lz-solana-sdk-v2` | 3.0.168 | ✅ |
-| `@layerzerolabs/lz-utilities` | 3.0.168 | ✅ |
-| `@layerzerolabs/lz-v2-utilities` | 3.0.168 | ✅ |
-| `@layerzerolabs/oft-v2-solana-sdk` | 3.0.168 | ✅ |
-| `@laynezh/vite-plugin-lib-assets` | latest | ✅ |
-| `layout` | 2.2.0 | ✅ |
-| `layout-base` | latest | ✅ |
-| `layout-bmfont-text` | latest | ✅ |
-| `layouts` | latest | ✅ |
-| `lazy` | latest | ✅ |
-| `lazy-ass` | latest | ✅ |
-| `lazy-brush` | 2.0.2 | ✅ |
-| `lazy-cache` | latest | ✅ |
-| `lazy-context` | 1.0.5 | ✅ |
-| `lazy-debug-legacy` | latest | ✅ |
-| `lazy-get-decorator` | 3.0.0 | ✅ |
-| `lazy-property` | 1.0.0 | ✅ |
-| `lazy-req` | 2.0.0 | ✅ |
-| `lazy-require` | latest | ✅ |
-| `lazy-seq` | latest | ✅ |
-| `lazy-universal-dotenv` | latest | ✅ |
-| `lazy-val` | latest | ✅ |
-| `lazy.js` | latest | ✅ |
-| `lazycommitt` | 1.0.19 | ✅ |
-| `lazyness` | 1.2.0 | ✅ |
-| `lazypipe` | latest | ✅ |
-| `lazysizes` | 5.3.2 | ✅ |
-| `lazystream` | latest | ✅ |
-| `@lbrlabs/pulumi-grafana` | 0.2.0 | ✅ |
-| `lcid` | latest | ✅ |
-| `lcm` | 0.0.4 | ✅ |
-| `lcms-wasm` | 1.0.5 | ✅ |
-| `lcov-parse` | 1.0.0 | ✅ |
-| `lcov-result-merger` | 6.0.0 | ✅ |
-| `@lcov-viewer/istanbul-report` | 1.4.0 | ✅ |
-| `lcs-image-diff` | latest | ✅ |
-| `ldap-authentication` | 4.0.4 | ✅ |
-| `ldap-filter` | 0.3.3 | ✅ |
-| `ldapauth-fork` | latest | ✅ |
-| `ldapjs` | 3.0.7 | ✅ |
-| `@ldapjs/asn1` | 2.0.0 | ✅ |
-| `@ldapjs/attribute` | 1.0.0 | ✅ |
-| `@ldapjs/change` | 1.0.0 | ✅ |
-| `@ldapjs/controls` | 2.1.0 | ✅ |
-| `@ldapjs/dn` | 1.1.0 | ✅ |
-| `@ldapjs/filter` | 2.1.1 | ✅ |
-| `@ldapjs/messages` | 1.3.0 | ✅ |
-| `@ldapjs/protocol` | 1.2.1 | ✅ |
-| `ldapts` | 9.0.0 | ✅ |
-| `ldjson-stream` | 1.2.1 | ✅ |
-| `ldrs` | 1.1.9 | ✅ |
-| `le-challenge-fs` | 2.0.9 | ✅ |
-| `le-sni-auto` | 2.1.9 | ✅ |
-| `le-store-certbot` | 2.2.4 | ✅ |
-| `leac` | latest | ✅ |
-| `lead` | latest | ✅ |
-| `leaflet` | latest | ✅ |
-| `leaflet-bing-layer` | 3.3.1 | ✅ |
-| `leaflet-control-geocoder` | 4.0.0 | ✅ |
-| `leaflet-defaulticon-compatibility` | 0.1.2 | ✅ |
-| `leaflet-draw` | 1.0.4 | ✅ |
-| `leaflet-easybutton` | 2.4.0 | ✅ |
-| `leaflet-editable` | 1.3.2 | ✅ |
-| `leaflet-fullscreen` | 1.0.2 | ✅ |
-| `leaflet-geometryutil` | 0.10.3 | ✅ |
-| `leaflet-geosearch` | latest | ✅ |
-| `leaflet-gesture-handling` | 1.2.2 | ✅ |
-| `leaflet-path-drag` | 1.9.5 | ✅ |
-| `leaflet-polylinedecorator` | 1.6.0 | ✅ |
-| `leaflet-providers` | 3.0.0 | ✅ |
-| `leaflet-responsive-popup` | latest | ✅ |
-| `leaflet-rotatedmarker` | latest | ✅ |
-| `leaflet-routing-machine` | latest | ✅ |
-| `leaflet-vega` | latest | ✅ |
-| `leaflet.fullscreen` | latest | ✅ |
-| `leaflet.heat` | latest | ✅ |
-| `leaflet.locatecontrol` | 0.90.0 | ✅ |
-| `leaflet.markercluster` | latest | ✅ |
-| `@leaflink/stash` | latest | ✅ |
-| `@leafygreen-ui/a11y` | 3.0.5 | ✅ |
-| `@leafygreen-ui/avatar` | 3.3.0 | ✅ |
-| `@leafygreen-ui/badge` | latest | ✅ |
-| `@leafygreen-ui/banner` | latest | ✅ |
-| `@leafygreen-ui/box` | 5.0.2 | ✅ |
-| `@leafygreen-ui/button` | latest | ✅ |
-| `@leafygreen-ui/card` | latest | ✅ |
-| `@leafygreen-ui/checkbox` | 18.1.5 | ✅ |
-| `@leafygreen-ui/chip` | latest | ✅ |
-| `@leafygreen-ui/code` | latest | ✅ |
-| `@leafygreen-ui/combobox` | 12.5.1 | ✅ |
-| `@leafygreen-ui/confirmation-modal` | 11.0.1 | ✅ |
-| `@leafygreen-ui/copyable` | 12.0.3 | ✅ |
-| `@leafygreen-ui/descendants` | latest | ✅ |
-| `@leafygreen-ui/drawer` | 5.2.3 | ✅ |
-| `@leafygreen-ui/emotion` | latest | ✅ |
-| `@leafygreen-ui/form-field` | 4.0.9 | ✅ |
-| `@leafygreen-ui/guide-cue` | 8.2.0 | ✅ |
-| `@leafygreen-ui/hooks` | latest | ✅ |
-| `@leafygreen-ui/icon` | 14.1.0 | ✅ |
-| `@leafygreen-ui/icon-button` | latest | ✅ |
-| `@leafygreen-ui/info-sprinkle` | 5.0.11 | ✅ |
-| `@leafygreen-ui/inline-definition` | 9.2.1 | ✅ |
-| `@leafygreen-ui/input-option` | latest | ✅ |
-| `@leafygreen-ui/leafygreen-provider` | 5.0.4 | ✅ |
-| `@leafygreen-ui/lib` | latest | ✅ |
-| `@leafygreen-ui/logo` | latest | ✅ |
-| `@leafygreen-ui/marketing-modal` | 8.2.1 | ✅ |
-| `@leafygreen-ui/menu` | 33.2.1 | ✅ |
-| `@leafygreen-ui/modal` | latest | ✅ |
-| `@leafygreen-ui/palette` | 5.0.2 | ✅ |
-| `@leafygreen-ui/pipeline` | latest | ✅ |
-| `@leafygreen-ui/polymorphic` | 3.1.0 | ✅ |
-| `@leafygreen-ui/popover` | latest | ✅ |
-| `@leafygreen-ui/portal` | latest | ✅ |
-| `@leafygreen-ui/radio-box-group` | latest | ✅ |
-| `@leafygreen-ui/radio-group` | 13.0.12 | ✅ |
-| `@leafygreen-ui/resizable` | 0.1.3 | ✅ |
-| `@leafygreen-ui/ripple` | 2.0.7 | ✅ |
-| `@leafygreen-ui/search-input` | 6.1.3 | ✅ |
-| `@leafygreen-ui/segmented-control` | 11.1.0 | ✅ |
-| `@leafygreen-ui/select` | 17.0.3 | ✅ |
-| `@leafygreen-ui/skeleton-loader` | latest | ✅ |
-| `@leafygreen-ui/split-button` | 6.3.1 | ✅ |
-| `@leafygreen-ui/table` | 15.2.3 | ✅ |
-| `@leafygreen-ui/tabs` | latest | ✅ |
-| `@leafygreen-ui/text-area` | latest | ✅ |
-| `@leafygreen-ui/text-input` | 16.2.3 | ✅ |
-| `@leafygreen-ui/toast` | latest | ✅ |
-| `@leafygreen-ui/toggle` | 12.1.5 | ✅ |
-| `@leafygreen-ui/tokens` | 4.2.2 | ✅ |
-| `@leafygreen-ui/toolbar` | 1.3.2 | ✅ |
-| `@leafygreen-ui/tooltip` | 14.3.1 | ✅ |
-| `@leafygreen-ui/typography` | latest | ✅ |
-| `leaked-handles` | 5.2.0 | ✅ |
-| `leaky-bucket-queue` | latest | ✅ |
-| `lean-qr` | 2.7.2 | ✅ |
-| `@leancloud/adapter-types` | 5.0.0 | ✅ |
-| `leasot` | 14.4.0 | ✅ |
-| `leb` | 1.0.0 | ✅ |
-| `ledger-cosmos-js` | 2.1.8 | ✅ |
-| `@ledgerhq/context-module` | 2.1.0 | ✅ |
-| `@ledgerhq/cryptoassets` | latest | ✅ |
-| `@ledgerhq/cryptoassets-evm-signatures` | 13.7.1 | ✅ |
-| `@ledgerhq/device-management-kit` | 1.7.1 | ✅ |
-| `@ledgerhq/device-signer-kit-ethereum` | 1.16.0 | ✅ |
-| `@ledgerhq/devices` | latest | ✅ |
-| `@ledgerhq/domain-service` | 1.8.8 | ✅ |
-| `@ledgerhq/errors` | latest | ✅ |
-| `@ledgerhq/evm-tools` | 1.13.0 | ✅ |
-| `@ledgerhq/hw-app-aptos` | 6.38.6 | ✅ |
-| `@ledgerhq/hw-app-btc` | 11.2.2 | ✅ |
-| `@ledgerhq/hw-app-solana` | latest | ✅ |
-| `@ledgerhq/hw-app-str` | 7.7.5 | ✅ |
-| `@ledgerhq/hw-app-trx` | 6.36.5 | ✅ |
-| `@ledgerhq/hw-transport` | latest | ✅ |
-| `@ledgerhq/hw-transport-mocker` | 6.34.6 | ✅ |
-| `@ledgerhq/hw-transport-node-hid` | 6.33.5 | ✅ |
-| `@ledgerhq/hw-transport-node-hid-noevents` | latest | ✅ |
-| `@ledgerhq/hw-transport-u2f` | latest | ✅ |
-| `@ledgerhq/hw-transport-web-ble` | 6.35.0 | ✅ |
-| `@ledgerhq/hw-transport-webhid` | 6.36.0 | ✅ |
-| `@ledgerhq/live-app-sdk` | 0.8.2 | ✅ |
-| `@ledgerhq/live-env` | 2.40.0 | ✅ |
-| `@ledgerhq/logs` | latest | ✅ |
-| `@ledgerhq/react-native-hw-transport-ble` | latest | ✅ |
-| `@ledgerhq/signer-utils` | 1.3.0 | ✅ |
-| `@ledgerhq/types-live` | 6.113.0 | ✅ |
-| `@ledgerhq/wallet-api-client` | 1.15.1 | ✅ |
-| `@ledgerhq/wallet-api-core` | 1.34.0 | ✅ |
-| `@ledgerhq/wallet-api-server` | 3.4.1 | ✅ |
-| `leek` | 0.0.24 | ✅ |
-| `@leeoniya/ufuzzy` | 1.0.19 | ✅ |
-| `left-pad` | latest | ✅ |
-| `lefthook-darwin-arm64` | 2.1.10 | ✅ |
-| `lefthook-darwin-x64` | 2.1.10 | ✅ |
-| `lefthook-freebsd-arm64` | 2.1.10 | ✅ |
-| `lefthook-freebsd-x64` | 2.1.10 | ✅ |
-| `lefthook-linux-x64` | 2.1.10 | ✅ |
-| `lefthook-openbsd-arm64` | latest | ✅ |
-| `lefthook-openbsd-x64` | 2.1.10 | ✅ |
-| `lefthook-windows-arm64` | 2.1.10 | ✅ |
-| `leftpad` | 0.0.1 | ✅ |
-| `legacy-javascript` | 0.0.1 | ✅ |
-| `@legendapp/list` | 3.3.3 | ✅ |
-| `@legendapp/motion` | 2.5.3 | ✅ |
-| `@legendapp/state` | 2.1.15 | ✅ |
-| `@legendapp/tools` | 2.0.1 | ✅ |
-| `legid` | 0.1.4 | ✅ |
-| `@leichtgewicht/base64-codec` | 1.0.0 | ✅ |
-| `@leichtgewicht/dns-packet` | 6.0.3 | ✅ |
-| `@leichtgewicht/dns-socket` | 5.0.0 | ✅ |
-| `@leichtgewicht/ip-codec` | latest | ✅ |
-| `lemons` | 1.6.0 | ✅ |
-| `@lemonsqueezy/lemonsqueezy.js` | latest | ✅ |
-| `lenis` | latest | ✅ |
-| `leo-profanity` | 1.9.0 | ✅ |
-| `leprechaun` | 1.0.0 | ✅ |
-| `lerc` | 4.1.1 | ✅ |
-| `lerna` | 9.0.7 | ✅ |
-| `lerna-audit` | 1.3.3 | ✅ |
-| `lerna-changelog` | 2.2.0 | ✅ |
-| `@lerna-lite/cli` | 5.4.0 | ✅ |
-| `@lerna-lite/core` | 5.4.0 | ✅ |
-| `@lerna-lite/init` | 5.4.0 | ✅ |
-| `@lerna-lite/list` | 5.4.1 | ✅ |
-| `@lerna-lite/listable` | 5.4.1 | ✅ |
-| `@lerna-lite/npmlog` | latest | ✅ |
-| `@lerna-lite/profiler` | 5.4.1 | ✅ |
-| `@lerna-lite/publish` | latest | ✅ |
-| `@lerna-lite/run` | 5.4.1 | ✅ |
-| `@lerna-lite/version` | latest | ✅ |
-| `lerna-script` | 1.4.0 | ✅ |
-| `lerna-update-wizard` | 1.1.2 | ✅ |
-| `@lerna/add` | 6.6.2 | ✅ |
-| `@lerna/batch-packages` | 3.16.0 | ✅ |
-| `@lerna/bootstrap` | 6.6.2 | ✅ |
-| `@lerna/changed` | 6.6.2 | ✅ |
-| `@lerna/check-working-tree` | 6.4.1 | ✅ |
-| `@lerna/child-process` | 7.4.2 | ✅ |
-| `@lerna/clean` | 6.6.2 | ✅ |
-| `@lerna/cli` | 6.4.1 | ✅ |
-| `@lerna/collect-uncommitted` | 6.4.1 | ✅ |
-| `@lerna/collect-updates` | 6.4.1 | ✅ |
-| `@lerna/command` | 6.4.1 | ✅ |
-| `@lerna/conventional-commits` | 6.4.1 | ✅ |
-| `@lerna/create` | 9.0.5 | ✅ |
-| `@lerna/create-symlink` | 6.4.1 | ✅ |
-| `@lerna/describe-ref` | 6.4.1 | ✅ |
-| `@lerna/diff` | 6.6.2 | ✅ |
-| `@lerna/exec` | 6.6.2 | ✅ |
-| `@lerna/filter-options` | 6.4.1 | ✅ |
-| `@lerna/filter-packages` | 6.4.1 | ✅ |
-| `@lerna/get-npm-exec-opts` | 6.4.1 | ✅ |
-| `@lerna/get-packed` | 6.4.1 | ✅ |
-| `@lerna/github-client` | 6.4.1 | ✅ |
-| `@lerna/global-options` | 6.4.1 | ✅ |
-| `@lerna/has-npm-version` | 6.4.1 | ✅ |
-| `@lerna/import` | 6.6.2 | ✅ |
-| `@lerna/info` | latest | ✅ |
-| `@lerna/init` | 6.6.2 | ✅ |
-| `@lerna/legacy-package-management` | 8.2.4 | ✅ |
-| `@lerna/link` | 6.6.2 | ✅ |
-| `@lerna/list` | 6.6.2 | ✅ |
-| `@lerna/listable` | 6.4.1 | ✅ |
-| `@lerna/log-packed` | 6.4.1 | ✅ |
-| `@lerna/npm-conf` | 6.4.1 | ✅ |
-| `@lerna/npm-dist-tag` | 6.4.1 | ✅ |
-| `@lerna/npm-install` | 6.4.1 | ✅ |
-| `@lerna/npm-publish` | 6.4.1 | ✅ |
-| `@lerna/npm-run-script` | 6.4.1 | ✅ |
-| `@lerna/otplease` | 6.4.1 | ✅ |
-| `@lerna/output` | 6.4.1 | ✅ |
-| `@lerna/pack-directory` | 6.4.1 | ✅ |
-| `@lerna/package` | 6.4.1 | ✅ |
-| `@lerna/package-graph` | 6.4.1 | ✅ |
-| `@lerna/prerelease-id-from-version` | 6.4.1 | ✅ |
-| `@lerna/profiler` | latest | ✅ |
-| `@lerna/project` | 6.4.1 | ✅ |
-| `@lerna/prompt` | 6.4.1 | ✅ |
-| `@lerna/publish` | 6.6.2 | ✅ |
-| `@lerna/pulse-till-done` | latest | ✅ |
-| `@lerna/query-graph` | 6.4.1 | ✅ |
-| `@lerna/resolve-symlink` | 6.4.1 | ✅ |
-| `@lerna/rimraf-dir` | 6.4.1 | ✅ |
-| `@lerna/run` | 6.6.2 | ✅ |
-| `@lerna/run-lifecycle` | 6.4.1 | ✅ |
-| `@lerna/run-parallel-batches` | 3.16.0 | ✅ |
-| `@lerna/run-topologically` | 6.4.1 | ✅ |
-| `@lerna/symlink-binary` | 6.4.1 | ✅ |
-| `@lerna/symlink-dependencies` | 6.4.1 | ✅ |
-| `@lerna/temp-write` | 6.4.1 | ✅ |
-| `@lerna/timer` | 6.4.1 | ✅ |
-| `@lerna/validation-error` | 6.4.1 | ✅ |
-| `@lerna/version` | 6.6.2 | ✅ |
-| `@lerna/write-log-file` | 6.4.1 | ✅ |
-| `lerp` | latest | ✅ |
-| `less` | latest | ✅ |
-| `less-loader` | latest | ✅ |
-| `less-middleware` | 3.1.0 | ✅ |
-| `less-openui5` | 0.11.6 | ✅ |
-| `less-plugin-autoprefix` | 2.0.0 | ✅ |
-| `less-plugin-clean-css` | latest | ✅ |
-| `less-plugin-glob` | 3.0.0 | ✅ |
-| `less-plugin-npm-import` | 2.1.0 | ✅ |
-| `less-plugin-resolve` | latest | ✅ |
-| `less-vars-to-js` | latest | ✅ |
-| `less-watch-compiler` | latest | ✅ |
-| `lethargy` | 1.0.9 | ✅ |
-| `lettercoder` | 0.1.1 | ✅ |
-| `letterparser` | 0.1.8 | ✅ |
-| `lettersanitizer` | latest | ✅ |
-| `leva` | 0.10.1 | ✅ |
-| `@levain/wallet-sdk` | 44.6.0 | ✅ |
-| `levdist` | 2.2.12 | ✅ |
-| `level` | latest | ✅ |
-| `level-blobs` | 0.1.7 | ✅ |
-| `level-codec` | latest | ✅ |
-| `level-concat-iterator` | latest | ✅ |
-| `level-errors` | latest | ✅ |
-| `level-fix-range` | latest | ✅ |
-| `level-hooks` | 4.5.0 | ✅ |
-| `level-iterator-stream` | latest | ✅ |
-| `level-js` | latest | ✅ |
-| `level-mem` | 6.0.1 | ✅ |
-| `level-option-wrap` | latest | ✅ |
-| `level-packager` | latest | ✅ |
-| `level-peek` | 2.0.2 | ✅ |
-| `level-post` | latest | ✅ |
-| `level-read-stream` | 2.0.0 | ✅ |
-| `level-sublevel` | 6.6.5 | ✅ |
-| `level-supports` | latest | ✅ |
-| `level-transcoder` | 1.0.1 | ✅ |
-| `level-write-stream` | latest | ✅ |
-| `level-ws` | 4.0.0 | ✅ |
-| `leveldown` | latest | ✅ |
-| `levelup` | latest | ✅ |
-| `leven` | latest | ✅ |
-| `levenary` | 1.1.1 | ✅ |
-| `levenshtein` | 1.0.5 | ✅ |
-| `levenshtein-edit-distance` | 3.0.1 | ✅ |
-| `@levischuck/tiny-cbor` | 0.3.6 | ✅ |
-| `@levminer/speakeasy` | 1.4.2 | ✅ |
-| `levn` | latest | ✅ |
-| `lex` | 1.7.9 | ✅ |
-| `lex-parser` | latest | ✅ |
-| `lexical` | 0.46.0 | ✅ |
-| `lexical-beautiful-mentions` | latest | ✅ |
-| `lexical-scope` | 1.2.0 | ✅ |
-| `@lexical/clipboard` | 0.46.0 | ✅ |
-| `@lexical/code` | 0.46.0 | ✅ |
-| `@lexical/code-shiki` | 0.47.0 | ✅ |
-| `@lexical/devtools-core` | 0.46.0 | ✅ |
-| `@lexical/dragon` | 0.46.0 | ✅ |
-| `@lexical/extension` | 0.47.0 | ✅ |
-| `@lexical/file` | latest | ✅ |
-| `@lexical/hashtag` | 0.46.0 | ✅ |
-| `@lexical/headless` | latest | ✅ |
-| `@lexical/history` | 0.46.0 | ✅ |
-| `@lexical/html` | 0.46.0 | ✅ |
-| `@lexical/link` | 0.46.0 | ✅ |
-| `@lexical/list` | 0.46.0 | ✅ |
-| `@lexical/mark` | 0.46.0 | ✅ |
-| `@lexical/markdown` | 0.46.0 | ✅ |
-| `@lexical/offset` | 0.46.0 | ✅ |
-| `@lexical/overflow` | 0.46.0 | ✅ |
-| `@lexical/plain-text` | 0.46.0 | ✅ |
-| `@lexical/react` | 0.46.0 | ✅ |
-| `@lexical/rich-text` | 0.46.0 | ✅ |
-| `@lexical/selection` | 0.46.0 | ✅ |
-| `@lexical/table` | 0.46.0 | ✅ |
-| `@lexical/text` | 0.46.0 | ✅ |
-| `@lexical/utils` | 0.46.0 | ✅ |
-| `@lexical/yjs` | 0.46.0 | ✅ |
-| `lexorank` | 1.0.5 | ✅ |
-| `lezer` | 0.13.5 | ✅ |
-| `lezer-elixir` | 1.1.3 | ✅ |
-| `lezer-feel` | latest | ✅ |
-| `lezer-json5` | latest | ✅ |
-| `lezer-tree` | 0.13.2 | ✅ |
-| `@lezer/common` | latest | ✅ |
-| `@lezer/cpp` | 1.1.6 | ✅ |
-| `@lezer/css` | 1.3.4 | ✅ |
-| `@lezer/generator` | 1.8.0 | ✅ |
-| `@lezer/go` | latest | ✅ |
-| `@lezer/highlight` | latest | ✅ |
-| `@lezer/html` | 1.3.13 | ✅ |
-| `@lezer/java` | 1.1.3 | ✅ |
-| `@lezer/javascript` | latest | ✅ |
-| `@lezer/json` | 1.0.3 | ✅ |
-| `@lezer/lezer` | latest | ✅ |
-| `@lezer/lr` | latest | ✅ |
-| `@lezer/markdown` | 1.6.4 | ✅ |
-| `@lezer/php` | 1.0.5 | ✅ |
-| `@lezer/python` | 1.1.19 | ✅ |
-| `@lezer/rust` | 1.0.2 | ✅ |
-| `@lezer/sass` | latest | ✅ |
-| `@lezer/xml` | 1.0.6 | ✅ |
-| `@lezer/yaml` | 1.0.4 | ✅ |
-| `@lg-chat/avatar` | 8.0.1 | ✅ |
-| `@lg-chat/chat-disclaimer` | 5.0.1 | ✅ |
-| `@lg-chat/chat-window` | 6.0.2 | ✅ |
-| `@lg-chat/fixed-chat-window` | 5.0.1 | ✅ |
-| `@lg-chat/input-bar` | 12.2.2 | ✅ |
-| `@lg-chat/leafygreen-chat-provider` | 6.0.0 | ✅ |
-| `@lg-chat/lg-markdown` | 5.0.3 | ✅ |
-| `@lg-chat/message` | 12.0.0 | ✅ |
-| `@lg-chat/message-actions` | 1.1.3 | ✅ |
-| `@lg-chat/message-feed` | 9.1.0 | ✅ |
-| `@lg-chat/message-feedback` | 9.0.2 | ✅ |
-| `@lg-chat/message-prompts` | 4.2.2 | ✅ |
-| `@lg-chat/message-rating` | 7.1.2 | ✅ |
-| `@lg-chat/rich-links` | 4.0.8 | ✅ |
-| `@lg-chat/suggestions` | 0.2.9 | ✅ |
-| `@lg-chat/title-bar` | 5.0.2 | ✅ |
-| `@lg-tools/test-harnesses` | 0.3.4 | ✅ |
-| `@lgaitan/pace-progress` | 1.0.7 | ✅ |
-| `@lhci/utils` | latest | ✅ |
-| `@lhncbc/ucum-lhc` | latest | ✅ |
-| `li` | latest | ✅ |
-| `@liaoliaots/nestjs-redis` | latest | ✅ |
-| `@liaoliaots/nestjs-redis-health` | 9.0.4 | ✅ |
-| `lib-esm` | 0.4.2 | ✅ |
-| `lib-font` | 3.0.1 | ✅ |
-| `lib0` | latest | ✅ |
-| `libbase64` | latest | ✅ |
-| `libcipm` | 4.0.8 | ✅ |
-| `libheif-js` | 1.19.8 | ✅ |
-| `libhoney` | latest | ✅ |
-| `libmime` | latest | ✅ |
-| `libnpm` | 3.0.1 | ✅ |
-| `libnpmaccess` | latest | ✅ |
-| `libnpmconfig` | latest | ✅ |
-| `libnpmdiff` | 8.1.11 | ✅ |
-| `libnpmexec` | 10.3.1 | ✅ |
-| `libnpmfund` | 7.0.25 | ✅ |
-| `libnpmhook` | 11.0.0 | ✅ |
-| `libnpmorg` | 8.0.1 | ✅ |
-| `libnpmpack` | 9.1.11 | ✅ |
-| `libnpmpublish` | latest | ✅ |
-| `libnpmsearch` | 9.0.1 | ✅ |
-| `libnpmteam` | 8.0.2 | ✅ |
-| `libnpmversion` | 8.0.4 | ✅ |
-| `libnpx` | 10.2.4 | ✅ |
-| `libp2p` | latest | ✅ |
-| `libp2p-crypto` | latest | ✅ |
-| `libp2p-crypto-secp256k1` | 0.4.3 | ✅ |
-| `@libp2p/autonat` | 3.0.26 | ✅ |
-| `@libp2p/bootstrap` | 12.0.28 | ✅ |
-| `@libp2p/circuit-relay-v2` | 4.2.10 | ✅ |
-| `@libp2p/config` | 1.1.34 | ✅ |
-| `@libp2p/crypto` | latest | ✅ |
-| `@libp2p/dcutr` | 3.0.26 | ✅ |
-| `@libp2p/identify` | latest | ✅ |
-| `@libp2p/interface` | 3.2.5 | ✅ |
-| `@libp2p/interface-connection` | latest | ✅ |
-| `@libp2p/interface-internal` | 3.1.7 | ✅ |
-| `@libp2p/interface-keychain` | latest | ✅ |
-| `@libp2p/interface-peer-id` | latest | ✅ |
-| `@libp2p/interface-peer-info` | latest | ✅ |
-| `@libp2p/interface-pubsub` | latest | ✅ |
-| `@libp2p/interfaces` | latest | ✅ |
-| `@libp2p/kad-dht` | 16.4.2 | ✅ |
-| `@libp2p/keychain` | 6.1.4 | ✅ |
-| `@libp2p/logger` | 6.2.10 | ✅ |
-| `@libp2p/mdns` | 12.0.26 | ✅ |
-| `@libp2p/mplex` | 12.0.29 | ✅ |
-| `@libp2p/multistream-select` | latest | ✅ |
-| `@libp2p/peer-collections` | latest | ✅ |
-| `@libp2p/peer-id` | 6.0.14 | ✅ |
-| `@libp2p/peer-id-factory` | 4.2.4 | ✅ |
-| `@libp2p/peer-record` | latest | ✅ |
-| `@libp2p/peer-store` | latest | ✅ |
-| `@libp2p/ping` | latest | ✅ |
-| `@libp2p/pubsub` | 10.1.18 | ✅ |
-| `@libp2p/record` | 4.0.15 | ✅ |
-| `@libp2p/tcp` | latest | ✅ |
-| `@libp2p/tls` | 3.1.5 | ✅ |
-| `@libp2p/upnp-nat` | 4.0.26 | ✅ |
-| `@libp2p/utils` | 7.2.4 | ✅ |
-| `@libp2p/webrtc` | 6.0.27 | ✅ |
-| `@libp2p/websockets` | 10.1.18 | ✅ |
-| `libpg-query` | latest | ✅ |
-| `libphonenumber-js-utils` | latest | ✅ |
-| `libqp` | latest | ✅ |
-| `@librechat/agents` | 3.2.65 | ✅ |
-| `libreoffice-convert` | latest | ✅ |
-| `libsodium` | 0.8.4 | ✅ |
-| `libsodium-sumo` | 0.8.4 | ✅ |
-| `libsodium-wrappers` | 0.8.4 | ✅ |
-| `libsodium-wrappers-sumo` | 0.8.4 | ✅ |
-| `libsql` | latest | ✅ |
-| `libsql-linux-x64-gnu` | 0.6.0-pre.16 | ✅ |
-| `libsql-linux-x64-musl` | 0.6.0-pre.16 | ✅ |
-| `@libsql/client` | 0.17.4 | ✅ |
-| `@libsql/client-wasm` | latest | ✅ |
-| `@libsql/core` | latest | ✅ |
-| `@libsql/darwin-arm64` | 0.5.29 | ✅ |
-| `@libsql/darwin-x64` | 0.5.29 | ✅ |
-| `@libsql/hrana-client` | latest | ✅ |
-| `@libsql/isomorphic-fetch` | latest | ✅ |
-| `@libsql/isomorphic-ws` | latest | ✅ |
-| `@libsql/linux-arm64-gnu` | 0.5.29 | ✅ |
-| `@libsql/linux-arm64-musl` | latest | ✅ |
-| `@libsql/linux-x64-gnu` | latest | ✅ |
-| `@libsql/linux-x64-musl` | latest | ✅ |
-| `@libsql/sqlite3` | 0.3.1 | ✅ |
-| `@libsql/win32-x64-msvc` | 0.5.29 | ✅ |
-| `libtap` | 1.4.1 | ✅ |
-| `libtess` | 1.2.2 | ✅ |
-| `libxmljs` | 1.0.11 | ✅ |
-| `libxmljs2` | 0.37.0 | ✅ |
-| `libyear` | 0.9.3 | ✅ |
-| `license-check-and-add` | latest | ✅ |
-| `license-checker` | 25.0.1 | ✅ |
-| `license-checker-rseidelsohn` | 5.0.1 | ✅ |
-| `license-checker-webpack-plugin` | 0.2.1 | ✅ |
-| `license-report` | 6.8.5 | ✅ |
-| `license-webpack-plugin` | latest | ✅ |
-| `licensee` | 12.0.1 | ✅ |
-| `licia` | 1.48.1 | ✅ |
-| `lie` | latest | ✅ |
-| `lifecycle-utils` | 3.1.1 | ✅ |
-| `@lifeomic/attempt` | 3.1.0 | ✅ |
-| `@lifeomic/axios-fetch` | latest | ✅ |
-| `@liff/add-to-home-screen` | 2.29.1 | ✅ |
-| `@liff/analytics` | 2.29.1 | ✅ |
-| `@liff/check-availability` | 2.29.1 | ✅ |
-| `@liff/close-window` | 2.29.1 | ✅ |
-| `@liff/consts` | 2.29.1 | ✅ |
-| `@liff/core` | latest | ✅ |
-| `@liff/create-shortcut-on-home-screen` | latest | ✅ |
-| `@liff/extensions` | 2.29.1 | ✅ |
-| `@liff/get-advertising-id` | 2.29.1 | ✅ |
-| `@liff/get-app-language` | latest | ✅ |
-| `@liff/get-friendship` | 2.29.1 | ✅ |
-| `@liff/get-language` | latest | ✅ |
-| `@liff/get-line-version` | 2.29.1 | ✅ |
-| `@liff/get-origins` | latest | ✅ |
-| `@liff/get-os` | 2.29.1 | ✅ |
-| `@liff/get-profile` | 2.29.1 | ✅ |
-| `@liff/get-version` | 2.29.1 | ✅ |
-| `@liff/hooks` | 2.29.1 | ✅ |
-| `@liff/i18n` | 2.29.1 | ✅ |
-| `@liff/iap` | latest | ✅ |
-| `@liff/init` | 2.29.1 | ✅ |
-| `@liff/is-api-available` | 2.29.1 | ✅ |
-| `@liff/is-in-client` | 2.29.1 | ✅ |
-| `@liff/is-logged-in` | 2.29.1 | ✅ |
-| `@liff/is-sub-window` | 2.29.1 | ✅ |
-| `@liff/liff-types` | 2.29.1 | ✅ |
-| `@liff/logger` | 2.29.1 | ✅ |
-| `@liff/login` | 2.29.1 | ✅ |
-| `@liff/logout` | 2.29.1 | ✅ |
-| `@liff/native-bridge` | 2.29.1 | ✅ |
-| `@liff/open-window` | 2.29.1 | ✅ |
-| `@liff/permanent-link` | 2.29.1 | ✅ |
-| `@liff/permission` | 2.29.1 | ✅ |
-| `@liff/ready` | 2.29.1 | ✅ |
-| `@liff/scan-code` | 2.29.1 | ✅ |
-| `@liff/scan-code-v2` | 2.29.1 | ✅ |
-| `@liff/send-messages` | 2.29.1 | ✅ |
-| `@liff/server-api` | 2.29.1 | ✅ |
-| `@liff/share-target-picker` | 2.29.1 | ✅ |
-| `@liff/store` | 2.29.1 | ✅ |
-| `@liff/sub-window` | 2.29.1 | ✅ |
-| `@liff/types` | 2.29.1 | ✅ |
-| `@liff/use` | 2.29.1 | ✅ |
-| `@liff/util` | 2.29.1 | ✅ |
-| `@liff/window-postmessage` | latest | ✅ |
-| `@lifi/sdk` | latest | ✅ |
-| `@lifi/types` | 17.85.0 | ✅ |
-| `@lifi/widget` | 4.4.0 | ✅ |
-| `liftoff` | latest | ✅ |
-| `liftup` | 3.0.1 | ✅ |
-| `light-bolt11-decoder` | 3.2.0 | ✅ |
-| `light-my-request` | latest | ✅ |
-| `lightbox2` | latest | ✅ |
-| `lightcookie` | 1.0.25 | ✅ |
-| `@lightdash/cli` | 0.3328.1 | ✅ |
-| `@lightdash/common` | latest | ✅ |
-| `@lightdash/warehouses` | latest | ✅ |
-| `lightercollective` | 0.3.1 | ✅ |
-| `lightgallery` | latest | ✅ |
-| `lightgallery.js` | 1.4.0 | ✅ |
-| `lighthouse` | latest | ✅ |
-| `lighthouse-logger` | latest | ✅ |
-| `lighthouse-stack-packs` | latest | ✅ |
-| `lightning` | 12.2.0 | ✅ |
-| `lightning-pool` | 4.12.0 | ✅ |
-| `lightningcss` | 1.33.0 | ✅ |
-| `lightningcss-android-arm64` | 1.33.0 | ✅ |
-| `lightningcss-cli` | 1.33.0 | ✅ |
-| `lightningcss-darwin-arm64` | 1.33.0 | ✅ |
-| `lightningcss-darwin-x64` | 1.33.0 | ✅ |
-| `lightningcss-freebsd-x64` | 1.33.0 | ✅ |
-| `lightningcss-linux-arm-gnueabihf` | 1.33.0 | ✅ |
-| `lightningcss-linux-arm64-gnu` | 1.33.0 | ✅ |
-| `lightningcss-linux-arm64-musl` | 1.33.0 | ✅ |
-| `lightningcss-linux-x64-gnu` | 1.33.0 | ✅ |
-| `lightningcss-linux-x64-musl` | 1.33.0 | ✅ |
-| `lightningcss-wasm` | latest | ✅ |
-| `lightningcss-win32-arm64-msvc` | 1.33.0 | ✅ |
-| `lightningcss-win32-x64-msvc` | 1.33.0 | ✅ |
-| `lightship` | 9.0.4 | ✅ |
-| `@lightsparkdev/core` | 1.5.2 | ✅ |
-| `lightstep-tracer` | 0.35.0 | ✅ |
-| `@likashefqet/react-native-image-zoom` | latest | ✅ |
-| `likec4` | 1.58.0 | ✅ |
-| `@likec4/core` | 1.58.0 | ✅ |
-| `lil-gui` | latest | ✅ |
-| `lil-http-terminator` | 1.2.3 | ✅ |
-| `lil-uuid` | 0.1.1 | ✅ |
-| `lilconfig` | latest | ✅ |
-| `limax` | latest | ✅ |
-| `@limegrass/eslint-plugin-import-alias` | latest | ✅ |
-| `limes` | latest | ✅ |
-| `limit-it` | latest | ✅ |
-| `limit-spawn` | latest | ✅ |
-| `limited-request-queue` | 5.1.0 | ✅ |
-| `limiter` | 3.0.0 | ✅ |
-| `limiter-es6-compat` | latest | ✅ |
-| `@linaria/babel-preset` | latest | ✅ |
-| `@linaria/core` | latest | ✅ |
-| `@linaria/logger` | 5.0.0 | ✅ |
-| `@linaria/react` | 8.0.0 | ✅ |
-| `@linaria/shaker` | latest | ✅ |
-| `@linaria/tags` | 5.0.2 | ✅ |
-| `@linaria/utils` | 5.0.2 | ✅ |
-| `@linaria/webpack4-loader` | 5.0.4 | ✅ |
-| `@linaria/webpack5-loader` | 5.0.4 | ✅ |
-| `line-async-iterator` | 5.0.1 | ✅ |
-| `line-awesome` | 1.3.0 | ✅ |
-| `line-by-line` | latest | ✅ |
-| `line-column` | 1.0.2 | ✅ |
-| `line-column-path` | 4.0.0 | ✅ |
-| `line-counter` | 1.1.0 | ✅ |
-| `line-diff` | 2.1.2 | ✅ |
-| `line-height` | 0.3.1 | ✅ |
-| `line-numbers` | 0.2.2 | ✅ |
-| `line-reader-sync` | 0.1.0 | ✅ |
-| `line-replace` | 2.0.1 | ✅ |
-| `line-stream` | latest | ✅ |
-| `@line/bot-sdk` | 11.2.0 | ✅ |
-| `@line/liff` | 2.29.1 | ✅ |
-| `linear-layout-vector` | latest | ✅ |
-| `linear-sum-assignment` | 1.0.9 | ✅ |
-| `@linear/sdk` | 88.3.0 | ✅ |
-| `linebreak` | latest | ✅ |
-| `lineclip` | 2.0.0 | ✅ |
-| `linefix` | 0.1.1 | ✅ |
-| `linenumber` | 1.0.1 | ✅ |
-| `lines-and-columns` | latest | ✅ |
-| `lines-builder` | 1.6.0 | ✅ |
-| `linewrap` | 0.2.1 | ✅ |
-| `linez` | latest | ✅ |
-| `lingo.dev` | 0.138.2 | ✅ |
-| `@lingo.dev/_sdk` | 0.17.2 | ✅ |
-| `@lingo.dev/_spec` | 0.49.2 | ✅ |
-| `@lingual/i18n-check` | latest | ✅ |
-| `@lingui/babel-plugin-extract-messages` | 6.5.0 | ✅ |
-| `@lingui/babel-plugin-lingui-macro` | 6.5.0 | ✅ |
-| `@lingui/cli` | 6.5.0 | ✅ |
-| `@lingui/conf` | latest | ✅ |
-| `@lingui/core` | 6.5.0 | ✅ |
-| `@lingui/detect-locale` | latest | ✅ |
-| `@lingui/format-json` | 6.5.0 | ✅ |
-| `@lingui/format-po` | 6.5.0 | ✅ |
-| `@lingui/loader` | 6.5.0 | ✅ |
-| `@lingui/macro` | 5.9.5 | ✅ |
-| `@lingui/message-utils` | 6.5.0 | ✅ |
-| `@lingui/react` | 6.5.0 | ✅ |
-| `@lingui/swc-plugin` | 6.5.1 | ✅ |
-| `@lingui/vite-plugin` | latest | ✅ |
-| `linguist-js` | latest | ✅ |
-| `linguist-languages` | 9.4.0 | ✅ |
-| `link` | 2.1.2 | ✅ |
-| `link-check` | 5.5.1 | ✅ |
-| `link-exists` | 2.0.4 | ✅ |
-| `link-module-alias` | 1.2.0 | ✅ |
-| `link-preview-js` | 4.0.4 | ✅ |
-| `link-types` | 3.0.0 | ✅ |
-| `linked-list` | 3.1.0 | ✅ |
-| `linked-list-typescript` | 1.0.15 | ✅ |
-| `linkedom` | 0.18.13 | ✅ |
-| `linkfs` | 2.1.0 | ✅ |
-| `linkify-html` | 4.3.3 | ✅ |
-| `linkify-it` | latest | ✅ |
-| `linkify-react` | latest | ✅ |
-| `linkify-string` | 4.3.3 | ✅ |
-| `linkifyjs` | latest | ✅ |
-| `linkinator` | 8.0.2 | ✅ |
-| `linq` | latest | ✅ |
-| `lint` | latest | ✅ |
-| `lint-prepush` | 3.0.3 | ✅ |
-| `lint-staged` | 17.2.0 | ✅ |
-| `lint-to-the-future` | latest | ✅ |
-| `lint-to-the-future-ember-template` | latest | ✅ |
-| `lint-to-the-future-eslint` | latest | ✅ |
-| `@lint-todo/utils` | 13.1.1 | ✅ |
-| `@linthtml/linthtml` | 0.10.2 | ✅ |
-| `@linusborg/vue-simple-portal` | 0.1.5 | ✅ |
-| `linux-platform-info` | 0.0.3 | ✅ |
-| `@linzjs/style` | 6.0.0 | ✅ |
-| `@lion/core` | 0.24.0 | ✅ |
-| `liqe` | 3.8.7 | ✅ |
-| `liquibase` | 4.28.1 | ✅ |
-| `liquid-json` | 0.3.1 | ✅ |
-| `@liquiditeam/editor` | 3.3.6 | ✅ |
-| `@liquiditeam/sdk` | 2.2.4 | ✅ |
-| `liquidjs` | 10.27.1 | ✅ |
-| `list-item` | 2.0.0 | ✅ |
-| `list-stylesheets` | 2.0.2 | ✅ |
-| `list-to-array` | 1.1.0 | ✅ |
-| `list-to-tree-lite` | 0.1.0 | ✅ |
-| `list.js` | latest | ✅ |
-| `listenercount` | 1.0.1 | ✅ |
-| `listhen` | 1.10.1 | ✅ |
-| `listify` | 1.0.3 | ✅ |
-| `listr` | latest | ✅ |
-| `listr-input` | 0.2.1 | ✅ |
-| `listr-silent-renderer` | latest | ✅ |
-| `listr-update-renderer` | 0.5.0 | ✅ |
-| `listr-verbose-renderer` | latest | ✅ |
-| `listr2` | latest | ✅ |
-| `@listr2/prompt-adapter-enquirer` | 4.2.2 | ✅ |
-| `@listr2/prompt-adapter-inquirer` | latest | ✅ |
-| `lit-analyzer` | latest | ✅ |
-| `lit-element` | latest | ✅ |
-| `lit-html` | latest | ✅ |
-| `@lit-labs/context` | 0.5.1 | ✅ |
-| `@lit-labs/motion` | 1.1.0 | ✅ |
-| `@lit-labs/observers` | latest | ✅ |
-| `@lit-labs/react` | 2.1.3 | ✅ |
-| `@lit-labs/signals` | latest | ✅ |
-| `@lit-labs/ssr` | 4.1.0 | ✅ |
-| `@lit-labs/ssr-client` | 1.1.8 | ✅ |
-| `@lit-labs/ssr-dom-shim` | latest | ✅ |
-| `@lit-labs/virtualizer` | latest | ✅ |
-| `@lit-protocol/access-control-conditions` | 8.0.2 | ✅ |
-| `@lit-protocol/accs-schemas` | 0.0.36 | ✅ |
-| `@lit-protocol/auth-helpers` | 8.2.1 | ✅ |
-| `@lit-protocol/bls-sdk` | 6.11.5 | ✅ |
-| `@lit-protocol/constants` | latest | ✅ |
-| `@lit-protocol/contracts` | 0.9.1 | ✅ |
-| `@lit-protocol/core` | 7.4.0 | ✅ |
-| `@lit-protocol/crypto` | 8.1.0 | ✅ |
-| `@lit-protocol/ecdsa-sdk` | 6.11.5 | ✅ |
-| `@lit-protocol/misc` | 7.4.0 | ✅ |
-| `@lit-protocol/nacl` | 7.4.0 | ✅ |
-| `@lit-protocol/types` | latest | ✅ |
-| `@lit-protocol/uint8arrays` | 7.4.0 | ✅ |
-| `lit-siwe` | 1.1.8 | ✅ |
-| `@lit/context` | 1.1.6 | ✅ |
-| `@lit/localize` | 0.12.2 | ✅ |
-| `@lit/react` | latest | ✅ |
-| `@lit/reactive-element` | latest | ✅ |
-| `@lit/task` | 1.0.3 | ✅ |
-| `lite-server` | 2.6.1 | ✅ |
-| `lite-youtube-embed` | 0.3.4 | ✅ |
-| `litepicker` | latest | ✅ |
-| `literallycanvas` | 0.5.2 | ✅ |
-| `litesvm-linux-x64-gnu` | 1.3.0 | ✅ |
-| `little-date` | 1.2.1 | ✅ |
-| `little-loader` | 0.2.0 | ✅ |
-| `little-state-machine` | 5.0.1 | ✅ |
-| `@liuli-util/fs-extra` | 0.1.0 | ✅ |
-| `live-connect-common` | 4.1.0 | ✅ |
-| `live-connect-js` | latest | ✅ |
-| `live-plugin-manager` | 1.1.0 | ✅ |
-| `live-server` | 1.2.2 | ✅ |
-| `live-set` | 1.0.0 | ✅ |
-| `@liveblocks/client` | 3.22.0 | ✅ |
-| `@liveblocks/core` | 3.22.0 | ✅ |
-| `@liveblocks/node` | 3.22.0 | ✅ |
-| `@liveblocks/react` | latest | ✅ |
-| `@liveblocks/react-ui` | 3.22.0 | ✅ |
-| `@liveblocks/yjs` | 3.22.0 | ✅ |
-| `@livechat/widget-core` | latest | ✅ |
-| `@livechat/widget-react` | latest | ✅ |
-| `@livechat/widget-vue` | 1.4.1 | ✅ |
-| `livekit-client` | 2.20.2 | ✅ |
-| `livekit-server-sdk` | 2.17.0 | ✅ |
-| `@livekit/agents` | 1.5.2 | ✅ |
-| `@livekit/agents-plugin-openai` | 1.5.3 | ✅ |
-| `@livekit/components-core` | 0.12.14 | ✅ |
-| `@livekit/components-react` | 2.9.23 | ✅ |
-| `@livekit/components-styles` | latest | ✅ |
-| `@livekit/krisp-noise-filter` | latest | ✅ |
-| `@livekit/mutex` | 1.1.1 | ✅ |
-| `@livekit/protocol` | latest | ✅ |
-| `@livekit/rtc-node-linux-x64-gnu` | 0.13.24 | ✅ |
-| `@livekit/track-processors` | latest | ✅ |
-| `@livekit/typed-emitter` | latest | ✅ |
-| `livereload` | 0.10.3 | ✅ |
-| `livereload-js` | 4.0.2 | ✅ |
-| `@livestore/adapter-web` | 0.4.0 | ✅ |
-| `@livestore/common` | 0.4.0 | ✅ |
-| `@livestore/common-cf` | 0.4.0 | ✅ |
-| `@livestore/devtools-web-common` | 0.4.0 | ✅ |
-| `@livestore/livestore` | 0.4.0 | ✅ |
-| `@livestore/sqlite-wasm` | 0.4.0 | ✅ |
-| `@livestore/utils` | latest | ✅ |
-| `@livestore/wa-sqlite` | 0.4.0 | ✅ |
-| `@livestore/webmesh` | 0.4.0 | ✅ |
-| `@livetiles/reach-components-react` | latest | ✅ |
-| `@livetiles/reach-plugin-types` | 0.4.185 | ✅ |
-| `@lix-js/client` | latest | ✅ |
-| `@lix-js/fs` | latest | ✅ |
-| `@lix-js/sdk` | 0.8.4 | ✅ |
-| `@lix-js/server-protocol-schema` | 0.1.1 | ✅ |
-| `@ljharb/eslint-config` | 22.2.3 | ✅ |
-| `@ljharb/resumer` | latest | ✅ |
-| `@ljharb/through` | latest | ✅ |
-| `@lk77/vue3-color` | 3.0.6 | ✅ |
-| `@llama-flow/core` | 0.4.4 | ✅ |
-| `llamaindex` | latest | ✅ |
-| `@llamaindex/chat-ui` | 0.6.1 | ✅ |
-| `@llamaindex/cloud` | 4.1.3 | ✅ |
-| `@llamaindex/core` | 0.6.23 | ✅ |
-| `@llamaindex/env` | 0.1.31 | ✅ |
-| `@llamaindex/node-parser` | latest | ✅ |
-| `@llamaindex/openai` | latest | ✅ |
-| `@llamaindex/pdf-viewer` | 1.3.0 | ✅ |
-| `@llamaindex/workflow` | latest | ✅ |
-| `@llamaindex/workflow-core` | latest | ✅ |
-| `lll` | latest | ✅ |
-| `llm-code-highlighter` | 0.0.15 | ✅ |
-| `@llm-ui/code` | 0.13.3 | ✅ |
-| `@llm-ui/markdown` | 0.13.3 | ✅ |
-| `@llm-ui/react` | 0.13.3 | ✅ |
-| `@llm-ui/shared` | 0.13.3 | ✅ |
-| `lmdb` | 2.8.5 | ✅ |
-| `lmdb-store` | 1.6.14 | ✅ |
-| `@lmdb/lmdb-darwin-arm64` | latest | ✅ |
-| `@lmdb/lmdb-darwin-x64` | 3.5.6 | ✅ |
-| `@lmdb/lmdb-linux-arm` | latest | ✅ |
-| `@lmdb/lmdb-linux-arm64` | latest | ✅ |
-| `@lmdb/lmdb-linux-x64` | 3.5.6 | ✅ |
-| `load-asciicast` | 2.1.0 | ✅ |
-| `load-bmfont` | 1.4.2 | ✅ |
-| `load-cfg` | 2.4.0 | ✅ |
-| `load-esm` | latest | ✅ |
-| `load-google-maps-api` | 2.0.2 | ✅ |
-| `load-grunt-config` | 4.0.1 | ✅ |
-| `load-grunt-tasks` | 5.1.0 | ✅ |
-| `load-helpers` | latest | ✅ |
-| `load-iframe` | 1.0.2-alpha.9 | ✅ |
-| `load-ip-set` | 3.0.2 | ✅ |
-| `load-json-file` | latest | ✅ |
-| `load-module` | 5.0.0 | ✅ |
-| `load-pkg` | latest | ✅ |
-| `load-plugin` | 6.0.3 | ✅ |
-| `load-script` | latest | ✅ |
-| `load-source-map` | 3.0.1 | ✅ |
-| `load-templates` | 2.0.0 | ✅ |
-| `load-tsconfig` | latest | ✅ |
-| `load-yaml-file` | latest | ✅ |
-| `@loadable/babel-plugin` | 5.16.1 | ✅ |
-| `@loadable/component` | latest | ✅ |
-| `@loadable/server` | 5.16.7 | ✅ |
-| `@loadable/webpack-plugin` | 5.15.2 | ✅ |
-| `loadavg-windows` | 1.1.1 | ✅ |
-| `loader-fs-cache` | 1.0.3 | ✅ |
-| `loader-runner` | latest | ✅ |
-| `loader-utils` | latest | ✅ |
-| `loader.js` | 4.7.0 | ✅ |
-| `@loaderkit/resolve` | 1.0.6 | ✅ |
-| `loaders.css` | 0.1.2 | ✅ |
-| `@loaders.gl/3d-tiles` | 4.4.3 | ✅ |
-| `@loaders.gl/compression` | 4.4.3 | ✅ |
-| `@loaders.gl/core` | latest | ✅ |
-| `@loaders.gl/crypto` | 4.4.3 | ✅ |
-| `@loaders.gl/csv` | 4.4.3 | ✅ |
-| `@loaders.gl/draco` | latest | ✅ |
-| `@loaders.gl/gis` | 4.4.3 | ✅ |
-| `@loaders.gl/gltf` | 4.4.3 | ✅ |
-| `@loaders.gl/i3s` | 4.4.3 | ✅ |
-| `@loaders.gl/images` | latest | ✅ |
-| `@loaders.gl/json` | latest | ✅ |
-| `@loaders.gl/loader-utils` | 4.4.3 | ✅ |
-| `@loaders.gl/math` | 4.4.3 | ✅ |
-| `@loaders.gl/mvt` | 4.4.3 | ✅ |
-| `@loaders.gl/schema` | 4.4.3 | ✅ |
-| `@loaders.gl/shapefile` | 4.4.3 | ✅ |
-| `@loaders.gl/terrain` | 4.4.3 | ✅ |
-| `@loaders.gl/textures` | 4.4.3 | ✅ |
-| `@loaders.gl/tiles` | 4.4.3 | ✅ |
-| `@loaders.gl/wkt` | 4.4.3 | ✅ |
-| `@loaders.gl/wms` | 4.4.3 | ✅ |
-| `@loaders.gl/worker-utils` | 4.4.3 | ✅ |
-| `@loaders.gl/xml` | 4.4.3 | ✅ |
-| `@loaders.gl/zip` | 4.4.3 | ✅ |
-| `loading-cli` | 1.1.2 | ✅ |
-| `loading-spinner` | 1.2.1 | ✅ |
-| `loadjs` | 4.3.0 | ✅ |
-| `loadtest` | 8.2.1 | ✅ |
-| `loady` | 0.0.5 | ✅ |
-| `@loancrate/prisma-schema-parser` | 3.0.0 | ✅ |
-| `lob` | 8.1.0 | ✅ |
-| `@lob/lob-typescript-sdk` | 1.4.0 | ✅ |
-| `@lobehub/analytics` | 1.6.3 | ✅ |
-| `@lobehub/charts` | 5.2.1 | ✅ |
-| `@lobehub/chat` | 1.143.3 | ✅ |
-| `@lobehub/chat-plugin-sdk` | 1.32.4 | ✅ |
-| `@lobehub/chat-plugins-gateway` | 1.9.0 | ✅ |
-| `@lobehub/cli-ui` | 1.13.0 | ✅ |
-| `@lobehub/editor` | 4.22.0 | ✅ |
-| `@lobehub/emojilib` | 1.0.0 | ✅ |
-| `@lobehub/fluent-emoji` | 4.1.0 | ✅ |
-| `@lobehub/i18n-cli` | 1.27.0 | ✅ |
-| `@lobehub/icons` | 5.14.0 | ✅ |
-| `@lobehub/lint` | 2.1.5 | ✅ |
-| `@lobehub/market-sdk` | 0.39.2 | ✅ |
-| `@lobehub/market-types` | 1.17.1 | ✅ |
-| `@lobehub/seo-cli` | 1.7.0 | ✅ |
-| `@lobehub/tts` | 5.1.2 | ✅ |
-| `@lobehub/ui` | 5.20.3 | ✅ |
-| `local-access` | 1.1.0 | ✅ |
-| `local-cors-proxy` | 1.1.0 | ✅ |
-| `local-ip-url` | 1.0.11 | ✅ |
-| `local-pkg` | latest | ✅ |
-| `local-ssl-proxy` | 2.0.5 | ✅ |
-| `local-storage` | latest | ✅ |
-| `local-storage-fallback` | 5.0.0 | ✅ |
-| `local-time` | 3.0.3 | ✅ |
-| `local-web-server` | 5.4.0 | ✅ |
-| `@localazy/cli` | latest | ✅ |
-| `locale` | latest | ✅ |
-| `locale-codes` | latest | ✅ |
-| `locale-currency` | 1.0.0 | ✅ |
-| `locale-emoji` | latest | ✅ |
-| `locale-enum` | 1.1.1 | ✅ |
-| `locale2` | 2.3.1 | ✅ |
-| `localforage` | latest | ✅ |
-| `localforage-cordovasqlitedriver` | 1.8.0 | ✅ |
-| `localforage-driver-commons` | 1.0.3 | ✅ |
-| `localforage-driver-memory` | 1.0.5 | ✅ |
-| `localforage-memoryStorageDriver` | 0.9.2 | ✅ |
-| `localforage-observable` | 2.1.1 | ✅ |
-| `localized-countries` | 3.0.0 | ✅ |
-| `localized-strings` | 2.0.3 | ✅ |
-| `localStorage` | 1.0.4 | ✅ |
-| `localstorage-memory` | 1.0.3 | ✅ |
-| `localstorage-polyfill` | 1.0.1 | ✅ |
-| `localstorage-slim` | latest | ✅ |
-| `locate-app` | 2.5.0 | ✅ |
-| `locate-path` | latest | ✅ |
-| `@locator/runtime` | latest | ✅ |
-| `@locator/shared` | latest | ✅ |
-| `locize` | 4.3.0 | ✅ |
-| `locize-cli` | 12.4.0 | ✅ |
-| `locize-lastused` | 5.0.0 | ✅ |
-| `locize-xcstrings` | 2.0.0 | ✅ |
-| `lock` | 1.1.0 | ✅ |
-| `lock-verify` | 2.2.2 | ✅ |
-| `@locker/babel-plugin-transform-unforgeables` | 0.22.0 | ✅ |
-| `@locker/distortion` | 0.28.4 | ✅ |
-| `@locker/html-sanitizer` | 0.28.5 | ✅ |
-| `@locker/internal-policy` | 0.28.5 | ✅ |
-| `@locker/near-membrane-base` | latest | ✅ |
-| `@locker/near-membrane-dom` | latest | ✅ |
-| `@locker/near-membrane-shared` | latest | ✅ |
-| `@locker/near-membrane-shared-dom` | latest | ✅ |
-| `@locker/sandbox` | 0.28.5 | ✅ |
-| `@locker/shared` | 0.28.4 | ✅ |
-| `@locker/shared-dom` | 0.28.5 | ✅ |
-| `@locker/shared-url` | 0.28.4 | ✅ |
-| `@locker/trusted-types` | 0.28.4 | ✅ |
-| `lockfile` | 1.0.4 | ✅ |
-| `lockfile-info` | 1.1.0 | ✅ |
-| `lockfile-lint` | 5.0.0 | ✅ |
-| `lockfile-lint-api` | 5.9.2 | ✅ |
-| `locko` | 1.1.0 | ✅ |
-| `locomotive-scroll` | 5.0.1 | ✅ |
-| `locter` | 3.0.0 | ✅ |
-| `locutus` | latest | ✅ |
-| `lodash` | latest | ✅ |
-| `lodash-checkit` | 2.4.1 | ✅ |
-| `lodash-compat` | 3.10.2 | ✅ |
-| `lodash-decorators` | 6.0.1 | ✅ |
-| `lodash-deep` | 2.0.0 | ✅ |
-| `lodash-es` | latest | ✅ |
-| `lodash-id` | 0.14.1 | ✅ |
-| `lodash-inflection` | 1.5.0 | ✅ |
-| `lodash-match-pattern` | 2.3.1 | ✅ |
-| `lodash-move` | 1.1.1 | ✅ |
-| `lodash-node` | 3.10.2 | ✅ |
-| `lodash-pickdeep` | 1.0.2 | ✅ |
-| `lodash-unified` | latest | ✅ |
-| `lodash-webpack-plugin` | 0.11.6 | ✅ |
-| `lodash._arraycopy` | latest | ✅ |
-| `lodash._arrayeach` | latest | ✅ |
-| `lodash._arrayfilter` | latest | ✅ |
-| `lodash._arraymap` | latest | ✅ |
-| `lodash._arraypool` | 2.4.1 | ✅ |
-| `lodash._baseassign` | 3.2.0 | ✅ |
-| `lodash._basebind` | 2.4.1 | ✅ |
-| `lodash._basecallback` | 3.3.1 | ✅ |
-| `lodash._baseclone` | latest | ✅ |
-| `lodash._basecopy` | latest | ✅ |
-| `lodash._basecreate` | 3.0.3 | ✅ |
-| `lodash._basecreatecallback` | 2.4.1 | ✅ |
-| `lodash._basecreatewrapper` | 2.4.1 | ✅ |
-| `lodash._basedifference` | latest | ✅ |
-| `lodash._baseeach` | 4.1.3 | ✅ |
-| `lodash._baseeachright` | latest | ✅ |
-| `lodash._basefilter` | latest | ✅ |
-| `lodash._basefind` | 3.0.0 | ✅ |
-| `lodash._basefindindex` | latest | ✅ |
-| `lodash._baseflatten` | 4.2.1 | ✅ |
-| `lodash._basefor` | 3.0.3 | ✅ |
-| `lodash._baseforright` | latest | ✅ |
-| `lodash._baseget` | 3.7.2 | ✅ |
-| `lodash._baseindexof` | 3.1.0 | ✅ |
-| `lodash._baseisequal` | 4.1.1 | ✅ |
-| `lodash._baseismatch` | latest | ✅ |
-| `lodash._baseiteratee` | latest | ✅ |
-| `lodash._basematches` | latest | ✅ |
-| `lodash._basetostring` | 4.12.0 | ✅ |
-| `lodash._baseuniq` | 4.6.0 | ✅ |
-| `lodash._basevalues` | 3.0.0 | ✅ |
-| `lodash._bindcallback` | 3.0.1 | ✅ |
-| `lodash._cacheindexof` | 3.0.2 | ✅ |
-| `lodash._createassigner` | 3.1.1 | ✅ |
-| `lodash._createcache` | 3.1.2 | ✅ |
-| `lodash._createcompounder` | 3.0.0 | ✅ |
-| `lodash._createset` | 4.0.3 | ✅ |
-| `lodash._createwrapper` | latest | ✅ |
-| `lodash._escapehtmlchar` | 2.4.1 | ✅ |
-| `lodash._escapestringchar` | 2.4.1 | ✅ |
-| `lodash._getarray` | 2.4.1 | ✅ |
-| `lodash._getnative` | latest | ✅ |
-| `lodash._htmlescapes` | 2.4.1 | ✅ |
-| `lodash._isiterateecall` | latest | ✅ |
-| `lodash._isnative` | latest | ✅ |
-| `lodash._maxpoolsize` | 2.4.1 | ✅ |
-| `lodash._objecttypes` | 2.4.1 | ✅ |
-| `lodash._pickbyarray` | 3.0.2 | ✅ |
-| `lodash._pickbycallback` | 3.0.0 | ✅ |
-| `lodash._reescape` | 3.0.0 | ✅ |
-| `lodash._reevaluate` | 3.0.0 | ✅ |
-| `lodash._reinterpolate` | latest | ✅ |
-| `lodash._releasearray` | 2.4.1 | ✅ |
-| `lodash._renative` | 2.4.0 | ✅ |
-| `lodash._replaceholders` | latest | ✅ |
-| `lodash._reunescapedhtml` | 2.4.1 | ✅ |
-| `lodash._root` | 3.0.1 | ✅ |
-| `lodash._setbinddata` | 2.4.1 | ✅ |
-| `lodash._shimkeys` | latest | ✅ |
-| `lodash._slice` | 2.4.1 | ✅ |
-| `lodash._stack` | latest | ✅ |
-| `lodash._stringtopath` | latest | ✅ |
-| `lodash._topath` | 3.8.1 | ✅ |
-| `lodash.ary` | 4.1.1 | ✅ |
-| `lodash.assign` | latest | ✅ |
-| `lodash.assignin` | 4.2.0 | ✅ |
-| `lodash.assigninwith` | latest | ✅ |
-| `lodash.assignwith` | 4.2.0 | ✅ |
-| `lodash.at` | latest | ✅ |
-| `lodash.bind` | 4.2.1 | ✅ |
-| `lodash.bindall` | 4.4.0 | ✅ |
-| `lodash.camelcase` | latest | ✅ |
-| `lodash.capitalize` | latest | ✅ |
-| `lodash.castarray` | latest | ✅ |
-| `lodash.chunk` | 4.2.0 | ✅ |
-| `lodash.clamp` | 4.0.3 | ✅ |
-| `lodash.clone` | 4.5.0 | ✅ |
-| `lodash.clonedeep` | latest | ✅ |
-| `lodash.clonedeepwith` | latest | ✅ |
-| `lodash.compact` | 3.0.1 | ✅ |
-| `lodash.concat` | 4.5.0 | ✅ |
-| `lodash.cond` | latest | ✅ |
-| `lodash.constant` | latest | ✅ |
-| `lodash.countby` | 4.6.0 | ✅ |
-| `lodash.create` | 4.2.0 | ✅ |
-| `lodash.curry` | 4.1.1 | ✅ |
-| `lodash.debounce` | latest | ✅ |
-| `lodash.deburr` | 4.1.0 | ✅ |
-| `lodash.defaults` | latest | ✅ |
-| `lodash.defaultsdeep` | 4.6.1 | ✅ |
-| `lodash.defaultto` | latest | ✅ |
-| `lodash.delay` | 4.1.1 | ✅ |
-| `lodash.difference` | latest | ✅ |
-| `lodash.differenceby` | latest | ✅ |
-| `lodash.differencewith` | 4.5.0 | ✅ |
-| `lodash.endswith` | 4.2.1 | ✅ |
-| `lodash.eq` | 4.0.0 | ✅ |
-| `lodash.escape` | latest | ✅ |
-| `lodash.escaperegexp` | latest | ✅ |
-| `lodash.every` | latest | ✅ |
-| `lodash.fill` | 3.4.0 | ✅ |
-| `lodash.filter` | 4.6.0 | ✅ |
-| `lodash.find` | 4.6.0 | ✅ |
-| `lodash.findindex` | 4.6.0 | ✅ |
-| `lodash.findkey` | latest | ✅ |
-| `lodash.findlast` | 4.6.0 | ✅ |
-| `lodash.findlastindex` | 4.6.0 | ✅ |
-| `lodash.first` | 3.0.0 | ✅ |
-| `lodash.flatmap` | latest | ✅ |
-| `lodash.flatten` | latest | ✅ |
-| `lodash.flattendeep` | latest | ✅ |
-| `lodash.flow` | 3.5.0 | ✅ |
-| `lodash.flowright` | latest | ✅ |
-| `lodash.foreach` | latest | ✅ |
-| `lodash.forin` | 4.4.0 | ✅ |
-| `lodash.forown` | latest | ✅ |
-| `lodash.frompairs` | 4.0.1 | ✅ |
-| `lodash.get` | latest | ✅ |
-| `lodash.groupby` | latest | ✅ |
-| `lodash.has` | 4.5.2 | ✅ |
-| `lodash.hasin` | 4.5.2 | ✅ |
-| `lodash.head` | 4.0.1 | ✅ |
-| `lodash.identity` | latest | ✅ |
-| `lodash.includes` | 4.3.0 | ✅ |
-| `lodash.indexof` | 4.0.5 | ✅ |
-| `lodash.initial` | latest | ✅ |
-| `lodash.intersection` | latest | ✅ |
-| `lodash.intersectionwith` | 4.4.0 | ✅ |
-| `lodash.invert` | latest | ✅ |
-| `lodash.invoke` | 4.5.2 | ✅ |
-| `lodash.invokemap` | 4.6.0 | ✅ |
-| `lodash.isarguments` | latest | ✅ |
-| `lodash.isarray` | latest | ✅ |
-| `lodash.isboolean` | 3.0.3 | ✅ |
-| `lodash.isdate` | 4.0.1 | ✅ |
-| `lodash.isempty` | latest | ✅ |
-| `lodash.isequal` | latest | ✅ |
-| `lodash.isequalwith` | latest | ✅ |
-| `lodash.iserror` | 3.1.1 | ✅ |
-| `lodash.isfinite` | latest | ✅ |
-| `lodash.isfunction` | latest | ✅ |
-| `lodash.islength` | latest | ✅ |
-| `lodash.ismatch` | 4.4.0 | ✅ |
-| `lodash.isnan` | 3.0.2 | ✅ |
-| `lodash.isnil` | latest | ✅ |
-| `lodash.isnull` | latest | ✅ |
-| `lodash.isnumber` | 3.0.3 | ✅ |
-| `lodash.isobject` | latest | ✅ |
-| `lodash.isobjectlike` | 4.0.0 | ✅ |
-| `lodash.isplainobject` | latest | ✅ |
-| `lodash.isregexp` | 4.0.1 | ✅ |
-| `lodash.issafeinteger` | 4.0.4 | ✅ |
-| `lodash.isstring` | 4.0.1 | ✅ |
-| `lodash.istypedarray` | latest | ✅ |
-| `lodash.isundefined` | latest | ✅ |
-| `lodash.iteratee` | latest | ✅ |
-| `lodash.kebabcase` | latest | ✅ |
-| `lodash.keyby` | 4.6.0 | ✅ |
-| `lodash.keys` | latest | ✅ |
-| `lodash.keysin` | latest | ✅ |
-| `lodash.last` | 3.0.0 | ✅ |
-| `lodash.lowercase` | 4.3.0 | ✅ |
-| `lodash.lowerfirst` | 4.3.1 | ✅ |
-| `lodash.map` | latest | ✅ |
-| `lodash.mapkeys` | 4.6.0 | ✅ |
-| `lodash.mapvalues` | latest | ✅ |
-| `lodash.max` | 4.0.1 | ✅ |
-| `lodash.maxby` | 4.6.0 | ✅ |
-| `lodash.memoize` | latest | ✅ |
-| `lodash.merge` | latest | ✅ |
-| `lodash.mergewith` | latest | ✅ |
-| `lodash.min` | 4.0.1 | ✅ |
-| `lodash.minby` | 4.6.0 | ✅ |
-| `lodash.negate` | latest | ✅ |
-| `lodash.noop` | 3.0.1 | ✅ |
-| `lodash.now` | 3.1.0 | ✅ |
-| `lodash.omit` | latest | ✅ |
-| `lodash.omitby` | 4.6.0 | ✅ |
-| `lodash.once` | 4.1.1 | ✅ |
-| `lodash.orderby` | latest | ✅ |
-| `lodash.pad` | 4.5.1 | ✅ |
-| `lodash.padend` | 4.6.1 | ✅ |
-| `lodash.padstart` | 4.6.1 | ✅ |
-| `lodash.pairs` | 3.0.1 | ✅ |
-| `lodash.partial` | 4.2.1 | ✅ |
-| `lodash.partialright` | 4.2.1 | ✅ |
-| `lodash.partition` | 4.6.0 | ✅ |
-| `lodash.pick` | latest | ✅ |
-| `lodash.pickby` | 4.6.0 | ✅ |
-| `lodash.pluck` | 3.1.2 | ✅ |
-| `lodash.product` | 18.10.0 | ✅ |
-| `lodash.property` | latest | ✅ |
-| `lodash.pull` | latest | ✅ |
-| `lodash.pullall` | 4.2.0 | ✅ |
-| `lodash.random` | latest | ✅ |
-| `lodash.range` | 3.2.0 | ✅ |
-| `lodash.reduce` | 4.6.0 | ✅ |
-| `lodash.reject` | 4.6.0 | ✅ |
-| `lodash.remove` | latest | ✅ |
-| `lodash.repeat` | 4.1.0 | ✅ |
-| `lodash.rest` | latest | ✅ |
-| `lodash.restparam` | 3.6.1 | ✅ |
-| `lodash.result` | latest | ✅ |
-| `lodash.round` | latest | ✅ |
-| `lodash.sample` | 4.2.1 | ✅ |
-| `lodash.samplesize` | latest | ✅ |
-| `lodash.set` | latest | ✅ |
-| `lodash.setwith` | latest | ✅ |
-| `lodash.shuffle` | 4.2.0 | ✅ |
-| `lodash.size` | 4.2.0 | ✅ |
-| `lodash.snakecase` | latest | ✅ |
-| `lodash.some` | 4.6.0 | ✅ |
-| `lodash.sortby` | latest | ✅ |
-| `lodash.sortedlastindex` | 4.1.0 | ✅ |
-| `lodash.split` | 4.4.2 | ✅ |
-| `lodash.startcase` | latest | ✅ |
-| `lodash.startswith` | 4.2.1 | ✅ |
-| `lodash.sum` | latest | ✅ |
-| `lodash.sumby` | latest | ✅ |
-| `lodash.support` | 3.0.4 | ✅ |
-| `lodash.tail` | latest | ✅ |
-| `lodash.take` | latest | ✅ |
-| `lodash.takeright` | latest | ✅ |
-| `lodash.template` | latest | ✅ |
-| `lodash.templatesettings` | latest | ✅ |
-| `lodash.throttle` | latest | ✅ |
-| `lodash.times` | 4.3.2 | ✅ |
-| `lodash.toarray` | 4.4.0 | ✅ |
-| `lodash.tonumber` | 4.18.0 | ✅ |
-| `lodash.topairs` | 4.3.0 | ✅ |
-| `lodash.topath` | latest | ✅ |
-| `lodash.toplainobject` | 4.2.0 | ✅ |
-| `lodash.tostring` | latest | ✅ |
-| `lodash.toupper` | 4.1.2 | ✅ |
-| `lodash.transform` | 4.6.0 | ✅ |
-| `lodash.trim` | 4.18.0 | ✅ |
-| `lodash.trimend` | 4.18.0 | ✅ |
-| `lodash.trimstart` | 4.5.1 | ✅ |
-| `lodash.truncate` | latest | ✅ |
-| `lodash.unescape` | 4.0.1 | ✅ |
-| `lodash.union` | latest | ✅ |
-| `lodash.unionby` | latest | ✅ |
-| `lodash.unionwith` | 4.6.0 | ✅ |
-| `lodash.uniq` | latest | ✅ |
-| `lodash.uniqby` | latest | ✅ |
-| `lodash.uniqueid` | 4.0.1 | ✅ |
-| `lodash.uniqwith` | latest | ✅ |
-| `lodash.unset` | 4.18.0 | ✅ |
-| `lodash.uppercase` | 4.3.0 | ✅ |
-| `lodash.upperfirst` | latest | ✅ |
-| `lodash.values` | latest | ✅ |
-| `lodash.where` | latest | ✅ |
-| `lodash.without` | 4.4.0 | ✅ |
-| `lodash.words` | 4.2.0 | ✅ |
-| `lodash.xor` | 4.5.0 | ✅ |
-| `lodash.xorby` | 4.7.0 | ✅ |
-| `lodash.xorwith` | 4.5.0 | ✅ |
-| `lodash.zip` | latest | ✅ |
-| `lodash.zipobject` | 4.18.0 | ✅ |
-| `@lodder/grunt-postcss` | latest | ✅ |
-| `@lodev09/react-native-exify` | 1.0.3 | ✅ |
-| `@lodev09/react-native-true-sheet` | 3.11.9 | ✅ |
-| `log` | 6.3.2 | ✅ |
-| `log-chopper` | 1.0.2 | ✅ |
-| `log-driver` | 1.2.7 | ✅ |
-| `log-node` | 8.0.3 | ✅ |
-| `log-ok` | 0.1.1 | ✅ |
-| `log-prefix` | latest | ✅ |
-| `log-process-errors` | 12.0.1 | ✅ |
-| `log-symbols` | 7.0.1 | ✅ |
-| `log-timestamp` | latest | ✅ |
-| `log-update` | latest | ✅ |
-| `log-update-async-hook` | 2.0.7 | ✅ |
-| `log-utils` | 1.0.0 | ✅ |
-| `log4js` | latest | ✅ |
-| `@log4js-node/log4js-api` | 1.0.2 | ✅ |
-| `logalot` | 2.1.0 | ✅ |
-| `@logdna/logger` | 2.6.13 | ✅ |
-| `@logdna/stdlib` | 2.1.0 | ✅ |
-| `@logdna/tail-file` | 4.0.2 | ✅ |
-| `logdown` | 3.3.1 | ✅ |
-| `logfmt` | latest | ✅ |
-| `logform` | latest | ✅ |
-| `loggerr` | 4.6.0 | ✅ |
-| `logging-helpers` | 1.0.0 | ✅ |
-| `loggly` | 1.1.1 | ✅ |
-| `loggly-jslogger` | 2.2.4 | ✅ |
-| `logic-solver` | 2.0.1 | ✅ |
-| `logical-not` | 1.0.9 | ✅ |
-| `@logion/node-api` | latest | ✅ |
-| `logkitty` | 0.7.1 | ✅ |
-| `loglayer` | latest | ✅ |
-| `@loglayer/context-manager` | latest | ✅ |
-| `@loglayer/plugin` | latest | ✅ |
-| `@loglayer/plugin-sprintf` | 3.2.0 | ✅ |
-| `@loglayer/shared` | latest | ✅ |
-| `@loglayer/transport` | 3.2.0 | ✅ |
-| `@loglayer/transport-datadog` | 4.3.0 | ✅ |
-| `@loglayer/transport-datadog-browser-logs` | 3.3.0 | ✅ |
-| `@loglayer/transport-pino` | 3.3.0 | ✅ |
-| `@loglayer/transport-simple-pretty-terminal` | 3.3.0 | ✅ |
-| `loglevel` | latest | ✅ |
-| `loglevel-colored-level-prefix` | 1.0.0 | ✅ |
-| `loglevel-plugin-prefix` | latest | ✅ |
-| `loglevelnext` | latest | ✅ |
-| `logpipes` | latest | ✅ |
-| `logplease` | 1.2.15 | ✅ |
-| `logrocket` | latest | ✅ |
-| `logrocket-cli` | 0.16.0 | ✅ |
-| `logrocket-fuzzy-search-sanitizer` | 0.1.0 | ✅ |
-| `logrocket-react` | 7.0.1 | ✅ |
-| `@logrocket/react-native` | 3.6.1 | ✅ |
-| `@logtail/browser` | 0.5.8 | ✅ |
-| `@logtail/core` | 0.5.8 | ✅ |
-| `@logtail/next` | 0.3.1 | ✅ |
-| `@logtail/node` | 0.5.8 | ✅ |
-| `@logtail/pino` | latest | ✅ |
-| `@logtail/tools` | 0.5.8 | ✅ |
-| `@logtail/types` | 0.5.8 | ✅ |
-| `@logtail/winston` | latest | ✅ |
-| `@logtape/logtape` | latest | ✅ |
-| `@logto/api` | 1.41.0 | ✅ |
-| `@logto/client` | latest | ✅ |
-| `@logto/js` | 6.1.2 | ✅ |
-| `logzio-nodejs` | 2.5.0 | ✅ |
-| `lokalise-file-exchange` | latest | ✅ |
-| `@lokalise/api-contracts` | 7.0.0 | ✅ |
-| `@lokalise/node-api` | 16.1.0 | ✅ |
-| `@lokesh.dhakar/quantize` | 1.4.0 | ✅ |
-| `loki` | latest | ✅ |
-| `@loki/browser` | 0.35.0 | ✅ |
-| `@loki/core` | 0.35.0 | ✅ |
-| `@loki/create-async-callback` | 0.35.1 | ✅ |
-| `@loki/diff-graphics-magick` | 0.35.0 | ✅ |
-| `@loki/diff-looks-same` | 0.35.0 | ✅ |
-| `@loki/diff-pixelmatch` | 0.35.0 | ✅ |
-| `@loki/integration-core` | latest | ✅ |
-| `@loki/integration-react` | 0.35.1 | ✅ |
-| `@loki/integration-react-native` | latest | ✅ |
-| `@loki/integration-vue` | 0.35.0 | ✅ |
-| `@loki/is-loki-running` | 0.35.0 | ✅ |
-| `@loki/runner` | 0.35.0 | ✅ |
-| `@loki/target-chrome-app` | 0.35.0 | ✅ |
-| `@loki/target-chrome-aws-lambda` | 0.35.0 | ✅ |
-| `@loki/target-chrome-core` | 0.35.0 | ✅ |
-| `@loki/target-chrome-docker` | 0.35.0 | ✅ |
-| `@loki/target-native-android-emulator` | 0.35.0 | ✅ |
-| `@loki/target-native-core` | 0.35.0 | ✅ |
-| `@loki/target-native-ios-simulator` | 0.35.0 | ✅ |
-| `@lokidb/full-text-search` | 2.1.0 | ✅ |
-| `@lokidb/loki` | 2.1.0 | ✅ |
-| `lokijs` | 1.5.12 | ✅ |
-| `lolcatjs` | 2.4.3 | ✅ |
-| `lolex` | 6.0.0 | ✅ |
-| `long` | latest | ✅ |
-| `long-timeout` | 0.1.1 | ✅ |
-| `longest` | latest | ✅ |
-| `longest-streak` | latest | ✅ |
-| `longest-value` | 0.2.0 | ✅ |
-| `longjohn` | latest | ✅ |
-| `look-it-up` | 2.1.0 | ✅ |
-| `@looker/chatty` | latest | ✅ |
-| `@looker/embed-sdk` | latest | ✅ |
-| `@looker/sdk` | 26.10.0 | ✅ |
-| `@looker/sdk-node` | latest | ✅ |
-| `@looker/sdk-rtl` | latest | ✅ |
-| `lookout-artifactory-test` | 1.0.5736 | ✅ |
-| `lookpath` | 1.2.3 | ✅ |
-| `looks-same` | 10.0.1 | ✅ |
-| `lookup-closest-locale` | 6.2.0 | ✅ |
-| `@loomhq/loom-embed` | 1.7.0 | ✅ |
-| `loopback` | latest | ✅ |
-| `loopback-boot` | 3.3.1 | ✅ |
-| `loopback-component-explorer` | 6.5.1 | ✅ |
-| `loopback-connector` | latest | ✅ |
-| `loopback-connector-mongodb` | 8.0.1 | ✅ |
-| `loopback-connector-remote` | latest | ✅ |
-| `loopback-connector-rest` | 7.0.1 | ✅ |
-| `loopback-context` | 3.5.2 | ✅ |
-| `loopback-datasource-juggler` | 7.0.0 | ✅ |
-| `loopback-datatype-geopoint` | 1.0.0 | ✅ |
-| `loopback-filters` | 1.1.1 | ✅ |
-| `loopback-phase` | latest | ✅ |
-| `loopback-swagger` | 5.9.0 | ✅ |
-| `@loopback/boot` | latest | ✅ |
-| `@loopback/build` | latest | ✅ |
-| `@loopback/context` | latest | ✅ |
-| `@loopback/core` | latest | ✅ |
-| `@loopback/eslint-config` | latest | ✅ |
-| `@loopback/express` | latest | ✅ |
-| `@loopback/filter` | latest | ✅ |
-| `@loopback/http-server` | latest | ✅ |
-| `@loopback/metadata` | latest | ✅ |
-| `@loopback/model-api-builder` | latest | ✅ |
-| `@loopback/openapi-v3` | latest | ✅ |
-| `@loopback/repository` | latest | ✅ |
-| `@loopback/repository-json-schema` | latest | ✅ |
-| `@loopback/rest` | latest | ✅ |
-| `@loopback/rest-explorer` | 8.0.14 | ✅ |
-| `@loopback/service-proxy` | latest | ✅ |
-| `@loopback/testlab` | latest | ✅ |
-| `loopbench` | 2.0.0 | ✅ |
-| `looper` | 4.0.0 | ✅ |
-| `loophole` | 1.1.0 | ✅ |
-| `loops` | latest | ✅ |
-| `loose-envify` | latest | ✅ |
-| `lop` | latest | ✅ |
-| `lorem-ipsum` | 3.0.0 | ✅ |
-| `lory.js` | latest | ✅ |
-| `lossless-json` | latest | ✅ |
-| `lost` | 9.0.2 | ✅ |
-| `lottie-api` | 1.0.3 | ✅ |
-| `lottie-colorify` | 0.8.0 | ✅ |
-| `lottie-light-react` | 2.4.0 | ✅ |
-| `lottie-react` | latest | ✅ |
-| `lottie-react-web` | 2.2.2 | ✅ |
-| `lottie-web` | latest | ✅ |
-| `lottie-web-vue` | latest | ✅ |
-| `@lottiefiles/dotlottie-react` | latest | ✅ |
-| `@lottiefiles/dotlottie-vue` | 0.11.20 | ✅ |
-| `@lottiefiles/dotlottie-wc` | 0.9.21 | ✅ |
-| `@lottiefiles/dotlottie-web` | 0.78.1 | ✅ |
-| `@lottiefiles/lottie-player` | 2.0.12 | ✅ |
-| `@lottiefiles/react-lottie-player` | 3.6.0 | ✅ |
-| `loud-rejection` | latest | ✅ |
-| `loupe` | latest | ✅ |
-| `lovable-tagger` | latest | ✅ |
-| `@lowcodeunit/lcu-map-lcu` | 1.18.754 | ✅ |
-| `lowdb` | latest | ✅ |
-| `lower-case` | latest | ✅ |
-| `lower-case-first` | latest | ✅ |
-| `lowercase-keys` | latest | ✅ |
-| `lowlight` | latest | ✅ |
-| `lozad` | latest | ✅ |
-| `lpad` | 3.0.0 | ✅ |
-| `lpad-align` | 3.0.0 | ✅ |
-| `lru` | 3.1.0 | ✅ |
-| `lru-cache` | latest | ✅ |
-| `lru-memoize` | 1.1.0 | ✅ |
-| `lru-memoizer` | latest | ✅ |
-| `lru-queue` | 0.1.0 | ✅ |
-| `lru.min` | latest | ✅ |
-| `lru_map` | latest | ✅ |
-| `lrucache` | latest | ✅ |
-| `ls-engines` | 0.10.1 | ✅ |
-| `@ls-lint/ls-lint` | 2.3.1 | ✅ |
-| `lscache` | latest | ✅ |
-| `lsmod` | 1.0.0 | ✅ |
-| `lsofi` | 2.0.0 | ✅ |
-| `lt_donthave` | 2.0.7 | ✅ |
-| `ltcdr` | latest | ✅ |
-| `@ltd/j-toml` | latest | ✅ |
-| `ltgt` | latest | ✅ |
-| `ltx` | latest | ✅ |
-| `lucene` | 2.1.1 | ✅ |
-| `lucia` | latest | ✅ |
-| `@lucia-auth/adapter-drizzle` | 1.1.0 | ✅ |
-| `@lucia-auth/adapter-postgresql` | 3.1.2 | ✅ |
-| `@lucia-auth/adapter-prisma` | 4.0.1 | ✅ |
-| `lucide` | 1.24.0 | ✅ |
-| `lucide-angular` | latest | ✅ |
-| `lucide-react` | latest | ✅ |
-| `lucide-react-native` | latest | ✅ |
-| `lucide-solid` | latest | ✅ |
-| `lucide-static` | latest | ✅ |
-| `lucide-svelte` | 1.0.1 | ✅ |
-| `lucide-vue-next` | latest | ✅ |
-| `@lucide/astro` | 1.25.0 | ✅ |
-| `@lucide/lab` | 0.1.2 | ✅ |
-| `@lucide/svelte` | 1.24.0 | ✅ |
-| `@luckycatfactory/esbuild-graphql-loader` | latest | ✅ |
-| `luhn` | 2.4.1 | ✅ |
-| `@luigi-project/core` | 2.31.0 | ✅ |
-| `@lukeed/csprng` | latest | ✅ |
-| `@lukeed/ms` | latest | ✅ |
-| `@lukeed/uuid` | 2.0.1 | ✅ |
-| `@lukemorales/query-key-factory` | 1.3.4 | ✅ |
-| `@luma.gl/constants` | latest | ✅ |
-| `@luma.gl/core` | latest | ✅ |
-| `@luma.gl/engine` | latest | ✅ |
-| `@luma.gl/experimental` | 8.5.21 | ✅ |
-| `@luma.gl/gltf` | 9.3.6 | ✅ |
-| `@luma.gl/gltools` | 8.5.21 | ✅ |
-| `@luma.gl/shadertools` | latest | ✅ |
-| `@luma.gl/webgl` | latest | ✅ |
-| `@lume/kiwi` | 0.4.4 | ✅ |
-| `@lumigo/node-core` | 1.17.1 | ✅ |
-| `@lumigo/opentelemetry` | 1.53.1 | ✅ |
-| `@luminati-io/luminati-proxy` | 1.644.172 | ✅ |
-| `@lumino/algorithm` | 2.0.5 | ✅ |
-| `@lumino/application` | latest | ✅ |
-| `@lumino/collections` | 2.0.5 | ✅ |
-| `@lumino/commands` | 2.3.4 | ✅ |
-| `@lumino/coreutils` | 2.2.3 | ✅ |
-| `@lumino/datagrid` | latest | ✅ |
-| `@lumino/disposable` | 2.1.6 | ✅ |
-| `@lumino/domutils` | 2.0.5 | ✅ |
-| `@lumino/dragdrop` | latest | ✅ |
-| `@lumino/keyboard` | 2.0.5 | ✅ |
-| `@lumino/messaging` | 2.0.5 | ✅ |
-| `@lumino/polling` | latest | ✅ |
-| `@lumino/properties` | 2.0.5 | ✅ |
-| `@lumino/signaling` | 2.1.6 | ✅ |
-| `@lumino/virtualdom` | 2.0.5 | ✅ |
-| `@lumino/widgets` | latest | ✅ |
-| `lunar-typescript` | latest | ✅ |
-| `lunary` | 1.0.18 | ✅ |
-| `lunr` | latest | ✅ |
-| `lunr-languages` | 1.20.0 | ✅ |
-| `lunr-mutable-indexes` | 2.3.2 | ✅ |
-| `lusca` | 1.7.0 | ✅ |
-| `luxon` | 3.7.2 | ✅ |
-| `luxon-business-days` | latest | ✅ |
-| `@luzmo/dashboard-contents-types` | 1.0.32 | ✅ |
-| `@luzmo/embed` | 7.1.0 | ✅ |
-| `@luzmo/react-embed` | 7.1.0 | ✅ |
-| `@luzmo/shared-embed` | latest | ✅ |
-| `@lvce-editor/ripgrep` | 5.4.0 | ✅ |
-| `@lvce-editor/verror` | 1.7.0 | ✅ |
-| `lwc` | latest | ✅ |
-| `@lwc/aria-reflection` | 9.3.4 | ✅ |
-| `@lwc/babel-plugin-component` | 9.3.4 | ✅ |
-| `@lwc/compiler` | 9.3.4 | ✅ |
-| `@lwc/dev-server-plugin-lex` | 15.0.7 | ✅ |
-| `@lwc/engine-core` | 9.3.4 | ✅ |
-| `@lwc/engine-dom` | 9.3.4 | ✅ |
-| `@lwc/engine-server` | 9.3.4 | ✅ |
-| `@lwc/errors` | 9.3.4 | ✅ |
-| `@lwc/eslint-plugin-lwc` | 3.5.0 | ✅ |
-| `@lwc/eslint-plugin-lwc-platform` | latest | ✅ |
-| `@lwc/features` | latest | ✅ |
-| `@lwc/jest-jsdom-test-env` | latest | ✅ |
-| `@lwc/jest-preset` | 19.6.1 | ✅ |
-| `@lwc/jest-resolver` | 19.6.1 | ✅ |
-| `@lwc/jest-serializer` | 19.6.1 | ✅ |
-| `@lwc/jest-shared` | latest | ✅ |
-| `@lwc/jest-transformer` | 19.6.1 | ✅ |
-| `@lwc/lwc-dev-server` | 15.0.7 | ✅ |
-| `@lwc/lwc-dev-server-types` | 15.0.7 | ✅ |
-| `@lwc/metadata` | 15.0.7 | ✅ |
-| `@lwc/module-resolver` | 9.3.4 | ✅ |
-| `@lwc/rollup-plugin` | latest | ✅ |
-| `@lwc/sfdc-compiler-utils` | 15.0.7 | ✅ |
-| `@lwc/sfdc-lwc-compiler` | 15.0.7 | ✅ |
-| `@lwc/shared` | 9.3.4 | ✅ |
-| `@lwc/signals` | 9.3.4 | ✅ |
-| `@lwc/ssr-compiler` | latest | ✅ |
-| `@lwc/ssr-runtime` | 9.3.4 | ✅ |
-| `@lwc/style-compiler` | 9.3.4 | ✅ |
-| `@lwc/synthetic-shadow` | 9.3.6 | ✅ |
-| `@lwc/template-compiler` | 9.3.4 | ✅ |
-| `@lwc/types` | 9.3.4 | ✅ |
-| `@lwc/wire-service` | 9.3.4 | ✅ |
-| `@lwrjs/app-service` | 0.23.12 | ✅ |
-| `@lwrjs/asset-registry` | 0.23.12 | ✅ |
-| `@lwrjs/asset-transformer` | 0.23.12 | ✅ |
-| `@lwrjs/base-view-provider` | 0.23.14 | ✅ |
-| `@lwrjs/base-view-transformer` | 0.23.14 | ✅ |
-| `@lwrjs/client-modules` | 0.23.14 | ✅ |
-| `@lwrjs/config` | 0.23.12 | ✅ |
-| `@lwrjs/core` | 0.23.13 | ✅ |
-| `@lwrjs/dev-proxy-server` | 0.23.14 | ✅ |
-| `@lwrjs/diagnostics` | 0.23.12 | ✅ |
-| `@lwrjs/esbuild` | 0.23.14 | ✅ |
-| `@lwrjs/fs-asset-provider` | 0.23.12 | ✅ |
-| `@lwrjs/fs-watch` | 0.23.14 | ✅ |
-| `@lwrjs/html-view-provider` | 0.23.14 | ✅ |
-| `@lwrjs/instrumentation` | 0.23.12 | ✅ |
-| `@lwrjs/loader` | 0.23.14 | ✅ |
-| `@lwrjs/lwc-module-provider` | 0.23.12 | ✅ |
-| `@lwrjs/lwc-ssr` | 0.23.12 | ✅ |
-| `@lwrjs/markdown-view-provider` | 0.23.14 | ✅ |
-| `@lwrjs/module-bundler` | 0.23.14 | ✅ |
-| `@lwrjs/module-registry` | 0.23.12 | ✅ |
-| `@lwrjs/npm-module-provider` | 0.23.13 | ✅ |
-| `@lwrjs/nunjucks-view-provider` | 0.23.14 | ✅ |
-| `@lwrjs/o11y` | 0.23.12 | ✅ |
-| `@lwrjs/resource-registry` | 0.23.12 | ✅ |
-| `@lwrjs/router` | 0.23.12 | ✅ |
-| `@lwrjs/server` | 0.23.14 | ✅ |
-| `@lwrjs/shared-utils` | 0.23.12 | ✅ |
-| `@lwrjs/static` | 0.23.14 | ✅ |
-| `@lwrjs/tools` | 0.23.14 | ✅ |
-| `@lwrjs/view-registry` | 0.23.12 | ✅ |
-| `lws` | 4.2.1 | ✅ |
-| `lws-basic-auth` | 2.0.0 | ✅ |
-| `lws-blacklist` | 3.0.0 | ✅ |
-| `lws-body-parser` | 3.0.1 | ✅ |
-| `lws-compress` | 3.1.0 | ✅ |
-| `lws-conditional-get` | 3.0.0 | ✅ |
-| `lws-cors` | 4.2.1 | ✅ |
-| `lws-index` | 3.1.1 | ✅ |
-| `lws-json` | 2.0.0 | ✅ |
-| `lws-log` | 3.0.0 | ✅ |
-| `lws-mime` | 2.0.0 | ✅ |
-| `lws-range` | 4.0.1 | ✅ |
-| `lws-request-monitor` | 2.0.0 | ✅ |
-| `lws-rewrite` | 4.0.0 | ✅ |
-| `lws-spa` | 4.1.1 | ✅ |
-| `lws-static` | 3.1.1 | ✅ |
-| `lx-valid` | 1.2.4 | ✅ |
-| `@lydell/node-pty` | 1.2.0-beta.12 | ✅ |
-| `@lydell/node-pty-darwin-arm64` | 1.2.0-beta.14 | ✅ |
-| `@lydell/node-pty-linux-x64` | 1.2.0-beta.14 | ✅ |
-| `lynx` | 0.2.0 | ✅ |
-| `@lynx-js/react` | 0.123.0 | ✅ |
-| `lz-string` | 1.5.0 | ✅ |
-| `lz-utils` | 2.1.1 | ✅ |
-| `lz4` | 0.6.5 | ✅ |
-| `lz4-napi` | 2.9.1 | ✅ |
-| `lz4js` | 0.2.0 | ✅ |
-| `lzh-dealer-common` | 0.0.207 | ✅ |
-| `lzma` | latest | ✅ |
-| `lzma-native` | 8.0.6 | ✅ |
-| `lzo` | 0.4.11 | ✅ |
-| `lzo-wasm` | 0.0.4 | ✅ |
-| `lzutf8` | 0.6.3 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `lab` | 18.0.2 |
+| `labeled-stream-splicer` | 2.0.2 |
+| `@ladjs/consolidate` | latest |
+| `@ladjs/country-language` | 1.0.3 |
+| `@ladjs/graceful` | 5.0.0 |
+| `@ladjs/i18n` | 10.0.0 |
+| `@ladjs/time-require` | 0.1.4 |
+| `@ladle/react-context` | 1.0.1 |
+| `lago-javascript-client` | 1.50.0 |
+| `@lagunovsky/redux-react-router` | latest |
+| `lambda-api` | latest |
+| `lambda-event-mock` | 1.5.0 |
+| `lambda-leak` | 2.0.0 |
+| `lambda-live-debugger` | latest |
+| `lambda-local` | 2.2.0 |
+| `lambda-log` | 3.1.0 |
+| `lambda-multipart-parser` | 1.0.1 |
+| `lambda-runtimes` | 3.0.1 |
+| `lambda-stream` | latest |
+| `lambda-tester` | 4.0.1 |
+| `lambda-warmer` | 2.3.0 |
+| `lambdafs` | 2.1.1 |
+| `lambdatest-cypress-cli` | 3.0.50 |
+| `@lambdatest/node-rest-client` | 2.0.2 |
+| `@lambdatest/node-tunnel` | 4.0.11 |
+| `lamejs` | latest |
+| `@laminar/type-definitions` | latest |
+| `lan-network` | 0.2.1 |
+| `@lancedb/lancedb` | latest |
+| `@lancedb/lancedb-linux-x64-musl` | latest |
+| `lang-feel` | 4.0.2 |
+| `lang-map` | 0.4.0 |
+| `lang.js` | 1.1.14 |
+| `langbase` | 1.2.4 |
+| `langchain` | 1.5.4 |
+| `@langchain/anthropic` | latest |
+| `@langchain/aws` | 1.4.3 |
+| `@langchain/azure-openai` | 0.0.11 |
+| `@langchain/cohere` | 1.1.0 |
+| `@langchain/community` | 1.1.29 |
+| `@langchain/core` | 1.2.3 |
+| `@langchain/google-common` | 2.2.0 |
+| `@langchain/google-genai` | 2.2.0 |
+| `@langchain/google-vertexai` | 2.2.0 |
+| `@langchain/groq` | 1.3.1 |
+| `@langchain/langgraph` | 1.4.8 |
+| `@langchain/langgraph-api` | latest |
+| `@langchain/langgraph-checkpoint` | 1.1.3 |
+| `@langchain/langgraph-checkpoint-mongodb` | latest |
+| `@langchain/langgraph-checkpoint-postgres` | 1.0.4 |
+| `@langchain/langgraph-cli` | latest |
+| `@langchain/langgraph-sdk` | 1.9.25 |
+| `@langchain/langgraph-supervisor` | 1.1.1 |
+| `@langchain/mcp-adapters` | 1.1.3 |
+| `@langchain/mongodb` | 1.3.0 |
+| `@langchain/ollama` | 1.3.0 |
+| `@langchain/openai` | 1.5.5 |
+| `@langchain/pinecone` | 1.0.3 |
+| `@langchain/qdrant` | 1.0.3 |
+| `@langchain/redis` | 1.1.3 |
+| `@langchain/tavily` | 1.2.0 |
+| `@langchain/textsplitters` | 1.0.1 |
+| `@langchain/weaviate` | latest |
+| `@langchain/xai` | latest |
+| `langchainhub` | 0.0.11 |
+| `langdetect` | 0.2.1 |
+| `langfuse` | latest |
+| `langfuse-core` | latest |
+| `langfuse-langchain` | 3.38.20 |
+| `langfuse-vercel` | 3.38.20 |
+| `@langfuse/client` | latest |
+| `@langfuse/core` | 5.9.1 |
+| `@langfuse/otel` | latest |
+| `@langfuse/tracing` | latest |
+| `@langgraph-js/pure-graph` | 3.3.3 |
+| `@langgraph-js/sdk` | 4.6.7 |
+| `langium` | 4.3.1 |
+| `langmap` | 0.0.16 |
+| `langs` | latest |
+| `langsmith` | latest |
+| `@langtrase/trace-attributes` | 7.5.3 |
+| `language-map` | 1.5.0 |
+| `language-subtag-registry` | latest |
+| `language-tags` | latest |
+| `languagedetect` | latest |
+| `@lapo/asn1js` | 2.1.3 |
+| `laravel-echo` | 2.4.0 |
+| `laravel-echo-server` | 1.6.3 |
+| `laravel-mix` | 6.0.49 |
+| `laravel-mix-merge-manifest` | 2.1.0 |
+| `laravel-precognition` | 2.0.0 |
+| `laravel-precognition-vue` | 2.0.0 |
+| `laravel-vapor` | 0.7.0 |
+| `laravel-vite-plugin` | 3.1.0 |
+| `laravel-vue-i18n` | 2.8.0 |
+| `@laravel/echo-react` | 2.4.0 |
+| `@laravel/echo-vue` | 2.4.0 |
+| `@laravel/vite-plugin-wayfinder` | 0.1.7 |
+| `laravelphp` | latest |
+| `lasso-caching-fs` | 1.0.2 |
+| `lasso-package-root` | 1.0.1 |
+| `last-call-webpack-plugin` | latest |
+| `last-commit-log` | 3.4.0 |
+| `last-line-stream` | latest |
+| `last-one-wins` | 1.0.4 |
+| `last-run` | latest |
+| `later` | latest |
+| `latest` | 0.2.0 |
+| `latest-version` | latest |
+| `latinize` | latest |
+| `@latitude-data/supergateway` | 2.1.4 |
+| `latlon-geohash` | 2.0.0 |
+| `@latticexyz/store` | 2.2.23 |
+| `@latticexyz/world` | 2.2.23 |
+| `launch-editor` | latest |
+| `launch-editor-middleware` | 2.14.1 |
+| `launch-ide` | latest |
+| `launchdarkly-api-typescript` | 23.0.0 |
+| `launchdarkly-eventsource` | latest |
+| `launchdarkly-js-client-sdk` | latest |
+| `launchdarkly-js-sdk-common` | latest |
+| `launchdarkly-node-client-sdk` | latest |
+| `launchdarkly-node-server-sdk` | 7.0.4 |
+| `launchdarkly-react-client-sdk` | 3.9.2 |
+| `launchdarkly-react-native-client-sdk` | 9.4.2 |
+| `launchdarkly-vue-client-sdk` | 2.5.1 |
+| `@launchdarkly/cloudflare-server-sdk` | 2.7.27 |
+| `@launchdarkly/js-client-sdk` | latest |
+| `@launchdarkly/js-client-sdk-common` | 1.29.1 |
+| `@launchdarkly/js-sdk-common` | 2.25.1 |
+| `@launchdarkly/js-server-sdk-common` | 2.19.2 |
+| `@launchdarkly/js-server-sdk-common-edge` | latest |
+| `@launchdarkly/node-server-sdk` | 9.12.1 |
+| `@launchdarkly/node-server-sdk-dynamodb` | latest |
+| `@launchdarkly/node-server-sdk-redis` | latest |
+| `@launchdarkly/observability` | 1.1.16 |
+| `@launchdarkly/openfeature-node-server` | latest |
+| `@launchdarkly/react-native-client-sdk` | latest |
+| `@launchdarkly/vercel-server-sdk` | 1.3.50 |
+| `@launchpad-ui/tokens` | 0.17.0 |
+| `launder` | latest |
+| `lavamoat` | latest |
+| `lavamoat-browserify` | latest |
+| `lavamoat-core` | latest |
+| `lavamoat-tofu` | latest |
+| `lavamoat-viz` | latest |
+| `@lavamoat/aa` | 5.0.1 |
+| `@lavamoat/allow-scripts` | 5.1.0 |
+| `@lavamoat/git-safe-dependencies` | latest |
+| `@lavamoat/lavadome-core` | latest |
+| `@lavamoat/lavadome-react` | latest |
+| `@lavamoat/lavapack` | latest |
+| `@lavamoat/preinstall-always-fail` | 3.0.0 |
+| `@lavamoat/react-native-lockdown` | latest |
+| `@lavamoat/snow` | latest |
+| `@lavamoat/sourcemap-validator` | latest |
+| `@lavamoat/types` | 1.0.2 |
+| `@lavamoat/webpack` | 2.2.4 |
+| `@layer0/angular` | 4.20.0 |
+| `@layer0/apollo` | 4.20.0 |
+| `@layer0/cli` | 4.20.0 |
+| `@layer0/core` | 4.20.0 |
+| `@layer0/devtools` | 4.20.0 |
+| `@layer0/frontity` | 4.20.0 |
+| `@layer0/gatsby` | 4.20.0 |
+| `@layer0/next` | 4.20.0 |
+| `@layer0/nuxt` | 4.20.0 |
+| `@layer0/razzle` | 4.20.0 |
+| `@layer0/react` | 4.20.0 |
+| `@layer0/spartacus` | 4.20.0 |
+| `@layer0/svelte` | 4.20.0 |
+| `@layer0/sveltekit` | 4.20.0 |
+| `@layer0/vue` | 4.20.0 |
+| `@layer0/vue-storefront` | 4.20.0 |
+| `layercake` | 10.0.3 |
+| `layerchart` | latest |
+| `layerr` | 3.0.0 |
+| `@layerstack/svelte-actions` | latest |
+| `@layerstack/svelte-state` | 0.1.0-next.23 |
+| `@layerstack/tailwind` | latest |
+| `@layerstack/utils` | latest |
+| `@layerzerolabs/lz-core` | 3.0.168 |
+| `@layerzerolabs/lz-corekit-solana` | 3.0.168 |
+| `@layerzerolabs/lz-definitions` | latest |
+| `@layerzerolabs/lz-foundation` | 3.0.168 |
+| `@layerzerolabs/lz-serdes` | 3.0.168 |
+| `@layerzerolabs/lz-solana-sdk-v2` | 3.0.168 |
+| `@layerzerolabs/lz-utilities` | 3.0.168 |
+| `@layerzerolabs/lz-v2-utilities` | 3.0.168 |
+| `@layerzerolabs/oft-v2-solana-sdk` | 3.0.168 |
+| `@laynezh/vite-plugin-lib-assets` | latest |
+| `layout` | 2.2.0 |
+| `layout-base` | latest |
+| `layout-bmfont-text` | latest |
+| `layouts` | latest |
+| `lazy` | latest |
+| `lazy-ass` | latest |
+| `lazy-brush` | 2.0.2 |
+| `lazy-cache` | latest |
+| `lazy-context` | 1.0.5 |
+| `lazy-debug-legacy` | latest |
+| `lazy-get-decorator` | 3.0.0 |
+| `lazy-property` | 1.0.0 |
+| `lazy-req` | 2.0.0 |
+| `lazy-require` | latest |
+| `lazy-seq` | latest |
+| `lazy-universal-dotenv` | latest |
+| `lazy-val` | latest |
+| `lazy.js` | latest |
+| `lazycommitt` | 1.0.19 |
+| `lazyness` | 1.2.0 |
+| `lazypipe` | latest |
+| `lazysizes` | 5.3.2 |
+| `lazystream` | latest |
+| `@lbrlabs/pulumi-grafana` | 0.2.0 |
+| `lcid` | latest |
+| `lcm` | 0.0.4 |
+| `lcms-wasm` | 1.0.5 |
+| `lcov-parse` | 1.0.0 |
+| `lcov-result-merger` | 6.0.0 |
+| `@lcov-viewer/istanbul-report` | 1.4.0 |
+| `lcs-image-diff` | latest |
+| `ldap-filter` | 0.3.3 |
+| `ldapauth-fork` | latest |
+| `@ldapjs/asn1` | 2.0.0 |
+| `@ldapjs/attribute` | 1.0.0 |
+| `@ldapjs/change` | 1.0.0 |
+| `@ldapjs/controls` | 2.1.0 |
+| `@ldapjs/dn` | 1.1.0 |
+| `@ldapjs/filter` | 2.1.1 |
+| `@ldapjs/messages` | 1.3.0 |
+| `@ldapjs/protocol` | 1.2.1 |
+| `ldapts` | 9.0.0 |
+| `ldjson-stream` | 1.2.1 |
+| `ldrs` | 1.1.9 |
+| `le-challenge-fs` | 2.0.9 |
+| `le-sni-auto` | 2.1.9 |
+| `le-store-certbot` | 2.2.4 |
+| `leac` | latest |
+| `lead` | latest |
+| `leaflet` | latest |
+| `leaflet-bing-layer` | 3.3.1 |
+| `leaflet-control-geocoder` | 4.0.0 |
+| `leaflet-defaulticon-compatibility` | 0.1.2 |
+| `leaflet-draw` | 1.0.4 |
+| `leaflet-easybutton` | 2.4.0 |
+| `leaflet-editable` | 1.3.2 |
+| `leaflet-fullscreen` | 1.0.2 |
+| `leaflet-geometryutil` | 0.10.3 |
+| `leaflet-geosearch` | latest |
+| `leaflet-path-drag` | 1.9.5 |
+| `leaflet-polylinedecorator` | 1.6.0 |
+| `leaflet-providers` | 3.0.0 |
+| `leaflet-responsive-popup` | latest |
+| `leaflet-rotatedmarker` | latest |
+| `leaflet-routing-machine` | latest |
+| `leaflet-vega` | latest |
+| `leaflet.fullscreen` | latest |
+| `leaflet.heat` | latest |
+| `leaflet.locatecontrol` | 0.90.0 |
+| `leaflet.markercluster` | latest |
+| `@leaflink/stash` | latest |
+| `@leafygreen-ui/a11y` | 3.0.5 |
+| `@leafygreen-ui/avatar` | 3.3.0 |
+| `@leafygreen-ui/badge` | latest |
+| `@leafygreen-ui/banner` | latest |
+| `@leafygreen-ui/box` | 5.0.2 |
+| `@leafygreen-ui/button` | latest |
+| `@leafygreen-ui/card` | latest |
+| `@leafygreen-ui/checkbox` | 18.1.5 |
+| `@leafygreen-ui/chip` | latest |
+| `@leafygreen-ui/code` | latest |
+| `@leafygreen-ui/combobox` | 12.5.1 |
+| `@leafygreen-ui/confirmation-modal` | 11.0.1 |
+| `@leafygreen-ui/copyable` | 12.0.3 |
+| `@leafygreen-ui/descendants` | latest |
+| `@leafygreen-ui/drawer` | 5.2.3 |
+| `@leafygreen-ui/emotion` | latest |
+| `@leafygreen-ui/form-field` | 4.0.9 |
+| `@leafygreen-ui/hooks` | latest |
+| `@leafygreen-ui/icon` | 14.1.0 |
+| `@leafygreen-ui/icon-button` | latest |
+| `@leafygreen-ui/inline-definition` | 9.2.1 |
+| `@leafygreen-ui/input-option` | latest |
+| `@leafygreen-ui/leafygreen-provider` | 5.0.4 |
+| `@leafygreen-ui/lib` | latest |
+| `@leafygreen-ui/logo` | latest |
+| `@leafygreen-ui/marketing-modal` | 8.2.1 |
+| `@leafygreen-ui/menu` | 33.2.1 |
+| `@leafygreen-ui/modal` | latest |
+| `@leafygreen-ui/palette` | 5.0.2 |
+| `@leafygreen-ui/pipeline` | latest |
+| `@leafygreen-ui/polymorphic` | 3.1.0 |
+| `@leafygreen-ui/popover` | latest |
+| `@leafygreen-ui/portal` | latest |
+| `@leafygreen-ui/radio-box-group` | latest |
+| `@leafygreen-ui/radio-group` | 13.0.12 |
+| `@leafygreen-ui/resizable` | 0.1.3 |
+| `@leafygreen-ui/ripple` | 2.0.7 |
+| `@leafygreen-ui/search-input` | 6.1.3 |
+| `@leafygreen-ui/segmented-control` | 11.1.0 |
+| `@leafygreen-ui/select` | 17.0.3 |
+| `@leafygreen-ui/skeleton-loader` | latest |
+| `@leafygreen-ui/split-button` | 6.3.1 |
+| `@leafygreen-ui/table` | 15.2.3 |
+| `@leafygreen-ui/tabs` | latest |
+| `@leafygreen-ui/text-area` | latest |
+| `@leafygreen-ui/text-input` | 16.2.3 |
+| `@leafygreen-ui/toast` | latest |
+| `@leafygreen-ui/toggle` | 12.1.5 |
+| `@leafygreen-ui/tokens` | 4.2.2 |
+| `@leafygreen-ui/toolbar` | 1.3.2 |
+| `@leafygreen-ui/tooltip` | 14.3.1 |
+| `@leafygreen-ui/typography` | latest |
+| `leaky-bucket-queue` | latest |
+| `lean-qr` | 2.7.2 |
+| `@leancloud/adapter-types` | 5.0.0 |
+| `leasot` | 14.4.0 |
+| `leb` | 1.0.0 |
+| `ledger-cosmos-js` | 2.1.8 |
+| `@ledgerhq/context-module` | 2.1.0 |
+| `@ledgerhq/cryptoassets` | latest |
+| `@ledgerhq/cryptoassets-evm-signatures` | 13.7.1 |
+| `@ledgerhq/device-management-kit` | 1.7.1 |
+| `@ledgerhq/device-signer-kit-ethereum` | 1.16.0 |
+| `@ledgerhq/devices` | latest |
+| `@ledgerhq/domain-service` | 1.8.8 |
+| `@ledgerhq/errors` | latest |
+| `@ledgerhq/evm-tools` | 1.13.0 |
+| `@ledgerhq/hw-app-aptos` | 6.38.6 |
+| `@ledgerhq/hw-app-btc` | 11.2.2 |
+| `@ledgerhq/hw-app-solana` | latest |
+| `@ledgerhq/hw-app-str` | 7.7.5 |
+| `@ledgerhq/hw-app-trx` | 6.36.5 |
+| `@ledgerhq/hw-transport` | latest |
+| `@ledgerhq/hw-transport-mocker` | 6.34.6 |
+| `@ledgerhq/hw-transport-node-hid-noevents` | latest |
+| `@ledgerhq/hw-transport-u2f` | latest |
+| `@ledgerhq/hw-transport-web-ble` | 6.35.0 |
+| `@ledgerhq/hw-transport-webhid` | 6.36.0 |
+| `@ledgerhq/live-app-sdk` | 0.8.2 |
+| `@ledgerhq/live-env` | 2.40.0 |
+| `@ledgerhq/logs` | latest |
+| `@ledgerhq/react-native-hw-transport-ble` | latest |
+| `@ledgerhq/signer-utils` | 1.3.0 |
+| `@ledgerhq/types-live` | 6.113.0 |
+| `@ledgerhq/wallet-api-client` | 1.15.1 |
+| `@ledgerhq/wallet-api-core` | 1.34.0 |
+| `@ledgerhq/wallet-api-server` | 3.4.1 |
+| `leek` | 0.0.24 |
+| `@leeoniya/ufuzzy` | 1.0.19 |
+| `left-pad` | latest |
+| `lefthook-freebsd-x64` | 2.1.10 |
+| `lefthook-openbsd-arm64` | latest |
+| `lefthook-windows-arm64` | 2.1.10 |
+| `leftpad` | 0.0.1 |
+| `legacy-javascript` | 0.0.1 |
+| `@legendapp/list` | 3.3.3 |
+| `@legendapp/motion` | 2.5.3 |
+| `@legendapp/tools` | 2.0.1 |
+| `legid` | 0.1.4 |
+| `@leichtgewicht/base64-codec` | 1.0.0 |
+| `@leichtgewicht/dns-packet` | 6.0.3 |
+| `@leichtgewicht/dns-socket` | 5.0.0 |
+| `@leichtgewicht/ip-codec` | latest |
+| `lemons` | 1.6.0 |
+| `@lemonsqueezy/lemonsqueezy.js` | latest |
+| `lenis` | latest |
+| `leo-profanity` | 1.9.0 |
+| `leprechaun` | 1.0.0 |
+| `lerc` | 4.1.1 |
+| `lerna-audit` | 1.3.3 |
+| `lerna-changelog` | 2.2.0 |
+| `@lerna-lite/cli` | 5.4.0 |
+| `@lerna-lite/core` | 5.4.0 |
+| `@lerna-lite/init` | 5.4.0 |
+| `@lerna-lite/list` | 5.4.1 |
+| `@lerna-lite/npmlog` | latest |
+| `@lerna-lite/profiler` | 5.4.1 |
+| `@lerna-lite/publish` | latest |
+| `@lerna-lite/run` | 5.4.1 |
+| `@lerna-lite/version` | latest |
+| `lerna-update-wizard` | 1.1.2 |
+| `@lerna/add` | 6.6.2 |
+| `@lerna/batch-packages` | 3.16.0 |
+| `@lerna/bootstrap` | 6.6.2 |
+| `@lerna/changed` | 6.6.2 |
+| `@lerna/check-working-tree` | 6.4.1 |
+| `@lerna/child-process` | 7.4.2 |
+| `@lerna/clean` | 6.6.2 |
+| `@lerna/cli` | 6.4.1 |
+| `@lerna/collect-uncommitted` | 6.4.1 |
+| `@lerna/collect-updates` | 6.4.1 |
+| `@lerna/command` | 6.4.1 |
+| `@lerna/conventional-commits` | 6.4.1 |
+| `@lerna/create-symlink` | 6.4.1 |
+| `@lerna/describe-ref` | 6.4.1 |
+| `@lerna/diff` | 6.6.2 |
+| `@lerna/exec` | 6.6.2 |
+| `@lerna/filter-options` | 6.4.1 |
+| `@lerna/filter-packages` | 6.4.1 |
+| `@lerna/get-npm-exec-opts` | 6.4.1 |
+| `@lerna/get-packed` | 6.4.1 |
+| `@lerna/github-client` | 6.4.1 |
+| `@lerna/global-options` | 6.4.1 |
+| `@lerna/has-npm-version` | 6.4.1 |
+| `@lerna/import` | 6.6.2 |
+| `@lerna/info` | latest |
+| `@lerna/init` | 6.6.2 |
+| `@lerna/link` | 6.6.2 |
+| `@lerna/list` | 6.6.2 |
+| `@lerna/listable` | 6.4.1 |
+| `@lerna/log-packed` | 6.4.1 |
+| `@lerna/npm-conf` | 6.4.1 |
+| `@lerna/npm-dist-tag` | 6.4.1 |
+| `@lerna/npm-install` | 6.4.1 |
+| `@lerna/npm-publish` | 6.4.1 |
+| `@lerna/npm-run-script` | 6.4.1 |
+| `@lerna/otplease` | 6.4.1 |
+| `@lerna/output` | 6.4.1 |
+| `@lerna/pack-directory` | 6.4.1 |
+| `@lerna/package` | 6.4.1 |
+| `@lerna/package-graph` | 6.4.1 |
+| `@lerna/prerelease-id-from-version` | 6.4.1 |
+| `@lerna/profiler` | latest |
+| `@lerna/project` | 6.4.1 |
+| `@lerna/prompt` | 6.4.1 |
+| `@lerna/publish` | 6.6.2 |
+| `@lerna/pulse-till-done` | latest |
+| `@lerna/query-graph` | 6.4.1 |
+| `@lerna/resolve-symlink` | 6.4.1 |
+| `@lerna/rimraf-dir` | 6.4.1 |
+| `@lerna/run` | 6.6.2 |
+| `@lerna/run-lifecycle` | 6.4.1 |
+| `@lerna/run-parallel-batches` | 3.16.0 |
+| `@lerna/run-topologically` | 6.4.1 |
+| `@lerna/symlink-binary` | 6.4.1 |
+| `@lerna/symlink-dependencies` | 6.4.1 |
+| `@lerna/temp-write` | 6.4.1 |
+| `@lerna/timer` | 6.4.1 |
+| `@lerna/validation-error` | 6.4.1 |
+| `@lerna/version` | 6.6.2 |
+| `@lerna/write-log-file` | 6.4.1 |
+| `lerp` | latest |
+| `less` | latest |
+| `less-loader` | latest |
+| `less-middleware` | 3.1.0 |
+| `less-openui5` | 0.11.6 |
+| `less-plugin-autoprefix` | 2.0.0 |
+| `less-plugin-clean-css` | latest |
+| `less-plugin-glob` | 3.0.0 |
+| `less-plugin-npm-import` | 2.1.0 |
+| `less-plugin-resolve` | latest |
+| `less-vars-to-js` | latest |
+| `less-watch-compiler` | latest |
+| `lethargy` | 1.0.9 |
+| `lettercoder` | 0.1.1 |
+| `letterparser` | 0.1.8 |
+| `lettersanitizer` | latest |
+| `leva` | 0.10.1 |
+| `@levain/wallet-sdk` | 44.6.0 |
+| `levdist` | 2.2.12 |
+| `level` | latest |
+| `level-blobs` | 0.1.7 |
+| `level-codec` | latest |
+| `level-concat-iterator` | latest |
+| `level-errors` | latest |
+| `level-fix-range` | latest |
+| `level-hooks` | 4.5.0 |
+| `level-iterator-stream` | latest |
+| `level-js` | latest |
+| `level-mem` | 6.0.1 |
+| `level-option-wrap` | latest |
+| `level-packager` | latest |
+| `level-peek` | 2.0.2 |
+| `level-post` | latest |
+| `level-read-stream` | 2.0.0 |
+| `level-supports` | latest |
+| `level-transcoder` | 1.0.1 |
+| `level-write-stream` | latest |
+| `level-ws` | 4.0.0 |
+| `leveldown` | latest |
+| `levelup` | latest |
+| `leven` | latest |
+| `levenary` | 1.1.1 |
+| `levenshtein` | 1.0.5 |
+| `levenshtein-edit-distance` | 3.0.1 |
+| `@levischuck/tiny-cbor` | 0.3.6 |
+| `@levminer/speakeasy` | 1.4.2 |
+| `levn` | latest |
+| `lex` | 1.7.9 |
+| `lex-parser` | latest |
+| `lexical` | 0.46.0 |
+| `lexical-beautiful-mentions` | latest |
+| `lexical-scope` | 1.2.0 |
+| `@lexical/clipboard` | 0.46.0 |
+| `@lexical/code` | 0.46.0 |
+| `@lexical/code-shiki` | 0.47.0 |
+| `@lexical/devtools-core` | 0.46.0 |
+| `@lexical/dragon` | 0.46.0 |
+| `@lexical/extension` | 0.47.0 |
+| `@lexical/file` | latest |
+| `@lexical/hashtag` | 0.46.0 |
+| `@lexical/headless` | latest |
+| `@lexical/history` | 0.46.0 |
+| `@lexical/html` | 0.46.0 |
+| `@lexical/link` | 0.46.0 |
+| `@lexical/list` | 0.46.0 |
+| `@lexical/mark` | 0.46.0 |
+| `@lexical/markdown` | 0.46.0 |
+| `@lexical/offset` | 0.46.0 |
+| `@lexical/overflow` | 0.46.0 |
+| `@lexical/plain-text` | 0.46.0 |
+| `@lexical/react` | 0.46.0 |
+| `@lexical/rich-text` | 0.46.0 |
+| `@lexical/selection` | 0.46.0 |
+| `@lexical/table` | 0.46.0 |
+| `@lexical/text` | 0.46.0 |
+| `@lexical/utils` | 0.46.0 |
+| `@lexical/yjs` | 0.46.0 |
+| `lexorank` | 1.0.5 |
+| `lezer` | 0.13.5 |
+| `lezer-elixir` | 1.1.3 |
+| `lezer-feel` | latest |
+| `lezer-json5` | latest |
+| `lezer-tree` | 0.13.2 |
+| `@lezer/common` | latest |
+| `@lezer/cpp` | 1.1.6 |
+| `@lezer/css` | 1.3.4 |
+| `@lezer/generator` | 1.8.0 |
+| `@lezer/go` | latest |
+| `@lezer/highlight` | latest |
+| `@lezer/html` | 1.3.13 |
+| `@lezer/java` | 1.1.3 |
+| `@lezer/javascript` | latest |
+| `@lezer/json` | 1.0.3 |
+| `@lezer/lezer` | latest |
+| `@lezer/lr` | latest |
+| `@lezer/markdown` | 1.6.4 |
+| `@lezer/php` | 1.0.5 |
+| `@lezer/python` | 1.1.19 |
+| `@lezer/rust` | 1.0.2 |
+| `@lezer/sass` | latest |
+| `@lezer/xml` | 1.0.6 |
+| `@lezer/yaml` | 1.0.4 |
+| `@lg-chat/avatar` | 8.0.1 |
+| `@lg-chat/chat-disclaimer` | 5.0.1 |
+| `@lg-chat/chat-window` | 6.0.2 |
+| `@lg-chat/fixed-chat-window` | 5.0.1 |
+| `@lg-chat/input-bar` | 12.2.2 |
+| `@lg-chat/leafygreen-chat-provider` | 6.0.0 |
+| `@lg-chat/lg-markdown` | 5.0.3 |
+| `@lg-chat/message` | 12.0.0 |
+| `@lg-chat/message-actions` | 1.1.3 |
+| `@lg-chat/message-feed` | 9.1.0 |
+| `@lg-chat/message-feedback` | 9.0.2 |
+| `@lg-chat/message-prompts` | 4.2.2 |
+| `@lg-chat/message-rating` | 7.1.2 |
+| `@lg-chat/rich-links` | 4.0.8 |
+| `@lg-chat/suggestions` | 0.2.9 |
+| `@lg-chat/title-bar` | 5.0.2 |
+| `@lg-tools/test-harnesses` | 0.3.4 |
+| `@lhci/utils` | latest |
+| `@lhncbc/ucum-lhc` | latest |
+| `li` | latest |
+| `@liaoliaots/nestjs-redis` | latest |
+| `@liaoliaots/nestjs-redis-health` | 9.0.4 |
+| `lib-esm` | 0.4.2 |
+| `lib-font` | 3.0.1 |
+| `lib0` | latest |
+| `libbase64` | latest |
+| `libcipm` | 4.0.8 |
+| `libheif-js` | 1.19.8 |
+| `libhoney` | latest |
+| `libmime` | latest |
+| `libnpm` | 3.0.1 |
+| `libnpmaccess` | latest |
+| `libnpmconfig` | latest |
+| `libnpmdiff` | 8.1.11 |
+| `libnpmexec` | 10.3.1 |
+| `libnpmfund` | 7.0.25 |
+| `libnpmhook` | 11.0.0 |
+| `libnpmorg` | 8.0.1 |
+| `libnpmpack` | 9.1.11 |
+| `libnpmpublish` | latest |
+| `libnpmsearch` | 9.0.1 |
+| `libnpmteam` | 8.0.2 |
+| `libnpmversion` | 8.0.4 |
+| `libnpx` | 10.2.4 |
+| `libp2p` | latest |
+| `libp2p-crypto` | latest |
+| `libp2p-crypto-secp256k1` | 0.4.3 |
+| `@libp2p/autonat` | 3.0.26 |
+| `@libp2p/bootstrap` | 12.0.28 |
+| `@libp2p/circuit-relay-v2` | 4.2.10 |
+| `@libp2p/config` | 1.1.34 |
+| `@libp2p/crypto` | latest |
+| `@libp2p/dcutr` | 3.0.26 |
+| `@libp2p/identify` | latest |
+| `@libp2p/interface` | 3.2.5 |
+| `@libp2p/interface-connection` | latest |
+| `@libp2p/interface-internal` | 3.1.7 |
+| `@libp2p/interface-keychain` | latest |
+| `@libp2p/interface-peer-id` | latest |
+| `@libp2p/interface-peer-info` | latest |
+| `@libp2p/interface-pubsub` | latest |
+| `@libp2p/interfaces` | latest |
+| `@libp2p/kad-dht` | 16.4.2 |
+| `@libp2p/logger` | 6.2.10 |
+| `@libp2p/mdns` | 12.0.26 |
+| `@libp2p/mplex` | 12.0.29 |
+| `@libp2p/multistream-select` | latest |
+| `@libp2p/peer-collections` | latest |
+| `@libp2p/peer-id` | 6.0.14 |
+| `@libp2p/peer-id-factory` | 4.2.4 |
+| `@libp2p/peer-record` | latest |
+| `@libp2p/peer-store` | latest |
+| `@libp2p/ping` | latest |
+| `@libp2p/pubsub` | 10.1.18 |
+| `@libp2p/record` | 4.0.15 |
+| `@libp2p/tcp` | latest |
+| `@libp2p/tls` | 3.1.5 |
+| `@libp2p/upnp-nat` | 4.0.26 |
+| `@libp2p/utils` | 7.2.4 |
+| `@libp2p/webrtc` | 6.0.27 |
+| `@libp2p/websockets` | 10.1.18 |
+| `libpg-query` | latest |
+| `libphonenumber-js-utils` | latest |
+| `libqp` | latest |
+| `@librechat/agents` | 3.2.65 |
+| `libreoffice-convert` | latest |
+| `libsodium` | 0.8.4 |
+| `libsodium-sumo` | 0.8.4 |
+| `libsodium-wrappers` | 0.8.4 |
+| `libsodium-wrappers-sumo` | 0.8.4 |
+| `libsql` | latest |
+| `@libsql/client-wasm` | latest |
+| `@libsql/core` | latest |
+| `@libsql/hrana-client` | latest |
+| `@libsql/isomorphic-fetch` | latest |
+| `@libsql/isomorphic-ws` | latest |
+| `@libsql/linux-arm64-musl` | latest |
+| `@libsql/linux-x64-gnu` | latest |
+| `@libsql/linux-x64-musl` | latest |
+| `@libsql/sqlite3` | 0.3.1 |
+| `libtap` | 1.4.1 |
+| `libtess` | 1.2.2 |
+| `libxmljs2` | 0.37.0 |
+| `libyear` | 0.9.3 |
+| `license-check-and-add` | latest |
+| `license-checker` | 25.0.1 |
+| `license-checker-rseidelsohn` | 5.0.1 |
+| `license-checker-webpack-plugin` | 0.2.1 |
+| `license-report` | 6.8.5 |
+| `license-webpack-plugin` | latest |
+| `licensee` | 12.0.1 |
+| `licia` | 1.48.1 |
+| `lie` | latest |
+| `lifecycle-utils` | 3.1.1 |
+| `@lifeomic/attempt` | 3.1.0 |
+| `@lifeomic/axios-fetch` | latest |
+| `@liff/add-to-home-screen` | 2.29.1 |
+| `@liff/analytics` | 2.29.1 |
+| `@liff/close-window` | 2.29.1 |
+| `@liff/consts` | 2.29.1 |
+| `@liff/core` | latest |
+| `@liff/create-shortcut-on-home-screen` | latest |
+| `@liff/extensions` | 2.29.1 |
+| `@liff/get-advertising-id` | 2.29.1 |
+| `@liff/get-app-language` | latest |
+| `@liff/get-friendship` | 2.29.1 |
+| `@liff/get-language` | latest |
+| `@liff/get-line-version` | 2.29.1 |
+| `@liff/get-origins` | latest |
+| `@liff/get-os` | 2.29.1 |
+| `@liff/get-profile` | 2.29.1 |
+| `@liff/get-version` | 2.29.1 |
+| `@liff/hooks` | 2.29.1 |
+| `@liff/i18n` | 2.29.1 |
+| `@liff/iap` | latest |
+| `@liff/init` | 2.29.1 |
+| `@liff/is-api-available` | 2.29.1 |
+| `@liff/is-in-client` | 2.29.1 |
+| `@liff/is-logged-in` | 2.29.1 |
+| `@liff/is-sub-window` | 2.29.1 |
+| `@liff/liff-types` | 2.29.1 |
+| `@liff/logger` | 2.29.1 |
+| `@liff/login` | 2.29.1 |
+| `@liff/native-bridge` | 2.29.1 |
+| `@liff/open-window` | 2.29.1 |
+| `@liff/permanent-link` | 2.29.1 |
+| `@liff/permission` | 2.29.1 |
+| `@liff/ready` | 2.29.1 |
+| `@liff/scan-code` | 2.29.1 |
+| `@liff/scan-code-v2` | 2.29.1 |
+| `@liff/send-messages` | 2.29.1 |
+| `@liff/server-api` | 2.29.1 |
+| `@liff/share-target-picker` | 2.29.1 |
+| `@liff/store` | 2.29.1 |
+| `@liff/sub-window` | 2.29.1 |
+| `@liff/types` | 2.29.1 |
+| `@liff/use` | 2.29.1 |
+| `@liff/util` | 2.29.1 |
+| `@liff/window-postmessage` | latest |
+| `@lifi/sdk` | latest |
+| `@lifi/types` | 17.85.0 |
+| `@lifi/widget` | 4.4.0 |
+| `liftoff` | latest |
+| `liftup` | 3.0.1 |
+| `light-bolt11-decoder` | 3.2.0 |
+| `light-my-request` | latest |
+| `lightbox2` | latest |
+| `lightcookie` | 1.0.25 |
+| `@lightdash/cli` | 0.3328.1 |
+| `@lightdash/common` | latest |
+| `@lightdash/warehouses` | latest |
+| `lightercollective` | 0.3.1 |
+| `lightgallery` | latest |
+| `lightgallery.js` | 1.4.0 |
+| `lighthouse` | latest |
+| `lighthouse-logger` | latest |
+| `lighthouse-stack-packs` | latest |
+| `lightning` | 12.2.0 |
+| `lightning-pool` | 4.12.0 |
+| `lightningcss-wasm` | latest |
+| `lightship` | 9.0.4 |
+| `@lightsparkdev/core` | 1.5.2 |
+| `lightstep-tracer` | 0.35.0 |
+| `@likashefqet/react-native-image-zoom` | latest |
+| `likec4` | 1.58.0 |
+| `@likec4/core` | 1.58.0 |
+| `lil-gui` | latest |
+| `lil-http-terminator` | 1.2.3 |
+| `lil-uuid` | 0.1.1 |
+| `lilconfig` | latest |
+| `limax` | latest |
+| `@limegrass/eslint-plugin-import-alias` | latest |
+| `limes` | latest |
+| `limit-it` | latest |
+| `limit-spawn` | latest |
+| `limited-request-queue` | 5.1.0 |
+| `limiter` | 3.0.0 |
+| `limiter-es6-compat` | latest |
+| `@linaria/babel-preset` | latest |
+| `@linaria/core` | latest |
+| `@linaria/logger` | 5.0.0 |
+| `@linaria/react` | 8.0.0 |
+| `@linaria/shaker` | latest |
+| `@linaria/tags` | 5.0.2 |
+| `@linaria/utils` | 5.0.2 |
+| `@linaria/webpack4-loader` | 5.0.4 |
+| `@linaria/webpack5-loader` | 5.0.4 |
+| `line-async-iterator` | 5.0.1 |
+| `line-awesome` | 1.3.0 |
+| `line-by-line` | latest |
+| `line-column` | 1.0.2 |
+| `line-column-path` | 4.0.0 |
+| `line-counter` | 1.1.0 |
+| `line-diff` | 2.1.2 |
+| `line-height` | 0.3.1 |
+| `line-numbers` | 0.2.2 |
+| `line-reader-sync` | 0.1.0 |
+| `line-replace` | 2.0.1 |
+| `line-stream` | latest |
+| `@line/bot-sdk` | 11.2.0 |
+| `@line/liff` | 2.29.1 |
+| `linear-layout-vector` | latest |
+| `linear-sum-assignment` | 1.0.9 |
+| `@linear/sdk` | 88.3.0 |
+| `linebreak` | latest |
+| `lineclip` | 2.0.0 |
+| `linefix` | 0.1.1 |
+| `linenumber` | 1.0.1 |
+| `lines-and-columns` | latest |
+| `lines-builder` | 1.6.0 |
+| `linewrap` | 0.2.1 |
+| `linez` | latest |
+| `lingo.dev` | 0.138.2 |
+| `@lingo.dev/_sdk` | 0.17.2 |
+| `@lingo.dev/_spec` | 0.49.2 |
+| `@lingual/i18n-check` | latest |
+| `@lingui/babel-plugin-extract-messages` | 6.5.0 |
+| `@lingui/babel-plugin-lingui-macro` | 6.5.0 |
+| `@lingui/cli` | 6.5.0 |
+| `@lingui/conf` | latest |
+| `@lingui/core` | 6.5.0 |
+| `@lingui/detect-locale` | latest |
+| `@lingui/format-json` | 6.5.0 |
+| `@lingui/format-po` | 6.5.0 |
+| `@lingui/loader` | 6.5.0 |
+| `@lingui/macro` | 5.9.5 |
+| `@lingui/message-utils` | 6.5.0 |
+| `@lingui/react` | 6.5.0 |
+| `@lingui/swc-plugin` | 6.5.1 |
+| `@lingui/vite-plugin` | latest |
+| `linguist-js` | latest |
+| `linguist-languages` | 9.4.0 |
+| `link` | 2.1.2 |
+| `link-check` | 5.5.1 |
+| `link-exists` | 2.0.4 |
+| `link-module-alias` | 1.2.0 |
+| `link-preview-js` | 4.0.4 |
+| `link-types` | 3.0.0 |
+| `linked-list` | 3.1.0 |
+| `linked-list-typescript` | 1.0.15 |
+| `linkedom` | 0.18.13 |
+| `linkfs` | 2.1.0 |
+| `linkify-html` | 4.3.3 |
+| `linkify-it` | latest |
+| `linkify-react` | latest |
+| `linkify-string` | 4.3.3 |
+| `linkifyjs` | latest |
+| `linkinator` | 8.0.2 |
+| `linq` | latest |
+| `lint` | latest |
+| `lint-prepush` | 3.0.3 |
+| `lint-staged` | 17.2.0 |
+| `lint-to-the-future` | latest |
+| `lint-to-the-future-ember-template` | latest |
+| `lint-to-the-future-eslint` | latest |
+| `@lint-todo/utils` | 13.1.1 |
+| `@linthtml/linthtml` | 0.10.2 |
+| `@linusborg/vue-simple-portal` | 0.1.5 |
+| `linux-platform-info` | 0.0.3 |
+| `@linzjs/style` | 6.0.0 |
+| `@lion/core` | 0.24.0 |
+| `liqe` | 3.8.7 |
+| `liquibase` | 4.28.1 |
+| `liquid-json` | 0.3.1 |
+| `@liquiditeam/editor` | 3.3.6 |
+| `@liquiditeam/sdk` | 2.2.4 |
+| `liquidjs` | 10.27.1 |
+| `list-item` | 2.0.0 |
+| `list-stylesheets` | 2.0.2 |
+| `list-to-array` | 1.1.0 |
+| `list-to-tree-lite` | 0.1.0 |
+| `list.js` | latest |
+| `listenercount` | 1.0.1 |
+| `listhen` | 1.10.1 |
+| `listify` | 1.0.3 |
+| `listr` | latest |
+| `listr-input` | 0.2.1 |
+| `listr-silent-renderer` | latest |
+| `listr-update-renderer` | 0.5.0 |
+| `listr-verbose-renderer` | latest |
+| `listr2` | latest |
+| `@listr2/prompt-adapter-enquirer` | 4.2.2 |
+| `@listr2/prompt-adapter-inquirer` | latest |
+| `lit-analyzer` | latest |
+| `lit-element` | latest |
+| `lit-html` | latest |
+| `@lit-labs/context` | 0.5.1 |
+| `@lit-labs/motion` | 1.1.0 |
+| `@lit-labs/observers` | latest |
+| `@lit-labs/react` | 2.1.3 |
+| `@lit-labs/signals` | latest |
+| `@lit-labs/ssr` | 4.1.0 |
+| `@lit-labs/ssr-client` | 1.1.8 |
+| `@lit-labs/ssr-dom-shim` | latest |
+| `@lit-labs/virtualizer` | latest |
+| `@lit-protocol/access-control-conditions` | 8.0.2 |
+| `@lit-protocol/accs-schemas` | 0.0.36 |
+| `@lit-protocol/auth-helpers` | 8.2.1 |
+| `@lit-protocol/bls-sdk` | 6.11.5 |
+| `@lit-protocol/constants` | latest |
+| `@lit-protocol/contracts` | 0.9.1 |
+| `@lit-protocol/core` | 7.4.0 |
+| `@lit-protocol/crypto` | 8.1.0 |
+| `@lit-protocol/misc` | 7.4.0 |
+| `@lit-protocol/nacl` | 7.4.0 |
+| `@lit-protocol/types` | latest |
+| `@lit-protocol/uint8arrays` | 7.4.0 |
+| `lit-siwe` | 1.1.8 |
+| `@lit/context` | 1.1.6 |
+| `@lit/localize` | 0.12.2 |
+| `@lit/react` | latest |
+| `@lit/reactive-element` | latest |
+| `@lit/task` | 1.0.3 |
+| `lite-server` | 2.6.1 |
+| `litepicker` | latest |
+| `little-date` | 1.2.1 |
+| `little-loader` | 0.2.0 |
+| `little-state-machine` | 5.0.1 |
+| `@liuli-util/fs-extra` | 0.1.0 |
+| `live-connect-common` | 4.1.0 |
+| `live-connect-js` | latest |
+| `live-plugin-manager` | 1.1.0 |
+| `live-server` | 1.2.2 |
+| `live-set` | 1.0.0 |
+| `@liveblocks/client` | 3.22.0 |
+| `@liveblocks/core` | 3.22.0 |
+| `@liveblocks/node` | 3.22.0 |
+| `@liveblocks/react` | latest |
+| `@liveblocks/react-ui` | 3.22.0 |
+| `@liveblocks/yjs` | 3.22.0 |
+| `@livechat/widget-core` | latest |
+| `@livechat/widget-react` | latest |
+| `@livechat/widget-vue` | 1.4.1 |
+| `livekit-server-sdk` | 2.17.0 |
+| `@livekit/agents` | 1.5.2 |
+| `@livekit/agents-plugin-openai` | 1.5.3 |
+| `@livekit/components-core` | 0.12.14 |
+| `@livekit/components-react` | 2.9.23 |
+| `@livekit/components-styles` | latest |
+| `@livekit/krisp-noise-filter` | latest |
+| `@livekit/mutex` | 1.1.1 |
+| `@livekit/protocol` | latest |
+| `@livekit/track-processors` | latest |
+| `@livekit/typed-emitter` | latest |
+| `livereload` | 0.10.3 |
+| `livereload-js` | 4.0.2 |
+| `@livestore/adapter-web` | 0.4.0 |
+| `@livestore/common` | 0.4.0 |
+| `@livestore/common-cf` | 0.4.0 |
+| `@livestore/devtools-web-common` | 0.4.0 |
+| `@livestore/livestore` | 0.4.0 |
+| `@livestore/sqlite-wasm` | 0.4.0 |
+| `@livestore/utils` | latest |
+| `@livestore/wa-sqlite` | 0.4.0 |
+| `@livestore/webmesh` | 0.4.0 |
+| `@livetiles/reach-components-react` | latest |
+| `@livetiles/reach-plugin-types` | 0.4.185 |
+| `@lix-js/client` | latest |
+| `@lix-js/fs` | latest |
+| `@lix-js/server-protocol-schema` | 0.1.1 |
+| `@ljharb/eslint-config` | 22.2.3 |
+| `@ljharb/resumer` | latest |
+| `@ljharb/through` | latest |
+| `@lk77/vue3-color` | 3.0.6 |
+| `@llama-flow/core` | 0.4.4 |
+| `llamaindex` | latest |
+| `@llamaindex/chat-ui` | 0.6.1 |
+| `@llamaindex/cloud` | 4.1.3 |
+| `@llamaindex/core` | 0.6.23 |
+| `@llamaindex/env` | 0.1.31 |
+| `@llamaindex/node-parser` | latest |
+| `@llamaindex/openai` | latest |
+| `@llamaindex/pdf-viewer` | 1.3.0 |
+| `@llamaindex/workflow` | latest |
+| `@llamaindex/workflow-core` | latest |
+| `lll` | latest |
+| `@llm-ui/code` | 0.13.3 |
+| `@llm-ui/markdown` | 0.13.3 |
+| `@llm-ui/react` | 0.13.3 |
+| `@llm-ui/shared` | 0.13.3 |
+| `lmdb` | 2.8.5 |
+| `@lmdb/lmdb-darwin-arm64` | latest |
+| `@lmdb/lmdb-linux-arm` | latest |
+| `@lmdb/lmdb-linux-arm64` | latest |
+| `load-asciicast` | 2.1.0 |
+| `load-bmfont` | 1.4.2 |
+| `load-cfg` | 2.4.0 |
+| `load-esm` | latest |
+| `load-google-maps-api` | 2.0.2 |
+| `load-grunt-config` | 4.0.1 |
+| `load-grunt-tasks` | 5.1.0 |
+| `load-helpers` | latest |
+| `load-iframe` | 1.0.2-alpha.9 |
+| `load-ip-set` | 3.0.2 |
+| `load-json-file` | latest |
+| `load-module` | 5.0.0 |
+| `load-pkg` | latest |
+| `load-plugin` | 6.0.3 |
+| `load-script` | latest |
+| `load-source-map` | 3.0.1 |
+| `load-templates` | 2.0.0 |
+| `load-tsconfig` | latest |
+| `load-yaml-file` | latest |
+| `@loadable/babel-plugin` | 5.16.1 |
+| `@loadable/component` | latest |
+| `@loadable/server` | 5.16.7 |
+| `@loadable/webpack-plugin` | 5.15.2 |
+| `loadavg-windows` | 1.1.1 |
+| `loader-fs-cache` | 1.0.3 |
+| `loader-runner` | latest |
+| `loader-utils` | latest |
+| `loader.js` | 4.7.0 |
+| `@loaderkit/resolve` | 1.0.6 |
+| `loaders.css` | 0.1.2 |
+| `@loaders.gl/3d-tiles` | 4.4.3 |
+| `@loaders.gl/compression` | 4.4.3 |
+| `@loaders.gl/core` | latest |
+| `@loaders.gl/crypto` | 4.4.3 |
+| `@loaders.gl/csv` | 4.4.3 |
+| `@loaders.gl/draco` | latest |
+| `@loaders.gl/gis` | 4.4.3 |
+| `@loaders.gl/gltf` | 4.4.3 |
+| `@loaders.gl/i3s` | 4.4.3 |
+| `@loaders.gl/images` | latest |
+| `@loaders.gl/json` | latest |
+| `@loaders.gl/loader-utils` | 4.4.3 |
+| `@loaders.gl/math` | 4.4.3 |
+| `@loaders.gl/mvt` | 4.4.3 |
+| `@loaders.gl/schema` | 4.4.3 |
+| `@loaders.gl/shapefile` | 4.4.3 |
+| `@loaders.gl/terrain` | 4.4.3 |
+| `@loaders.gl/tiles` | 4.4.3 |
+| `@loaders.gl/wms` | 4.4.3 |
+| `@loaders.gl/worker-utils` | 4.4.3 |
+| `@loaders.gl/xml` | 4.4.3 |
+| `@loaders.gl/zip` | 4.4.3 |
+| `loading-cli` | 1.1.2 |
+| `loading-spinner` | 1.2.1 |
+| `loadjs` | 4.3.0 |
+| `loadtest` | 8.2.1 |
+| `loady` | 0.0.5 |
+| `@loancrate/prisma-schema-parser` | 3.0.0 |
+| `lob` | 8.1.0 |
+| `@lob/lob-typescript-sdk` | 1.4.0 |
+| `@lobehub/analytics` | 1.6.3 |
+| `@lobehub/charts` | 5.2.1 |
+| `@lobehub/chat` | 1.143.3 |
+| `@lobehub/chat-plugin-sdk` | 1.32.4 |
+| `@lobehub/chat-plugins-gateway` | 1.9.0 |
+| `@lobehub/cli-ui` | 1.13.0 |
+| `@lobehub/emojilib` | 1.0.0 |
+| `@lobehub/i18n-cli` | 1.27.0 |
+| `@lobehub/icons` | 5.14.0 |
+| `@lobehub/market-sdk` | 0.39.2 |
+| `@lobehub/market-types` | 1.17.1 |
+| `@lobehub/seo-cli` | 1.7.0 |
+| `@lobehub/tts` | 5.1.2 |
+| `@lobehub/ui` | 5.20.3 |
+| `local-access` | 1.1.0 |
+| `local-cors-proxy` | 1.1.0 |
+| `local-ip-url` | 1.0.11 |
+| `local-pkg` | latest |
+| `local-ssl-proxy` | 2.0.5 |
+| `local-storage` | latest |
+| `local-storage-fallback` | 5.0.0 |
+| `local-time` | 3.0.3 |
+| `local-web-server` | 5.4.0 |
+| `@localazy/cli` | latest |
+| `locale` | latest |
+| `locale-codes` | latest |
+| `locale-currency` | 1.0.0 |
+| `locale-emoji` | latest |
+| `locale-enum` | 1.1.1 |
+| `locale2` | 2.3.1 |
+| `localforage` | latest |
+| `localforage-cordovasqlitedriver` | 1.8.0 |
+| `localforage-driver-commons` | 1.0.3 |
+| `localforage-driver-memory` | 1.0.5 |
+| `localforage-memoryStorageDriver` | 0.9.2 |
+| `localforage-observable` | 2.1.1 |
+| `localized-countries` | 3.0.0 |
+| `localized-strings` | 2.0.3 |
+| `localStorage` | 1.0.4 |
+| `localstorage-memory` | 1.0.3 |
+| `localstorage-polyfill` | 1.0.1 |
+| `localstorage-slim` | latest |
+| `locate-app` | 2.5.0 |
+| `locate-path` | latest |
+| `@locator/runtime` | latest |
+| `@locator/shared` | latest |
+| `locize` | 4.3.0 |
+| `locize-cli` | 12.4.0 |
+| `locize-lastused` | 5.0.0 |
+| `locize-xcstrings` | 2.0.0 |
+| `lock` | 1.1.0 |
+| `lock-verify` | 2.2.2 |
+| `@locker/babel-plugin-transform-unforgeables` | 0.22.0 |
+| `@locker/distortion` | 0.28.4 |
+| `@locker/near-membrane-base` | latest |
+| `@locker/near-membrane-dom` | latest |
+| `@locker/near-membrane-shared` | latest |
+| `@locker/near-membrane-shared-dom` | latest |
+| `@locker/shared-url` | 0.28.4 |
+| `@locker/trusted-types` | 0.28.4 |
+| `lockfile` | 1.0.4 |
+| `lockfile-lint` | 5.0.0 |
+| `lockfile-lint-api` | 5.9.2 |
+| `locko` | 1.1.0 |
+| `locter` | 3.0.0 |
+| `locutus` | latest |
+| `lodash` | latest |
+| `lodash-checkit` | 2.4.1 |
+| `lodash-compat` | 3.10.2 |
+| `lodash-decorators` | 6.0.1 |
+| `lodash-deep` | 2.0.0 |
+| `lodash-es` | latest |
+| `lodash-id` | 0.14.1 |
+| `lodash-inflection` | 1.5.0 |
+| `lodash-match-pattern` | 2.3.1 |
+| `lodash-move` | 1.1.1 |
+| `lodash-node` | 3.10.2 |
+| `lodash-pickdeep` | 1.0.2 |
+| `lodash-unified` | latest |
+| `lodash-webpack-plugin` | 0.11.6 |
+| `lodash._arraycopy` | latest |
+| `lodash._arrayeach` | latest |
+| `lodash._arrayfilter` | latest |
+| `lodash._arraymap` | latest |
+| `lodash._arraypool` | 2.4.1 |
+| `lodash._baseassign` | 3.2.0 |
+| `lodash._basebind` | 2.4.1 |
+| `lodash._basecallback` | 3.3.1 |
+| `lodash._baseclone` | latest |
+| `lodash._basecopy` | latest |
+| `lodash._basecreate` | 3.0.3 |
+| `lodash._basecreatecallback` | 2.4.1 |
+| `lodash._basecreatewrapper` | 2.4.1 |
+| `lodash._basedifference` | latest |
+| `lodash._baseeach` | 4.1.3 |
+| `lodash._baseeachright` | latest |
+| `lodash._basefilter` | latest |
+| `lodash._basefind` | 3.0.0 |
+| `lodash._basefindindex` | latest |
+| `lodash._baseflatten` | 4.2.1 |
+| `lodash._basefor` | 3.0.3 |
+| `lodash._baseforright` | latest |
+| `lodash._baseget` | 3.7.2 |
+| `lodash._baseindexof` | 3.1.0 |
+| `lodash._baseisequal` | 4.1.1 |
+| `lodash._baseismatch` | latest |
+| `lodash._baseiteratee` | latest |
+| `lodash._basematches` | latest |
+| `lodash._basetostring` | 4.12.0 |
+| `lodash._baseuniq` | 4.6.0 |
+| `lodash._basevalues` | 3.0.0 |
+| `lodash._bindcallback` | 3.0.1 |
+| `lodash._cacheindexof` | 3.0.2 |
+| `lodash._createassigner` | 3.1.1 |
+| `lodash._createcache` | 3.1.2 |
+| `lodash._createcompounder` | 3.0.0 |
+| `lodash._createset` | 4.0.3 |
+| `lodash._createwrapper` | latest |
+| `lodash._escapehtmlchar` | 2.4.1 |
+| `lodash._escapestringchar` | 2.4.1 |
+| `lodash._getarray` | 2.4.1 |
+| `lodash._getnative` | latest |
+| `lodash._htmlescapes` | 2.4.1 |
+| `lodash._isiterateecall` | latest |
+| `lodash._isnative` | latest |
+| `lodash._maxpoolsize` | 2.4.1 |
+| `lodash._objecttypes` | 2.4.1 |
+| `lodash._pickbyarray` | 3.0.2 |
+| `lodash._pickbycallback` | 3.0.0 |
+| `lodash._reescape` | 3.0.0 |
+| `lodash._reevaluate` | 3.0.0 |
+| `lodash._reinterpolate` | latest |
+| `lodash._releasearray` | 2.4.1 |
+| `lodash._renative` | 2.4.0 |
+| `lodash._replaceholders` | latest |
+| `lodash._reunescapedhtml` | 2.4.1 |
+| `lodash._root` | 3.0.1 |
+| `lodash._setbinddata` | 2.4.1 |
+| `lodash._shimkeys` | latest |
+| `lodash._slice` | 2.4.1 |
+| `lodash._stack` | latest |
+| `lodash._stringtopath` | latest |
+| `lodash._topath` | 3.8.1 |
+| `lodash.ary` | 4.1.1 |
+| `lodash.assign` | latest |
+| `lodash.assignin` | 4.2.0 |
+| `lodash.assigninwith` | latest |
+| `lodash.assignwith` | 4.2.0 |
+| `lodash.at` | latest |
+| `lodash.bind` | 4.2.1 |
+| `lodash.bindall` | 4.4.0 |
+| `lodash.camelcase` | latest |
+| `lodash.capitalize` | latest |
+| `lodash.castarray` | latest |
+| `lodash.chunk` | 4.2.0 |
+| `lodash.clamp` | 4.0.3 |
+| `lodash.clone` | 4.5.0 |
+| `lodash.clonedeep` | latest |
+| `lodash.clonedeepwith` | latest |
+| `lodash.compact` | 3.0.1 |
+| `lodash.concat` | 4.5.0 |
+| `lodash.cond` | latest |
+| `lodash.constant` | latest |
+| `lodash.countby` | 4.6.0 |
+| `lodash.create` | 4.2.0 |
+| `lodash.curry` | 4.1.1 |
+| `lodash.debounce` | latest |
+| `lodash.deburr` | 4.1.0 |
+| `lodash.defaults` | latest |
+| `lodash.defaultsdeep` | 4.6.1 |
+| `lodash.defaultto` | latest |
+| `lodash.delay` | 4.1.1 |
+| `lodash.difference` | latest |
+| `lodash.differenceby` | latest |
+| `lodash.differencewith` | 4.5.0 |
+| `lodash.endswith` | 4.2.1 |
+| `lodash.eq` | 4.0.0 |
+| `lodash.escape` | latest |
+| `lodash.escaperegexp` | latest |
+| `lodash.every` | latest |
+| `lodash.fill` | 3.4.0 |
+| `lodash.filter` | 4.6.0 |
+| `lodash.find` | 4.6.0 |
+| `lodash.findindex` | 4.6.0 |
+| `lodash.findkey` | latest |
+| `lodash.findlast` | 4.6.0 |
+| `lodash.findlastindex` | 4.6.0 |
+| `lodash.first` | 3.0.0 |
+| `lodash.flatmap` | latest |
+| `lodash.flatten` | latest |
+| `lodash.flattendeep` | latest |
+| `lodash.flow` | 3.5.0 |
+| `lodash.flowright` | latest |
+| `lodash.foreach` | latest |
+| `lodash.forin` | 4.4.0 |
+| `lodash.forown` | latest |
+| `lodash.frompairs` | 4.0.1 |
+| `lodash.get` | latest |
+| `lodash.groupby` | latest |
+| `lodash.has` | 4.5.2 |
+| `lodash.hasin` | 4.5.2 |
+| `lodash.head` | 4.0.1 |
+| `lodash.identity` | latest |
+| `lodash.includes` | 4.3.0 |
+| `lodash.indexof` | 4.0.5 |
+| `lodash.initial` | latest |
+| `lodash.intersection` | latest |
+| `lodash.intersectionwith` | 4.4.0 |
+| `lodash.invert` | latest |
+| `lodash.invoke` | 4.5.2 |
+| `lodash.invokemap` | 4.6.0 |
+| `lodash.isarguments` | latest |
+| `lodash.isarray` | latest |
+| `lodash.isboolean` | 3.0.3 |
+| `lodash.isdate` | 4.0.1 |
+| `lodash.isempty` | latest |
+| `lodash.isequal` | latest |
+| `lodash.isequalwith` | latest |
+| `lodash.iserror` | 3.1.1 |
+| `lodash.isfinite` | latest |
+| `lodash.isfunction` | latest |
+| `lodash.islength` | latest |
+| `lodash.ismatch` | 4.4.0 |
+| `lodash.isnan` | 3.0.2 |
+| `lodash.isnil` | latest |
+| `lodash.isnull` | latest |
+| `lodash.isnumber` | 3.0.3 |
+| `lodash.isobject` | latest |
+| `lodash.isobjectlike` | 4.0.0 |
+| `lodash.isplainobject` | latest |
+| `lodash.isregexp` | 4.0.1 |
+| `lodash.issafeinteger` | 4.0.4 |
+| `lodash.isstring` | 4.0.1 |
+| `lodash.istypedarray` | latest |
+| `lodash.isundefined` | latest |
+| `lodash.iteratee` | latest |
+| `lodash.kebabcase` | latest |
+| `lodash.keyby` | 4.6.0 |
+| `lodash.keys` | latest |
+| `lodash.keysin` | latest |
+| `lodash.last` | 3.0.0 |
+| `lodash.lowercase` | 4.3.0 |
+| `lodash.lowerfirst` | 4.3.1 |
+| `lodash.map` | latest |
+| `lodash.mapkeys` | 4.6.0 |
+| `lodash.mapvalues` | latest |
+| `lodash.max` | 4.0.1 |
+| `lodash.maxby` | 4.6.0 |
+| `lodash.memoize` | latest |
+| `lodash.merge` | latest |
+| `lodash.mergewith` | latest |
+| `lodash.min` | 4.0.1 |
+| `lodash.minby` | 4.6.0 |
+| `lodash.negate` | latest |
+| `lodash.noop` | 3.0.1 |
+| `lodash.now` | 3.1.0 |
+| `lodash.omit` | latest |
+| `lodash.omitby` | 4.6.0 |
+| `lodash.once` | 4.1.1 |
+| `lodash.orderby` | latest |
+| `lodash.pad` | 4.5.1 |
+| `lodash.padend` | 4.6.1 |
+| `lodash.padstart` | 4.6.1 |
+| `lodash.pairs` | 3.0.1 |
+| `lodash.partial` | 4.2.1 |
+| `lodash.partialright` | 4.2.1 |
+| `lodash.partition` | 4.6.0 |
+| `lodash.pick` | latest |
+| `lodash.pickby` | 4.6.0 |
+| `lodash.pluck` | 3.1.2 |
+| `lodash.product` | 18.10.0 |
+| `lodash.property` | latest |
+| `lodash.pull` | latest |
+| `lodash.pullall` | 4.2.0 |
+| `lodash.random` | latest |
+| `lodash.range` | 3.2.0 |
+| `lodash.reduce` | 4.6.0 |
+| `lodash.reject` | 4.6.0 |
+| `lodash.remove` | latest |
+| `lodash.repeat` | 4.1.0 |
+| `lodash.rest` | latest |
+| `lodash.restparam` | 3.6.1 |
+| `lodash.result` | latest |
+| `lodash.round` | latest |
+| `lodash.sample` | 4.2.1 |
+| `lodash.samplesize` | latest |
+| `lodash.set` | latest |
+| `lodash.setwith` | latest |
+| `lodash.shuffle` | 4.2.0 |
+| `lodash.size` | 4.2.0 |
+| `lodash.snakecase` | latest |
+| `lodash.some` | 4.6.0 |
+| `lodash.sortby` | latest |
+| `lodash.sortedlastindex` | 4.1.0 |
+| `lodash.split` | 4.4.2 |
+| `lodash.startcase` | latest |
+| `lodash.startswith` | 4.2.1 |
+| `lodash.sum` | latest |
+| `lodash.sumby` | latest |
+| `lodash.support` | 3.0.4 |
+| `lodash.tail` | latest |
+| `lodash.take` | latest |
+| `lodash.takeright` | latest |
+| `lodash.template` | latest |
+| `lodash.templatesettings` | latest |
+| `lodash.throttle` | latest |
+| `lodash.times` | 4.3.2 |
+| `lodash.toarray` | 4.4.0 |
+| `lodash.tonumber` | 4.18.0 |
+| `lodash.topairs` | 4.3.0 |
+| `lodash.topath` | latest |
+| `lodash.toplainobject` | 4.2.0 |
+| `lodash.tostring` | latest |
+| `lodash.toupper` | 4.1.2 |
+| `lodash.transform` | 4.6.0 |
+| `lodash.trim` | 4.18.0 |
+| `lodash.trimend` | 4.18.0 |
+| `lodash.trimstart` | 4.5.1 |
+| `lodash.truncate` | latest |
+| `lodash.unescape` | 4.0.1 |
+| `lodash.union` | latest |
+| `lodash.unionby` | latest |
+| `lodash.unionwith` | 4.6.0 |
+| `lodash.uniq` | latest |
+| `lodash.uniqby` | latest |
+| `lodash.uniqueid` | 4.0.1 |
+| `lodash.uniqwith` | latest |
+| `lodash.unset` | 4.18.0 |
+| `lodash.uppercase` | 4.3.0 |
+| `lodash.upperfirst` | latest |
+| `lodash.values` | latest |
+| `lodash.where` | latest |
+| `lodash.without` | 4.4.0 |
+| `lodash.words` | 4.2.0 |
+| `lodash.xor` | 4.5.0 |
+| `lodash.xorby` | 4.7.0 |
+| `lodash.xorwith` | 4.5.0 |
+| `lodash.zip` | latest |
+| `lodash.zipobject` | 4.18.0 |
+| `@lodder/grunt-postcss` | latest |
+| `@lodev09/react-native-exify` | 1.0.3 |
+| `@lodev09/react-native-true-sheet` | 3.11.9 |
+| `log` | 6.3.2 |
+| `log-chopper` | 1.0.2 |
+| `log-driver` | 1.2.7 |
+| `log-node` | 8.0.3 |
+| `log-ok` | 0.1.1 |
+| `log-prefix` | latest |
+| `log-process-errors` | 12.0.1 |
+| `log-symbols` | 7.0.1 |
+| `log-timestamp` | latest |
+| `log-update` | latest |
+| `log-update-async-hook` | 2.0.7 |
+| `log-utils` | 1.0.0 |
+| `log4js` | latest |
+| `@log4js-node/log4js-api` | 1.0.2 |
+| `logalot` | 2.1.0 |
+| `@logdna/stdlib` | 2.1.0 |
+| `@logdna/tail-file` | 4.0.2 |
+| `logdown` | 3.3.1 |
+| `logfmt` | latest |
+| `logform` | latest |
+| `logging-helpers` | 1.0.0 |
+| `loggly` | 1.1.1 |
+| `loggly-jslogger` | 2.2.4 |
+| `logic-solver` | 2.0.1 |
+| `logical-not` | 1.0.9 |
+| `@logion/node-api` | latest |
+| `logkitty` | 0.7.1 |
+| `loglayer` | latest |
+| `@loglayer/context-manager` | latest |
+| `@loglayer/plugin` | latest |
+| `@loglayer/plugin-sprintf` | 3.2.0 |
+| `@loglayer/shared` | latest |
+| `@loglayer/transport` | 3.2.0 |
+| `@loglayer/transport-datadog` | 4.3.0 |
+| `@loglayer/transport-pino` | 3.3.0 |
+| `@loglayer/transport-simple-pretty-terminal` | 3.3.0 |
+| `loglevel` | latest |
+| `loglevel-colored-level-prefix` | 1.0.0 |
+| `loglevel-plugin-prefix` | latest |
+| `loglevelnext` | latest |
+| `logpipes` | latest |
+| `logplease` | 1.2.15 |
+| `logrocket` | latest |
+| `logrocket-cli` | 0.16.0 |
+| `logrocket-fuzzy-search-sanitizer` | 0.1.0 |
+| `logrocket-react` | 7.0.1 |
+| `@logtail/browser` | 0.5.8 |
+| `@logtail/core` | 0.5.8 |
+| `@logtail/next` | 0.3.1 |
+| `@logtail/node` | 0.5.8 |
+| `@logtail/pino` | latest |
+| `@logtail/tools` | 0.5.8 |
+| `@logtail/types` | 0.5.8 |
+| `@logtail/winston` | latest |
+| `@logtape/logtape` | latest |
+| `@logto/api` | 1.41.0 |
+| `@logto/client` | latest |
+| `@logto/js` | 6.1.2 |
+| `logzio-nodejs` | 2.5.0 |
+| `lokalise-file-exchange` | latest |
+| `@lokalise/api-contracts` | 7.0.0 |
+| `@lokalise/node-api` | 16.1.0 |
+| `@lokesh.dhakar/quantize` | 1.4.0 |
+| `loki` | latest |
+| `@loki/browser` | 0.35.0 |
+| `@loki/core` | 0.35.0 |
+| `@loki/create-async-callback` | 0.35.1 |
+| `@loki/diff-graphics-magick` | 0.35.0 |
+| `@loki/diff-looks-same` | 0.35.0 |
+| `@loki/diff-pixelmatch` | 0.35.0 |
+| `@loki/integration-core` | latest |
+| `@loki/integration-react` | 0.35.1 |
+| `@loki/integration-react-native` | latest |
+| `@loki/integration-vue` | 0.35.0 |
+| `@loki/is-loki-running` | 0.35.0 |
+| `@loki/runner` | 0.35.0 |
+| `@loki/target-chrome-app` | 0.35.0 |
+| `@loki/target-chrome-aws-lambda` | 0.35.0 |
+| `@loki/target-chrome-core` | 0.35.0 |
+| `@loki/target-chrome-docker` | 0.35.0 |
+| `@loki/target-native-android-emulator` | 0.35.0 |
+| `@loki/target-native-core` | 0.35.0 |
+| `@loki/target-native-ios-simulator` | 0.35.0 |
+| `@lokidb/full-text-search` | 2.1.0 |
+| `@lokidb/loki` | 2.1.0 |
+| `lokijs` | 1.5.12 |
+| `lolcatjs` | 2.4.3 |
+| `lolex` | 6.0.0 |
+| `long` | latest |
+| `long-timeout` | 0.1.1 |
+| `longest` | latest |
+| `longest-streak` | latest |
+| `longest-value` | 0.2.0 |
+| `longjohn` | latest |
+| `look-it-up` | 2.1.0 |
+| `@looker/chatty` | latest |
+| `@looker/embed-sdk` | latest |
+| `@looker/sdk` | 26.10.0 |
+| `@looker/sdk-node` | latest |
+| `@looker/sdk-rtl` | latest |
+| `lookout-artifactory-test` | 1.0.5736 |
+| `lookpath` | 1.2.3 |
+| `looks-same` | 10.0.1 |
+| `lookup-closest-locale` | 6.2.0 |
+| `@loomhq/loom-embed` | 1.7.0 |
+| `loopback` | latest |
+| `loopback-boot` | 3.3.1 |
+| `loopback-component-explorer` | 6.5.1 |
+| `loopback-connector` | latest |
+| `loopback-connector-mongodb` | 8.0.1 |
+| `loopback-connector-remote` | latest |
+| `loopback-connector-rest` | 7.0.1 |
+| `loopback-context` | 3.5.2 |
+| `loopback-datasource-juggler` | 7.0.0 |
+| `loopback-datatype-geopoint` | 1.0.0 |
+| `loopback-filters` | 1.1.1 |
+| `loopback-phase` | latest |
+| `loopback-swagger` | 5.9.0 |
+| `@loopback/boot` | latest |
+| `@loopback/build` | latest |
+| `@loopback/context` | latest |
+| `@loopback/core` | latest |
+| `@loopback/eslint-config` | latest |
+| `@loopback/express` | latest |
+| `@loopback/filter` | latest |
+| `@loopback/http-server` | latest |
+| `@loopback/metadata` | latest |
+| `@loopback/model-api-builder` | latest |
+| `@loopback/openapi-v3` | latest |
+| `@loopback/repository` | latest |
+| `@loopback/repository-json-schema` | latest |
+| `@loopback/rest` | latest |
+| `@loopback/rest-explorer` | 8.0.14 |
+| `@loopback/service-proxy` | latest |
+| `@loopback/testlab` | latest |
+| `loopbench` | 2.0.0 |
+| `looper` | 4.0.0 |
+| `loophole` | 1.1.0 |
+| `loops` | latest |
+| `loose-envify` | latest |
+| `lop` | latest |
+| `lorem-ipsum` | 3.0.0 |
+| `lory.js` | latest |
+| `lossless-json` | latest |
+| `lost` | 9.0.2 |
+| `lottie-api` | 1.0.3 |
+| `lottie-colorify` | 0.8.0 |
+| `lottie-light-react` | 2.4.0 |
+| `lottie-react` | latest |
+| `lottie-react-web` | 2.2.2 |
+| `lottie-web` | latest |
+| `lottie-web-vue` | latest |
+| `@lottiefiles/dotlottie-react` | latest |
+| `@lottiefiles/dotlottie-vue` | 0.11.20 |
+| `@lottiefiles/dotlottie-wc` | 0.9.21 |
+| `@lottiefiles/react-lottie-player` | 3.6.0 |
+| `loud-rejection` | latest |
+| `loupe` | latest |
+| `lovable-tagger` | latest |
+| `@lowcodeunit/lcu-map-lcu` | 1.18.754 |
+| `lowdb` | latest |
+| `lower-case` | latest |
+| `lower-case-first` | latest |
+| `lowercase-keys` | latest |
+| `lowlight` | latest |
+| `lozad` | latest |
+| `lpad` | 3.0.0 |
+| `lpad-align` | 3.0.0 |
+| `lru` | 3.1.0 |
+| `lru-cache` | latest |
+| `lru-memoize` | 1.1.0 |
+| `lru-memoizer` | latest |
+| `lru-queue` | 0.1.0 |
+| `lru.min` | latest |
+| `lru_map` | latest |
+| `lrucache` | latest |
+| `ls-engines` | 0.10.1 |
+| `lscache` | latest |
+| `lsmod` | 1.0.0 |
+| `lt_donthave` | 2.0.7 |
+| `ltcdr` | latest |
+| `@ltd/j-toml` | latest |
+| `ltgt` | latest |
+| `ltx` | latest |
+| `lucene` | 2.1.1 |
+| `lucia` | latest |
+| `@lucia-auth/adapter-drizzle` | 1.1.0 |
+| `@lucia-auth/adapter-postgresql` | 3.1.2 |
+| `@lucia-auth/adapter-prisma` | 4.0.1 |
+| `lucide` | 1.24.0 |
+| `lucide-angular` | latest |
+| `lucide-react` | latest |
+| `lucide-react-native` | latest |
+| `lucide-solid` | latest |
+| `lucide-static` | latest |
+| `lucide-svelte` | 1.0.1 |
+| `lucide-vue-next` | latest |
+| `@lucide/astro` | 1.25.0 |
+| `@lucide/lab` | 0.1.2 |
+| `@lucide/svelte` | 1.24.0 |
+| `@luckycatfactory/esbuild-graphql-loader` | latest |
+| `luhn` | 2.4.1 |
+| `@luigi-project/core` | 2.31.0 |
+| `@lukeed/csprng` | latest |
+| `@lukeed/ms` | latest |
+| `@lukeed/uuid` | 2.0.1 |
+| `@lukemorales/query-key-factory` | 1.3.4 |
+| `@luma.gl/constants` | latest |
+| `@luma.gl/core` | latest |
+| `@luma.gl/engine` | latest |
+| `@luma.gl/experimental` | 8.5.21 |
+| `@luma.gl/gltf` | 9.3.6 |
+| `@luma.gl/shadertools` | latest |
+| `@luma.gl/webgl` | latest |
+| `@lume/kiwi` | 0.4.4 |
+| `@lumigo/node-core` | 1.17.1 |
+| `@lumigo/opentelemetry` | 1.53.1 |
+| `@lumino/algorithm` | 2.0.5 |
+| `@lumino/application` | latest |
+| `@lumino/collections` | 2.0.5 |
+| `@lumino/commands` | 2.3.4 |
+| `@lumino/coreutils` | 2.2.3 |
+| `@lumino/datagrid` | latest |
+| `@lumino/disposable` | 2.1.6 |
+| `@lumino/domutils` | 2.0.5 |
+| `@lumino/dragdrop` | latest |
+| `@lumino/keyboard` | 2.0.5 |
+| `@lumino/messaging` | 2.0.5 |
+| `@lumino/polling` | latest |
+| `@lumino/properties` | 2.0.5 |
+| `@lumino/signaling` | 2.1.6 |
+| `@lumino/virtualdom` | 2.0.5 |
+| `@lumino/widgets` | latest |
+| `lunar-typescript` | latest |
+| `lunary` | 1.0.18 |
+| `lunr` | latest |
+| `lunr-languages` | 1.20.0 |
+| `lunr-mutable-indexes` | 2.3.2 |
+| `lusca` | 1.7.0 |
+| `luxon` | 3.7.2 |
+| `luxon-business-days` | latest |
+| `@luzmo/dashboard-contents-types` | 1.0.32 |
+| `@luzmo/react-embed` | 7.1.0 |
+| `@luzmo/shared-embed` | latest |
+| `@lvce-editor/verror` | 1.7.0 |
+| `lwc` | latest |
+| `@lwc/aria-reflection` | 9.3.4 |
+| `@lwc/babel-plugin-component` | 9.3.4 |
+| `@lwc/compiler` | 9.3.4 |
+| `@lwc/dev-server-plugin-lex` | 15.0.7 |
+| `@lwc/engine-core` | 9.3.4 |
+| `@lwc/engine-dom` | 9.3.4 |
+| `@lwc/engine-server` | 9.3.4 |
+| `@lwc/errors` | 9.3.4 |
+| `@lwc/eslint-plugin-lwc` | 3.5.0 |
+| `@lwc/eslint-plugin-lwc-platform` | latest |
+| `@lwc/features` | latest |
+| `@lwc/jest-jsdom-test-env` | latest |
+| `@lwc/jest-preset` | 19.6.1 |
+| `@lwc/jest-resolver` | 19.6.1 |
+| `@lwc/jest-serializer` | 19.6.1 |
+| `@lwc/jest-shared` | latest |
+| `@lwc/jest-transformer` | 19.6.1 |
+| `@lwc/lwc-dev-server` | 15.0.7 |
+| `@lwc/lwc-dev-server-types` | 15.0.7 |
+| `@lwc/metadata` | 15.0.7 |
+| `@lwc/module-resolver` | 9.3.4 |
+| `@lwc/rollup-plugin` | latest |
+| `@lwc/sfdc-compiler-utils` | 15.0.7 |
+| `@lwc/sfdc-lwc-compiler` | 15.0.7 |
+| `@lwc/shared` | 9.3.4 |
+| `@lwc/signals` | 9.3.4 |
+| `@lwc/ssr-compiler` | latest |
+| `@lwc/ssr-runtime` | 9.3.4 |
+| `@lwc/style-compiler` | 9.3.4 |
+| `@lwc/synthetic-shadow` | 9.3.6 |
+| `@lwc/template-compiler` | 9.3.4 |
+| `@lwc/types` | 9.3.4 |
+| `@lwc/wire-service` | 9.3.4 |
+| `@lwrjs/app-service` | 0.23.12 |
+| `@lwrjs/asset-registry` | 0.23.12 |
+| `@lwrjs/asset-transformer` | 0.23.12 |
+| `@lwrjs/base-view-provider` | 0.23.14 |
+| `@lwrjs/config` | 0.23.12 |
+| `@lwrjs/core` | 0.23.13 |
+| `@lwrjs/dev-proxy-server` | 0.23.14 |
+| `@lwrjs/diagnostics` | 0.23.12 |
+| `@lwrjs/fs-asset-provider` | 0.23.12 |
+| `@lwrjs/fs-watch` | 0.23.14 |
+| `@lwrjs/html-view-provider` | 0.23.14 |
+| `@lwrjs/instrumentation` | 0.23.12 |
+| `@lwrjs/loader` | 0.23.14 |
+| `@lwrjs/lwc-module-provider` | 0.23.12 |
+| `@lwrjs/lwc-ssr` | 0.23.12 |
+| `@lwrjs/markdown-view-provider` | 0.23.14 |
+| `@lwrjs/module-bundler` | 0.23.14 |
+| `@lwrjs/module-registry` | 0.23.12 |
+| `@lwrjs/nunjucks-view-provider` | 0.23.14 |
+| `@lwrjs/o11y` | 0.23.12 |
+| `@lwrjs/resource-registry` | 0.23.12 |
+| `@lwrjs/router` | 0.23.12 |
+| `@lwrjs/server` | 0.23.14 |
+| `@lwrjs/shared-utils` | 0.23.12 |
+| `@lwrjs/tools` | 0.23.14 |
+| `@lwrjs/view-registry` | 0.23.12 |
+| `lws` | 4.2.1 |
+| `lws-basic-auth` | 2.0.0 |
+| `lws-blacklist` | 3.0.0 |
+| `lws-body-parser` | 3.0.1 |
+| `lws-compress` | 3.1.0 |
+| `lws-conditional-get` | 3.0.0 |
+| `lws-cors` | 4.2.1 |
+| `lws-index` | 3.1.1 |
+| `lws-json` | 2.0.0 |
+| `lws-log` | 3.0.0 |
+| `lws-mime` | 2.0.0 |
+| `lws-range` | 4.0.1 |
+| `lws-request-monitor` | 2.0.0 |
+| `lws-rewrite` | 4.0.0 |
+| `lws-spa` | 4.1.1 |
+| `lws-static` | 3.1.1 |
+| `lx-valid` | 1.2.4 |
+| `lynx` | 0.2.0 |
+| `@lynx-js/react` | 0.123.0 |
+| `lz-string` | 1.5.0 |
+| `lz-utils` | 2.1.1 |
+| `lz4js` | 0.2.0 |
+| `lzh-dealer-common` | 0.0.207 |
+| `lzma` | latest |
+| `lzo` | 0.4.11 |
+| `lzutf8` | 0.6.3 |

@@ -1,965 +1,881 @@
-# 字母 O 开头的兼容包（959 个）
+# 字母 O 开头的兼容包（875 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `o-stream` | latest | ✅ |
-| `o11y` | 264.20.0 | ✅ |
-| `o11y_schema` | 264.95.0 | ✅ |
-| `o3` | 1.0.3 | ✅ |
-| `@o3r/apis-manager` | 14.4.4 | ✅ |
-| `@o3r/application` | 14.5.0 | ✅ |
-| `@o3r/components` | 14.4.3 | ✅ |
-| `@o3r/core` | 14.5.0 | ✅ |
-| `@o3r/dev-tools` | 11.6.13 | ✅ |
-| `@o3r/dynamic-content` | 14.5.0 | ✅ |
-| `@o3r/eslint-config-otter` | 12.4.14 | ✅ |
-| `@o3r/eslint-plugin` | 14.4.2 | ✅ |
-| `@o3r/extractors` | 14.4.4 | ✅ |
-| `@o3r/forms` | 14.5.0 | ✅ |
-| `@o3r/localization` | 14.4.4 | ✅ |
-| `@o3r/mobile` | 14.5.0 | ✅ |
-| `@o3r/routing` | 14.5.0 | ✅ |
-| `@o3r/schematics` | 14.3.3 | ✅ |
-| `@o3r/storybook` | 11.6.13 | ✅ |
-| `@o3r/stylelint-plugin` | 13.5.4 | ✅ |
-| `@o3r/styling` | 14.4.4 | ✅ |
-| `@o3r/testing` | 14.5.0 | ✅ |
-| `@o3r/workspace` | 14.5.0 | ✅ |
-| `oargv` | latest | ✅ |
-| `oas` | 38.0.1 | ✅ |
-| `oas-kit-common` | 1.0.8 | ✅ |
-| `oas-linter` | latest | ✅ |
-| `oas-normalize` | 16.1.1 | ✅ |
-| `oas-resolver` | latest | ✅ |
-| `oas-resolver-browser` | 2.5.6 | ✅ |
-| `oas-schema-walker` | latest | ✅ |
-| `oas-validator` | latest | ✅ |
-| `oauth` | latest | ✅ |
-| `oauth-1.0a` | 2.2.6 | ✅ |
-| `oauth-sign` | latest | ✅ |
-| `oauth-signature` | latest | ✅ |
-| `oauth2-mock-server` | latest | ✅ |
-| `oauth2-server` | 3.1.1 | ✅ |
-| `oauth2orize` | latest | ✅ |
-| `oauth4webapi` | latest | ✅ |
-| `oav` | 4.0.4 | ✅ |
-| `oazapfts` | 7.5.0 | ✅ |
-| `@oazapfts/runtime` | 1.2.0 | ✅ |
-| `ob1` | latest | ✅ |
-| `obake` | 0.1.2 | ✅ |
-| `obj-case` | 0.2.1 | ✅ |
-| `obj-def` | 1.0.10 | ✅ |
-| `obj-extend` | 0.1.0 | ✅ |
-| `obj-multiplex` | latest | ✅ |
-| `obj-props` | latest | ✅ |
-| `object-assign` | latest | ✅ |
-| `object-assign-deep` | latest | ✅ |
-| `object-assign-defined` | latest | ✅ |
-| `object-assign-polyfill` | 0.1.0 | ✅ |
-| `object-boolean-combinations` | latest | ✅ |
-| `object-code` | 2.0.0 | ✅ |
-| `object-component` | 0.0.3 | ✅ |
-| `object-copy` | latest | ✅ |
-| `object-deep-merge` | latest | ✅ |
-| `object-diff` | latest | ✅ |
-| `object-filter` | 1.0.2 | ✅ |
-| `object-filter-sequence` | latest | ✅ |
-| `object-fit-images` | 3.2.4 | ✅ |
-| `object-get` | 2.1.1 | ✅ |
-| `object-hash` | 3.0.0 | ✅ |
-| `object-identity-map` | latest | ✅ |
-| `object-inspect` | latest | ✅ |
-| `object-is` | latest | ✅ |
-| `object-keys` | latest | ✅ |
-| `object-mapper` | 6.2.0 | ✅ |
-| `object-pairs` | 0.1.0 | ✅ |
-| `object-path` | latest | ✅ |
-| `object-path-immutable` | latest | ✅ |
-| `object-property-assigner` | 1.3.5 | ✅ |
-| `object-property-extractor` | 1.0.14 | ✅ |
-| `object-refs` | 0.4.0 | ✅ |
-| `object-resolve-path` | 1.1.1 | ✅ |
-| `object-scan` | 20.0.4 | ✅ |
-| `object-set-type` | 2.3.0 | ✅ |
-| `object-sizeof` | 2.6.5 | ✅ |
-| `object-stream` | 0.0.1 | ✅ |
-| `object-to-arguments` | latest | ✅ |
-| `object-to-formdata` | 5.0.0 | ✅ |
-| `object-to-spawn-args` | 2.0.1 | ✅ |
-| `object-to-xml` | 2.0.0 | ✅ |
-| `object-tools` | 2.0.6 | ✅ |
-| `object-traversal` | 1.0.1 | ✅ |
-| `object-treeify` | latest | ✅ |
-| `object-unfreeze` | 1.1.0 | ✅ |
-| `object-values` | 3.0.0 | ✅ |
-| `object-visit` | latest | ✅ |
-| `object.assign` | latest | ✅ |
-| `object.defaults` | latest | ✅ |
-| `object.entries` | latest | ✅ |
-| `object.entries-ponyfill` | latest | ✅ |
-| `object.filter` | latest | ✅ |
-| `object.fromentries` | latest | ✅ |
-| `object.getownpropertydescriptors` | latest | ✅ |
-| `object.getprototypeof` | 1.0.7 | ✅ |
-| `object.groupby` | latest | ✅ |
-| `object.hasown` | latest | ✅ |
-| `object.map` | latest | ✅ |
-| `object.omit` | latest | ✅ |
-| `object.pick` | latest | ✅ |
-| `object.reduce` | latest | ✅ |
-| `object.values` | latest | ✅ |
-| `object_values` | 0.1.2 | ✅ |
-| `objectFitPolyfill` | 2.3.5 | ✅ |
-| `objection` | 3.1.5 | ✅ |
-| `objectorarray` | latest | ✅ |
-| `objectpath` | 2.0.0 | ✅ |
-| `objects-to-csv` | 1.3.6 | ✅ |
-| `obliterator` | latest | ✅ |
-| `oblivious-set` | latest | ✅ |
-| `oboe` | 2.1.7 | ✅ |
-| `obop` | latest | ✅ |
-| `obscenity` | 0.4.6 | ✅ |
-| `observable-callback` | 1.0.3 | ✅ |
-| `observable-fns` | latest | ✅ |
-| `observable-hooks` | 4.2.4 | ✅ |
-| `observable-to-promise` | 2.0.0 | ✅ |
-| `@observablehq/inputs` | 0.12.0 | ✅ |
-| `@observablehq/inspector` | 5.0.1 | ✅ |
-| `@observablehq/plot` | 0.6.17 | ✅ |
-| `@observablehq/runtime` | 6.0.0 | ✅ |
-| `obsidian` | 1.13.1 | ✅ |
-| `obtain-github-app-installation-access-token` | latest | ✅ |
-| `obuf` | 1.1.2 | ✅ |
-| `@ocap/mcrypto` | 1.30.24 | ✅ |
-| `@ocap/util` | 1.30.24 | ✅ |
-| `@ocap/wallet` | 1.30.24 | ✅ |
-| `@ocavue/svgmoji-cjs` | 0.1.1 | ✅ |
-| `@ocavue/utils` | 1.7.0 | ✅ |
-| `oci-common` | latest | ✅ |
-| `oci-core` | 2.137.0 | ✅ |
-| `oci-database` | 2.137.0 | ✅ |
-| `oci-identity` | 2.137.0 | ✅ |
-| `oci-image-builder` | 3.2.2 | ✅ |
-| `oci-objectstorage` | latest | ✅ |
-| `oci-secrets` | 2.137.0 | ✅ |
-| `oci-workrequests` | 2.136.0 | ✅ |
-| `oclif` | 4.23.27 | ✅ |
-| `@oclif/color` | 1.0.13 | ✅ |
-| `@oclif/command` | 1.8.36 | ✅ |
-| `@oclif/config` | latest | ✅ |
-| `@oclif/core` | latest | ✅ |
-| `@oclif/dev-cli` | latest | ✅ |
-| `@oclif/errors` | 1.3.6 | ✅ |
-| `@oclif/fixpack` | 2.3.1 | ✅ |
-| `@oclif/help` | 1.0.15 | ✅ |
-| `@oclif/linewrap` | 1.0.0 | ✅ |
-| `@oclif/multi-stage-output` | 0.8.44 | ✅ |
-| `@oclif/parser` | 3.8.17 | ✅ |
-| `@oclif/plugin-autocomplete` | 3.2.53 | ✅ |
-| `@oclif/plugin-command-snapshot` | latest | ✅ |
-| `@oclif/plugin-commands` | latest | ✅ |
-| `@oclif/plugin-help` | latest | ✅ |
-| `@oclif/plugin-legacy` | 2.0.37 | ✅ |
-| `@oclif/plugin-not-found` | 3.2.88 | ✅ |
-| `@oclif/plugin-plugins` | 5.4.84 | ✅ |
-| `@oclif/plugin-search` | 1.2.53 | ✅ |
-| `@oclif/plugin-update` | latest | ✅ |
-| `@oclif/plugin-version` | latest | ✅ |
-| `@oclif/plugin-warn-if-update-available` | 3.1.68 | ✅ |
-| `@oclif/plugin-which` | 3.2.58 | ✅ |
-| `@oclif/prettier-config` | 0.2.1 | ✅ |
-| `@oclif/screen` | 3.0.8 | ✅ |
-| `@oclif/table` | 0.5.9 | ✅ |
-| `@oclif/test` | 4.1.20 | ✅ |
-| `ocsp` | latest | ✅ |
-| `octal` | 1.0.0 | ✅ |
-| `@octetstream/eslint-config` | 8.2.5 | ✅ |
-| `@octetstream/promisify` | latest | ✅ |
-| `octokit` | 5.0.5 | ✅ |
-| `octokit-auth-probot` | 4.2.2 | ✅ |
-| `octokit-from-auth` | 0.3.2 | ✅ |
-| `octokit-pagination-methods` | 1.1.0 | ✅ |
-| `octokit-plugin-create-pull-request` | 6.0.1 | ✅ |
-| `@octokit/action` | latest | ✅ |
-| `@octokit/app` | 16.1.2 | ✅ |
-| `@octokit/auth-action` | 6.0.2 | ✅ |
-| `@octokit/auth-app` | latest | ✅ |
-| `@octokit/auth-oauth-app` | latest | ✅ |
-| `@octokit/auth-oauth-device` | latest | ✅ |
-| `@octokit/auth-oauth-user` | latest | ✅ |
-| `@octokit/auth-token` | latest | ✅ |
-| `@octokit/auth-unauthenticated` | 7.0.3 | ✅ |
-| `@octokit/core` | latest | ✅ |
-| `@octokit/endpoint` | latest | ✅ |
-| `@octokit/graphql` | 9.0.3 | ✅ |
-| `@octokit/graphql-schema` | 15.26.1 | ✅ |
-| `@octokit/oauth-app` | 8.0.3 | ✅ |
-| `@octokit/oauth-authorization-url` | latest | ✅ |
-| `@octokit/oauth-methods` | latest | ✅ |
-| `@octokit/openapi-types` | latest | ✅ |
-| `@octokit/openapi-types-ghec` | 27.0.0 | ✅ |
-| `@octokit/openapi-webhooks-types` | 12.1.0 | ✅ |
-| `@octokit/plugin-enterprise-compatibility` | 6.0.3 | ✅ |
-| `@octokit/plugin-enterprise-rest` | 6.0.1 | ✅ |
-| `@octokit/plugin-paginate-graphql` | 6.0.0 | ✅ |
-| `@octokit/plugin-paginate-rest` | latest | ✅ |
-| `@octokit/plugin-request-log` | latest | ✅ |
-| `@octokit/plugin-rest-endpoint-methods` | latest | ✅ |
-| `@octokit/plugin-retry` | latest | ✅ |
-| `@octokit/plugin-throttling` | latest | ✅ |
-| `@octokit/request` | latest | ✅ |
-| `@octokit/request-error` | latest | ✅ |
-| `@octokit/rest` | 22.0.1 | ✅ |
-| `@octokit/tsconfig` | 4.0.0 | ✅ |
-| `@octokit/types` | latest | ✅ |
-| `@octokit/webhooks` | 14.2.0 | ✅ |
-| `@octokit/webhooks-definitions` | 3.67.3 | ✅ |
-| `@octokit/webhooks-methods` | 6.0.0 | ✅ |
-| `@octokit/webhooks-types` | 7.6.1 | ✅ |
-| `octonode` | 0.10.2 | ✅ |
-| `@octopusdeploy/design-system-component-tokens` | 2023.1.12029 | ✅ |
-| `@octopusdeploy/design-system-components` | latest | ✅ |
-| `@octopusdeploy/design-system-icons` | latest | ✅ |
-| `@octopusdeploy/design-system-tokens` | latest | ✅ |
-| `@octopusdeploy/step-inputs` | 4.1.1 | ✅ |
-| `@octopusdeploy/type-utils` | latest | ✅ |
-| `odata-parser` | 1.4.1 | ✅ |
-| `odata-query` | latest | ✅ |
-| `odata-v4-parser` | latest | ✅ |
-| `@odata/client` | 2.21.10 | ✅ |
-| `@odata/metadata` | 0.2.8 | ✅ |
-| `@odata/parser` | 0.2.14 | ✅ |
-| `@odata2ts/odata2ts` | 0.40.2 | ✅ |
-| `odbc` | 2.5.0 | ✅ |
-| `@oddbird/css-anchor-positioning` | 0.9.0 | ✅ |
-| `@oddbird/popover-polyfill` | latest | ✅ |
-| `odiff-bin` | latest | ✅ |
-| `odometer` | latest | ✅ |
-| `oembetter` | latest | ✅ |
-| `of-type` | 3.0.4 | ✅ |
-| `ofetch` | latest | ✅ |
-| `@offchainlabs/upgrade-executor` | 1.1.1 | ✅ |
-| `office-addin-cli` | 2.0.10 | ✅ |
-| `office-addin-debugging` | latest | ✅ |
-| `office-addin-dev-certs` | 2.0.10 | ✅ |
-| `office-addin-dev-settings` | latest | ✅ |
-| `office-addin-lint` | latest | ✅ |
-| `office-addin-manifest` | 2.1.6 | ✅ |
-| `office-addin-manifest-converter` | 0.4.1 | ✅ |
-| `office-addin-mock` | latest | ✅ |
-| `office-addin-node-debugger` | latest | ✅ |
-| `office-addin-prettier-config` | latest | ✅ |
-| `office-addin-project` | latest | ✅ |
-| `office-addin-usage-data` | 2.1.1 | ✅ |
-| `office-ui-fabric-core` | 11.1.0 | ✅ |
-| `office-ui-fabric-react` | 7.204.1 | ✅ |
-| `officecrypto-tool` | 0.0.19 | ✅ |
-| `officegen` | 0.6.5 | ✅ |
-| `officeparser` | 7.3.0 | ✅ |
-| `offline-plugin` | latest | ✅ |
-| `ogg-opus-decoder` | 1.7.3 | ✅ |
-| `ogl` | 1.0.11 | ✅ |
-| `@ogma/common` | latest | ✅ |
-| `@ogma/styler` | latest | ✅ |
-| `ohash` | latest | ✅ |
-| `ohm-js` | 17.5.0 | ✅ |
-| `ohmyfetch` | 0.4.21 | ✅ |
-| `oidc-client` | 1.11.5 | ✅ |
-| `oidc-client-ts` | 3.5.0 | ✅ |
-| `oidc-provider` | 9.9.1 | ✅ |
-| `oidc-react` | 3.1.0 | ✅ |
-| `oidc-token-hash` | latest | ✅ |
-| `okay-error` | 1.0.4 | ✅ |
-| `@okta/configuration-validation` | latest | ✅ |
-| `@okta/jwt-verifier` | 4.0.2 | ✅ |
-| `@okta/oidc-middleware` | 5.5.1 | ✅ |
-| `@okta/okta-angular` | latest | ✅ |
-| `@okta/okta-auth-js` | 8.0.1 | ✅ |
-| `@okta/okta-idx-js` | 0.25.1 | ✅ |
-| `@okta/okta-react` | 6.11.0 | ✅ |
-| `@okta/okta-sdk-nodejs` | 8.1.0 | ✅ |
-| `@okta/okta-signin-widget` | latest | ✅ |
-| `@okta/okta-vue` | 5.9.0 | ✅ |
-| `ol` | latest | ✅ |
-| `ol-ext` | latest | ✅ |
-| `ol-mapbox-style` | 13.4.1 | ✅ |
-| `ollama` | 0.6.3 | ✅ |
-| `ollama-ai-provider` | 1.2.0 | ✅ |
-| `ollama-ai-provider-v2` | 4.0.1 | ✅ |
-| `omelette` | 0.4.17 | ✅ |
-| `ometa` | latest | ✅ |
-| `omggif` | 1.0.10 | ✅ |
-| `omit-deep` | 0.3.0 | ✅ |
-| `omit-deep-lodash` | 1.1.7 | ✅ |
-| `omit-empty` | 1.0.0 | ✅ |
-| `omit-tilde-webpack-plugin` | latest | ✅ |
-| `omit.js` | latest | ✅ |
-| `@omlet/cli` | latest | ✅ |
-| `@omni-co/embed` | latest | ✅ |
-| `@omnia/fx` | 7.11.19 | ✅ |
-| `@omnia/fx-models` | 7.11.19 | ✅ |
-| `@omnia/fx-msteams` | 7.11.19 | ✅ |
-| `@omnia/fx-sp` | 7.11.19 | ✅ |
-| `@omnia/fx-sp-models` | 7.11.19 | ✅ |
-| `@omnia/fx-spfx` | 7.11.19 | ✅ |
-| `@omnia/runtime` | 7.11.19 | ✅ |
-| `@omnia/tooling` | latest | ✅ |
-| `@omnia/tooling-composers` | latest | ✅ |
-| `@omnia/tooling-vue` | latest | ✅ |
-| `@omnia/types` | 7.11.19 | ✅ |
-| `@omnigraph/grpc` | latest | ✅ |
-| `@omnigraph/json-schema` | 0.109.42 | ✅ |
-| `@omnigraph/openapi` | 0.109.53 | ✅ |
-| `@omnigraph/raml` | 0.109.42 | ✅ |
-| `on-change` | 6.0.2 | ✅ |
-| `on-error-resume-next` | 2.0.3 | ✅ |
-| `on-exit-leak-free` | latest | ✅ |
-| `on-finished` | latest | ✅ |
-| `on-headers` | 1.1.0 | ✅ |
-| `on-net-listen` | 1.1.2 | ✅ |
-| `once` | latest | ✅ |
-| `onchange` | 7.1.0 | ✅ |
-| `one-by-one` | latest | ✅ |
-| `one-time` | latest | ✅ |
-| `one-validation` | 2.2.3 | ✅ |
-| `onecolor` | 4.1.0 | ✅ |
-| `onedrive-api` | 1.1.1 | ✅ |
-| `oneline` | 2.0.0 | ✅ |
-| `onelogger` | 1.0.1 | ✅ |
-| `@onelogin/sdk` | 2.0.13 | ✅ |
-| `@onereach/ui-components` | latest | ✅ |
-| `@oneschema/importer` | latest | ✅ |
-| `@oneschema/react` | latest | ✅ |
-| `onesignal-cordova-plugin` | 5.5.1 | ✅ |
-| `onesignal-expo-plugin` | 2.7.0 | ✅ |
-| `onesignal-node` | latest | ✅ |
-| `@onesignal/node-onesignal` | 5.11.0 | ✅ |
-| `onetime` | latest | ✅ |
-| `onfido-sdk-ui` | latest | ✅ |
-| `@onfido/api` | latest | ✅ |
-| `@onfido/castor-icons` | 2.25.0 | ✅ |
-| `@onfido/opencv` | 2.1.1 | ✅ |
-| `@onfido/react-native-sdk` | latest | ✅ |
-| `@onflow/config` | 1.11.1 | ✅ |
-| `@onflow/fcl` | 1.21.11 | ✅ |
-| `@onflow/fcl-core` | 1.30.3 | ✅ |
-| `@onflow/fcl-wc` | 6.0.23 | ✅ |
-| `@onflow/interaction` | 0.0.11 | ✅ |
-| `@onflow/rlp` | 1.2.4 | ✅ |
-| `@onflow/sdk` | 1.13.7 | ✅ |
-| `@onflow/transport-http` | 1.15.6 | ✅ |
-| `@onflow/typedefs` | 1.8.0 | ✅ |
-| `@onflow/types` | 1.5.0 | ✅ |
-| `@onflow/util-actor` | 1.3.5 | ✅ |
-| `@onflow/util-address` | 1.2.4 | ✅ |
-| `@onflow/util-invariant` | 1.2.5 | ✅ |
-| `@onflow/util-logger` | 1.3.4 | ✅ |
-| `@onflow/util-rpc` | 0.0.3 | ✅ |
-| `@onflow/util-semver` | 1.0.4 | ✅ |
-| `@onflow/util-template` | 1.2.4 | ✅ |
-| `@onflow/util-uid` | 1.2.4 | ✅ |
-| `onigasm` | 2.2.5 | ✅ |
-| `oniguruma-parser` | 0.12.2 | ✅ |
-| `oniguruma-to-es` | latest | ✅ |
-| `oniguruma-to-js` | 0.4.3 | ✅ |
-| `only` | latest | ✅ |
-| `only-allow` | 1.2.2 | ✅ |
-| `only-shallow` | 1.2.0 | ✅ |
-| `@onlyoffice/document-editor-react` | 2.2.0 | ✅ |
-| `onmount` | 2.0.0 | ✅ |
-| `onnx-proto` | latest | ✅ |
-| `onnxruntime-common` | latest | ✅ |
-| `onnxruntime-node` | 1.27.0 | ✅ |
-| `onnxruntime-web` | 1.27.0 | ✅ |
-| `ono` | 7.1.3 | ✅ |
-| `onscan.js` | latest | ✅ |
-| `onvif` | 0.8.1 | ✅ |
-| `oo-ascii-tree` | latest | ✅ |
-| `oolong` | 1.15.1 | ✅ |
-| `oop` | 0.0.3 | ✅ |
-| `@oozcitak/dom` | 3.0.0 | ✅ |
-| `@oozcitak/infra` | latest | ✅ |
-| `@oozcitak/url` | latest | ✅ |
-| `@oozcitak/util` | latest | ✅ |
-| `@op-engineering/op-sqlite` | 15.1.6 | ✅ |
-| `opal-runtime` | 3.0.0 | ✅ |
-| `open` | latest | ✅ |
-| `open-cli` | 9.0.0 | ✅ |
-| `open-color` | 1.9.1 | ✅ |
-| `@open-draft/deferred-promise` | latest | ✅ |
-| `@open-draft/logger` | latest | ✅ |
-| `@open-draft/until` | latest | ✅ |
-| `open-editor` | 6.0.0 | ✅ |
-| `open-file-explorer` | 1.0.2 | ✅ |
-| `open-graph-scraper` | latest | ✅ |
-| `open-iconic` | 1.1.1 | ✅ |
-| `open-in-editor` | 2.2.0 | ✅ |
-| `open-location-code` | 1.0.3 | ✅ |
-| `open-next` | 3.1.3 | ✅ |
-| `@open-policy-agent/opa-wasm` | 1.10.0 | ✅ |
-| `open-props` | 1.7.23 | ✅ |
-| `@open-rpc/client-js` | 2.0.0 | ✅ |
-| `@open-rpc/examples` | 1.7.2 | ✅ |
-| `@open-rpc/html-reporter-react` | latest | ✅ |
-| `@open-rpc/meta-schema` | 1.14.9 | ✅ |
-| `@open-rpc/mock-server` | 1.7.8 | ✅ |
-| `@open-rpc/schema-utils-js` | 2.2.1 | ✅ |
-| `@open-rpc/server-js` | 1.10.1 | ✅ |
-| `@open-rpc/specification-extension-spec` | latest | ✅ |
-| `@open-rpc/test-coverage` | 2.2.5 | ✅ |
-| `open-sans-fonts` | latest | ✅ |
-| `@open-wc/building-utils` | 3.0.1 | ✅ |
-| `@open-wc/chai-dom-equals` | 0.12.36 | ✅ |
-| `@open-wc/dedupe-mixin` | 2.0.1 | ✅ |
-| `@open-wc/eslint-config` | 13.1.0 | ✅ |
-| `@open-wc/lit-helpers` | latest | ✅ |
-| `@open-wc/scoped-elements` | 3.0.10 | ✅ |
-| `@open-wc/semantic-dom-diff` | 0.21.0 | ✅ |
-| `@open-wc/testing` | latest | ✅ |
-| `@open-wc/testing-helpers` | latest | ✅ |
-| `@open-wc/webpack-import-meta-loader` | 0.4.7 | ✅ |
-| `@open-web3/orml-type-definitions` | 2.0.1 | ✅ |
-| `@openactive/rpde-validator` | 3.0.3571 | ✅ |
-| `openai` | 7.1.0 | ✅ |
-| `openai-chat-tokens` | latest | ✅ |
-| `openai-edge` | 1.2.3 | ✅ |
-| `openai-gpt-token-counter` | 1.1.2 | ✅ |
-| `openai-zod-to-json-schema` | 1.1.2 | ✅ |
-| `@openai/agents` | 0.14.1 | ✅ |
-| `@openai/agents-core` | 0.13.3 | ✅ |
-| `@openai/agents-extensions` | 0.13.4 | ✅ |
-| `@openai/agents-openai` | 0.13.3 | ✅ |
-| `@openai/agents-realtime` | 0.13.3 | ✅ |
-| `@openai/chatkit` | 1.7.0 | ✅ |
-| `@openai/chatkit-react` | 1.5.1 | ✅ |
-| `@openai/codex` | latest | ✅ |
-| `@openai/codex-sdk` | 0.145.0 | ✅ |
-| `openapi` | 1.0.1 | ✅ |
-| `openapi-backend` | 5.18.0 | ✅ |
-| `openapi-client-axios` | latest | ✅ |
-| `openapi-client-axios-typegen` | 7.8.0 | ✅ |
-| `@openapi-codegen/cli` | latest | ✅ |
-| `@openapi-codegen/typescript` | latest | ✅ |
-| `@openapi-contrib/json-schema-to-openapi-schema` | latest | ✅ |
-| `@openapi-contrib/openapi-schema-to-json-schema` | 5.1.0 | ✅ |
-| `openapi-default-setter` | latest | ✅ |
-| `openapi-directory` | 1.3.17 | ✅ |
-| `openapi-enforcer` | 1.23.0 | ✅ |
-| `openapi-fetch` | 0.17.0 | ✅ |
-| `openapi-filter` | 3.2.3 | ✅ |
-| `openapi-format` | 1.33.5 | ✅ |
-| `openapi-framework` | latest | ✅ |
-| `openapi-fuzzer-core` | 1.0.6 | ✅ |
-| `openapi-json-schema` | latest | ✅ |
-| `openapi-jsonschema-parameters` | 12.1.3 | ✅ |
-| `openapi-merge` | 1.3.3 | ✅ |
-| `openapi-merge-cli` | 1.3.2 | ✅ |
-| `openapi-msw` | latest | ✅ |
-| `openapi-path-templating` | 2.2.1 | ✅ |
-| `openapi-react-query` | 0.5.4 | ✅ |
-| `openapi-request-coercer` | 12.1.3 | ✅ |
-| `openapi-request-validator` | 12.1.3 | ✅ |
-| `openapi-response-validator` | 12.1.3 | ✅ |
-| `openapi-sampler` | 1.7.4 | ✅ |
-| `openapi-schema-validation` | latest | ✅ |
-| `openapi-schema-validator` | 12.1.3 | ✅ |
-| `openapi-schemas` | 2.1.0 | ✅ |
-| `openapi-security-handler` | latest | ✅ |
-| `openapi-server-url-templating` | 1.3.0 | ✅ |
-| `openapi-snippet` | 0.14.0 | ✅ |
-| `openapi-to-graphql` | latest | ✅ |
-| `openapi-to-postmanv2` | 6.3.0 | ✅ |
-| `openapi-types` | latest | ✅ |
-| `openapi-typescript` | latest | ✅ |
-| `openapi-typescript-codegen` | latest | ✅ |
-| `openapi-typescript-fetch` | latest | ✅ |
-| `openapi-typescript-helpers` | 0.1.0 | ✅ |
-| `openapi-validator` | latest | ✅ |
-| `openapi-validator-middleware` | 3.2.6 | ✅ |
-| `openapi-zod-client` | 1.18.3 | ✅ |
-| `openapi2aspida` | 0.24.0 | ✅ |
-| `openapi3-ts` | latest | ✅ |
-| `@openapitools/openapi-generator-cli` | 2.39.1 | ✅ |
-| `@openauthjs/openauth` | 0.4.3 | ✅ |
-| `opencc-js` | 1.4.1 | ✅ |
-| `@opencensus/core` | 0.1.0 | ✅ |
-| `@opencensus/propagation-b3` | latest | ✅ |
-| `@opencensus/propagation-stackdriver` | 0.1.0 | ✅ |
-| `@opencensus/web-types` | 0.0.7 | ✅ |
-| `opencode-ai` | latest | ✅ |
-| `@opencode-ai/plugin` | 1.18.1 | ✅ |
-| `opencode-anthropic-auth` | latest | ✅ |
-| `opencode-copilot-auth` | latest | ✅ |
-| `opencode-linux-arm64` | 1.18.4 | ✅ |
-| `opencode-linux-x64` | 1.18.4 | ✅ |
-| `opencollective` | 1.0.3 | ✅ |
-| `opencollective-postinstall` | latest | ✅ |
-| `opencontrol` | 0.1.0 | ✅ |
-| `@opencrvs/toolkit` | 2.0.0 | ✅ |
-| `opencv-bindings` | 4.5.5 | ✅ |
-| `@opendocsg/pdf2md` | latest | ✅ |
-| `opener` | latest | ✅ |
-| `openevals` | 0.2.0 | ✅ |
-| `@openfeature/core` | 1.11.0 | ✅ |
-| `@openfeature/flagd-core` | 4.0.0 | ✅ |
-| `@openfeature/flagd-provider` | 0.16.0 | ✅ |
-| `@openfeature/flipt-provider` | latest | ✅ |
-| `@openfeature/growthbook-client-provider` | 0.1.2 | ✅ |
-| `@openfeature/launchdarkly-client-provider` | latest | ✅ |
-| `@openfeature/nestjs-sdk` | 0.2.7 | ✅ |
-| `@openfeature/ofrep-core` | 2.2.0 | ✅ |
-| `@openfeature/ofrep-web-provider` | latest | ✅ |
-| `@openfeature/react-sdk` | latest | ✅ |
-| `@openfeature/server-sdk` | 1.22.0 | ✅ |
-| `@openfeature/unleash-web-provider` | 0.1.1 | ✅ |
-| `@openfeature/web-sdk` | 1.9.0 | ✅ |
-| `@openfga/sdk` | 0.9.6 | ✅ |
-| `@openfga/syntax-transformer` | 0.2.2 | ✅ |
-| `@openfonts/ubuntu-condensed_latin` | latest | ✅ |
-| `openid` | latest | ✅ |
-| `openid-client` | 6.8.4 | ✅ |
-| `@openid/appauth` | latest | ✅ |
-| `opening_hours` | 3.14.0 | ✅ |
-| `openmeteo` | 1.2.3 | ✅ |
-| `@openmeteo/sdk` | 1.28.0 | ✅ |
-| `openmoji` | 17.0.0 | ✅ |
-| `@openmrs/esm-patient-allergies-app` | 12.3.4 | ✅ |
-| `@openmrs/esm-patient-appointments-app` | 7.1.0 | ✅ |
-| `@openmrs/esm-patient-conditions-app` | 12.3.4 | ✅ |
-| `@openmrs/esm-patient-vitals-app` | 12.3.4 | ✅ |
-| `@opennextjs/aws` | 4.1.0 | ✅ |
-| `@openpanel/nextjs` | 1.5.1 | ✅ |
-| `@openpanel/sdk` | 1.3.1 | ✅ |
-| `@openpanel/web` | 1.4.1 | ✅ |
-| `openpgp` | 6.3.1 | ✅ |
-| `@openpgp/web-stream-tools` | latest | ✅ |
-| `@openpgp/wkd-client` | 0.0.4 | ✅ |
-| `@openreplay/network-proxy` | latest | ✅ |
-| `@openreplay/tracker` | 18.1.0 | ✅ |
-| `@openreplay/tracker-assist` | 11.0.18 | ✅ |
-| `@openrewrite/rewrite` | 8.87.2 | ✅ |
-| `@openrouter/ai-sdk-provider` | 3.0.0 | ✅ |
-| `@opensea/seaport-js` | 4.1.4 | ✅ |
-| `openseadragon` | 6.0.2 | ✅ |
-| `@opensearch-project/opensearch` | 3.6.0 | ✅ |
-| `@opensearch-project/oui` | latest | ✅ |
-| `openshift-rest-client` | latest | ✅ |
-| `@openshift/dynamic-plugin-sdk` | 8.2.0 | ✅ |
-| `@openshift/dynamic-plugin-sdk-webpack` | 5.2.0 | ✅ |
-| `@openspacelabs/react-native-zoomable-view` | latest | ✅ |
-| `openssl-wrapper` | 0.3.4 | ✅ |
-| `opentelemetry-esbuild-plugin-node` | 4.5.0 | ✅ |
-| `opentelemetry-instrumentation-elasticsearch` | latest | ✅ |
-| `opentelemetry-instrumentation-express` | 0.41.0 | ✅ |
-| `opentelemetry-instrumentation-fetch-node` | 1.2.3 | ✅ |
-| `opentelemetry-instrumentation-kafkajs` | 0.41.0 | ✅ |
-| `opentelemetry-instrumentation-remix` | latest | ✅ |
-| `opentelemetry-instrumentation-sequelize` | 0.41.0 | ✅ |
-| `opentelemetry-instrumentation-typeorm` | latest | ✅ |
-| `opentelemetry-node-metrics` | latest | ✅ |
-| `opentelemetry-resource-detector-git` | 0.30.0 | ✅ |
-| `opentelemetry-resource-detector-sync-api` | 0.30.0 | ✅ |
-| `@opentelemetry/api` | latest | ✅ |
-| `@opentelemetry/api-events` | 0.202.0 | ✅ |
-| `@opentelemetry/api-logs` | latest | ✅ |
-| `@opentelemetry/api-metrics` | 0.33.0 | ✅ |
-| `@opentelemetry/auto-configuration-propagators` | 0.4.6 | ✅ |
-| `@opentelemetry/auto-instrumentations-node` | 0.79.0 | ✅ |
-| `@opentelemetry/auto-instrumentations-web` | 0.65.0 | ✅ |
-| `@opentelemetry/baggage-span-processor` | 0.5.0 | ✅ |
-| `@opentelemetry/context-async-hooks` | latest | ✅ |
-| `@opentelemetry/context-base` | 0.17.0 | ✅ |
-| `@opentelemetry/context-zone` | 2.9.0 | ✅ |
-| `@opentelemetry/context-zone-peer-dep` | latest | ✅ |
-| `@opentelemetry/core` | latest | ✅ |
-| `@opentelemetry/exporter-collector` | 0.25.0 | ✅ |
-| `@opentelemetry/exporter-jaeger` | 2.9.0 | ✅ |
-| `@opentelemetry/exporter-logs-otlp-grpc` | latest | ✅ |
-| `@opentelemetry/exporter-logs-otlp-http` | 0.221.0 | ✅ |
-| `@opentelemetry/exporter-logs-otlp-proto` | 0.221.0 | ✅ |
-| `@opentelemetry/exporter-metrics-otlp-grpc` | latest | ✅ |
-| `@opentelemetry/exporter-metrics-otlp-http` | 0.221.0 | ✅ |
-| `@opentelemetry/exporter-otlp-http` | 0.26.0 | ✅ |
-| `@opentelemetry/exporter-prometheus` | latest | ✅ |
-| `@opentelemetry/exporter-trace-otlp-grpc` | latest | ✅ |
-| `@opentelemetry/exporter-trace-otlp-http` | 0.221.0 | ✅ |
-| `@opentelemetry/exporter-trace-otlp-proto` | 0.221.0 | ✅ |
-| `@opentelemetry/exporter-zipkin` | latest | ✅ |
-| `@opentelemetry/host-metrics` | 0.39.0 | ✅ |
-| `@opentelemetry/id-generator-aws-xray` | 2.1.0 | ✅ |
-| `@opentelemetry/instrumentation` | latest | ✅ |
-| `@opentelemetry/instrumentation-amqplib` | latest | ✅ |
-| `@opentelemetry/instrumentation-aws-lambda` | latest | ✅ |
-| `@opentelemetry/instrumentation-aws-sdk` | latest | ✅ |
-| `@opentelemetry/instrumentation-bunyan` | latest | ✅ |
-| `@opentelemetry/instrumentation-cassandra-driver` | latest | ✅ |
-| `@opentelemetry/instrumentation-connect` | latest | ✅ |
-| `@opentelemetry/instrumentation-cucumber` | latest | ✅ |
-| `@opentelemetry/instrumentation-dataloader` | latest | ✅ |
-| `@opentelemetry/instrumentation-dns` | latest | ✅ |
-| `@opentelemetry/instrumentation-document-load` | latest | ✅ |
-| `@opentelemetry/instrumentation-express` | latest | ✅ |
-| `@opentelemetry/instrumentation-fastify` | latest | ✅ |
-| `@opentelemetry/instrumentation-fetch` | 0.220.0 | ✅ |
-| `@opentelemetry/instrumentation-fs` | latest | ✅ |
-| `@opentelemetry/instrumentation-generic-pool` | latest | ✅ |
-| `@opentelemetry/instrumentation-graphql` | latest | ✅ |
-| `@opentelemetry/instrumentation-grpc` | latest | ✅ |
-| `@opentelemetry/instrumentation-hapi` | latest | ✅ |
-| `@opentelemetry/instrumentation-http` | latest | ✅ |
-| `@opentelemetry/instrumentation-ioredis` | latest | ✅ |
-| `@opentelemetry/instrumentation-kafkajs` | latest | ✅ |
-| `@opentelemetry/instrumentation-knex` | latest | ✅ |
-| `@opentelemetry/instrumentation-koa` | latest | ✅ |
-| `@opentelemetry/instrumentation-lru-memoizer` | latest | ✅ |
-| `@opentelemetry/instrumentation-memcached` | latest | ✅ |
-| `@opentelemetry/instrumentation-mongodb` | latest | ✅ |
-| `@opentelemetry/instrumentation-mongoose` | latest | ✅ |
-| `@opentelemetry/instrumentation-mysql` | 0.65.0 | ✅ |
-| `@opentelemetry/instrumentation-mysql2` | latest | ✅ |
-| `@opentelemetry/instrumentation-nestjs-core` | latest | ✅ |
-| `@opentelemetry/instrumentation-net` | latest | ✅ |
-| `@opentelemetry/instrumentation-openai` | 0.18.0 | ✅ |
-| `@opentelemetry/instrumentation-oracledb` | 0.45.0 | ✅ |
-| `@opentelemetry/instrumentation-pg` | latest | ✅ |
-| `@opentelemetry/instrumentation-pino` | latest | ✅ |
-| `@opentelemetry/instrumentation-redis` | latest | ✅ |
-| `@opentelemetry/instrumentation-redis-4` | latest | ✅ |
-| `@opentelemetry/instrumentation-restify` | latest | ✅ |
-| `@opentelemetry/instrumentation-router` | latest | ✅ |
-| `@opentelemetry/instrumentation-runtime-node` | 0.33.0 | ✅ |
-| `@opentelemetry/instrumentation-socket.io` | latest | ✅ |
-| `@opentelemetry/instrumentation-tedious` | latest | ✅ |
-| `@opentelemetry/instrumentation-typeorm` | 0.20.0 | ✅ |
-| `@opentelemetry/instrumentation-undici` | latest | ✅ |
-| `@opentelemetry/instrumentation-user-interaction` | 0.64.0 | ✅ |
-| `@opentelemetry/instrumentation-winston` | latest | ✅ |
-| `@opentelemetry/instrumentation-xml-http-request` | 0.220.0 | ✅ |
-| `@opentelemetry/metrics` | 0.24.0 | ✅ |
-| `@opentelemetry/node` | 0.24.0 | ✅ |
-| `@opentelemetry/opentelemetry-browser-detector` | 0.220.0 | ✅ |
-| `@opentelemetry/otlp-exporter-base` | latest | ✅ |
-| `@opentelemetry/otlp-grpc-exporter-base` | latest | ✅ |
-| `@opentelemetry/otlp-proto-exporter-base` | 0.51.1 | ✅ |
-| `@opentelemetry/otlp-transformer` | latest | ✅ |
-| `@opentelemetry/propagation-utils` | latest | ✅ |
-| `@opentelemetry/propagator-aws-xray` | 2.2.0 | ✅ |
-| `@opentelemetry/propagator-aws-xray-lambda` | 0.56.0 | ✅ |
-| `@opentelemetry/propagator-b3` | latest | ✅ |
-| `@opentelemetry/propagator-jaeger` | latest | ✅ |
-| `@opentelemetry/propagator-ot-trace` | latest | ✅ |
-| `@opentelemetry/redis-common` | latest | ✅ |
-| `@opentelemetry/resource-detector-alibaba-cloud` | latest | ✅ |
-| `@opentelemetry/resource-detector-aws` | latest | ✅ |
-| `@opentelemetry/resource-detector-azure` | latest | ✅ |
-| `@opentelemetry/resource-detector-container` | latest | ✅ |
-| `@opentelemetry/resource-detector-gcp` | latest | ✅ |
-| `@opentelemetry/resource-detector-github` | 0.32.0 | ✅ |
-| `@opentelemetry/resources` | latest | ✅ |
-| `@opentelemetry/sdk-events` | 0.202.0 | ✅ |
-| `@opentelemetry/sdk-metrics` | latest | ✅ |
-| `@opentelemetry/sdk-metrics-base` | 0.31.0 | ✅ |
-| `@opentelemetry/sdk-node` | 0.221.0 | ✅ |
-| `@opentelemetry/sdk-trace-base` | latest | ✅ |
-| `@opentelemetry/sdk-trace-node` | latest | ✅ |
-| `@opentelemetry/sdk-trace-web` | latest | ✅ |
-| `@opentelemetry/semantic-conventions` | latest | ✅ |
-| `@opentelemetry/sql-common` | latest | ✅ |
-| `@opentelemetry/tracing` | 0.24.0 | ✅ |
-| `@opentelemetry/types` | latest | ✅ |
-| `@opentelemetry/web-common` | latest | ✅ |
-| `@opentelemetry/winston-transport` | 0.30.0 | ✅ |
-| `@opentf/std` | 0.13.0 | ✅ |
-| `opentok` | latest | ✅ |
-| `opentok-network-test-js` | 5.1.5 | ✅ |
-| `opentok-solutions-logging` | 1.1.5 | ✅ |
-| `opentok-token` | latest | ✅ |
-| `@opentok/client` | 2.34.2 | ✅ |
-| `opentracing` | latest | ✅ |
-| `opentype.js` | latest | ✅ |
-| `@openui5/sap.f` | 1.149.1 | ✅ |
-| `@openui5/sap.m` | 1.150.0 | ✅ |
-| `@openui5/sap.ui.core` | latest | ✅ |
-| `@openui5/sap.ui.fl` | 1.150.0 | ✅ |
-| `@openui5/sap.ui.layout` | 1.150.0 | ✅ |
-| `@openui5/sap.ui.table` | 1.150.0 | ✅ |
-| `@openui5/sap.ui.unified` | 1.150.0 | ✅ |
-| `@openui5/themelib_sap_fiori_3` | 1.150.0 | ✅ |
-| `@openui5/themelib_sap_horizon` | 1.150.0 | ✅ |
-| `openwhisk` | 3.21.9 | ✅ |
-| `openzeppelin-solidity` | latest | ✅ |
-| `@openzeppelin/contract-loader` | 0.6.3 | ✅ |
-| `@openzeppelin/contracts` | 5.6.1 | ✅ |
-| `@openzeppelin/defender-base-client` | latest | ✅ |
-| `@openzeppelin/defender-sdk-base-client` | latest | ✅ |
-| `@openzeppelin/defender-sdk-deploy-client` | latest | ✅ |
-| `@openzeppelin/defender-sdk-network-client` | latest | ✅ |
-| `@openzeppelin/merkle-tree` | latest | ✅ |
-| `@openzeppelin/platform-deploy-client` | latest | ✅ |
-| `@openzeppelin/test-helpers` | 0.5.16 | ✅ |
-| `@openzeppelin/upgrades-core` | 1.46.0 | ✅ |
-| `operation-retrier` | latest | ✅ |
-| `opn` | latest | ✅ |
-| `opn-cli` | 5.0.0 | ✅ |
-| `opossum` | 10.0.0 | ✅ |
-| `opossum-prometheus` | 0.6.0 | ✅ |
-| `oppa` | latest | ✅ |
-| `oppsy` | 2.0.1 | ✅ |
-| `opt-cli` | latest | ✅ |
-| `opt-merger` | 1.1.1 | ✅ |
-| `opter` | 1.1.0 | ✅ |
-| `optics-ts` | 2.4.1 | ✅ |
-| `optimal-select` | 4.0.1 | ✅ |
-| `optimism` | latest | ✅ |
-| `optimist` | latest | ✅ |
-| `optimize-css-assets-webpack-plugin` | 6.0.1 | ✅ |
-| `optimize-js` | 1.0.3 | ✅ |
-| `@optimize-lodash/rollup-plugin` | 6.0.0 | ✅ |
-| `@optimize-lodash/transform` | 4.0.0 | ✅ |
-| `@optimizely/js-sdk-datafile-manager` | 0.9.5 | ✅ |
-| `@optimizely/js-sdk-event-processor` | latest | ✅ |
-| `@optimizely/js-sdk-logging` | 0.3.1 | ✅ |
-| `@optimizely/js-sdk-utils` | 0.4.0 | ✅ |
-| `@optimizely/optimizely-sdk` | 6.5.0 | ✅ |
-| `@optimizely/react-sdk` | latest | ✅ |
-| `option` | latest | ✅ |
-| `option-cache` | latest | ✅ |
-| `option-chain` | latest | ✅ |
-| `option-t` | latest | ✅ |
-| `option-validator` | 2.0.6 | ✅ |
-| `optional` | 0.1.4 | ✅ |
-| `optional-js` | latest | ✅ |
-| `optional-require` | 2.1.0 | ✅ |
-| `optionator` | latest | ✅ |
-| `options` | latest | ✅ |
-| `options-defaults` | latest | ✅ |
-| `optipng-bin` | 9.0.0 | ✅ |
-| `optjs` | 3.2.2 | ✅ |
-| `opts` | 2.0.2 | ✅ |
-| `opus-decoder` | 0.7.11 | ✅ |
-| `opus-recorder` | latest | ✅ |
-| `opusscript` | 0.1.1 | ✅ |
-| `or` | 0.2.0 | ✅ |
-| `@or-sdk/base` | 0.44.3 | ✅ |
-| `ora` | 9.4.1 | ✅ |
-| `ora-classic` | 5.4.2 | ✅ |
-| `oracledb` | latest | ✅ |
-| `@orama/orama` | 3.1.18 | ✅ |
-| `orange-orm` | 5.4.1 | ✅ |
-| `orb-billing` | 6.0.2 | ✅ |
-| `orbit-camera-controller` | latest | ✅ |
-| `@orbs-network/ton-access` | latest | ✅ |
-| `@orca-so/common-sdk` | 0.7.1 | ✅ |
-| `orchestrator` | 0.3.8 | ✅ |
-| `@orchidjs/sifter` | 1.1.0 | ✅ |
-| `@orchidjs/unicode-variants` | 1.1.2 | ✅ |
-| `ordercloud-javascript-sdk` | 12.0.0 | ✅ |
-| `ordered-ast-traverse` | 1.1.1 | ✅ |
-| `ordered-binary` | latest | ✅ |
-| `ordered-esprima-props` | 1.1.0 | ✅ |
-| `ordered-read-streams` | latest | ✅ |
-| `orderedmap` | latest | ✅ |
-| `ordinal` | 1.0.3 | ✅ |
-| `org-regex` | 1.0.0 | ✅ |
-| `organize-imports-cli` | 1.0.2 | ✅ |
-| `original` | latest | ✅ |
-| `original-fs` | latest | ✅ |
-| `original-require` | latest | ✅ |
-| `original-url` | latest | ✅ |
-| `@originjs/vite-plugin-commonjs` | 1.0.3 | ✅ |
-| `@originjs/vite-plugin-federation` | 1.4.1 | ✅ |
-| `@orpc/client` | 1.14.13 | ✅ |
-| `@orpc/contract` | latest | ✅ |
-| `@orpc/interop` | latest | ✅ |
-| `@orpc/json-schema` | 1.14.8 | ✅ |
-| `@orpc/openapi` | latest | ✅ |
-| `@orpc/openapi-client` | 1.14.8 | ✅ |
-| `@orpc/server` | 1.14.8 | ✅ |
-| `@orpc/shared` | 1.14.8 | ✅ |
-| `@orpc/standard-server` | latest | ✅ |
-| `@orpc/standard-server-aws-lambda` | latest | ✅ |
-| `@orpc/standard-server-fetch` | latest | ✅ |
-| `@orpc/standard-server-node` | latest | ✅ |
-| `@orpc/standard-server-peer` | latest | ✅ |
-| `@orpc/tanstack-query` | latest | ✅ |
-| `@orpc/zod` | 1.14.8 | ✅ |
-| `@orthly/context` | 0.4.0 | ✅ |
-| `orval` | 8.20.0 | ✅ |
-| `@orval/angular` | 8.20.0 | ✅ |
-| `@orval/axios` | 8.20.0 | ✅ |
-| `@orval/core` | 8.21.0 | ✅ |
-| `@orval/fetch` | latest | ✅ |
-| `@orval/hono` | 8.20.0 | ✅ |
-| `@orval/mcp` | latest | ✅ |
-| `@orval/mock` | latest | ✅ |
-| `@orval/msw` | 6.20.0 | ✅ |
-| `@orval/query` | 8.20.0 | ✅ |
-| `@orval/swr` | 8.20.0 | ✅ |
-| `@orval/zod` | 8.20.0 | ✅ |
-| `@ory/client` | latest | ✅ |
-| `@ory/client-fetch` | 1.22.63 | ✅ |
-| `@ory/hydra-client` | 26.2.0 | ✅ |
-| `@ory/integrations` | 1.3.1 | ✅ |
-| `@ory/kratos-client` | 26.2.0 | ✅ |
-| `os` | 0.1.2 | ✅ |
-| `os-browserify` | latest | ✅ |
-| `os-dns-native` | 2.0.1 | ✅ |
-| `os-family` | 1.1.0 | ✅ |
-| `os-filter-obj` | latest | ✅ |
-| `os-homedir` | latest | ✅ |
-| `os-locale` | latest | ✅ |
-| `os-name` | latest | ✅ |
-| `os-paths` | 7.4.0 | ✅ |
-| `os-shim` | 0.1.3 | ✅ |
-| `os-tmpdir` | latest | ✅ |
-| `os-utils` | latest | ✅ |
-| `@osdk/foundry.core` | 2.66.0 | ✅ |
-| `@osdk/foundry.geo` | 2.68.0 | ✅ |
-| `@osdk/shared.net.errors` | 2.12.0 | ✅ |
-| `@osdk/shared.net.platformapi` | 1.7.0 | ✅ |
-| `osenv` | latest | ✅ |
-| `oslllo-potrace` | latest | ✅ |
-| `oslllo-svg-fixer` | 6.0.1 | ✅ |
-| `oslllo-svg2` | 5.0.0 | ✅ |
-| `oslllo-validator` | latest | ✅ |
-| `oslo` | 1.2.1 | ✅ |
-| `@oslojs/asn1` | 1.0.0 | ✅ |
-| `@oslojs/binary` | 1.0.0 | ✅ |
-| `@oslojs/crypto` | latest | ✅ |
-| `@oslojs/encoding` | 1.1.0 | ✅ |
-| `@oslojs/jwt` | 0.3.0 | ✅ |
-| `@oslojs/oauth2` | 0.5.0 | ✅ |
-| `@oslojs/otp` | 1.1.0 | ✅ |
-| `osls` | latest | ✅ |
-| `@osmonauts/lcd` | 1.0.3 | ✅ |
-| `osnap` | latest | ✅ |
-| `oso-cloud` | 2.6.0 | ✅ |
-| `ospath` | latest | ✅ |
-| `osrm-text-instructions` | latest | ✅ |
-| `osx-release` | latest | ✅ |
-| `ot-json0` | 1.1.0 | ✅ |
-| `ot-json1` | 1.0.2 | ✅ |
-| `ot-text-unicode` | latest | ✅ |
-| `otlp-logger` | latest | ✅ |
-| `otp` | 2.0.1 | ✅ |
-| `otp-generator` | latest | ✅ |
-| `otpauth` | 9.5.1 | ✅ |
-| `otplib` | 13.4.1 | ✅ |
-| `@otplib/core` | 13.4.1 | ✅ |
-| `@otplib/plugin-crypto` | 12.0.1 | ✅ |
-| `@otplib/plugin-thirty-two` | 12.0.1 | ✅ |
-| `@otplib/preset-default` | 12.0.1 | ✅ |
-| `@otplib/preset-v11` | 13.4.1 | ✅ |
-| `ouch` | 2.0.1 | ✅ |
-| `oust` | latest | ✅ |
-| `outdent` | 0.8.0 | ✅ |
-| `outlayer` | 2.1.1 | ✅ |
-| `outmatch` | 1.0.0 | ✅ |
-| `outpipe` | 1.1.1 | ✅ |
-| `output-file-sync` | 2.0.1 | ✅ |
-| `@outreach/launchdarkly-js-extension-sdk` | 2.0.0 | ✅ |
-| `outvariant` | latest | ✅ |
-| `over` | latest | ✅ |
-| `overlap-area` | 1.1.0 | ✅ |
-| `overlay-kit` | 1.9.0 | ✅ |
-| `overlayscrollbars-react` | 0.5.6 | ✅ |
-| `overlayscrollbars-vue` | 0.5.10 | ✅ |
-| `overload-protection` | 1.2.3 | ✅ |
-| `overmind` | 28.2.1 | ✅ |
-| `override-require` | 1.1.1 | ✅ |
-| `@ovhcloud/node-ovh` | 3.0.0 | ✅ |
-| `@ovhcloud/ods-themes` | 19.7.3 | ✅ |
-| `@ovhcloud/pulumi-ovh` | latest | ✅ |
-| `@ovotech/avro-ts` | latest | ✅ |
-| `@ovotech/ts-compose` | latest | ✅ |
-| `ovsx` | 1.0.2 | ✅ |
-| `ow` | 3.1.1 | ✅ |
-| `ow-lite` | 0.0.2 | ✅ |
-| `owasp-password-strength-test` | 1.3.0 | ✅ |
-| `own-keys` | latest | ✅ |
-| `own-or` | 1.0.0 | ✅ |
-| `own-or-env` | latest | ✅ |
-| `ox` | 1.2.0 | ✅ |
-| `oxc-minify` | 0.141.0 | ✅ |
-| `@oxc-minify/binding-android-arm64` | latest | ✅ |
-| `@oxc-minify/binding-darwin-arm64` | 0.141.0 | ✅ |
-| `@oxc-minify/binding-darwin-x64` | latest | ✅ |
-| `@oxc-minify/binding-freebsd-x64` | latest | ✅ |
-| `@oxc-minify/binding-linux-arm-gnueabihf` | latest | ✅ |
-| `@oxc-minify/binding-linux-arm-musleabihf` | 0.141.0 | ✅ |
-| `@oxc-minify/binding-linux-arm64-musl` | 0.141.0 | ✅ |
-| `@oxc-minify/binding-linux-riscv64-gnu` | latest | ✅ |
-| `@oxc-minify/binding-linux-s390x-gnu` | latest | ✅ |
-| `@oxc-minify/binding-linux-x64-gnu` | latest | ✅ |
-| `@oxc-minify/binding-linux-x64-musl` | 0.140.0 | ✅ |
-| `@oxc-minify/binding-wasm32-wasi` | 0.141.0 | ✅ |
-| `@oxc-minify/binding-win32-arm64-msvc` | latest | ✅ |
-| `oxc-parser` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-android-arm64` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-darwin-arm64` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-darwin-x64` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-freebsd-x64` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-arm-gnueabihf` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-arm-musleabihf` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-arm64-gnu` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-arm64-musl` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-riscv64-gnu` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-s390x-gnu` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-linux-x64-gnu` | 0.140.0 | ✅ |
-| `@oxc-parser/binding-linux-x64-musl` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-wasm32-wasi` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-win32-arm64-msvc` | 0.141.0 | ✅ |
-| `@oxc-parser/binding-win32-x64-msvc` | 0.141.0 | ✅ |
-| `@oxc-parser/wasm` | 0.60.0 | ✅ |
-| `@oxc-project/runtime` | 0.138.0 | ✅ |
-| `@oxc-project/types` | latest | ✅ |
-| `oxc-resolver` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-android-arm-eabi` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-android-arm64` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-darwin-arm64` | latest | ✅ |
-| `@oxc-resolver/binding-darwin-x64` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-freebsd-x64` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-arm-gnueabihf` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-arm-musleabihf` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-arm64-gnu` | latest | ✅ |
-| `@oxc-resolver/binding-linux-arm64-musl` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-ppc64-gnu` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-riscv64-gnu` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-riscv64-musl` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-linux-x64-gnu` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-wasm32-wasi` | 11.24.2 | ✅ |
-| `@oxc-resolver/binding-win32-ia32-msvc` | 11.19.1 | ✅ |
-| `@oxc-resolver/binding-win32-x64-msvc` | 11.24.2 | ✅ |
-| `oxc-transform` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-android-arm64` | 0.139.0 | ✅ |
-| `@oxc-transform/binding-darwin-arm64` | latest | ✅ |
-| `@oxc-transform/binding-darwin-x64` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-freebsd-x64` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-linux-arm-gnueabihf` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-linux-arm-musleabihf` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-linux-arm64-gnu` | latest | ✅ |
-| `@oxc-transform/binding-linux-arm64-musl` | latest | ✅ |
-| `@oxc-transform/binding-linux-riscv64-gnu` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-linux-s390x-gnu` | 0.139.0 | ✅ |
-| `@oxc-transform/binding-linux-x64-gnu` | latest | ✅ |
-| `@oxc-transform/binding-linux-x64-musl` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-wasm32-wasi` | latest | ✅ |
-| `@oxc-transform/binding-win32-arm64-msvc` | 0.141.0 | ✅ |
-| `@oxc-transform/binding-win32-x64-msvc` | 0.141.0 | ✅ |
-| `oxc-walker` | latest | ✅ |
-| `oxide.ts` | 1.1.0 | ✅ |
-| `oxlint-tsgolint` | 7.0.2001 | ✅ |
-| `@oxlint-tsgolint/darwin-arm64` | 7.0.2001 | ✅ |
-| `@oxlint-tsgolint/darwin-x64` | 7.0.2001 | ✅ |
-| `@oxlint-tsgolint/linux-arm64` | latest | ✅ |
-| `@oxlint-tsgolint/linux-x64` | 7.0.2001 | ✅ |
-| `@oxlint/darwin-arm64` | 1.43.0 | ✅ |
-| `@oxlint/darwin-x64` | 1.43.0 | ✅ |
-| `@oxlint/linux-arm64-gnu` | 1.43.0 | ✅ |
-| `@oxlint/linux-arm64-musl` | 1.43.0 | ✅ |
-| `@oxlint/linux-x64-gnu` | 1.43.0 | ✅ |
-| `@oxlint/linux-x64-musl` | latest | ✅ |
-| `@oxlint/win32-x64` | latest | ✅ |
-| `oy-vey` | 0.12.1 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `o-stream` | latest |
+| `o11y` | 264.20.0 |
+| `o11y_schema` | 264.95.0 |
+| `o3` | 1.0.3 |
+| `@o3r/apis-manager` | 14.4.4 |
+| `@o3r/application` | 14.5.0 |
+| `@o3r/components` | 14.4.3 |
+| `@o3r/dev-tools` | 11.6.13 |
+| `@o3r/eslint-config-otter` | 12.4.14 |
+| `@o3r/eslint-plugin` | 14.4.2 |
+| `@o3r/extractors` | 14.4.4 |
+| `@o3r/forms` | 14.5.0 |
+| `@o3r/localization` | 14.4.4 |
+| `@o3r/mobile` | 14.5.0 |
+| `@o3r/routing` | 14.5.0 |
+| `@o3r/schematics` | 14.3.3 |
+| `@o3r/storybook` | 11.6.13 |
+| `@o3r/stylelint-plugin` | 13.5.4 |
+| `@o3r/styling` | 14.4.4 |
+| `@o3r/testing` | 14.5.0 |
+| `@o3r/workspace` | 14.5.0 |
+| `oargv` | latest |
+| `oas` | 38.0.1 |
+| `oas-linter` | latest |
+| `oas-normalize` | 16.1.1 |
+| `oas-resolver` | latest |
+| `oas-resolver-browser` | 2.5.6 |
+| `oas-schema-walker` | latest |
+| `oas-validator` | latest |
+| `oauth` | latest |
+| `oauth-1.0a` | 2.2.6 |
+| `oauth-sign` | latest |
+| `oauth-signature` | latest |
+| `oauth2-mock-server` | latest |
+| `oauth2-server` | 3.1.1 |
+| `oauth2orize` | latest |
+| `oauth4webapi` | latest |
+| `oav` | 4.0.4 |
+| `oazapfts` | 7.5.0 |
+| `@oazapfts/runtime` | 1.2.0 |
+| `ob1` | latest |
+| `obake` | 0.1.2 |
+| `obj-case` | 0.2.1 |
+| `obj-def` | 1.0.10 |
+| `obj-extend` | 0.1.0 |
+| `obj-multiplex` | latest |
+| `obj-props` | latest |
+| `object-assign` | latest |
+| `object-assign-deep` | latest |
+| `object-assign-defined` | latest |
+| `object-assign-polyfill` | 0.1.0 |
+| `object-boolean-combinations` | latest |
+| `object-code` | 2.0.0 |
+| `object-component` | 0.0.3 |
+| `object-copy` | latest |
+| `object-deep-merge` | latest |
+| `object-diff` | latest |
+| `object-filter` | 1.0.2 |
+| `object-filter-sequence` | latest |
+| `object-fit-images` | 3.2.4 |
+| `object-get` | 2.1.1 |
+| `object-hash` | 3.0.0 |
+| `object-identity-map` | latest |
+| `object-inspect` | latest |
+| `object-is` | latest |
+| `object-keys` | latest |
+| `object-mapper` | 6.2.0 |
+| `object-pairs` | 0.1.0 |
+| `object-path` | latest |
+| `object-path-immutable` | latest |
+| `object-property-assigner` | 1.3.5 |
+| `object-property-extractor` | 1.0.14 |
+| `object-refs` | 0.4.0 |
+| `object-resolve-path` | 1.1.1 |
+| `object-scan` | 20.0.4 |
+| `object-set-type` | 2.3.0 |
+| `object-sizeof` | 2.6.5 |
+| `object-to-arguments` | latest |
+| `object-to-formdata` | 5.0.0 |
+| `object-to-spawn-args` | 2.0.1 |
+| `object-to-xml` | 2.0.0 |
+| `object-tools` | 2.0.6 |
+| `object-traversal` | 1.0.1 |
+| `object-treeify` | latest |
+| `object-unfreeze` | 1.1.0 |
+| `object-values` | 3.0.0 |
+| `object-visit` | latest |
+| `object.assign` | latest |
+| `object.defaults` | latest |
+| `object.entries` | latest |
+| `object.entries-ponyfill` | latest |
+| `object.filter` | latest |
+| `object.fromentries` | latest |
+| `object.getownpropertydescriptors` | latest |
+| `object.getprototypeof` | 1.0.7 |
+| `object.groupby` | latest |
+| `object.hasown` | latest |
+| `object.map` | latest |
+| `object.omit` | latest |
+| `object.pick` | latest |
+| `object.reduce` | latest |
+| `object.values` | latest |
+| `object_values` | 0.1.2 |
+| `objectFitPolyfill` | 2.3.5 |
+| `objection` | 3.1.5 |
+| `objectorarray` | latest |
+| `objectpath` | 2.0.0 |
+| `objects-to-csv` | 1.3.6 |
+| `obliterator` | latest |
+| `oblivious-set` | latest |
+| `oboe` | 2.1.7 |
+| `obop` | latest |
+| `obscenity` | 0.4.6 |
+| `observable-callback` | 1.0.3 |
+| `observable-fns` | latest |
+| `observable-hooks` | 4.2.4 |
+| `observable-to-promise` | 2.0.0 |
+| `@observablehq/inputs` | 0.12.0 |
+| `@observablehq/inspector` | 5.0.1 |
+| `@observablehq/plot` | 0.6.17 |
+| `@observablehq/runtime` | 6.0.0 |
+| `obsidian` | 1.13.1 |
+| `obtain-github-app-installation-access-token` | latest |
+| `obuf` | 1.1.2 |
+| `@ocap/mcrypto` | 1.30.24 |
+| `@ocap/util` | 1.30.24 |
+| `@ocap/wallet` | 1.30.24 |
+| `@ocavue/svgmoji-cjs` | 0.1.1 |
+| `@ocavue/utils` | 1.7.0 |
+| `oci-common` | latest |
+| `oci-core` | 2.137.0 |
+| `oci-database` | 2.137.0 |
+| `oci-identity` | 2.137.0 |
+| `oci-objectstorage` | latest |
+| `oci-secrets` | 2.137.0 |
+| `oci-workrequests` | 2.136.0 |
+| `oclif` | 4.23.27 |
+| `@oclif/color` | 1.0.13 |
+| `@oclif/command` | 1.8.36 |
+| `@oclif/config` | latest |
+| `@oclif/core` | latest |
+| `@oclif/dev-cli` | latest |
+| `@oclif/errors` | 1.3.6 |
+| `@oclif/fixpack` | 2.3.1 |
+| `@oclif/help` | 1.0.15 |
+| `@oclif/linewrap` | 1.0.0 |
+| `@oclif/multi-stage-output` | 0.8.44 |
+| `@oclif/parser` | 3.8.17 |
+| `@oclif/plugin-autocomplete` | 3.2.53 |
+| `@oclif/plugin-command-snapshot` | latest |
+| `@oclif/plugin-commands` | latest |
+| `@oclif/plugin-help` | latest |
+| `@oclif/plugin-legacy` | 2.0.37 |
+| `@oclif/plugin-not-found` | 3.2.88 |
+| `@oclif/plugin-plugins` | 5.4.84 |
+| `@oclif/plugin-search` | 1.2.53 |
+| `@oclif/plugin-update` | latest |
+| `@oclif/plugin-version` | latest |
+| `@oclif/plugin-warn-if-update-available` | 3.1.68 |
+| `@oclif/plugin-which` | 3.2.58 |
+| `@oclif/prettier-config` | 0.2.1 |
+| `@oclif/screen` | 3.0.8 |
+| `@oclif/table` | 0.5.9 |
+| `@oclif/test` | 4.1.20 |
+| `ocsp` | latest |
+| `octal` | 1.0.0 |
+| `@octetstream/eslint-config` | 8.2.5 |
+| `@octetstream/promisify` | latest |
+| `octokit` | 5.0.5 |
+| `octokit-auth-probot` | 4.2.2 |
+| `octokit-from-auth` | 0.3.2 |
+| `octokit-pagination-methods` | 1.1.0 |
+| `octokit-plugin-create-pull-request` | 6.0.1 |
+| `@octokit/action` | latest |
+| `@octokit/app` | 16.1.2 |
+| `@octokit/auth-action` | 6.0.2 |
+| `@octokit/auth-app` | latest |
+| `@octokit/auth-oauth-app` | latest |
+| `@octokit/auth-oauth-device` | latest |
+| `@octokit/auth-oauth-user` | latest |
+| `@octokit/auth-token` | latest |
+| `@octokit/auth-unauthenticated` | 7.0.3 |
+| `@octokit/core` | latest |
+| `@octokit/endpoint` | latest |
+| `@octokit/graphql` | 9.0.3 |
+| `@octokit/graphql-schema` | 15.26.1 |
+| `@octokit/oauth-app` | 8.0.3 |
+| `@octokit/oauth-authorization-url` | latest |
+| `@octokit/oauth-methods` | latest |
+| `@octokit/openapi-types` | latest |
+| `@octokit/openapi-types-ghec` | 27.0.0 |
+| `@octokit/openapi-webhooks-types` | 12.1.0 |
+| `@octokit/plugin-enterprise-compatibility` | 6.0.3 |
+| `@octokit/plugin-enterprise-rest` | 6.0.1 |
+| `@octokit/plugin-paginate-graphql` | 6.0.0 |
+| `@octokit/plugin-paginate-rest` | latest |
+| `@octokit/plugin-request-log` | latest |
+| `@octokit/plugin-rest-endpoint-methods` | latest |
+| `@octokit/plugin-retry` | latest |
+| `@octokit/plugin-throttling` | latest |
+| `@octokit/request` | latest |
+| `@octokit/request-error` | latest |
+| `@octokit/rest` | 22.0.1 |
+| `@octokit/tsconfig` | 4.0.0 |
+| `@octokit/types` | latest |
+| `@octokit/webhooks` | 14.2.0 |
+| `@octokit/webhooks-definitions` | 3.67.3 |
+| `@octokit/webhooks-methods` | 6.0.0 |
+| `@octokit/webhooks-types` | 7.6.1 |
+| `octonode` | 0.10.2 |
+| `@octopusdeploy/design-system-component-tokens` | 2023.1.12029 |
+| `@octopusdeploy/design-system-components` | latest |
+| `@octopusdeploy/design-system-icons` | latest |
+| `@octopusdeploy/design-system-tokens` | latest |
+| `@octopusdeploy/step-inputs` | 4.1.1 |
+| `@octopusdeploy/type-utils` | latest |
+| `odata-parser` | 1.4.1 |
+| `odata-query` | latest |
+| `odata-v4-parser` | latest |
+| `@odata/client` | 2.21.10 |
+| `@odata/metadata` | 0.2.8 |
+| `@odata/parser` | 0.2.14 |
+| `@odata2ts/odata2ts` | 0.40.2 |
+| `@oddbird/css-anchor-positioning` | 0.9.0 |
+| `@oddbird/popover-polyfill` | latest |
+| `odiff-bin` | latest |
+| `odometer` | latest |
+| `oembetter` | latest |
+| `of-type` | 3.0.4 |
+| `ofetch` | latest |
+| `@offchainlabs/upgrade-executor` | 1.1.1 |
+| `office-addin-cli` | 2.0.10 |
+| `office-addin-debugging` | latest |
+| `office-addin-dev-settings` | latest |
+| `office-addin-lint` | latest |
+| `office-addin-manifest` | 2.1.6 |
+| `office-addin-manifest-converter` | 0.4.1 |
+| `office-addin-mock` | latest |
+| `office-addin-node-debugger` | latest |
+| `office-addin-prettier-config` | latest |
+| `office-addin-project` | latest |
+| `office-addin-usage-data` | 2.1.1 |
+| `office-ui-fabric-core` | 11.1.0 |
+| `office-ui-fabric-react` | 7.204.1 |
+| `officecrypto-tool` | 0.0.19 |
+| `officeparser` | 7.3.0 |
+| `offline-plugin` | latest |
+| `ogg-opus-decoder` | 1.7.3 |
+| `ogl` | 1.0.11 |
+| `@ogma/common` | latest |
+| `@ogma/styler` | latest |
+| `ohash` | latest |
+| `ohm-js` | 17.5.0 |
+| `ohmyfetch` | 0.4.21 |
+| `oidc-client` | 1.11.5 |
+| `oidc-client-ts` | 3.5.0 |
+| `oidc-provider` | 9.9.1 |
+| `oidc-react` | 3.1.0 |
+| `oidc-token-hash` | latest |
+| `okay-error` | 1.0.4 |
+| `@okta/configuration-validation` | latest |
+| `@okta/jwt-verifier` | 4.0.2 |
+| `@okta/oidc-middleware` | 5.5.1 |
+| `@okta/okta-angular` | latest |
+| `@okta/okta-auth-js` | 8.0.1 |
+| `@okta/okta-idx-js` | 0.25.1 |
+| `@okta/okta-react` | 6.11.0 |
+| `@okta/okta-sdk-nodejs` | 8.1.0 |
+| `@okta/okta-signin-widget` | latest |
+| `@okta/okta-vue` | 5.9.0 |
+| `ol` | latest |
+| `ol-ext` | latest |
+| `ol-mapbox-style` | 13.4.1 |
+| `ollama` | 0.6.3 |
+| `ollama-ai-provider` | 1.2.0 |
+| `omelette` | 0.4.17 |
+| `ometa` | latest |
+| `omggif` | 1.0.10 |
+| `omit-deep` | 0.3.0 |
+| `omit-deep-lodash` | 1.1.7 |
+| `omit-empty` | 1.0.0 |
+| `omit-tilde-webpack-plugin` | latest |
+| `omit.js` | latest |
+| `@omlet/cli` | latest |
+| `@omni-co/embed` | latest |
+| `@omnia/fx` | 7.11.19 |
+| `@omnia/fx-models` | 7.11.19 |
+| `@omnia/fx-msteams` | 7.11.19 |
+| `@omnia/fx-sp` | 7.11.19 |
+| `@omnia/fx-sp-models` | 7.11.19 |
+| `@omnia/fx-spfx` | 7.11.19 |
+| `@omnia/runtime` | 7.11.19 |
+| `@omnia/tooling` | latest |
+| `@omnia/tooling-composers` | latest |
+| `@omnia/tooling-vue` | latest |
+| `@omnia/types` | 7.11.19 |
+| `@omnigraph/grpc` | latest |
+| `@omnigraph/json-schema` | 0.109.42 |
+| `@omnigraph/openapi` | 0.109.53 |
+| `@omnigraph/raml` | 0.109.42 |
+| `on-change` | 6.0.2 |
+| `on-error-resume-next` | 2.0.3 |
+| `on-exit-leak-free` | latest |
+| `on-finished` | latest |
+| `on-headers` | 1.1.0 |
+| `on-net-listen` | 1.1.2 |
+| `once` | latest |
+| `onchange` | 7.1.0 |
+| `one-by-one` | latest |
+| `one-time` | latest |
+| `one-validation` | 2.2.3 |
+| `onecolor` | 4.1.0 |
+| `onedrive-api` | 1.1.1 |
+| `oneline` | 2.0.0 |
+| `onelogger` | 1.0.1 |
+| `@onelogin/sdk` | 2.0.13 |
+| `@onereach/ui-components` | latest |
+| `@oneschema/importer` | latest |
+| `@oneschema/react` | latest |
+| `onesignal-cordova-plugin` | 5.5.1 |
+| `onesignal-expo-plugin` | 2.7.0 |
+| `onesignal-node` | latest |
+| `@onesignal/node-onesignal` | 5.11.0 |
+| `onetime` | latest |
+| `onfido-sdk-ui` | latest |
+| `@onfido/api` | latest |
+| `@onfido/castor-icons` | 2.25.0 |
+| `@onfido/react-native-sdk` | latest |
+| `@onflow/config` | 1.11.1 |
+| `@onflow/fcl` | 1.21.11 |
+| `@onflow/fcl-core` | 1.30.3 |
+| `@onflow/fcl-wc` | 6.0.23 |
+| `@onflow/interaction` | 0.0.11 |
+| `@onflow/rlp` | 1.2.4 |
+| `@onflow/sdk` | 1.13.7 |
+| `@onflow/transport-http` | 1.15.6 |
+| `@onflow/typedefs` | 1.8.0 |
+| `@onflow/types` | 1.5.0 |
+| `@onflow/util-address` | 1.2.4 |
+| `@onflow/util-invariant` | 1.2.5 |
+| `@onflow/util-logger` | 1.3.4 |
+| `@onflow/util-rpc` | 0.0.3 |
+| `@onflow/util-semver` | 1.0.4 |
+| `@onflow/util-template` | 1.2.4 |
+| `@onflow/util-uid` | 1.2.4 |
+| `oniguruma-parser` | 0.12.2 |
+| `oniguruma-to-es` | latest |
+| `oniguruma-to-js` | 0.4.3 |
+| `only` | latest |
+| `only-allow` | 1.2.2 |
+| `only-shallow` | 1.2.0 |
+| `@onlyoffice/document-editor-react` | 2.2.0 |
+| `onmount` | 2.0.0 |
+| `onnx-proto` | latest |
+| `onnxruntime-common` | latest |
+| `onnxruntime-node` | 1.27.0 |
+| `onnxruntime-web` | 1.27.0 |
+| `ono` | 7.1.3 |
+| `onscan.js` | latest |
+| `onvif` | 0.8.1 |
+| `oo-ascii-tree` | latest |
+| `oolong` | 1.15.1 |
+| `oop` | 0.0.3 |
+| `@oozcitak/dom` | 3.0.0 |
+| `@oozcitak/infra` | latest |
+| `@oozcitak/url` | latest |
+| `@oozcitak/util` | latest |
+| `opal-runtime` | 3.0.0 |
+| `open` | latest |
+| `open-cli` | 9.0.0 |
+| `open-color` | 1.9.1 |
+| `@open-draft/deferred-promise` | latest |
+| `@open-draft/logger` | latest |
+| `@open-draft/until` | latest |
+| `open-editor` | 6.0.0 |
+| `open-graph-scraper` | latest |
+| `open-iconic` | 1.1.1 |
+| `open-in-editor` | 2.2.0 |
+| `open-location-code` | 1.0.3 |
+| `open-next` | 3.1.3 |
+| `@open-policy-agent/opa-wasm` | 1.10.0 |
+| `open-props` | 1.7.23 |
+| `@open-rpc/client-js` | 2.0.0 |
+| `@open-rpc/examples` | 1.7.2 |
+| `@open-rpc/html-reporter-react` | latest |
+| `@open-rpc/meta-schema` | 1.14.9 |
+| `@open-rpc/mock-server` | 1.7.8 |
+| `@open-rpc/schema-utils-js` | 2.2.1 |
+| `@open-rpc/server-js` | 1.10.1 |
+| `@open-rpc/specification-extension-spec` | latest |
+| `@open-rpc/test-coverage` | 2.2.5 |
+| `open-sans-fonts` | latest |
+| `@open-wc/building-utils` | 3.0.1 |
+| `@open-wc/chai-dom-equals` | 0.12.36 |
+| `@open-wc/dedupe-mixin` | 2.0.1 |
+| `@open-wc/lit-helpers` | latest |
+| `@open-wc/scoped-elements` | 3.0.10 |
+| `@open-wc/semantic-dom-diff` | 0.21.0 |
+| `@open-wc/testing` | latest |
+| `@open-wc/testing-helpers` | latest |
+| `@open-wc/webpack-import-meta-loader` | 0.4.7 |
+| `@open-web3/orml-type-definitions` | 2.0.1 |
+| `@openactive/rpde-validator` | 3.0.3571 |
+| `openai` | 7.1.0 |
+| `openai-chat-tokens` | latest |
+| `openai-edge` | 1.2.3 |
+| `openai-zod-to-json-schema` | 1.1.2 |
+| `@openai/agents` | 0.14.1 |
+| `@openai/agents-core` | 0.13.3 |
+| `@openai/agents-extensions` | 0.13.4 |
+| `@openai/agents-openai` | 0.13.3 |
+| `@openai/agents-realtime` | 0.13.3 |
+| `@openai/chatkit` | 1.7.0 |
+| `@openai/chatkit-react` | 1.5.1 |
+| `@openai/codex` | latest |
+| `@openai/codex-sdk` | 0.145.0 |
+| `openapi` | 1.0.1 |
+| `openapi-backend` | 5.18.0 |
+| `openapi-client-axios` | latest |
+| `openapi-client-axios-typegen` | 7.8.0 |
+| `@openapi-codegen/cli` | latest |
+| `@openapi-codegen/typescript` | latest |
+| `@openapi-contrib/json-schema-to-openapi-schema` | latest |
+| `@openapi-contrib/openapi-schema-to-json-schema` | 5.1.0 |
+| `openapi-default-setter` | latest |
+| `openapi-directory` | 1.3.17 |
+| `openapi-enforcer` | 1.23.0 |
+| `openapi-fetch` | 0.17.0 |
+| `openapi-filter` | 3.2.3 |
+| `openapi-format` | 1.33.5 |
+| `openapi-framework` | latest |
+| `openapi-fuzzer-core` | 1.0.6 |
+| `openapi-json-schema` | latest |
+| `openapi-jsonschema-parameters` | 12.1.3 |
+| `openapi-merge` | 1.3.3 |
+| `openapi-merge-cli` | 1.3.2 |
+| `openapi-msw` | latest |
+| `openapi-path-templating` | 2.2.1 |
+| `openapi-react-query` | 0.5.4 |
+| `openapi-request-coercer` | 12.1.3 |
+| `openapi-request-validator` | 12.1.3 |
+| `openapi-response-validator` | 12.1.3 |
+| `openapi-sampler` | 1.7.4 |
+| `openapi-schema-validation` | latest |
+| `openapi-schema-validator` | 12.1.3 |
+| `openapi-schemas` | 2.1.0 |
+| `openapi-security-handler` | latest |
+| `openapi-server-url-templating` | 1.3.0 |
+| `openapi-snippet` | 0.14.0 |
+| `openapi-to-graphql` | latest |
+| `openapi-to-postmanv2` | 6.3.0 |
+| `openapi-types` | latest |
+| `openapi-typescript` | latest |
+| `openapi-typescript-codegen` | latest |
+| `openapi-typescript-fetch` | latest |
+| `openapi-typescript-helpers` | 0.1.0 |
+| `openapi-validator` | latest |
+| `openapi-validator-middleware` | 3.2.6 |
+| `openapi-zod-client` | 1.18.3 |
+| `openapi2aspida` | 0.24.0 |
+| `openapi3-ts` | latest |
+| `@openapitools/openapi-generator-cli` | 2.39.1 |
+| `@openauthjs/openauth` | 0.4.3 |
+| `opencc-js` | 1.4.1 |
+| `@opencensus/core` | 0.1.0 |
+| `@opencensus/propagation-b3` | latest |
+| `@opencensus/propagation-stackdriver` | 0.1.0 |
+| `opencode-ai` | latest |
+| `@opencode-ai/plugin` | 1.18.1 |
+| `opencode-anthropic-auth` | latest |
+| `opencode-copilot-auth` | latest |
+| `opencode-linux-arm64` | 1.18.4 |
+| `opencollective` | 1.0.3 |
+| `opencollective-postinstall` | latest |
+| `opencontrol` | 0.1.0 |
+| `@opencrvs/toolkit` | 2.0.0 |
+| `opencv-bindings` | 4.5.5 |
+| `@opendocsg/pdf2md` | latest |
+| `opener` | latest |
+| `openevals` | 0.2.0 |
+| `@openfeature/core` | 1.11.0 |
+| `@openfeature/flagd-core` | 4.0.0 |
+| `@openfeature/flagd-provider` | 0.16.0 |
+| `@openfeature/flipt-provider` | latest |
+| `@openfeature/growthbook-client-provider` | 0.1.2 |
+| `@openfeature/launchdarkly-client-provider` | latest |
+| `@openfeature/ofrep-core` | 2.2.0 |
+| `@openfeature/ofrep-web-provider` | latest |
+| `@openfeature/react-sdk` | latest |
+| `@openfeature/server-sdk` | 1.22.0 |
+| `@openfeature/unleash-web-provider` | 0.1.1 |
+| `@openfeature/web-sdk` | 1.9.0 |
+| `@openfga/sdk` | 0.9.6 |
+| `@openfga/syntax-transformer` | 0.2.2 |
+| `@openfonts/ubuntu-condensed_latin` | latest |
+| `openid` | latest |
+| `openid-client` | 6.8.4 |
+| `@openid/appauth` | latest |
+| `opening_hours` | 3.14.0 |
+| `openmeteo` | 1.2.3 |
+| `@openmeteo/sdk` | 1.28.0 |
+| `openmoji` | 17.0.0 |
+| `@openmrs/esm-patient-allergies-app` | 12.3.4 |
+| `@openmrs/esm-patient-appointments-app` | 7.1.0 |
+| `@openmrs/esm-patient-conditions-app` | 12.3.4 |
+| `@openmrs/esm-patient-vitals-app` | 12.3.4 |
+| `@openpanel/nextjs` | 1.5.1 |
+| `@openpanel/sdk` | 1.3.1 |
+| `@openpanel/web` | 1.4.1 |
+| `openpgp` | 6.3.1 |
+| `@openpgp/web-stream-tools` | latest |
+| `@openpgp/wkd-client` | 0.0.4 |
+| `@openreplay/network-proxy` | latest |
+| `@openreplay/tracker` | 18.1.0 |
+| `@openreplay/tracker-assist` | 11.0.18 |
+| `@openrewrite/rewrite` | 8.87.2 |
+| `@openrouter/ai-sdk-provider` | 3.0.0 |
+| `@opensea/seaport-js` | 4.1.4 |
+| `@opensearch-project/opensearch` | 3.6.0 |
+| `@opensearch-project/oui` | latest |
+| `openshift-rest-client` | latest |
+| `@openshift/dynamic-plugin-sdk` | 8.2.0 |
+| `@openshift/dynamic-plugin-sdk-webpack` | 5.2.0 |
+| `@openspacelabs/react-native-zoomable-view` | latest |
+| `opentelemetry-esbuild-plugin-node` | 4.5.0 |
+| `opentelemetry-instrumentation-elasticsearch` | latest |
+| `opentelemetry-instrumentation-fetch-node` | 1.2.3 |
+| `opentelemetry-instrumentation-kafkajs` | 0.41.0 |
+| `opentelemetry-instrumentation-remix` | latest |
+| `opentelemetry-instrumentation-sequelize` | 0.41.0 |
+| `opentelemetry-instrumentation-typeorm` | latest |
+| `opentelemetry-node-metrics` | latest |
+| `opentelemetry-resource-detector-git` | 0.30.0 |
+| `opentelemetry-resource-detector-sync-api` | 0.30.0 |
+| `@opentelemetry/api` | latest |
+| `@opentelemetry/api-events` | 0.202.0 |
+| `@opentelemetry/api-logs` | latest |
+| `@opentelemetry/api-metrics` | 0.33.0 |
+| `@opentelemetry/auto-configuration-propagators` | 0.4.6 |
+| `@opentelemetry/auto-instrumentations-node` | 0.79.0 |
+| `@opentelemetry/auto-instrumentations-web` | 0.65.0 |
+| `@opentelemetry/baggage-span-processor` | 0.5.0 |
+| `@opentelemetry/context-async-hooks` | latest |
+| `@opentelemetry/context-base` | 0.17.0 |
+| `@opentelemetry/context-zone` | 2.9.0 |
+| `@opentelemetry/context-zone-peer-dep` | latest |
+| `@opentelemetry/core` | latest |
+| `@opentelemetry/exporter-collector` | 0.25.0 |
+| `@opentelemetry/exporter-jaeger` | 2.9.0 |
+| `@opentelemetry/exporter-logs-otlp-grpc` | latest |
+| `@opentelemetry/exporter-logs-otlp-http` | 0.221.0 |
+| `@opentelemetry/exporter-logs-otlp-proto` | 0.221.0 |
+| `@opentelemetry/exporter-metrics-otlp-grpc` | latest |
+| `@opentelemetry/exporter-metrics-otlp-http` | 0.221.0 |
+| `@opentelemetry/exporter-otlp-http` | 0.26.0 |
+| `@opentelemetry/exporter-prometheus` | latest |
+| `@opentelemetry/exporter-trace-otlp-grpc` | latest |
+| `@opentelemetry/exporter-trace-otlp-http` | 0.221.0 |
+| `@opentelemetry/exporter-trace-otlp-proto` | 0.221.0 |
+| `@opentelemetry/exporter-zipkin` | latest |
+| `@opentelemetry/host-metrics` | 0.39.0 |
+| `@opentelemetry/id-generator-aws-xray` | 2.1.0 |
+| `@opentelemetry/instrumentation` | latest |
+| `@opentelemetry/instrumentation-amqplib` | latest |
+| `@opentelemetry/instrumentation-aws-lambda` | latest |
+| `@opentelemetry/instrumentation-aws-sdk` | latest |
+| `@opentelemetry/instrumentation-bunyan` | latest |
+| `@opentelemetry/instrumentation-cassandra-driver` | latest |
+| `@opentelemetry/instrumentation-connect` | latest |
+| `@opentelemetry/instrumentation-cucumber` | latest |
+| `@opentelemetry/instrumentation-dataloader` | latest |
+| `@opentelemetry/instrumentation-dns` | latest |
+| `@opentelemetry/instrumentation-document-load` | latest |
+| `@opentelemetry/instrumentation-express` | latest |
+| `@opentelemetry/instrumentation-fastify` | latest |
+| `@opentelemetry/instrumentation-fetch` | 0.220.0 |
+| `@opentelemetry/instrumentation-fs` | latest |
+| `@opentelemetry/instrumentation-generic-pool` | latest |
+| `@opentelemetry/instrumentation-graphql` | latest |
+| `@opentelemetry/instrumentation-grpc` | latest |
+| `@opentelemetry/instrumentation-hapi` | latest |
+| `@opentelemetry/instrumentation-http` | latest |
+| `@opentelemetry/instrumentation-ioredis` | latest |
+| `@opentelemetry/instrumentation-kafkajs` | latest |
+| `@opentelemetry/instrumentation-knex` | latest |
+| `@opentelemetry/instrumentation-koa` | latest |
+| `@opentelemetry/instrumentation-lru-memoizer` | latest |
+| `@opentelemetry/instrumentation-memcached` | latest |
+| `@opentelemetry/instrumentation-mongodb` | latest |
+| `@opentelemetry/instrumentation-mongoose` | latest |
+| `@opentelemetry/instrumentation-mysql` | 0.65.0 |
+| `@opentelemetry/instrumentation-mysql2` | latest |
+| `@opentelemetry/instrumentation-nestjs-core` | latest |
+| `@opentelemetry/instrumentation-net` | latest |
+| `@opentelemetry/instrumentation-openai` | 0.18.0 |
+| `@opentelemetry/instrumentation-oracledb` | 0.45.0 |
+| `@opentelemetry/instrumentation-pg` | latest |
+| `@opentelemetry/instrumentation-pino` | latest |
+| `@opentelemetry/instrumentation-redis` | latest |
+| `@opentelemetry/instrumentation-redis-4` | latest |
+| `@opentelemetry/instrumentation-restify` | latest |
+| `@opentelemetry/instrumentation-router` | latest |
+| `@opentelemetry/instrumentation-runtime-node` | 0.33.0 |
+| `@opentelemetry/instrumentation-socket.io` | latest |
+| `@opentelemetry/instrumentation-tedious` | latest |
+| `@opentelemetry/instrumentation-typeorm` | 0.20.0 |
+| `@opentelemetry/instrumentation-undici` | latest |
+| `@opentelemetry/instrumentation-user-interaction` | 0.64.0 |
+| `@opentelemetry/instrumentation-winston` | latest |
+| `@opentelemetry/instrumentation-xml-http-request` | 0.220.0 |
+| `@opentelemetry/metrics` | 0.24.0 |
+| `@opentelemetry/node` | 0.24.0 |
+| `@opentelemetry/opentelemetry-browser-detector` | 0.220.0 |
+| `@opentelemetry/otlp-exporter-base` | latest |
+| `@opentelemetry/otlp-grpc-exporter-base` | latest |
+| `@opentelemetry/otlp-proto-exporter-base` | 0.51.1 |
+| `@opentelemetry/otlp-transformer` | latest |
+| `@opentelemetry/propagation-utils` | latest |
+| `@opentelemetry/propagator-aws-xray` | 2.2.0 |
+| `@opentelemetry/propagator-b3` | latest |
+| `@opentelemetry/propagator-jaeger` | latest |
+| `@opentelemetry/propagator-ot-trace` | latest |
+| `@opentelemetry/redis-common` | latest |
+| `@opentelemetry/resource-detector-alibaba-cloud` | latest |
+| `@opentelemetry/resource-detector-aws` | latest |
+| `@opentelemetry/resource-detector-azure` | latest |
+| `@opentelemetry/resource-detector-container` | latest |
+| `@opentelemetry/resource-detector-gcp` | latest |
+| `@opentelemetry/resource-detector-github` | 0.32.0 |
+| `@opentelemetry/resources` | latest |
+| `@opentelemetry/sdk-events` | 0.202.0 |
+| `@opentelemetry/sdk-metrics` | latest |
+| `@opentelemetry/sdk-metrics-base` | 0.31.0 |
+| `@opentelemetry/sdk-node` | 0.221.0 |
+| `@opentelemetry/sdk-trace-base` | latest |
+| `@opentelemetry/sdk-trace-node` | latest |
+| `@opentelemetry/sdk-trace-web` | latest |
+| `@opentelemetry/semantic-conventions` | latest |
+| `@opentelemetry/sql-common` | latest |
+| `@opentelemetry/tracing` | 0.24.0 |
+| `@opentelemetry/types` | latest |
+| `@opentelemetry/web-common` | latest |
+| `@opentelemetry/winston-transport` | 0.30.0 |
+| `@opentf/std` | 0.13.0 |
+| `opentok` | latest |
+| `opentok-network-test-js` | 5.1.5 |
+| `opentok-token` | latest |
+| `@opentok/client` | 2.34.2 |
+| `opentracing` | latest |
+| `opentype.js` | latest |
+| `@openui5/sap.f` | 1.149.1 |
+| `@openui5/sap.m` | 1.150.0 |
+| `@openui5/sap.ui.core` | latest |
+| `@openui5/sap.ui.fl` | 1.150.0 |
+| `@openui5/sap.ui.layout` | 1.150.0 |
+| `@openui5/sap.ui.table` | 1.150.0 |
+| `@openui5/sap.ui.unified` | 1.150.0 |
+| `@openui5/themelib_sap_fiori_3` | 1.150.0 |
+| `@openui5/themelib_sap_horizon` | 1.150.0 |
+| `openwhisk` | 3.21.9 |
+| `openzeppelin-solidity` | latest |
+| `@openzeppelin/contract-loader` | 0.6.3 |
+| `@openzeppelin/contracts` | 5.6.1 |
+| `@openzeppelin/defender-base-client` | latest |
+| `@openzeppelin/defender-sdk-base-client` | latest |
+| `@openzeppelin/defender-sdk-deploy-client` | latest |
+| `@openzeppelin/defender-sdk-network-client` | latest |
+| `@openzeppelin/merkle-tree` | latest |
+| `@openzeppelin/platform-deploy-client` | latest |
+| `@openzeppelin/test-helpers` | 0.5.16 |
+| `@openzeppelin/upgrades-core` | 1.46.0 |
+| `operation-retrier` | latest |
+| `opn` | latest |
+| `opn-cli` | 5.0.0 |
+| `opossum` | 10.0.0 |
+| `opossum-prometheus` | 0.6.0 |
+| `oppa` | latest |
+| `opt-cli` | latest |
+| `opt-merger` | 1.1.1 |
+| `opter` | 1.1.0 |
+| `optics-ts` | 2.4.1 |
+| `optimal-select` | 4.0.1 |
+| `optimism` | latest |
+| `optimist` | latest |
+| `optimize-css-assets-webpack-plugin` | 6.0.1 |
+| `optimize-js` | 1.0.3 |
+| `@optimize-lodash/rollup-plugin` | 6.0.0 |
+| `@optimize-lodash/transform` | 4.0.0 |
+| `@optimizely/js-sdk-datafile-manager` | 0.9.5 |
+| `@optimizely/js-sdk-event-processor` | latest |
+| `@optimizely/js-sdk-logging` | 0.3.1 |
+| `@optimizely/js-sdk-utils` | 0.4.0 |
+| `@optimizely/optimizely-sdk` | 6.5.0 |
+| `@optimizely/react-sdk` | latest |
+| `option` | latest |
+| `option-cache` | latest |
+| `option-chain` | latest |
+| `option-t` | latest |
+| `option-validator` | 2.0.6 |
+| `optional` | 0.1.4 |
+| `optional-js` | latest |
+| `optional-require` | 2.1.0 |
+| `optionator` | latest |
+| `options` | latest |
+| `options-defaults` | latest |
+| `optjs` | 3.2.2 |
+| `opts` | 2.0.2 |
+| `opus-recorder` | latest |
+| `opusscript` | 0.1.1 |
+| `or` | 0.2.0 |
+| `@or-sdk/base` | 0.44.3 |
+| `ora` | 9.4.1 |
+| `ora-classic` | 5.4.2 |
+| `oracledb` | latest |
+| `@orama/orama` | 3.1.18 |
+| `orange-orm` | 5.4.1 |
+| `orb-billing` | 6.0.2 |
+| `orbit-camera-controller` | latest |
+| `@orbs-network/ton-access` | latest |
+| `@orca-so/common-sdk` | 0.7.1 |
+| `orchestrator` | 0.3.8 |
+| `@orchidjs/sifter` | 1.1.0 |
+| `@orchidjs/unicode-variants` | 1.1.2 |
+| `ordercloud-javascript-sdk` | 12.0.0 |
+| `ordered-ast-traverse` | 1.1.1 |
+| `ordered-binary` | latest |
+| `ordered-esprima-props` | 1.1.0 |
+| `ordered-read-streams` | latest |
+| `orderedmap` | latest |
+| `ordinal` | 1.0.3 |
+| `org-regex` | 1.0.0 |
+| `organize-imports-cli` | 1.0.2 |
+| `original` | latest |
+| `original-fs` | latest |
+| `original-require` | latest |
+| `original-url` | latest |
+| `@originjs/vite-plugin-commonjs` | 1.0.3 |
+| `@originjs/vite-plugin-federation` | 1.4.1 |
+| `@orpc/client` | 1.14.13 |
+| `@orpc/contract` | latest |
+| `@orpc/interop` | latest |
+| `@orpc/json-schema` | 1.14.8 |
+| `@orpc/openapi` | latest |
+| `@orpc/openapi-client` | 1.14.8 |
+| `@orpc/server` | 1.14.8 |
+| `@orpc/shared` | 1.14.8 |
+| `@orpc/standard-server` | latest |
+| `@orpc/standard-server-aws-lambda` | latest |
+| `@orpc/standard-server-fetch` | latest |
+| `@orpc/standard-server-node` | latest |
+| `@orpc/standard-server-peer` | latest |
+| `@orpc/tanstack-query` | latest |
+| `@orpc/zod` | 1.14.8 |
+| `@orthly/context` | 0.4.0 |
+| `orval` | 8.20.0 |
+| `@orval/angular` | 8.20.0 |
+| `@orval/axios` | 8.20.0 |
+| `@orval/core` | 8.21.0 |
+| `@orval/fetch` | latest |
+| `@orval/hono` | 8.20.0 |
+| `@orval/mcp` | latest |
+| `@orval/mock` | latest |
+| `@orval/msw` | 6.20.0 |
+| `@orval/query` | 8.20.0 |
+| `@orval/swr` | 8.20.0 |
+| `@orval/zod` | 8.20.0 |
+| `@ory/client` | latest |
+| `@ory/client-fetch` | 1.22.63 |
+| `@ory/hydra-client` | 26.2.0 |
+| `@ory/integrations` | 1.3.1 |
+| `@ory/kratos-client` | 26.2.0 |
+| `os` | 0.1.2 |
+| `os-browserify` | latest |
+| `os-family` | 1.1.0 |
+| `os-filter-obj` | latest |
+| `os-homedir` | latest |
+| `os-locale` | latest |
+| `os-name` | latest |
+| `os-paths` | 7.4.0 |
+| `os-shim` | 0.1.3 |
+| `os-tmpdir` | latest |
+| `os-utils` | latest |
+| `@osdk/foundry.geo` | 2.68.0 |
+| `@osdk/shared.net.errors` | 2.12.0 |
+| `@osdk/shared.net.platformapi` | 1.7.0 |
+| `osenv` | latest |
+| `oslllo-potrace` | latest |
+| `oslllo-svg-fixer` | 6.0.1 |
+| `oslllo-svg2` | 5.0.0 |
+| `oslllo-validator` | latest |
+| `@oslojs/asn1` | 1.0.0 |
+| `@oslojs/binary` | 1.0.0 |
+| `@oslojs/crypto` | latest |
+| `@oslojs/encoding` | 1.1.0 |
+| `@oslojs/jwt` | 0.3.0 |
+| `@oslojs/oauth2` | 0.5.0 |
+| `@oslojs/otp` | 1.1.0 |
+| `osls` | latest |
+| `@osmonauts/lcd` | 1.0.3 |
+| `osnap` | latest |
+| `oso-cloud` | 2.6.0 |
+| `ospath` | latest |
+| `osrm-text-instructions` | latest |
+| `osx-release` | latest |
+| `ot-json0` | 1.1.0 |
+| `ot-text-unicode` | latest |
+| `otlp-logger` | latest |
+| `otp` | 2.0.1 |
+| `otp-generator` | latest |
+| `otpauth` | 9.5.1 |
+| `otplib` | 13.4.1 |
+| `@otplib/core` | 13.4.1 |
+| `@otplib/plugin-crypto` | 12.0.1 |
+| `@otplib/plugin-thirty-two` | 12.0.1 |
+| `@otplib/preset-default` | 12.0.1 |
+| `@otplib/preset-v11` | 13.4.1 |
+| `ouch` | 2.0.1 |
+| `oust` | latest |
+| `outdent` | 0.8.0 |
+| `outlayer` | 2.1.1 |
+| `outmatch` | 1.0.0 |
+| `outpipe` | 1.1.1 |
+| `output-file-sync` | 2.0.1 |
+| `@outreach/launchdarkly-js-extension-sdk` | 2.0.0 |
+| `outvariant` | latest |
+| `over` | latest |
+| `overlap-area` | 1.1.0 |
+| `overlay-kit` | 1.9.0 |
+| `overlayscrollbars-react` | 0.5.6 |
+| `overlayscrollbars-vue` | 0.5.10 |
+| `overload-protection` | 1.2.3 |
+| `overmind` | 28.2.1 |
+| `override-require` | 1.1.1 |
+| `@ovhcloud/node-ovh` | 3.0.0 |
+| `@ovhcloud/ods-themes` | 19.7.3 |
+| `@ovhcloud/pulumi-ovh` | latest |
+| `@ovotech/avro-ts` | latest |
+| `@ovotech/ts-compose` | latest |
+| `ow` | 3.1.1 |
+| `ow-lite` | 0.0.2 |
+| `owasp-password-strength-test` | 1.3.0 |
+| `own-keys` | latest |
+| `own-or` | 1.0.0 |
+| `own-or-env` | latest |
+| `ox` | 1.2.0 |
+| `oxc-minify` | 0.141.0 |
+| `@oxc-minify/binding-android-arm64` | latest |
+| `@oxc-minify/binding-darwin-x64` | latest |
+| `@oxc-minify/binding-freebsd-x64` | latest |
+| `@oxc-minify/binding-linux-arm-gnueabihf` | latest |
+| `@oxc-minify/binding-linux-riscv64-gnu` | latest |
+| `@oxc-minify/binding-linux-s390x-gnu` | latest |
+| `@oxc-minify/binding-linux-x64-gnu` | latest |
+| `@oxc-minify/binding-win32-arm64-msvc` | latest |
+| `oxc-parser` | 0.141.0 |
+| `@oxc-parser/binding-freebsd-x64` | 0.141.0 |
+| `@oxc-parser/binding-linux-riscv64-gnu` | 0.141.0 |
+| `@oxc-parser/wasm` | 0.60.0 |
+| `@oxc-project/runtime` | 0.138.0 |
+| `@oxc-project/types` | latest |
+| `oxc-resolver` | 11.24.2 |
+| `@oxc-resolver/binding-darwin-arm64` | latest |
+| `@oxc-resolver/binding-linux-arm64-gnu` | latest |
+| `@oxc-transform/binding-darwin-arm64` | latest |
+| `@oxc-transform/binding-linux-arm-musleabihf` | 0.141.0 |
+| `@oxc-transform/binding-linux-arm64-gnu` | latest |
+| `@oxc-transform/binding-linux-arm64-musl` | latest |
+| `@oxc-transform/binding-linux-x64-gnu` | latest |
+| `@oxc-transform/binding-wasm32-wasi` | latest |
+| `oxc-walker` | latest |
+| `oxide.ts` | 1.1.0 |
+| `@oxlint-tsgolint/linux-arm64` | latest |
+| `@oxlint/linux-x64-musl` | latest |
+| `@oxlint/win32-x64` | latest |
+| `oy-vey` | 0.12.1 |

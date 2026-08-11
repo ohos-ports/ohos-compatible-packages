@@ -1,2178 +1,1871 @@
-# 字母 N 开头的兼容包（2172 个）
+# 字母 N 开头的兼容包（1865 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `n` | latest | ✅ |
-| `n-gram` | 2.0.2 | ✅ |
-| `n-readlines` | latest | ✅ |
-| `n12` | 1.8.149 | ✅ |
-| `@n1ru4l/graphql-live-query` | 0.10.0 | ✅ |
-| `@n1ru4l/json-patch-plus` | 0.2.0 | ✅ |
-| `@n1ru4l/push-pull-async-iterable-iterator` | latest | ✅ |
-| `@n1ru4l/toposort` | 0.0.1 | ✅ |
-| `n3` | 2.1.1 | ✅ |
-| `n4s` | 6.2.1 | ✅ |
-| `n8ao` | 2.0.0 | ✅ |
-| `n8n` | 2.30.5 | ✅ |
-| `n8n-core` | 2.16.1 | ✅ |
-| `n8n-editor-ui` | 2.16.2 | ✅ |
-| `n8n-mcp` | latest | ✅ |
-| `n8n-nodes-base` | latest | ✅ |
-| `n8n-nodes-chatwoot` | 0.1.40 | ✅ |
-| `n8n-nodes-cronlytic` | 0.1.4 | ✅ |
-| `n8n-nodes-elevenlabs` | 0.0.6 | ✅ |
-| `n8n-nodes-evolution-api` | 1.0.4 | ✅ |
-| `n8n-nodes-firecrawl-scraper` | 1.1.7 | ✅ |
-| `n8n-nodes-globals` | 1.1.0 | ✅ |
-| `n8n-nodes-hdw` | 0.9.6 | ✅ |
-| `n8n-nodes-kommo` | 0.0.16 | ✅ |
-| `n8n-nodes-linked-api` | latest | ✅ |
-| `n8n-nodes-mcp` | 0.1.37 | ✅ |
-| `n8n-nodes-mcp-client` | latest | ✅ |
-| `n8n-nodes-n8ntools-uazapi` | latest | ✅ |
-| `n8n-nodes-notificame-hub` | latest | ✅ |
-| `n8n-nodes-pdfkit` | 0.1.2 | ✅ |
-| `n8n-nodes-pipefy` | 0.1.3 | ✅ |
-| `n8n-nodes-powerbi` | 2.3.13 | ✅ |
-| `n8n-nodes-quepasa` | 0.1.85 | ✅ |
-| `n8n-nodes-serpapi` | 0.1.10 | ✅ |
-| `n8n-nodes-thong-zalo-test-trial` | 0.1.182 | ✅ |
-| `n8n-nodes-youtube-transcription` | 1.0.1 | ✅ |
-| `n8n-nodes-zapi` | 0.1.0 | ✅ |
-| `n8n-workflow` | latest | ✅ |
-| `@n8n/ai-workflow-builder` | 1.30.3 | ✅ |
-| `@n8n/api-types` | 1.30.3 | ✅ |
-| `@n8n/backend-common` | 1.30.3 | ✅ |
-| `@n8n/backend-test-utils` | 1.31.3 | ✅ |
-| `@n8n/chat` | 1.29.1 | ✅ |
-| `@n8n/client-oauth2` | 1.12.1 | ✅ |
-| `@n8n/codemirror-lang-sql` | 1.11.0 | ✅ |
-| `@n8n/config` | 2.28.0 | ✅ |
-| `@n8n/constants` | 0.30.0 | ✅ |
-| `@n8n/db` | 1.30.3 | ✅ |
-| `@n8n/decorators` | 1.30.3 | ✅ |
-| `@n8n/di` | latest | ✅ |
-| `@n8n/errors` | latest | ✅ |
-| `@n8n/imap` | latest | ✅ |
-| `@n8n/json-schema-to-zod` | latest | ✅ |
-| `@n8n/localtunnel` | latest | ✅ |
-| `@n8n/n8n-nodes-langchain` | 2.31.3 | ✅ |
-| `@n8n/p-retry` | latest | ✅ |
-| `@n8n/permissions` | 0.67.0 | ✅ |
-| `@n8n/task-runner` | 2.30.3 | ✅ |
-| `@n8n/tournament` | latest | ✅ |
-| `@n8n/typeorm` | 0.4.0 | ✅ |
-| `@n8n/typescript-config` | latest | ✅ |
-| `@n8n/vm2` | 3.9.25 | ✅ |
-| `@n8n_io/ai-assistant-sdk` | latest | ✅ |
-| `@n8n_io/license-sdk` | latest | ✅ |
-| `@n8n_io/riot-tmpl` | latest | ✅ |
-| `@n8tb1t/use-scroll-position` | latest | ✅ |
-| `@nabla/vite-plugin-eslint` | 3.0.1 | ✅ |
-| `naive-ui` | 2.44.1 | ✅ |
-| `najax` | latest | ✅ |
-| `name-all-modules-plugin` | 1.0.1 | ✅ |
-| `name-initials` | latest | ✅ |
-| `named-placeholders` | latest | ✅ |
-| `namespace-emitter` | latest | ✅ |
-| `@namnode/store` | 0.1.0 | ✅ |
-| `namor` | 3.0.3 | ✅ |
-| `nan` | latest | ✅ |
-| `@nangohq/frontend` | 0.71.0 | ✅ |
-| `@nangohq/node` | latest | ✅ |
-| `@nangohq/types` | latest | ✅ |
-| `nano` | latest | ✅ |
-| `nano-base32` | latest | ✅ |
-| `nano-css` | latest | ✅ |
-| `nano-json-stream-parser` | 0.1.2 | ✅ |
-| `nano-memoize` | 3.0.16 | ✅ |
-| `nano-pubsub` | 3.0.0 | ✅ |
-| `nano-seconds` | 1.2.2 | ✅ |
-| `nano-spawn` | latest | ✅ |
-| `nano-staged` | 1.0.2 | ✅ |
-| `nano-time` | 1.0.0 | ✅ |
-| `nanoassert` | 3.1.0 | ✅ |
-| `nanobench` | 3.0.0 | ✅ |
-| `nanobus` | 4.5.0 | ✅ |
-| `nanoclone` | latest | ✅ |
-| `nanocolors` | latest | ✅ |
-| `nanocurrency` | 2.5.0 | ✅ |
-| `nanoevents` | latest | ✅ |
-| `@nanogiants/nestjs-swagger-api-exception-decorator` | 1.7.4 | ✅ |
-| `nanographql` | 2.0.0 | ✅ |
-| `nanohtml` | latest | ✅ |
-| `nanoid` | latest | ✅ |
-| `nanoid-dictionary` | latest | ✅ |
-| `nanolru` | latest | ✅ |
-| `nanomatch` | latest | ✅ |
-| `nanopop` | 2.4.2 | ✅ |
-| `nanoscheduler` | 1.0.3 | ✅ |
-| `nanoscroller` | 0.8.7 | ✅ |
-| `nanoseconds` | latest | ✅ |
-| `nanosocket` | 1.1.0 | ✅ |
-| `nanospinner` | 1.2.2 | ✅ |
-| `nanostores` | 1.4.0 | ✅ |
-| `@nanostores/persistent` | latest | ✅ |
-| `@nanostores/react` | 1.1.0 | ✅ |
-| `nanotar` | 0.3.0 | ✅ |
-| `nanotime` | latest | ✅ |
-| `nanotimer` | 0.3.15 | ✅ |
-| `nanotiming` | 7.3.1 | ✅ |
-| `@naoak/workerize-transferable` | 0.1.0 | ✅ |
-| `napi-build-utils` | latest | ✅ |
-| `napi-macros` | 2.2.2 | ✅ |
-| `napi-postinstall` | latest | ✅ |
-| `@napi-rs/canvas-darwin-arm64` | 1.0.2 | ✅ |
-| `@napi-rs/canvas-linux-arm64-gnu` | 1.0.2 | ✅ |
-| `@napi-rs/cli` | 3.7.3 | ✅ |
-| `@napi-rs/cross-toolchain` | 1.0.3 | ✅ |
-| `@napi-rs/image` | 1.14.0 | ✅ |
-| `@napi-rs/image-linux-x64-musl` | 1.14.0 | ✅ |
-| `@napi-rs/keyring` | 1.3.0 | ✅ |
-| `@napi-rs/keyring-linux-x64-gnu` | 1.3.0 | ✅ |
-| `@napi-rs/lzma` | 1.5.1 | ✅ |
-| `@napi-rs/lzma-linux-arm64-gnu` | 1.5.1 | ✅ |
-| `@napi-rs/lzma-linux-x64-gnu` | 1.5.1 | ✅ |
-| `@napi-rs/lzma-wasm32-wasi` | 1.5.1 | ✅ |
-| `@napi-rs/magic-string` | 0.3.4 | ✅ |
-| `@napi-rs/magic-string-linux-x64-gnu` | 0.3.4 | ✅ |
-| `@napi-rs/magic-string-linux-x64-musl` | 0.3.4 | ✅ |
-| `@napi-rs/nice` | 1.1.1 | ✅ |
-| `@napi-rs/nice-android-arm-eabi` | 1.1.1 | ✅ |
-| `@napi-rs/nice-android-arm64` | 1.1.1 | ✅ |
-| `@napi-rs/nice-darwin-arm64` | latest | ✅ |
-| `@napi-rs/nice-darwin-x64` | 1.1.1 | ✅ |
-| `@napi-rs/nice-freebsd-x64` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-arm-gnueabihf` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-arm64-gnu` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-arm64-musl` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-ppc64-gnu` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-riscv64-gnu` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-s390x-gnu` | latest | ✅ |
-| `@napi-rs/nice-linux-x64-gnu` | 1.1.1 | ✅ |
-| `@napi-rs/nice-linux-x64-musl` | 1.1.1 | ✅ |
-| `@napi-rs/nice-openharmony-arm64` | 1.1.1 | ✅ |
-| `@napi-rs/nice-win32-arm64-msvc` | 1.1.1 | ✅ |
-| `@napi-rs/nice-win32-ia32-msvc` | latest | ✅ |
-| `@napi-rs/nice-win32-x64-msvc` | 1.1.1 | ✅ |
-| `@napi-rs/simple-git` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-android-arm-eabi` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-android-arm64` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-darwin-arm64` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-darwin-x64` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-freebsd-x64` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-linux-arm-gnueabihf` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-linux-arm64-gnu` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-linux-s390x-gnu` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-linux-x64-gnu` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-linux-x64-musl` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-win32-arm64-msvc` | 1.1.0 | ✅ |
-| `@napi-rs/simple-git-win32-x64-msvc` | 1.1.0 | ✅ |
-| `@napi-rs/snappy-android-arm-eabi` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-android-arm64` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-darwin-arm64` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-darwin-x64` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-freebsd-x64` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-linux-arm-gnueabihf` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-linux-arm64-gnu` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-linux-arm64-musl` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-linux-x64-gnu` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-linux-x64-musl` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-win32-arm64-msvc` | 7.3.3 | ✅ |
-| `@napi-rs/snappy-win32-ia32-msvc` | latest | ✅ |
-| `@napi-rs/tar` | 1.1.1 | ✅ |
-| `@napi-rs/tar-darwin-arm64` | 1.1.0 | ✅ |
-| `@napi-rs/tar-linux-arm64-gnu` | 1.1.1 | ✅ |
-| `@napi-rs/tar-linux-x64-gnu` | 1.1.1 | ✅ |
-| `@napi-rs/tar-linux-x64-musl` | 1.1.1 | ✅ |
-| `@napi-rs/tar-win32-x64-msvc` | 1.1.1 | ✅ |
-| `@napi-rs/triples` | 2.1.13 | ✅ |
-| `@napi-rs/wasm-runtime` | latest | ✅ |
-| `@napi-rs/wasm-tools` | 1.0.1 | ✅ |
-| `@napi-rs/wasm-tools-darwin-arm64` | 1.0.1 | ✅ |
-| `@napi-rs/wasm-tools-linux-arm64-gnu` | 1.0.1 | ✅ |
-| `@napi-rs/wasm-tools-linux-x64-gnu` | 1.0.1 | ✅ |
-| `@napi-rs/wasm-tools-linux-x64-musl` | latest | ✅ |
-| `napi-wasm` | latest | ✅ |
-| `narou` | latest | ✅ |
-| `nash` | 3.0.0 | ✅ |
-| `native-abort-controller` | latest | ✅ |
-| `native-base` | 3.4.28 | ✅ |
-| `native-dns` | 0.7.0 | ✅ |
-| `native-dns-cache` | 0.0.2 | ✅ |
-| `native-dns-packet` | 0.1.1 | ✅ |
-| `native-duplexpair` | latest | ✅ |
-| `native-fetch` | 4.0.2 | ✅ |
-| `native-file-system-adapter` | 3.0.1 | ✅ |
-| `@native-html/css-processor` | latest | ✅ |
-| `@native-html/plugins-core` | 1.3.0 | ✅ |
-| `@native-html/table-plugin` | 5.3.1 | ✅ |
-| `@native-html/transient-render-engine` | latest | ✅ |
-| `native-machine-id` | 0.3.11 | ✅ |
-| `native-or-bluebird` | latest | ✅ |
-| `native-promise-only` | latest | ✅ |
-| `native-request` | 1.1.2 | ✅ |
-| `native-run` | 2.0.3 | ✅ |
-| `@native-to-anchor/buffer-layout` | 0.1.0 | ✅ |
-| `native-url` | 0.3.4 | ✅ |
-| `natives` | latest | ✅ |
-| `nativescript` | 9.0.6 | ✅ |
-| `@nativescript/core` | 8.9.2 | ✅ |
-| `nativewind` | latest | ✅ |
-| `nats` | latest | ✅ |
-| `@nats-io/jetstream` | latest | ✅ |
-| `@nats-io/kv` | 3.4.0 | ✅ |
-| `@nats-io/nats-core` | 3.4.0 | ✅ |
-| `@nats-io/nkeys` | 2.0.3 | ✅ |
-| `@nats-io/nuid` | 3.0.0 | ✅ |
-| `@nats-io/transport-node` | 3.4.0 | ✅ |
-| `natsort` | latest | ✅ |
-| `natural` | 8.1.1 | ✅ |
-| `natural-compare` | 1.4.0 | ✅ |
-| `natural-compare-lite` | latest | ✅ |
-| `natural-orderby` | latest | ✅ |
-| `@naturalcycles/nodejs-lib` | 15.119.0 | ✅ |
-| `@nautical-commerce/graphql-schema` | 4.3.0 | ✅ |
-| `nave` | 3.5.6 | ✅ |
-| `navigation-api-types` | 0.6.1 | ✅ |
-| `navigator.locks` | latest | ✅ |
-| `navigator.sendbeacon` | 0.0.20 | ✅ |
-| `navigo` | 8.11.1 | ✅ |
-| `@navikt/aksel-icons` | latest | ✅ |
-| `@naxodev/gonx` | 4.1.0 | ✅ |
-| `nc-lib-gui-daily` | 0.257.0-pr-8513-20241011-1916 | ✅ |
-| `ncjsm` | 4.3.2 | ✅ |
-| `ncname` | 3.0.0 | ✅ |
-| `nco` | latest | ✅ |
-| `nconf` | 0.13.0 | ✅ |
-| `nconf-yaml` | 1.0.2 | ✅ |
-| `@ncstate/sat-popover` | 16.0.0 | ✅ |
-| `ndarray` | latest | ✅ |
-| `ndarray-blas-level1` | latest | ✅ |
-| `ndarray-cholesky-factorization` | latest | ✅ |
-| `ndarray-crout-decomposition` | latest | ✅ |
-| `ndarray-determinant` | latest | ✅ |
-| `ndarray-diagonal` | latest | ✅ |
-| `ndarray-extract-contour` | 1.0.1 | ✅ |
-| `ndarray-fill` | 1.0.2 | ✅ |
-| `ndarray-gradient` | latest | ✅ |
-| `ndarray-inv` | latest | ✅ |
-| `ndarray-lanczos` | latest | ✅ |
-| `ndarray-linear-interpolate` | latest | ✅ |
-| `ndarray-ops` | latest | ✅ |
-| `ndarray-pack` | latest | ✅ |
-| `ndarray-pixels` | 5.0.1 | ✅ |
-| `ndarray-scratch` | latest | ✅ |
-| `ndarray-sort` | latest | ✅ |
-| `@ndelangen/get-tarball` | 3.0.9 | ✅ |
-| `@ndhoule/clone` | 1.0.0 | ✅ |
-| `@ndhoule/defaults` | 2.0.1 | ✅ |
-| `@ndhoule/drop` | 2.0.0 | ✅ |
-| `@ndhoule/each` | 2.0.1 | ✅ |
-| `@ndhoule/every` | 2.0.1 | ✅ |
-| `@ndhoule/extend` | 2.0.0 | ✅ |
-| `@ndhoule/foldl` | 2.0.1 | ✅ |
-| `@ndhoule/includes` | 2.0.1 | ✅ |
-| `@ndhoule/keys` | 2.0.0 | ✅ |
-| `@ndhoule/map` | 2.0.1 | ✅ |
-| `@ndhoule/pick` | 2.0.0 | ✅ |
-| `@ndhoule/rest` | 2.0.0 | ✅ |
-| `ndir` | 0.1.5 | ✅ |
-| `ndjson` | 2.0.0 | ✅ |
-| `ndjson-readablestream` | latest | ✅ |
-| `near-abi` | latest | ✅ |
-| `near-api-js` | 7.2.0 | ✅ |
-| `near-hd-key` | 1.2.1 | ✅ |
-| `@near-js/accounts` | latest | ✅ |
-| `@near-js/crypto` | 2.5.1 | ✅ |
-| `@near-js/keystores` | 2.5.1 | ✅ |
-| `@near-js/keystores-browser` | 2.5.1 | ✅ |
-| `@near-js/keystores-node` | latest | ✅ |
-| `@near-js/providers` | 2.5.1 | ✅ |
-| `@near-js/signers` | 2.5.1 | ✅ |
-| `@near-js/transactions` | 2.5.1 | ✅ |
-| `@near-js/types` | latest | ✅ |
-| `@near-js/utils` | 2.5.1 | ✅ |
-| `@near-js/wallet-account` | latest | ✅ |
-| `near-seed-phrase` | latest | ✅ |
-| `@near-wallet-selector/core` | 10.1.4 | ✅ |
-| `nearby-sort` | 1.1.1 | ✅ |
-| `nearest-color` | 0.4.4 | ✅ |
-| `nearest-periodic-value` | latest | ✅ |
-| `@nearform/heap-profiler` | latest | ✅ |
-| `nearley` | latest | ✅ |
-| `neat-csv` | 7.0.0 | ✅ |
-| `neatequal` | 1.0.0 | ✅ |
-| `nebula.gl` | 1.0.4 | ✅ |
-| `@nebula.gl/edit-modes` | latest | ✅ |
-| `@nebula.gl/layers` | 1.0.4 | ✅ |
-| `@nebula.js/stardust` | 7.1.1 | ✅ |
-| `@nebular/auth` | 17.0.0 | ✅ |
-| `@nebular/eva-icons` | 17.0.0 | ✅ |
-| `@nebular/theme` | 17.0.0 | ✅ |
-| `nedb` | latest | ✅ |
-| `needle` | latest | ✅ |
-| `negotiator` | latest | ✅ |
-| `neo-async` | latest | ✅ |
-| `neo-blessed` | 0.2.0 | ✅ |
-| `neo.mjs` | 13.0.0 | ✅ |
-| `neo4j-driver` | 6.2.0 | ✅ |
-| `neo4j-driver-bolt-connection` | 6.2.0 | ✅ |
-| `neo4j-driver-core` | 6.2.0 | ✅ |
-| `@neo4j-ndl/base` | 4.15.0 | ✅ |
-| `@neo4j-ndl/react` | latest | ✅ |
-| `@neo4j-nvl/layout-workers` | 1.2.0 | ✅ |
-| `@neo4j/cypher-builder` | latest | ✅ |
-| `@neo4j/graphql` | latest | ✅ |
-| `@neoconfetti/react` | 1.0.0 | ✅ |
-| `@neoconfetti/svelte` | 2.2.2 | ✅ |
-| `neoip` | 3.1.0 | ✅ |
-| `@neon-rs/load` | 0.2.6 | ✅ |
-| `neonctl` | 2.30.1 | ✅ |
-| `@neondatabase/api-client` | 2.7.3 | ✅ |
-| `@neondatabase/serverless` | 1.1.0 | ✅ |
-| `neostandard` | 0.13.0 | ✅ |
-| `neotraverse` | latest | ✅ |
-| `neovim` | 5.4.0 | ✅ |
-| `@nerdwallet/apollo-cache-policies` | 3.3.3 | ✅ |
-| `nerf-dart` | latest | ✅ |
-| `@neshca/cache-handler` | 1.9.0 | ✅ |
-| `@neshca/json-replacer-reviver` | 1.1.3 | ✅ |
-| `nesity-types` | latest | ✅ |
-| `nessy` | 6.0.1 | ✅ |
-| `nest` | 0.1.6 | ✅ |
-| `nest-aws-sdk` | 3.1.0 | ✅ |
-| `nest-commander` | latest | ✅ |
-| `nest-commander-testing` | 3.5.1 | ✅ |
-| `nest-keycloak-connect` | latest | ✅ |
-| `nest-knexjs` | 0.0.34 | ✅ |
-| `@nest-lab/fastify-multer` | 1.3.0 | ✅ |
-| `@nest-lab/throttler-storage-redis` | latest | ✅ |
-| `nest-raven` | latest | ✅ |
-| `nest-router` | 1.0.9 | ✅ |
-| `nest-typed-config` | 2.10.1 | ✅ |
-| `nest-winston` | 1.10.2 | ✅ |
-| `@nest-zod/z` | 2.0.0 | ✅ |
-| `nested-error-stacks` | latest | ✅ |
-| `nested-object-assign` | 1.0.4 | ✅ |
-| `nested-object-diff` | 1.1.0 | ✅ |
-| `nested-property` | 4.0.0 | ✅ |
-| `@nestia/fetcher` | 12.0.0 | ✅ |
-| `nestjs-asyncapi` | 2.0.1 | ✅ |
-| `nestjs-axios-retry` | 1.0.7 | ✅ |
-| `nestjs-cls` | 6.2.1 | ✅ |
-| `@nestjs-cls/transactional` | 3.2.1 | ✅ |
-| `@nestjs-cls/transactional-adapter-prisma` | 1.3.5 | ✅ |
-| `@nestjs-cognito/auth` | 2.5.1 | ✅ |
-| `@nestjs-cognito/core` | 2.4.1 | ✅ |
-| `nestjs-console` | latest | ✅ |
-| `nestjs-ddtrace` | 6.0.0 | ✅ |
-| `nestjs-dynamoose` | 0.6.0 | ✅ |
-| `nestjs-form-data` | latest | ✅ |
-| `nestjs-google-pubsub-microservice` | 11.1.0 | ✅ |
-| `nestjs-graceful-shutdown` | latest | ✅ |
-| `nestjs-graphql-connection` | 1.1.1 | ✅ |
-| `nestjs-http-promise` | latest | ✅ |
-| `nestjs-i18n` | 10.8.5 | ✅ |
-| `nestjs-kysely` | 3.1.2 | ✅ |
-| `@nestjs-modules/ioredis` | 2.2.1 | ✅ |
-| `@nestjs-modules/mailer` | 2.3.7 | ✅ |
-| `nestjs-opensearch` | 1.4.1 | ✅ |
-| `nestjs-otel` | 8.1.0 | ✅ |
-| `nestjs-paginate` | latest | ✅ |
-| `nestjs-pino` | 4.6.1 | ✅ |
-| `@nestjs-plus/discovery` | 2.0.2 | ✅ |
-| `nestjs-prisma` | latest | ✅ |
-| `nestjs-real-ip` | latest | ✅ |
-| `nestjs-redis` | 1.3.3 | ✅ |
-| `nestjs-request-context` | latest | ✅ |
-| `nestjs-resilience` | 3.1.2 | ✅ |
-| `nestjs-s3` | 3.0.1 | ✅ |
-| `nestjs-seeder` | 0.3.2 | ✅ |
-| `nestjs-slack` | 2.0.0 | ✅ |
-| `nestjs-spelunker` | latest | ✅ |
-| `nestjs-telegraf` | 2.9.1 | ✅ |
-| `nestjs-temporal` | 2.1.0 | ✅ |
-| `nestjs-throttler-storage-redis` | 0.5.1 | ✅ |
-| `nestjs-twilio` | 4.4.0 | ✅ |
-| `nestjs-typeorm-paginate` | 4.1.0 | ✅ |
-| `nestjs-zod` | 5.4.0 | ✅ |
-| `@nestjs/apollo` | 13.4.2 | ✅ |
-| `@nestjs/axios` | latest | ✅ |
-| `@nestjs/bull` | latest | ✅ |
-| `@nestjs/bull-shared` | 11.0.4 | ✅ |
-| `@nestjs/bullmq` | latest | ✅ |
-| `@nestjs/cache-manager` | 3.1.3 | ✅ |
-| `@nestjs/class-transformer` | 0.4.0 | ✅ |
-| `@nestjs/class-validator` | latest | ✅ |
-| `@nestjs/cli` | latest | ✅ |
-| `@nestjs/common` | 11.1.28 | ✅ |
-| `@nestjs/config` | latest | ✅ |
-| `@nestjs/core` | latest | ✅ |
-| `@nestjs/cqrs` | 11.0.3 | ✅ |
-| `@nestjs/devtools-integration` | latest | ✅ |
-| `@nestjs/elasticsearch` | latest | ✅ |
-| `@nestjs/event-emitter` | 3.1.0 | ✅ |
-| `@nestjs/graphql` | 13.4.2 | ✅ |
-| `@nestjs/jwt` | latest | ✅ |
-| `@nestjs/mapped-types` | latest | ✅ |
-| `@nestjs/mercurius` | 13.4.2 | ✅ |
-| `@nestjs/microservices` | 11.1.27 | ✅ |
-| `@nestjs/mongoose` | 11.0.4 | ✅ |
-| `@nestjs/passport` | 11.0.5 | ✅ |
-| `@nestjs/platform-express` | latest | ✅ |
-| `@nestjs/platform-fastify` | latest | ✅ |
-| `@nestjs/platform-socket.io` | 11.1.27 | ✅ |
-| `@nestjs/platform-ws` | 11.1.28 | ✅ |
-| `@nestjs/schedule` | 6.1.3 | ✅ |
-| `@nestjs/schematics` | latest | ✅ |
-| `@nestjs/sequelize` | 11.0.1 | ✅ |
-| `@nestjs/serve-static` | latest | ✅ |
-| `@nestjs/swagger` | 11.4.6 | ✅ |
-| `@nestjs/terminus` | 11.1.1 | ✅ |
-| `@nestjs/testing` | latest | ✅ |
-| `@nestjs/throttler` | 6.5.0 | ✅ |
-| `@nestjs/typeorm` | 11.0.3 | ✅ |
-| `@nestjs/websockets` | 11.1.27 | ✅ |
-| `@nestjsx/crud` | 5.0.0-alpha.3 | ✅ |
-| `@nestjsx/crud-request` | latest | ✅ |
-| `@nestjsx/crud-typeorm` | 5.0.0-alpha.3 | ✅ |
-| `@nestjsx/util` | latest | ✅ |
-| `@nestlab/google-recaptcha` | 3.11.2 | ✅ |
-| `net` | 1.0.2 | ✅ |
-| `net-browserify` | 0.2.4 | ✅ |
-| `net-snmp` | 3.26.3 | ✅ |
-| `@netflix/nerror` | 1.1.3 | ✅ |
-| `netlify` | 26.2.0 | ✅ |
-| `netlify-cli` | 27.0.1 | ✅ |
-| `netlify-headers-parser` | 7.1.4 | ✅ |
-| `netlify-identity-widget` | 2.0.3 | ✅ |
-| `netlify-onegraph-internal` | 0.10.1 | ✅ |
-| `netlify-plugin-cache` | 1.0.3 | ✅ |
-| `netlify-plugin-cypress` | 2.2.1 | ✅ |
-| `netlify-redirect-parser` | 14.4.0 | ✅ |
-| `netlify-redirector` | 0.5.0 | ✅ |
-| `@netlify/agent-runner-cli` | 1.143.1 | ✅ |
-| `@netlify/ai` | latest | ✅ |
-| `@netlify/api` | 15.0.1 | ✅ |
-| `@netlify/blobs` | 10.7.9 | ✅ |
-| `@netlify/build` | 36.2.1 | ✅ |
-| `@netlify/build-info` | 11.0.0 | ✅ |
-| `@netlify/cache` | latest | ✅ |
-| `@netlify/cache-utils` | 7.0.0 | ✅ |
-| `@netlify/config` | latest | ✅ |
-| `@netlify/content-engine` | 1.9.1 | ✅ |
-| `@netlify/content-engine-graphiql-explorer` | 1.1.0 | ✅ |
-| `@netlify/dev` | latest | ✅ |
-| `@netlify/dev-utils` | 4.4.6 | ✅ |
-| `@netlify/edge-bundler` | 15.0.4 | ✅ |
-| `@netlify/edge-functions` | 3.0.8 | ✅ |
-| `@netlify/edge-functions-bootstrap` | 3.2.0 | ✅ |
-| `@netlify/esbuild` | 0.14.39-1 | ✅ |
-| `@netlify/esbuild-linux-64` | 0.14.39-1 | ✅ |
-| `@netlify/framework-info` | 10.0.5 | ✅ |
-| `@netlify/functions` | 5.3.0 | ✅ |
-| `@netlify/functions-utils` | 7.0.3 | ✅ |
-| `@netlify/git-utils` | 7.0.0 | ✅ |
-| `@netlify/headers` | latest | ✅ |
-| `@netlify/headers-parser` | 10.0.0 | ✅ |
-| `@netlify/images` | latest | ✅ |
-| `@netlify/integrations` | latest | ✅ |
-| `@netlify/ipx` | 1.4.6 | ✅ |
-| `@netlify/local-functions-proxy` | 2.0.3 | ✅ |
-| `@netlify/local-functions-proxy-darwin-arm64` | 1.1.1 | ✅ |
-| `@netlify/local-functions-proxy-freebsd-x64` | 1.1.1 | ✅ |
-| `@netlify/local-functions-proxy-linux-arm` | 1.1.1 | ✅ |
-| `@netlify/local-functions-proxy-linux-arm64` | 1.1.1 | ✅ |
-| `@netlify/local-functions-proxy-linux-ppc64` | 1.1.1 | ✅ |
-| `@netlify/local-functions-proxy-linux-x64` | 1.1.1 | ✅ |
-| `@netlify/local-functions-proxy-openbsd-x64` | 1.1.1 | ✅ |
-| `@netlify/netlify-design-tokens` | latest | ✅ |
-| `@netlify/node-cookies` | 0.1.0 | ✅ |
-| `@netlify/open-api` | 2.57.0 | ✅ |
-| `@netlify/opentelemetry-utils` | 3.0.0 | ✅ |
-| `@netlify/otel` | latest | ✅ |
-| `@netlify/plugin-lighthouse` | latest | ✅ |
-| `@netlify/plugin-nextjs` | 5.15.12 | ✅ |
-| `@netlify/plugins-list` | 6.81.8 | ✅ |
-| `@netlify/redirect-parser` | 16.0.0 | ✅ |
-| `@netlify/redirects` | latest | ✅ |
-| `@netlify/run-utils` | 7.0.0 | ✅ |
-| `@netlify/runtime` | latest | ✅ |
-| `@netlify/runtime-utils` | latest | ✅ |
-| `@netlify/sdk` | 5.0.4 | ✅ |
-| `@netlify/sdk--extension-api-client` | latest | ✅ |
-| `@netlify/sdk--ui-core` | latest | ✅ |
-| `@netlify/sdk--ui-functions` | latest | ✅ |
-| `@netlify/sdk--ui-react` | latest | ✅ |
-| `@netlify/serverless-functions-api` | 2.17.2 | ✅ |
-| `@netlify/static` | latest | ✅ |
-| `@netlify/tailwind-config` | latest | ✅ |
-| `@netlify/types` | 2.8.0 | ✅ |
-| `@netlify/ui` | 0.0.23 | ✅ |
-| `@netlify/vite-plugin` | latest | ✅ |
-| `@netlify/zip-it-and-ship-it` | 15.2.0 | ✅ |
-| `netmask` | latest | ✅ |
-| `netrc` | 0.1.4 | ✅ |
-| `netrc-parser` | 3.1.6 | ✅ |
-| `network-information-types` | latest | ✅ |
-| `network-interfaces` | latest | ✅ |
-| `@neuralegion/cypress-har-generator` | 5.17.1 | ✅ |
-| `neverthrow` | 8.2.0 | ✅ |
-| `@nevware21/ts-async` | 0.6.1 | ✅ |
-| `@nevware21/ts-utils` | 0.15.0 | ✅ |
-| `new-array` | 1.0.0 | ✅ |
-| `new-date` | 1.0.3 | ✅ |
-| `new-find-package-json` | 2.0.0 | ✅ |
-| `new-from` | 0.0.3 | ✅ |
-| `new-github-issue-url` | latest | ✅ |
-| `new-github-release-url` | 2.0.0 | ✅ |
-| `new-url-loader` | latest | ✅ |
-| `@newdash/newdash` | 5.23.1 | ✅ |
-| `@newhighsco/storybook-addon-svgr` | 4.0.0 | ✅ |
-| `newline` | 0.0.3 | ✅ |
-| `newman` | 6.2.2 | ✅ |
-| `newman-reporter-allure` | 3.10.2 | ✅ |
-| `newman-reporter-html` | 1.0.5 | ✅ |
-| `newman-reporter-htmlextra` | 1.23.1 | ✅ |
-| `newman-reporter-json-summary` | 1.0.14 | ✅ |
-| `newman-reporter-junitfull` | latest | ✅ |
-| `newman-reporter-slackmsg` | 1.3.2 | ✅ |
-| `newman-reporter-xunit` | 2.4.4 | ✅ |
-| `newrelic` | 14.1.2 | ✅ |
-| `newrelic-react-native-agent` | 1.8.7 | ✅ |
-| `@newrelic/apollo-server-plugin` | 8.0.0 | ✅ |
-| `@newrelic/aws-sdk` | latest | ✅ |
-| `@newrelic/browser-agent` | 1.318.0 | ✅ |
-| `@newrelic/fn-inspect` | 5.1.0 | ✅ |
-| `@newrelic/koa` | latest | ✅ |
-| `@newrelic/native-metrics` | 13.1.0 | ✅ |
-| `@newrelic/next` | latest | ✅ |
-| `@newrelic/pino-enricher` | 1.1.1 | ✅ |
-| `@newrelic/publish-sourcemap` | 5.1.4 | ✅ |
-| `@newrelic/ritm` | 7.2.0 | ✅ |
-| `@newrelic/security-agent` | 3.0.4 | ✅ |
-| `@newrelic/superagent` | latest | ✅ |
-| `@newrelic/telemetry-sdk` | 0.6.0 | ✅ |
-| `@newrelic/winston-enricher` | 4.0.1 | ✅ |
-| `@newskit-render/core` | 4.67.0 | ✅ |
-| `newton-raphson-method` | latest | ✅ |
-| `newtype-ts` | latest | ✅ |
-| `nexe` | 5.0.0-beta.4 | ✅ |
-| `nexmo` | 2.9.1 | ✅ |
-| `next-absolute-url` | 1.2.2 | ✅ |
-| `next-applause` | 2.2.4 | ✅ |
-| `next-auth` | 4.24.15 | ✅ |
-| `@next-auth/prisma-adapter` | 1.0.7 | ✅ |
-| `next-axiom` | latest | ✅ |
-| `next-build-id` | 3.0.0 | ✅ |
-| `next-client-cookies` | latest | ✅ |
-| `next-cloudinary` | 6.17.5 | ✅ |
-| `next-compose-plugins` | 2.2.1 | ✅ |
-| `next-connect` | latest | ✅ |
-| `next-contentlayer` | 0.3.4 | ✅ |
-| `next-contentlayer2` | 0.5.8 | ✅ |
-| `next-cookies` | latest | ✅ |
-| `next-drupal` | 2.0.1 | ✅ |
-| `next-firebase-auth-edge` | 1.12.0 | ✅ |
-| `next-fonts` | 1.5.1 | ✅ |
-| `next-global-css` | 1.3.1 | ✅ |
-| `next-http-proxy-middleware` | 1.2.8 | ✅ |
-| `next-i18n-router` | 5.5.8 | ✅ |
-| `next-i18next` | latest | ✅ |
-| `next-images` | 1.8.5 | ✅ |
-| `next-international` | latest | ✅ |
-| `next-intl` | 4.13.4 | ✅ |
-| `next-intlayer` | 8.12.4 | ✅ |
-| `next-line` | latest | ✅ |
-| `next-localization` | latest | ✅ |
-| `next-logger` | 5.0.2 | ✅ |
-| `next-mdx-remote` | 6.0.0 | ✅ |
-| `next-mdx-remote-client` | 2.1.11 | ✅ |
-| `next-navigation-guard` | latest | ✅ |
-| `next-nprogress-bar` | 2.4.7 | ✅ |
-| `next-optimized-images` | 2.6.2 | ✅ |
-| `next-path` | latest | ✅ |
-| `next-plausible` | 4.0.0 | ✅ |
-| `next-plugin-svgr` | 1.1.12 | ✅ |
-| `next-power-of-two` | latest | ✅ |
-| `next-pwa` | 5.6.0 | ✅ |
-| `next-qrcode` | latest | ✅ |
-| `next-query-params` | latest | ✅ |
-| `next-recaptcha-v3` | 1.5.3 | ✅ |
-| `next-redux-wrapper` | 8.1.0 | ✅ |
-| `next-remove-imports` | 1.0.13 | ✅ |
-| `next-router-mock` | 1.0.5 | ✅ |
-| `next-routes` | 1.4.2 | ✅ |
-| `next-rspack` | latest | ✅ |
-| `next-runtime-env` | 3.3.0 | ✅ |
-| `next-safe` | 3.5.0 | ✅ |
-| `next-safe-action` | 8.5.5 | ✅ |
-| `@next-safe-action/adapter-react-hook-form` | 2.1.0 | ✅ |
-| `@next-safe/middleware` | 0.10.0 | ✅ |
-| `next-sanity` | 13.1.6 | ✅ |
-| `next-sanity-image` | 6.2.0 | ✅ |
-| `next-secure-headers` | latest | ✅ |
-| `next-seo` | latest | ✅ |
-| `next-server` | 9.0.5 | ✅ |
-| `next-share` | latest | ✅ |
-| `next-sitemap` | latest | ✅ |
-| `next-superjson-plugin` | 0.6.3 | ✅ |
-| `next-swagger-doc` | latest | ✅ |
-| `next-test-api-route-handler` | latest | ✅ |
-| `next-themes` | 0.4.6 | ✅ |
-| `next-tick` | latest | ✅ |
-| `next-translate` | 3.2.0 | ✅ |
-| `next-translate-plugin` | latest | ✅ |
-| `next-transpile-modules` | latest | ✅ |
-| `next-unused` | latest | ✅ |
-| `next-urql` | 5.0.2 | ✅ |
-| `next-usequerystate` | latest | ✅ |
-| `next-useragent` | 2.8.0 | ✅ |
-| `next-video` | 2.8.1 | ✅ |
-| `next-videos` | 1.4.1 | ✅ |
-| `next-view-transitions` | latest | ✅ |
-| `next-with-apollo` | 5.3.0 | ✅ |
-| `next-with-less` | latest | ✅ |
-| `next-yak` | 9.6.0 | ✅ |
-| `@next/bundle-analyzer` | latest | ✅ |
-| `@next/codemod` | latest | ✅ |
-| `@next/env` | latest | ✅ |
-| `@next/eslint-plugin-next` | latest | ✅ |
-| `@next/font` | 14.2.15 | ✅ |
-| `@next/mdx` | latest | ✅ |
-| `@next/polyfill-module` | 16.2.10 | ✅ |
-| `@next/polyfill-nomodule` | 16.2.10 | ✅ |
-| `@next/react-dev-overlay` | 14.1.4 | ✅ |
-| `@next/react-refresh-utils` | 16.2.10 | ✅ |
-| `@next/swc-android-arm-eabi` | 13.2.4 | ✅ |
-| `@next/swc-android-arm64` | 13.2.4 | ✅ |
-| `@next/swc-darwin-arm64` | 16.2.10 | ✅ |
-| `@next/swc-darwin-x64` | 16.2.10 | ✅ |
-| `@next/swc-freebsd-x64` | 13.2.4 | ✅ |
-| `@next/swc-linux-arm-gnueabihf` | 13.2.4 | ✅ |
-| `@next/swc-linux-arm64-gnu` | 16.2.10 | ✅ |
-| `@next/swc-linux-arm64-musl` | 16.2.10 | ✅ |
-| `@next/swc-linux-x64-gnu` | 16.2.10 | ✅ |
-| `@next/swc-linux-x64-musl` | 16.2.11 | ✅ |
-| `@next/swc-wasm-nodejs` | 16.2.11 | ✅ |
-| `@next/swc-win32-arm64-msvc` | 16.2.10 | ✅ |
-| `@next/swc-win32-x64-msvc` | 16.2.10 | ✅ |
-| `@next/third-parties` | 16.2.10 | ✅ |
-| `nextafter` | latest | ✅ |
-| `@nextcloud/auth` | 2.6.0 | ✅ |
-| `@nextcloud/axios` | 2.6.0 | ✅ |
-| `@nextcloud/browser-storage` | 0.5.0 | ✅ |
-| `@nextcloud/browserslist-config` | 3.1.2 | ✅ |
-| `@nextcloud/capabilities` | 1.2.1 | ✅ |
-| `@nextcloud/dialogs` | 7.4.1 | ✅ |
-| `@nextcloud/eslint-config` | 9.0.1 | ✅ |
-| `@nextcloud/event-bus` | 3.3.3 | ✅ |
-| `@nextcloud/files` | 4.0.0 | ✅ |
-| `@nextcloud/initial-state` | latest | ✅ |
-| `@nextcloud/l10n` | 3.4.1 | ✅ |
-| `@nextcloud/logger` | 3.0.3 | ✅ |
-| `@nextcloud/paths` | 3.1.0 | ✅ |
-| `@nextcloud/router` | 3.1.0 | ✅ |
-| `@nextcloud/sharing` | 0.4.0 | ✅ |
-| `@nextcloud/stylelint-config` | 3.2.2 | ✅ |
-| `@nextcloud/typings` | 1.10.0 | ✅ |
-| `nextgen-events` | 1.5.3 | ✅ |
-| `@nextjournal/lang-clojure` | 1.0.0 | ✅ |
-| `@nextjournal/lezer-clojure` | latest | ✅ |
-| `nextjs-bundle-analysis` | latest | ✅ |
-| `nextjs-cors` | 2.2.1 | ✅ |
-| `nextjs-google-analytics` | 2.3.7 | ✅ |
-| `nextjs-progressbar` | latest | ✅ |
-| `nextjs-routes` | 2.2.5 | ✅ |
-| `nextjs-toploader` | 3.9.17 | ✅ |
-| `@nextnextools/x-ray-core` | 0.3.5 | ✅ |
-| `@nextnextools/x-ray-ui` | 3.3.3 | ✅ |
-| `nextra` | 4.6.1 | ✅ |
-| `nextra-theme-docs` | 4.6.1 | ✅ |
-| `@nextui-org/accordion` | latest | ✅ |
-| `@nextui-org/alert` | latest | ✅ |
-| `@nextui-org/aria-utils` | latest | ✅ |
-| `@nextui-org/avatar` | latest | ✅ |
-| `@nextui-org/badge` | latest | ✅ |
-| `@nextui-org/breadcrumbs` | 2.2.6 | ✅ |
-| `@nextui-org/button` | 2.2.9 | ✅ |
-| `@nextui-org/calendar` | 2.2.9 | ✅ |
-| `@nextui-org/card` | latest | ✅ |
-| `@nextui-org/checkbox` | latest | ✅ |
-| `@nextui-org/chip` | latest | ✅ |
-| `@nextui-org/code` | latest | ✅ |
-| `@nextui-org/date-input` | 2.3.8 | ✅ |
-| `@nextui-org/date-picker` | 2.3.9 | ✅ |
-| `@nextui-org/divider` | 2.2.5 | ✅ |
-| `@nextui-org/dom-animation` | latest | ✅ |
-| `@nextui-org/drawer` | latest | ✅ |
-| `@nextui-org/dropdown` | 2.3.9 | ✅ |
-| `@nextui-org/form` | latest | ✅ |
-| `@nextui-org/framer-utils` | 2.1.6 | ✅ |
-| `@nextui-org/image` | 2.2.5 | ✅ |
-| `@nextui-org/input` | 2.4.8 | ✅ |
-| `@nextui-org/input-otp` | 2.1.8 | ✅ |
-| `@nextui-org/kbd` | latest | ✅ |
-| `@nextui-org/link` | latest | ✅ |
-| `@nextui-org/listbox` | latest | ✅ |
-| `@nextui-org/menu` | 2.2.9 | ✅ |
-| `@nextui-org/modal` | latest | ✅ |
-| `@nextui-org/navbar` | latest | ✅ |
-| `@nextui-org/pagination` | latest | ✅ |
-| `@nextui-org/popover` | 2.3.9 | ✅ |
-| `@nextui-org/progress` | 2.2.6 | ✅ |
-| `@nextui-org/radio` | latest | ✅ |
-| `@nextui-org/react` | 2.6.11 | ✅ |
-| `@nextui-org/react-rsc-utils` | latest | ✅ |
-| `@nextui-org/react-utils` | 2.1.3 | ✅ |
-| `@nextui-org/ripple` | 2.2.7 | ✅ |
-| `@nextui-org/scroll-shadow` | 2.3.5 | ✅ |
-| `@nextui-org/select` | latest | ✅ |
-| `@nextui-org/shared-icons` | latest | ✅ |
-| `@nextui-org/shared-utils` | 2.1.2 | ✅ |
-| `@nextui-org/skeleton` | 2.2.5 | ✅ |
-| `@nextui-org/slider` | 2.4.7 | ✅ |
-| `@nextui-org/snippet` | 2.2.10 | ✅ |
-| `@nextui-org/spacer` | 2.2.6 | ✅ |
-| `@nextui-org/spinner` | 2.2.6 | ✅ |
-| `@nextui-org/switch` | latest | ✅ |
-| `@nextui-org/system` | latest | ✅ |
-| `@nextui-org/system-rsc` | latest | ✅ |
-| `@nextui-org/table` | 2.2.8 | ✅ |
-| `@nextui-org/tabs` | 2.2.7 | ✅ |
-| `@nextui-org/theme` | latest | ✅ |
-| `@nextui-org/tooltip` | 2.2.7 | ✅ |
-| `@nextui-org/use-aria-accordion` | latest | ✅ |
-| `@nextui-org/use-aria-button` | 2.2.4 | ✅ |
-| `@nextui-org/use-aria-link` | 2.2.5 | ✅ |
-| `@nextui-org/use-aria-menu` | 2.2.2 | ✅ |
-| `@nextui-org/use-aria-modal-overlay` | latest | ✅ |
-| `@nextui-org/use-aria-multiselect` | latest | ✅ |
-| `@nextui-org/use-aria-toggle-button` | latest | ✅ |
-| `@nextui-org/use-callback-ref` | latest | ✅ |
-| `@nextui-org/use-clipboard` | latest | ✅ |
-| `@nextui-org/use-data-scroll-overflow` | latest | ✅ |
-| `@nextui-org/use-disclosure` | 2.2.2 | ✅ |
-| `@nextui-org/use-draggable` | 2.1.2 | ✅ |
-| `@nextui-org/use-image` | latest | ✅ |
-| `@nextui-org/use-intersection-observer` | 2.2.2 | ✅ |
-| `@nextui-org/use-is-mobile` | 2.2.2 | ✅ |
-| `@nextui-org/use-is-mounted` | latest | ✅ |
-| `@nextui-org/use-measure` | latest | ✅ |
-| `@nextui-org/use-pagination` | latest | ✅ |
-| `@nextui-org/use-safe-layout-effect` | latest | ✅ |
-| `@nextui-org/use-scroll-position` | latest | ✅ |
-| `@nextui-org/use-update-effect` | 2.1.1 | ✅ |
-| `@nextui-org/user` | latest | ✅ |
-| `@nexucis/fuzzy` | 0.5.1 | ✅ |
-| `@nexucis/kvsearch` | 0.9.1 | ✅ |
-| `nexus` | 1.3.0 | ✅ |
-| `nexus-rpc` | 0.0.2 | ✅ |
-| `@neynar/nodejs-sdk` | 3.177.0 | ✅ |
-| `nft.storage` | 7.2.0 | ✅ |
-| `ng-annotate` | 1.2.2 | ✅ |
-| `ng-annotate-loader` | latest | ✅ |
-| `ng-annotate-patched` | 1.15.0 | ✅ |
-| `ng-apexcharts` | 2.4.0 | ✅ |
-| `@ng-apimock/core` | 3.12.0 | ✅ |
-| `ng-as` | latest | ✅ |
-| `ng-block-ui` | latest | ✅ |
-| `@ng-bootstrap/ng-bootstrap` | 21.0.0 | ✅ |
-| `ng-bullet` | 1.0.3 | ✅ |
-| `ng-chartist` | 10.0.0 | ✅ |
-| `ng-circle-progress` | latest | ✅ |
-| `ng-click-outside` | 9.0.1 | ✅ |
-| `ng-click-outside2` | 20.0.0 | ✅ |
-| `ng-dependencies` | 0.8.1 | ✅ |
-| `ng-dialog` | 1.4.0 | ✅ |
-| `ng-dynamic-component` | latest | ✅ |
-| `ng-extract-i18n-merge` | latest | ✅ |
-| `ng-file-upload` | 12.2.13 | ✅ |
-| `ng-gallery` | latest | ✅ |
-| `ng-http-loader` | 20.0.0 | ✅ |
-| `@ng-icons/core` | latest | ✅ |
-| `@ng-icons/heroicons` | 34.0.0 | ✅ |
-| `@ng-icons/lucide` | 34.0.0 | ✅ |
-| `ng-idle` | latest | ✅ |
-| `@ng-idle/core` | 16.0.0 | ✅ |
-| `@ng-idle/keepalive` | 16.0.0 | ✅ |
-| `ng-img-crop-npm` | 0.3.2 | ✅ |
-| `ng-in-viewport` | latest | ✅ |
-| `ng-infinite-scroll` | latest | ✅ |
-| `ng-inline-svg` | 13.1.2 | ✅ |
-| `ng-inline-svg-2` | 20.0.2 | ✅ |
-| `ng-lazyload-image` | latest | ✅ |
-| `ng-lint-staged` | 12.0.4 | ✅ |
-| `@ng-matero/extensions` | latest | ✅ |
-| `ng-mocks` | latest | ✅ |
-| `ng-morph` | 5.0.1 | ✅ |
-| `ng-multiselect-dropdown` | 1.0.0 | ✅ |
-| `ng-openapi-gen` | 1.0.5 | ✅ |
-| `ng-otp-input` | latest | ✅ |
-| `ng-packagr` | 22.0.1 | ✅ |
-| `ng-pick-datetime` | 7.0.0 | ✅ |
-| `ng-qrcode` | latest | ✅ |
-| `ng-recaptcha` | 13.2.1 | ✅ |
-| `ng-recaptcha-2` | latest | ✅ |
-| `ng-redux` | 4.4.5 | ✅ |
-| `ng-rollbar` | 2.4.2 | ✅ |
-| `@ng-select/ng-option-highlight` | latest | ✅ |
-| `@ng-select/ng-select` | 23.4.0 | ✅ |
-| `ng-swagger-gen` | 2.3.1 | ✅ |
-| `ng-table` | 3.0.1 | ✅ |
-| `ng-table-virtual-scroll` | 1.6.1 | ✅ |
-| `ng-tags-input` | latest | ✅ |
-| `ng-toast` | 2.0.0 | ✅ |
-| `@ng-web-apis/common` | 5.3.0 | ✅ |
-| `@ng-web-apis/intersection-observer` | 5.3.0 | ✅ |
-| `@ng-web-apis/mutation-observer` | 5.3.0 | ✅ |
-| `@ng-web-apis/resize-observer` | 5.3.0 | ✅ |
-| `ng-zorro-antd` | latest | ✅ |
-| `ng2-charts` | latest | ✅ |
-| `ng2-ckeditor` | 1.3.7 | ✅ |
-| `ng2-completer` | 9.0.1 | ✅ |
-| `ng2-cookies` | 1.0.12 | ✅ |
-| `ng2-currency-mask` | latest | ✅ |
-| `ng2-date-picker` | 21.0.1 | ✅ |
-| `ng2-dragula` | 6.0.0 | ✅ |
-| `ng2-file-upload` | latest | ✅ |
-| `ng2-material-dropdown` | latest | ✅ |
-| `ng2-nouislider` | latest | ✅ |
-| `ng2-pdf-viewer` | 10.4.0 | ✅ |
-| `ng2-pdfjs-viewer` | latest | ✅ |
-| `ng2-search-filter` | 0.5.1 | ✅ |
-| `ng2-smartworks` | 1.0.81 | ✅ |
-| `ng2-tooltip-directive` | 2.10.3 | ✅ |
-| `@ngbracket/ngx-layout` | latest | ✅ |
-| `ngclipboard` | 2.0.0 | ✅ |
-| `ngcomponent` | 4.1.0 | ✅ |
-| `ngeohash` | 0.6.4 | ✅ |
-| `nginx` | 1.1.0 | ✅ |
-| `nginx-conf` | 2.1.0 | ✅ |
-| `ngmap` | 1.18.5 | ✅ |
-| `@ngneat/cashew` | 5.3.0 | ✅ |
-| `@ngneat/content-loader` | 7.0.0 | ✅ |
-| `@ngneat/elf` | latest | ✅ |
-| `@ngneat/elf-cli-ng` | 1.0.0 | ✅ |
-| `@ngneat/elf-devtools` | latest | ✅ |
-| `@ngneat/elf-entities` | latest | ✅ |
-| `@ngneat/elf-pagination` | 1.1.0 | ✅ |
-| `@ngneat/elf-persist-state` | latest | ✅ |
-| `@ngneat/elf-requests` | 1.9.2 | ✅ |
-| `@ngneat/falso` | latest | ✅ |
-| `@ngneat/helipopper` | 13.1.2 | ✅ |
-| `@ngneat/input-mask` | latest | ✅ |
-| `@ngneat/overview` | latest | ✅ |
-| `@ngneat/reactive-forms` | 5.0.2 | ✅ |
-| `@ngneat/spectator` | 22.1.0 | ✅ |
-| `@ngneat/svg-icon` | 8.0.0 | ✅ |
-| `@ngneat/transloco` | latest | ✅ |
-| `@ngneat/transloco-utils` | latest | ✅ |
-| `@ngneat/until-destroy` | 10.0.0 | ✅ |
-| `ngraminator` | 3.0.2 | ✅ |
-| `ngraph.events` | 1.4.0 | ✅ |
-| `ngraph.forcelayout` | latest | ✅ |
-| `ngraph.graph` | 20.1.2 | ✅ |
-| `ngraph.merge` | latest | ✅ |
-| `ngraph.random` | 1.2.0 | ✅ |
-| `@ngraveio/bc-ur` | 1.1.13 | ✅ |
-| `ngrok` | 5.0.0-beta.2 | ✅ |
-| `@ngrok/ngrok` | 1.7.0 | ✅ |
-| `@ngrok/ngrok-darwin-universal` | 1.7.0 | ✅ |
-| `@ngrok/ngrok-linux-x64-gnu` | 1.7.0 | ✅ |
-| `@ngrok/ngrok-linux-x64-musl` | 1.7.0 | ✅ |
-| `@ngrok/ngrok-win32-x64-msvc` | 1.7.0 | ✅ |
-| `ngrx-immer` | 4.1.1 | ✅ |
-| `ngrx-store-freeze` | latest | ✅ |
-| `ngrx-store-localstorage` | 20.1.0 | ✅ |
-| `ngrx-store-logger` | 0.2.4 | ✅ |
-| `@ngrx/component` | 21.1.1 | ✅ |
-| `@ngrx/component-store` | 21.1.1 | ✅ |
-| `@ngrx/data` | latest | ✅ |
-| `@ngrx/effects` | 21.1.1 | ✅ |
-| `@ngrx/entity` | 21.1.1 | ✅ |
-| `@ngrx/eslint-plugin` | 21.1.1 | ✅ |
-| `@ngrx/operators` | 21.1.1 | ✅ |
-| `@ngrx/router-store` | latest | ✅ |
-| `@ngrx/schematics` | 21.1.1 | ✅ |
-| `@ngrx/signals` | latest | ✅ |
-| `@ngrx/store` | 21.1.1 | ✅ |
-| `@ngrx/store-devtools` | 21.1.1 | ✅ |
-| `ngstorage` | 0.3.11 | ✅ |
-| `ngtemplate-loader` | latest | ✅ |
-| `@ngtools/json-schema` | latest | ✅ |
-| `@ngtools/webpack` | latest | ✅ |
-| `@ngu/carousel` | 20.0.1 | ✅ |
-| `@nguniversal/builders` | 16.2.0 | ✅ |
-| `@nguniversal/common` | 16.2.0 | ✅ |
-| `@nguniversal/express-engine` | 16.2.0 | ✅ |
-| `ngVue` | 2.2.1 | ✅ |
-| `ngx-autosize` | latest | ✅ |
-| `ngx-avatars` | 1.10.2 | ✅ |
-| `ngx-barcode6` | latest | ✅ |
-| `ngx-bootstrap` | latest | ✅ |
-| `ngx-build-plus` | 20.0.0 | ✅ |
-| `ngx-captcha` | latest | ✅ |
-| `ngx-chips` | latest | ✅ |
-| `ngx-clipboard` | 16.0.0 | ✅ |
-| `ngx-color` | latest | ✅ |
-| `ngx-color-picker` | 20.1.1 | ✅ |
-| `ngx-colors` | 3.6.0 | ✅ |
-| `ngx-cookie` | latest | ✅ |
-| `ngx-cookie-service` | latest | ✅ |
-| `ngx-cookieconsent` | 8.0.0 | ✅ |
-| `ngx-countdown` | latest | ✅ |
-| `ngx-countup` | 21.0.0 | ✅ |
-| `ngx-csv` | 0.3.2 | ✅ |
-| `ngx-currency` | 19.0.0 | ✅ |
-| `ngx-daterangepicker-material` | 6.0.4 | ✅ |
-| `ngx-deploy-npm` | 9.2.1 | ✅ |
-| `ngx-device-detector` | 12.0.0 | ✅ |
-| `ngx-doc-viewer` | latest | ✅ |
-| `ngx-drag-drop` | 22.0.0 | ✅ |
-| `ngx-drag-scroll` | 21.0.0 | ✅ |
-| `ngx-drag-to-select` | 5.0.1 | ✅ |
-| `ngx-dropzone` | latest | ✅ |
-| `ngx-dropzone-wrapper` | 17.0.0 | ✅ |
-| `ngx-echarts` | 22.0.0 | ✅ |
-| `ngx-editor` | 18.0.0 | ✅ |
-| `ngx-ellipsis` | 5.0.4 | ✅ |
-| `@ngx-env/builder` | latest | ✅ |
-| `ngx-extended-pdf-viewer` | 28.1.0 | ✅ |
-| `ngx-file-drop` | latest | ✅ |
-| `ngx-filesaver` | 21.0.0 | ✅ |
-| `ngx-filesize` | 3.0.7 | ✅ |
-| `ngx-filter-pipe` | 3.0.1 | ✅ |
-| `ngx-float-ui` | 21.0.1 | ✅ |
-| `@ngx-formly/bootstrap` | 7.1.0 | ✅ |
-| `@ngx-formly/core` | 7.1.0 | ✅ |
-| `@ngx-formly/material` | 7.1.0 | ✅ |
-| `@ngx-formly/schematics` | 7.1.0 | ✅ |
-| `ngx-gauge` | 13.3.1 | ✅ |
-| `ngx-google-analytics` | 14.0.1 | ✅ |
-| `ngx-highlightjs` | 14.0.1 | ✅ |
-| `ngx-i18nsupport` | 0.17.1 | ✅ |
-| `ngx-i18nsupport-lib` | 1.10.2 | ✅ |
-| `ngx-image-compress` | latest | ✅ |
-| `ngx-image-cropper` | 9.1.6 | ✅ |
-| `ngx-image-zoom` | 3.0.0 | ✅ |
-| `ngx-img-cropper` | 14.0.1 | ✅ |
-| `ngx-indexed-db` | 22.0.0 | ✅ |
-| `ngx-infinite-scroll` | 22.0.0 | ✅ |
-| `ngx-intl-tel-input` | latest | ✅ |
-| `ngx-joyride` | 2.5.0 | ✅ |
-| `ngx-json-viewer` | latest | ✅ |
-| `ngx-lightbox` | 3.0.0 | ✅ |
-| `ngx-loading` | 17.0.0 | ✅ |
-| `@ngx-loading-bar/core` | latest | ✅ |
-| `@ngx-loading-bar/http-client` | latest | ✅ |
-| `@ngx-loading-bar/router` | latest | ✅ |
-| `ngx-logger` | latest | ✅ |
-| `ngx-lottie` | 22.0.0 | ✅ |
-| `ngx-mapbox-gl` | 14.0.0 | ✅ |
-| `ngx-markdown` | 22.0.0 | ✅ |
-| `ngx-mask` | latest | ✅ |
-| `ngx-masonry` | 14.0.1 | ✅ |
-| `ngx-mat-select-search` | 9.0.0 | ✅ |
-| `ngx-mat-timepicker` | 21.0.1 | ✅ |
-| `ngx-material-timepicker` | 13.1.1 | ✅ |
-| `ngx-matomo-client` | latest | ✅ |
-| `ngx-moment` | 6.0.2 | ✅ |
-| `ngx-monaco-editor` | 12.0.0 | ✅ |
-| `ngx-monaco-editor-v2` | 22.0.4 | ✅ |
-| `ngx-order-pipe` | 3.0.0 | ✅ |
-| `ngx-owl-carousel-o` | 22.0.0 | ✅ |
-| `ngx-page-scroll-core` | 17.0.0 | ✅ |
-| `ngx-pagination` | 6.0.3 | ✅ |
-| `ngx-papaparse` | 8.0.0 | ✅ |
-| `ngx-perfect-scrollbar` | 10.1.1 | ✅ |
-| `ngx-permissions` | 19.0.0 | ✅ |
-| `ngx-pipes` | latest | ✅ |
-| `ngx-popperjs` | 17.0.1 | ✅ |
-| `ngx-print` | latest | ✅ |
-| `ngx-progressbar` | latest | ✅ |
-| `@ngx-pwa/local-storage` | 22.0.0 | ✅ |
-| `ngx-quicklink` | latest | ✅ |
-| `ngx-quill` | 31.0.1 | ✅ |
-| `ngx-scrollbar` | latest | ✅ |
-| `ngx-sharebuttons` | 17.0.0 | ✅ |
-| `ngx-skeleton-loader` | 13.0.0 | ✅ |
-| `ngx-slick-carousel` | 20.0.0 | ✅ |
-| `ngx-slider-v2` | 17.0.0 | ✅ |
-| `ngx-socket-io` | 4.11.0 | ✅ |
-| `ngx-sonner` | 3.1.0 | ✅ |
-| `ngx-spinner` | 21.1.0 | ✅ |
-| `ngx-sse-client` | 21.0.0 | ✅ |
-| `ngx-stripe` | 21.8.0 | ✅ |
-| `ngx-summernote` | 1.0.0 | ✅ |
-| `ngx-swiper-wrapper` | 10.0.0 | ✅ |
-| `ngx-timeago` | 4.1.0 | ✅ |
-| `ngx-tippy-wrapper` | 6.3.0 | ✅ |
-| `ngx-tiptap` | 14.0.1 | ✅ |
-| `ngx-toastr` | 20.0.5 | ✅ |
-| `ngx-translate-messageformat-compiler` | 7.3.0 | ✅ |
-| `ngx-translate-multi-http-loader` | 20.0.0 | ✅ |
-| `@ngx-translate/core` | 18.0.0 | ✅ |
-| `@ngx-translate/http-loader` | 18.0.0 | ✅ |
-| `ngx-trim-directive` | 3.0.1 | ✅ |
-| `ngx-turnstile` | 1.0.0 | ✅ |
-| `ngx-ui-loader` | latest | ✅ |
-| `ngx-ui-switch` | latest | ✅ |
-| `ngx-ui-tour-core` | 17.0.0 | ✅ |
-| `ngx-uploader` | 17.0.1 | ✅ |
-| `ngx-webcam` | 0.4.1 | ✅ |
-| `ngx-webstorage` | latest | ✅ |
-| `ngx-webstorage-service` | 5.0.0 | ✅ |
-| `ngx-window-token` | 7.0.0 | ✅ |
-| `@ngxs-labs/dispatch-decorator` | 5.0.0 | ✅ |
-| `@ngxs-labs/select-snapshot` | 5.0.0 | ✅ |
-| `ngxs-reset-plugin` | 4.0.0 | ✅ |
-| `@ngxs/devtools-plugin` | 22.0.0 | ✅ |
-| `@ngxs/form-plugin` | latest | ✅ |
-| `@ngxs/logger-plugin` | 22.0.0 | ✅ |
-| `@ngxs/router-plugin` | latest | ✅ |
-| `@ngxs/storage-plugin` | 22.0.0 | ✅ |
-| `@ngxs/store` | 22.0.0 | ✅ |
-| `ngxtension` | latest | ✅ |
-| `nhsuk-frontend` | latest | ✅ |
-| `nib` | 1.2.0 | ✅ |
-| `nibs` | 2.3.0 | ✅ |
-| `nice-color-palettes` | latest | ✅ |
-| `nice-grpc` | 2.1.16 | ✅ |
-| `nice-grpc-client-middleware-deadline` | 2.0.19 | ✅ |
-| `nice-grpc-client-middleware-retry` | 3.1.15 | ✅ |
-| `nice-grpc-common` | 2.0.3 | ✅ |
-| `nice-grpc-error-details` | 0.2.14 | ✅ |
-| `nice-grpc-opentelemetry` | 0.1.22 | ✅ |
-| `nice-grpc-server-health` | 2.0.19 | ✅ |
-| `nice-grpc-server-reflection` | 3.0.5 | ✅ |
-| `nice-grpc-web` | 3.3.10 | ✅ |
-| `nice-napi` | 1.0.2 | ✅ |
-| `nice-try` | latest | ✅ |
-| `@nicky-lenaers/ngx-scroll-to` | 14.0.0 | ✅ |
-| `@nicolo-ribaudo/chokidar-2` | 2.1.8-no-fsevents.3 | ✅ |
-| `@nicolo-ribaudo/eslint-scope-5-internals` | latest | ✅ |
-| `@nicolo-ribaudo/semver-v6` | latest | ✅ |
-| `nigel` | latest | ✅ |
-| `nightwatch` | 3.16.0 | ✅ |
-| `nightwatch-axe-verbose` | latest | ✅ |
-| `@nightwatch/chai` | latest | ✅ |
-| `@nightwatch/html-reporter-template` | 0.3.0 | ✅ |
-| `@nightwatch/nightwatch-inspector` | latest | ✅ |
-| `@niieani/scaffold-config-constants` | 1.0.3 | ✅ |
-| `nimma` | 0.7.2 | ✅ |
-| `@ninetailed/experience.js` | 7.24.3 | ✅ |
-| `@ninetailed/experience.js-plugin-analytics` | 7.24.3 | ✅ |
-| `@ninetailed/experience.js-shared` | 7.24.3 | ✅ |
-| `@ninetailed/experience.js-utils` | 7.25.0 | ✅ |
-| `@ninetailed/experience.js-utils-contentful` | 7.25.0 | ✅ |
-| `ninja-keys` | 1.2.2 | ✅ |
-| `nipplejs` | latest | ✅ |
-| `nise` | latest | ✅ |
-| `nitro-cloudflare-dev` | 0.2.2 | ✅ |
-| `nitro-nightly` | latest | ✅ |
-| `nitropack` | 2.13.4 | ✅ |
-| `@nitrots/nitro-renderer` | 1.6.6 | ✅ |
-| `@nivo/annotations` | 0.99.0 | ✅ |
-| `@nivo/arcs` | latest | ✅ |
-| `@nivo/axes` | 0.99.0 | ✅ |
-| `@nivo/bar` | latest | ✅ |
-| `@nivo/bump` | 0.99.0 | ✅ |
-| `@nivo/calendar` | latest | ✅ |
-| `@nivo/canvas` | 0.99.0 | ✅ |
-| `@nivo/circle-packing` | 0.99.0 | ✅ |
-| `@nivo/colors` | 0.99.0 | ✅ |
-| `@nivo/core` | 0.99.0 | ✅ |
-| `@nivo/funnel` | latest | ✅ |
-| `@nivo/geo` | 0.99.0 | ✅ |
-| `@nivo/heatmap` | 0.99.0 | ✅ |
-| `@nivo/legends` | 0.99.0 | ✅ |
-| `@nivo/line` | latest | ✅ |
-| `@nivo/pie` | latest | ✅ |
-| `@nivo/polar-axes` | latest | ✅ |
-| `@nivo/radar` | latest | ✅ |
-| `@nivo/radial-bar` | latest | ✅ |
-| `@nivo/recompose` | 0.86.0 | ✅ |
-| `@nivo/sankey` | latest | ✅ |
-| `@nivo/scales` | 0.99.0 | ✅ |
-| `@nivo/scatterplot` | 0.99.0 | ✅ |
-| `@nivo/stream` | 0.99.0 | ✅ |
-| `@nivo/sunburst` | latest | ✅ |
-| `@nivo/text` | 0.99.0 | ✅ |
-| `@nivo/theming` | 0.99.0 | ✅ |
-| `@nivo/tooltip` | 0.99.0 | ✅ |
-| `@nivo/tree` | 0.99.0 | ✅ |
-| `@nivo/treemap` | latest | ✅ |
-| `@nivo/voronoi` | 0.99.0 | ✅ |
-| `nix-clap` | 1.3.13 | ✅ |
-| `njre` | latest | ✅ |
-| `njwt` | latest | ✅ |
-| `nkeys.js` | latest | ✅ |
-| `@nktkas/hyperliquid` | 0.33.1 | ✅ |
-| `@nkzw/create-context-hook` | 1.1.0 | ✅ |
-| `nlcst-affix-emoticon-modifier` | 3.0.0 | ✅ |
-| `nlcst-emoji-modifier` | 6.0.2 | ✅ |
-| `nlcst-emoticon-modifier` | 3.0.1 | ✅ |
-| `nlcst-is-literal` | 3.0.0 | ✅ |
-| `nlcst-normalize` | latest | ✅ |
-| `nlcst-search` | latest | ✅ |
-| `nlcst-to-string` | 4.0.0 | ✅ |
-| `nlf` | 2.1.1 | ✅ |
-| `@nlpjs/builtin-duckling` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/builtin-microsoft` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/core` | latest | ✅ |
-| `@nlpjs/core-loader` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/emoji` | 4.26.1 | ✅ |
-| `@nlpjs/evaluator` | 4.26.1 | ✅ |
-| `@nlpjs/lang-all` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ar` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-bn` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ca` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-cs` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-da` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-de` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-el` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-en` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-en-min` | latest | ✅ |
-| `@nlpjs/lang-es` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-eu` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-fa` | 4.26.1 | ✅ |
-| `@nlpjs/lang-fi` | 4.26.1 | ✅ |
-| `@nlpjs/lang-fr` | 4.26.1 | ✅ |
-| `@nlpjs/lang-ga` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-gl` | 4.26.1 | ✅ |
-| `@nlpjs/lang-hi` | 4.26.1 | ✅ |
-| `@nlpjs/lang-hu` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-hy` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-id` | 4.26.1 | ✅ |
-| `@nlpjs/lang-it` | 4.26.1 | ✅ |
-| `@nlpjs/lang-ja` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ko` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-lt` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ms` | 4.26.1 | ✅ |
-| `@nlpjs/lang-ne` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-nl` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-no` | 4.26.1 | ✅ |
-| `@nlpjs/lang-pl` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-pt` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ro` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ru` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-sl` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-sr` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-sv` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-ta` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/lang-th` | 4.26.1 | ✅ |
-| `@nlpjs/lang-tl` | 4.26.1 | ✅ |
-| `@nlpjs/lang-uk` | 4.26.1 | ✅ |
-| `@nlpjs/lang-zh` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/language` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/language-min` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/ner` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/neural` | latest | ✅ |
-| `@nlpjs/nlg` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/nlp` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/nlu` | latest | ✅ |
-| `@nlpjs/request` | 5.0.0-alpha.5 | ✅ |
-| `@nlpjs/sentiment` | 4.26.1 | ✅ |
-| `@nlpjs/similarity` | latest | ✅ |
-| `@nlpjs/slot` | 4.26.1 | ✅ |
-| `@nlpjs/xtables` | 4.25.0 | ✅ |
-| `nmtree` | latest | ✅ |
-| `no-case` | latest | ✅ |
-| `no-cliches` | latest | ✅ |
-| `no-profanity` | 1.5.1 | ✅ |
-| `no-proxy` | 1.0.3 | ✅ |
-| `no-scroll` | 2.1.1 | ✅ |
-| `noble-bls12-381` | latest | ✅ |
-| `@noble/bls12-381` | 1.4.0 | ✅ |
-| `@noble/ciphers` | 2.2.0 | ✅ |
-| `@noble/curves` | 2.2.0 | ✅ |
-| `@noble/ed25519` | 3.1.0 | ✅ |
-| `@noble/hashes` | 2.2.0 | ✅ |
-| `@noble/secp256k1` | 3.1.0 | ✅ |
-| `nocache` | latest | ✅ |
-| `nock` | 14.0.16 | ✅ |
-| `nocodb-sdk-daily` | latest | ✅ |
-| `node` | latest | ✅ |
-| `node-2fa` | latest | ✅ |
-| `node-7z` | latest | ✅ |
-| `node-abi` | latest | ✅ |
-| `node-abort-controller` | 3.1.1 | ✅ |
-| `node-addon-api` | latest | ✅ |
-| `node-adm` | 0.9.1 | ✅ |
-| `node-alias` | 1.0.4 | ✅ |
-| `node-api-headers` | 1.9.0 | ✅ |
-| `node-api-version` | 0.2.1 | ✅ |
-| `node-apk-parser` | 0.2.3 | ✅ |
-| `node-appwrite` | 26.2.0 | ✅ |
-| `node-archiver` | 0.3.0 | ✅ |
-| `node-ask` | 1.0.1 | ✅ |
-| `node-avo-inspector` | latest | ✅ |
-| `node-beanstalk` | 1.6.8 | ✅ |
-| `node-bin-setup` | latest | ✅ |
-| `node-bitmap` | latest | ✅ |
-| `node-bourbon` | 4.2.8 | ✅ |
-| `node-cache` | 5.1.2 | ✅ |
-| `node-calls-python` | 1.12.0 | ✅ |
-| `node-cleanup` | 2.1.2 | ✅ |
-| `node-cmd` | latest | ✅ |
-| `node-color-log` | latest | ✅ |
-| `node-credstasher` | latest | ✅ |
-| `node-cron` | 4.6.0 | ✅ |
-| `node-csv` | 0.1.2 | ✅ |
-| `node-datachannel` | latest | ✅ |
-| `node-datetime` | 2.1.2 | ✅ |
-| `node-dev` | 8.0.0 | ✅ |
-| `node-device-detector` | latest | ✅ |
-| `node-diff3` | latest | ✅ |
-| `node-dijkstra` | latest | ✅ |
-| `node-dir` | latest | ✅ |
-| `node-docker-api` | 1.1.22 | ✅ |
-| `node-dogstatsd` | latest | ✅ |
-| `node-domexception` | 2.0.2 | ✅ |
-| `node-downloader-helper` | latest | ✅ |
-| `node-elm-compiler` | 5.0.6 | ✅ |
-| `node-email-reply-parser` | 0.1.4 | ✅ |
-| `node-email-verifier` | latest | ✅ |
-| `node-emoji` | 2.2.0 | ✅ |
-| `node-ensure` | 0.0.0 | ✅ |
-| `node-env-file` | 0.1.8 | ✅ |
-| `node-env-run` | 4.0.2 | ✅ |
-| `node-env-type` | latest | ✅ |
-| `node-environment-flags` | latest | ✅ |
-| `node-esapi` | 0.0.1 | ✅ |
-| `node-eta` | 0.9.0 | ✅ |
-| `node-eval` | 2.0.0 | ✅ |
-| `node-excel-export` | 1.4.4 | ✅ |
-| `node-exceptions` | latest | ✅ |
-| `node-expat` | 2.4.1 | ✅ |
-| `node-fetch` | latest | ✅ |
-| `node-fetch-cache` | 5.1.0 | ✅ |
-| `node-fetch-commonjs` | 3.3.2 | ✅ |
-| `node-fetch-h2` | latest | ✅ |
-| `node-fetch-native` | latest | ✅ |
-| `node-fetch-native-with-agent` | latest | ✅ |
-| `node-fetch-npm` | 2.0.4 | ✅ |
-| `node-fetch-retry` | latest | ✅ |
-| `node-filter-async` | 3.0.0 | ✅ |
-| `node-fingerprint` | latest | ✅ |
-| `node-forge` | latest | ✅ |
-| `node-fs` | 0.1.7 | ✅ |
-| `node-fzf` | 0.14.0 | ✅ |
-| `node-gcm` | 1.1.4 | ✅ |
-| `node-geocoder` | 4.4.1 | ✅ |
-| `node-getopt` | latest | ✅ |
-| `node-gettext` | latest | ✅ |
-| `node-git-hooks` | latest | ✅ |
-| `node-gtts` | 2.0.2 | ✅ |
-| `node-gyp` | latest | ✅ |
-| `node-gyp-build` | latest | ✅ |
-| `node-gyp-build-optional-packages` | latest | ✅ |
-| `node-gzip` | latest | ✅ |
-| `node-hex` | latest | ✅ |
-| `node-homedir` | latest | ✅ |
-| `node-hook` | 1.0.0 | ✅ |
-| `node-html-better-parser` | 1.5.8 | ✅ |
-| `node-html-markdown` | latest | ✅ |
-| `node-html-parser` | latest | ✅ |
-| `node-htmldiff` | 0.9.4 | ✅ |
-| `node-http-proxy-json` | 0.1.9 | ✅ |
-| `node-http2` | 4.0.1 | ✅ |
-| `node-ical` | 0.26.1 | ✅ |
-| `node-id3` | latest | ✅ |
-| `node-idevice` | latest | ✅ |
-| `node-imap` | latest | ✅ |
-| `node-import-ts` | 1.0.8 | ✅ |
-| `node-inspect-extracted` | 3.3.2 | ✅ |
-| `node-int64` | 0.4.0 | ✅ |
-| `node-interval-tree` | 2.1.2 | ✅ |
-| `node-ipc` | 11.1.0 | ✅ |
-| `@node-ipc/js-queue` | latest | ✅ |
-| `node-ipinfo` | 4.4.0 | ✅ |
-| `node-irr` | 2.0.5 | ✅ |
-| `node-jose` | 2.2.0 | ✅ |
-| `node-jq` | 6.3.1 | ✅ |
-| `node-json-db` | latest | ✅ |
-| `node-json2html` | 3.3.3 | ✅ |
-| `@node-kit/extra.fs` | 3.3.1 | ✅ |
-| `@node-kit/lerna-workspace-root` | 3.3.1 | ✅ |
-| `@node-kit/pnpm-workspace-root` | 3.3.1 | ✅ |
-| `@node-kit/yarn-workspace-root` | 3.3.1 | ✅ |
-| `node-libcurl` | latest | ✅ |
-| `node-libs-browser` | latest | ✅ |
-| `node-libs-browser-okam` | latest | ✅ |
-| `node-libs-react-native` | latest | ✅ |
-| `node-loader` | latest | ✅ |
-| `node-localstorage` | 3.0.5 | ✅ |
-| `node-loggly-bulk` | 4.0.2 | ✅ |
-| `node-lzw` | 0.3.1 | ✅ |
-| `node-machine-id` | latest | ✅ |
-| `node-mailjet` | 6.0.11 | ✅ |
-| `node-match-path` | 0.6.3 | ✅ |
-| `node-minify` | 3.6.0 | ✅ |
-| `@node-minify/core` | 10.5.0 | ✅ |
-| `@node-minify/terser` | 10.5.0 | ✅ |
-| `@node-minify/utils` | 10.5.0 | ✅ |
-| `node-mock-http` | latest | ✅ |
-| `node-mocks-http` | 1.17.2 | ✅ |
-| `node-modules-path` | 1.0.2 | ✅ |
-| `node-modules-regexp` | latest | ✅ |
-| `node-nats-streaming` | 0.3.2 | ✅ |
-| `node-network-devtools` | 1.0.30 | ✅ |
-| `node-ninja` | 1.0.2 | ✅ |
-| `node-nlp` | 4.27.0 | ✅ |
-| `node-noop` | latest | ✅ |
-| `node-notifier` | 10.0.1 | ✅ |
-| `@node-oauth/formats` | latest | ✅ |
-| `@node-oauth/oauth2-server` | latest | ✅ |
-| `node-oauth1` | 1.3.0 | ✅ |
-| `node-object-hash` | 3.1.1 | ✅ |
-| `node-opcua` | 2.175.6 | ✅ |
-| `node-opcua-address-space` | 2.175.2 | ✅ |
-| `node-opcua-address-space-base` | latest | ✅ |
-| `node-opcua-address-space-for-conformance-testing` | 2.175.2 | ✅ |
-| `node-opcua-aggregates` | 2.175.2 | ✅ |
-| `node-opcua-alarm-condition` | 2.175.2 | ✅ |
-| `node-opcua-assert` | latest | ✅ |
-| `node-opcua-basic-types` | latest | ✅ |
-| `node-opcua-binary-stream` | latest | ✅ |
-| `node-opcua-buffer-utils` | latest | ✅ |
-| `node-opcua-certificate-manager` | latest | ✅ |
-| `node-opcua-chunkmanager` | latest | ✅ |
-| `node-opcua-client` | latest | ✅ |
-| `node-opcua-client-crawler` | 2.118.0 | ✅ |
-| `node-opcua-client-dynamic-extension-object` | 2.174.0 | ✅ |
-| `node-opcua-client-proxy` | 2.175.2 | ✅ |
-| `node-opcua-common` | latest | ✅ |
-| `node-opcua-constants` | latest | ✅ |
-| `node-opcua-crypto` | latest | ✅ |
-| `node-opcua-data-access` | 2.175.2 | ✅ |
-| `node-opcua-data-model` | latest | ✅ |
-| `node-opcua-data-value` | latest | ✅ |
-| `node-opcua-date-time` | latest | ✅ |
-| `node-opcua-debug` | latest | ✅ |
-| `node-opcua-enum` | latest | ✅ |
-| `node-opcua-extension-object` | latest | ✅ |
-| `node-opcua-factory` | latest | ✅ |
-| `node-opcua-generator` | latest | ✅ |
-| `node-opcua-guid` | latest | ✅ |
-| `node-opcua-hostname` | latest | ✅ |
-| `node-opcua-nodeid` | latest | ✅ |
-| `node-opcua-nodeset-ua` | 2.175.2 | ✅ |
-| `node-opcua-nodesets` | 2.175.1 | ✅ |
-| `node-opcua-numeric-range` | latest | ✅ |
-| `node-opcua-object-registry` | latest | ✅ |
-| `node-opcua-packet-analyzer` | latest | ✅ |
-| `node-opcua-packet-assembler` | 2.172.0 | ✅ |
-| `node-opcua-pki` | latest | ✅ |
-| `node-opcua-pseudo-session` | latest | ✅ |
-| `node-opcua-schemas` | latest | ✅ |
-| `node-opcua-secure-channel` | latest | ✅ |
-| `node-opcua-server` | 2.175.2 | ✅ |
-| `node-opcua-server-discovery` | 2.175.2 | ✅ |
-| `node-opcua-service-browse` | 2.174.0 | ✅ |
-| `node-opcua-service-call` | 2.174.0 | ✅ |
-| `node-opcua-service-discovery` | 2.174.0 | ✅ |
-| `node-opcua-service-endpoints` | latest | ✅ |
-| `node-opcua-service-filter` | 2.174.0 | ✅ |
-| `node-opcua-service-history` | 2.174.0 | ✅ |
-| `node-opcua-service-node-management` | 2.175.2 | ✅ |
-| `node-opcua-service-query` | 2.174.0 | ✅ |
-| `node-opcua-service-read` | latest | ✅ |
-| `node-opcua-service-register-node` | 2.175.2 | ✅ |
-| `node-opcua-service-secure-channel` | 2.174.0 | ✅ |
-| `node-opcua-service-session` | latest | ✅ |
-| `node-opcua-service-subscription` | 2.174.0 | ✅ |
-| `node-opcua-service-translate-browse-path` | latest | ✅ |
-| `node-opcua-service-write` | 2.174.0 | ✅ |
-| `node-opcua-status-code` | latest | ✅ |
-| `node-opcua-transport` | latest | ✅ |
-| `node-opcua-types` | latest | ✅ |
-| `node-opcua-utils` | latest | ✅ |
-| `node-opcua-variant` | latest | ✅ |
-| `node-opcua-vendor-diagnostic` | 2.175.2 | ✅ |
-| `node-opcua-xml2json` | 2.173.0 | ✅ |
-| `node-options` | 0.0.7 | ✅ |
-| `node-os-utils` | latest | ✅ |
-| `node-parse-api` | latest | ✅ |
-| `node-pdftk` | 2.1.3 | ✅ |
-| `node-persist` | 4.0.4 | ✅ |
-| `node-pg-migrate` | 8.0.4 | ✅ |
-| `node-pid-controller` | 1.0.1 | ✅ |
-| `node-plop` | latest | ✅ |
-| `node-polyfill-webpack-plugin` | latest | ✅ |
-| `node-polyglot` | 2.6.0 | ✅ |
-| `node-poppler` | latest | ✅ |
-| `node-postal` | 1.3.0 | ✅ |
-| `node-pre-gyp` | 0.17.0 | ✅ |
-| `node-preload` | latest | ✅ |
-| `node-process` | 1.0.1 | ✅ |
-| `node-process-metrics` | 0.1.0 | ✅ |
-| `node-promise` | 0.5.14 | ✅ |
-| `node-prune` | 1.0.2 | ✅ |
-| `node-pty` | latest | ✅ |
-| `node-pushnotifications` | 6.0.0 | ✅ |
-| `node-quickbooks` | latest | ✅ |
-| `node-range` | latest | ✅ |
-| `node-rdkafka` | latest | ✅ |
-| `node-readfiles` | latest | ✅ |
-| `node-red` | latest | ✅ |
-| `node-red-admin` | latest | ✅ |
-| `node-red-contrib-calc` | 1.0.6 | ✅ |
-| `node-red-contrib-credentials` | 0.2.3 | ✅ |
-| `node-red-contrib-device-stats` | 1.1.2 | ✅ |
-| `node-red-contrib-dwd-local-weather` | 1.0.5 | ✅ |
-| `node-red-contrib-image-tools` | 2.1.1 | ✅ |
-| `node-red-dashboard` | 3.6.6 | ✅ |
-| `node-red-node-openweathermap` | 1.0.1 | ✅ |
-| `node-red-node-test-helper` | 0.3.6 | ✅ |
-| `node-red-node-ui-table` | 0.4.5 | ✅ |
-| `@node-red/editor-api` | 5.0.1 | ✅ |
-| `@node-red/editor-client` | latest | ✅ |
-| `@node-red/nodes` | latest | ✅ |
-| `@node-red/registry` | latest | ✅ |
-| `@node-red/runtime` | 5.0.1 | ✅ |
-| `@node-red/util` | latest | ✅ |
-| `node-redis-pubsub` | latest | ✅ |
-| `node-redis-script` | 2.0.1 | ✅ |
-| `node-redis-scripty` | 0.0.6 | ✅ |
-| `node-redis-warlock` | latest | ✅ |
-| `@node-redis/bloom` | latest | ✅ |
-| `@node-redis/client` | latest | ✅ |
-| `@node-redis/json` | 1.0.2 | ✅ |
-| `@node-redis/search` | 1.0.5 | ✅ |
-| `@node-redis/time-series` | latest | ✅ |
-| `node-releases` | latest | ✅ |
-| `node-repl-await` | 0.1.2 | ✅ |
-| `node-req` | 2.1.2 | ✅ |
-| `node-request-interceptor` | latest | ✅ |
-| `node-res` | 5.0.1 | ✅ |
-| `node-resemble-js` | 0.2.0 | ✅ |
-| `node-resolve-ts` | 1.0.2 | ✅ |
-| `node-resque` | 9.7.1 | ✅ |
-| `node-rest-client` | 3.1.1 | ✅ |
-| `node-retrieve-globals` | latest | ✅ |
-| `@node-rs/argon2` | 2.0.2 | ✅ |
-| `@node-rs/argon2-darwin-arm64` | 2.0.2 | ✅ |
-| `@node-rs/argon2-linux-arm64-musl` | 2.0.2 | ✅ |
-| `@node-rs/argon2-linux-x64-gnu` | 2.0.2 | ✅ |
-| `@node-rs/argon2-linux-x64-musl` | 2.0.2 | ✅ |
-| `@node-rs/bcrypt` | 1.10.7 | ✅ |
-| `@node-rs/bcrypt-linux-arm64-gnu` | 1.10.7 | ✅ |
-| `@node-rs/bcrypt-linux-arm64-musl` | 1.10.7 | ✅ |
-| `@node-rs/bcrypt-linux-x64-gnu` | 1.10.7 | ✅ |
-| `@node-rs/bcrypt-linux-x64-musl` | 1.10.7 | ✅ |
-| `@node-rs/bcrypt-win32-x64-msvc` | 1.10.7 | ✅ |
-| `@node-rs/crc32` | 1.10.6 | ✅ |
-| `@node-rs/crc32-darwin-arm64` | 1.10.6 | ✅ |
-| `@node-rs/crc32-darwin-x64` | 1.10.6 | ✅ |
-| `@node-rs/crc32-linux-arm64-gnu` | 1.10.6 | ✅ |
-| `@node-rs/crc32-linux-arm64-musl` | 1.10.6 | ✅ |
-| `@node-rs/crc32-linux-x64-gnu` | latest | ✅ |
-| `@node-rs/crc32-linux-x64-musl` | 1.10.6 | ✅ |
-| `@node-rs/crc32-win32-x64-msvc` | 1.10.6 | ✅ |
-| `@node-rs/helper` | 1.6.0 | ✅ |
-| `@node-rs/jieba-android-arm-eabi` | 2.0.1 | ✅ |
-| `@node-rs/jieba-android-arm64` | 2.0.1 | ✅ |
-| `@node-rs/jieba-darwin-arm64` | 2.0.1 | ✅ |
-| `@node-rs/jieba-darwin-x64` | 2.0.1 | ✅ |
-| `@node-rs/jieba-freebsd-x64` | 2.0.1 | ✅ |
-| `@node-rs/jieba-linux-arm-gnueabihf` | 2.0.1 | ✅ |
-| `@node-rs/jieba-linux-arm64-gnu` | 2.0.1 | ✅ |
-| `@node-rs/jieba-linux-arm64-musl` | 2.0.1 | ✅ |
-| `@node-rs/jieba-linux-x64-gnu` | 2.0.1 | ✅ |
-| `@node-rs/jieba-linux-x64-musl` | 2.0.1 | ✅ |
-| `@node-rs/jieba-win32-arm64-msvc` | 2.0.1 | ✅ |
-| `@node-rs/jieba-win32-ia32-msvc` | 2.0.1 | ✅ |
-| `@node-rs/xxhash` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-android-arm-eabi` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-android-arm64` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-darwin-arm64` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-darwin-x64` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-freebsd-x64` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-linux-arm-gnueabihf` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-linux-arm64-gnu` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-linux-arm64-musl` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-linux-x64-gnu` | latest | ✅ |
-| `@node-rs/xxhash-linux-x64-musl` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-wasm32-wasi` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-win32-arm64-msvc` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-win32-ia32-msvc` | 1.7.6 | ✅ |
-| `@node-rs/xxhash-win32-x64-msvc` | 1.7.6 | ✅ |
-| `node-rsa` | latest | ✅ |
-| `@node-saml/node-saml` | 5.1.0 | ✅ |
-| `@node-saml/passport-saml` | 5.1.0 | ✅ |
-| `node-sarif-builder` | 4.1.0 | ✅ |
-| `node-sass` | 9.0.0 | ✅ |
-| `node-sass-chokidar` | 2.0.0 | ✅ |
-| `node-sass-glob-importer` | latest | ✅ |
-| `node-sass-json-importer` | 4.3.0 | ✅ |
-| `node-sass-magic-importer` | 5.3.3 | ✅ |
-| `node-sass-package-importer` | 5.3.3 | ✅ |
-| `node-sass-tilde-importer` | 1.0.2 | ✅ |
-| `node-schedule` | 2.1.1 | ✅ |
-| `node-scp` | latest | ✅ |
-| `node-ses` | 3.0.3 | ✅ |
-| `node-sha1` | 1.0.1 | ✅ |
-| `node-signpdf` | 3.0.0 | ✅ |
-| `node-slack` | 0.0.7 | ✅ |
-| `node-source-walk` | latest | ✅ |
-| `node-sp-auth` | 3.0.9 | ✅ |
-| `node-sp-auth-config` | 3.0.5 | ✅ |
-| `node-sparkline` | 1.3.0 | ✅ |
-| `node-sql-parser` | latest | ✅ |
-| `node-ssh` | 13.2.1 | ✅ |
-| `node-state` | 1.4.4 | ✅ |
-| `node-static` | latest | ✅ |
-| `node-static-auth` | latest | ✅ |
-| `node-statsd` | latest | ✅ |
-| `node-status-codes` | latest | ✅ |
-| `node-stdlib-browser` | 1.3.1 | ✅ |
-| `node-storage` | latest | ✅ |
-| `node-stream` | latest | ✅ |
-| `node-stream-zip` | latest | ✅ |
-| `node-stringify` | 0.2.1 | ✅ |
-| `node-superfetch` | 0.3.5 | ✅ |
-| `node-telegram-bot-api` | 1.2.0 | ✅ |
-| `node-tesseract-ocr` | latest | ✅ |
-| `node-ts` | 8.0.12 | ✅ |
-| `node-ts-uuid` | 2.0.5 | ✅ |
-| `node-unix-socket-linux-x64-gnu` | 0.2.7 | ✅ |
-| `node-unzip-2` | latest | ✅ |
-| `node-upload-images` | 1.0.1 | ✅ |
-| `node-uuid` | 1.4.8 | ✅ |
-| `node-vault` | 0.12.0 | ✅ |
-| `node-version` | latest | ✅ |
-| `node-version-alias` | latest | ✅ |
-| `node-version-compare` | 1.0.3 | ✅ |
-| `node-version-matches` | latest | ✅ |
-| `node-vibrant` | 4.0.4 | ✅ |
-| `node-watch` | 0.7.4 | ✅ |
-| `node-wav` | 0.0.2 | ✅ |
-| `node-waves` | latest | ✅ |
-| `node-webpmux` | 3.2.1 | ✅ |
-| `node-webvtt` | 1.9.4 | ✅ |
-| `node-worker-threads-pool` | latest | ✅ |
-| `node-x12` | 1.7.1 | ✅ |
-| `node-xlsx` | latest | ✅ |
-| `node-xmllint` | 1.0.0 | ✅ |
-| `node-xmpp-client` | 3.2.0 | ✅ |
-| `node-xmpp-core` | 6.1.0 | ✅ |
-| `node-xmpp-tls-connect` | 1.0.1 | ✅ |
-| `node-yaml` | 4.0.1 | ✅ |
-| `node-yaml-config` | 1.0.0 | ✅ |
-| `node-youtube-music` | 0.10.3 | ✅ |
-| `node-zendesk` | 6.0.1 | ✅ |
-| `node-zip` | latest | ✅ |
-| `node-zookeeper-client` | 1.1.3 | ✅ |
-| `node.extend` | 2.0.3 | ✅ |
-| `node.flow` | 1.2.3 | ✅ |
-| `@nodearch/cli` | 2.2.8 | ✅ |
-| `@nodearch/core` | 2.2.2 | ✅ |
-| `@nodearch/express` | 2.1.3 | ✅ |
-| `nodecredstash` | 3.1.1 | ✅ |
-| `nodegit` | 0.27.0 | ✅ |
-| `nodegit-promise` | 4.0.0 | ✅ |
-| `nodeify` | 1.0.1 | ✅ |
-| `nodeify-fetch` | latest | ✅ |
-| `nodeify-ts` | 1.0.6 | ✅ |
-| `nodejieba` | 3.5.8 | ✅ |
-| `nodejs` | 0.0.0 | ✅ |
-| `nodejs-base64` | latest | ✅ |
-| `nodejs-file-downloader` | latest | ✅ |
-| `nodejs-polars` | 0.25.1 | ✅ |
-| `nodejs-polars-linux-x64-gnu` | 0.23.4 | ✅ |
-| `@nodelib/fs.scandir` | latest | ✅ |
-| `@nodelib/fs.stat` | latest | ✅ |
-| `@nodelib/fs.walk` | latest | ✅ |
-| `nodelist-foreach-polyfill` | 1.2.0 | ✅ |
-| `nodemailer-build-attachment` | 3.0.0 | ✅ |
-| `nodemailer-direct-transport` | 3.3.2 | ✅ |
-| `nodemailer-express-handlebars` | 7.0.0 | ✅ |
-| `nodemailer-fetch` | latest | ✅ |
-| `nodemailer-html-to-text` | 3.2.0 | ✅ |
-| `nodemailer-mailgun-transport` | latest | ✅ |
-| `nodemailer-mock` | latest | ✅ |
-| `nodemailer-postmark-transport` | 7.0.0 | ✅ |
-| `nodemailer-sendgrid` | latest | ✅ |
-| `nodemailer-ses-transport` | 1.5.1 | ✅ |
-| `nodemailer-shared` | latest | ✅ |
-| `nodemailer-smtp-pool` | 2.8.3 | ✅ |
-| `nodemailer-smtp-transport` | 2.7.4 | ✅ |
-| `nodemailer-stub-transport` | 1.1.0 | ✅ |
-| `nodemailer-wellknown` | 0.2.3 | ✅ |
-| `nodemon` | 3.1.14 | ✅ |
-| `nodemon-webpack-plugin` | latest | ✅ |
-| `nodent-compiler` | 3.2.13 | ✅ |
-| `nodent-runtime` | 3.2.1 | ✅ |
-| `nodent-transform` | latest | ✅ |
-| `nodesecurity-npm-utils` | latest | ✅ |
-| `nodeshift` | latest | ✅ |
-| `nodeunit` | 0.11.3 | ✅ |
-| `nodeunit-x` | 0.16.0 | ✅ |
-| `@nodeutils/defaults-deep` | 1.1.0 | ✅ |
-| `nofilter` | 6.4.1 | ✅ |
-| `nofs` | 0.12.3 | ✅ |
-| `noise-handshake` | 4.2.0 | ✅ |
-| `@nolyfill/array-flatten` | 1.0.44 | ✅ |
-| `@nolyfill/array-includes` | 1.0.44 | ✅ |
-| `@nolyfill/array.prototype.findlast` | 1.0.44 | ✅ |
-| `@nolyfill/array.prototype.flat` | 1.0.44 | ✅ |
-| `@nolyfill/array.prototype.flatmap` | 1.0.44 | ✅ |
-| `@nolyfill/array.prototype.tosorted` | 1.0.44 | ✅ |
-| `@nolyfill/es-iterator-helpers` | 1.0.21 | ✅ |
-| `@nolyfill/es-set-tostringtag` | latest | ✅ |
-| `@nolyfill/globalthis` | 1.0.44 | ✅ |
-| `@nolyfill/hasown` | latest | ✅ |
-| `@nolyfill/is-arguments` | 1.0.44 | ✅ |
-| `@nolyfill/is-core-module` | latest | ✅ |
-| `@nolyfill/is-generator-function` | 1.0.44 | ✅ |
-| `@nolyfill/is-typed-array` | 1.0.44 | ✅ |
-| `@nolyfill/isarray` | 1.0.44 | ✅ |
-| `@nolyfill/json-stable-stringify` | 1.0.44 | ✅ |
-| `@nolyfill/object.assign` | latest | ✅ |
-| `@nolyfill/object.entries` | 1.0.44 | ✅ |
-| `@nolyfill/object.fromentries` | 1.0.44 | ✅ |
-| `@nolyfill/object.values` | 1.0.44 | ✅ |
-| `@nolyfill/safe-buffer` | 1.0.44 | ✅ |
-| `@nolyfill/safer-buffer` | latest | ✅ |
-| `@nolyfill/shared` | 1.0.44 | ✅ |
-| `@nolyfill/side-channel` | 1.0.44 | ✅ |
-| `@nolyfill/string.prototype.matchall` | 1.0.44 | ✅ |
-| `@nolyfill/string.prototype.repeat` | 1.0.44 | ✅ |
-| `@nolyfill/typed-array-buffer` | 1.0.44 | ✅ |
-| `@nolyfill/typedarray` | 1.0.44 | ✅ |
-| `@nolyfill/which-typed-array` | 1.0.44 | ✅ |
-| `@nomicfoundation/edr` | 0.14.2 | ✅ |
-| `@nomicfoundation/edr-darwin-x64` | 0.14.2 | ✅ |
-| `@nomicfoundation/edr-linux-arm64-musl` | latest | ✅ |
-| `@nomicfoundation/edr-linux-x64-gnu` | 0.14.2 | ✅ |
-| `@nomicfoundation/edr-linux-x64-musl` | 0.14.2 | ✅ |
-| `@nomicfoundation/edr-win32-x64-msvc` | 0.14.2 | ✅ |
-| `@nomicfoundation/ethereumjs-block` | 5.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-blockchain` | 7.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-common` | 4.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-ethash` | 3.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-evm` | 2.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-rlp` | 5.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-statemanager` | 2.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-trie` | 6.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-tx` | 5.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-util` | 9.0.4 | ✅ |
-| `@nomicfoundation/ethereumjs-vm` | 7.0.4 | ✅ |
-| `@nomicfoundation/hardhat-chai-matchers` | latest | ✅ |
-| `@nomicfoundation/hardhat-errors` | latest | ✅ |
-| `@nomicfoundation/hardhat-ethers` | latest | ✅ |
-| `@nomicfoundation/hardhat-foundry` | 3.0.4 | ✅ |
-| `@nomicfoundation/hardhat-ignition` | latest | ✅ |
-| `@nomicfoundation/hardhat-ignition-ethers` | latest | ✅ |
-| `@nomicfoundation/hardhat-ignition-viem` | 3.1.6 | ✅ |
-| `@nomicfoundation/hardhat-network-helpers` | 3.0.11 | ✅ |
-| `@nomicfoundation/hardhat-toolbox-viem` | 5.0.7 | ✅ |
-| `@nomicfoundation/hardhat-utils` | latest | ✅ |
-| `@nomicfoundation/hardhat-verify` | 3.0.21 | ✅ |
-| `@nomicfoundation/hardhat-viem` | 3.0.9 | ✅ |
-| `@nomicfoundation/hardhat-zod-utils` | latest | ✅ |
-| `@nomicfoundation/ignition-core` | latest | ✅ |
-| `@nomicfoundation/ignition-ui` | latest | ✅ |
-| `@nomicfoundation/slang` | 1.3.7 | ✅ |
-| `@nomicfoundation/solidity-analyzer` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-darwin-arm64` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-darwin-x64` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-freebsd-x64` | 0.1.1 | ✅ |
-| `@nomicfoundation/solidity-analyzer-linux-arm64-gnu` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-linux-arm64-musl` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-linux-x64-gnu` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-linux-x64-musl` | 0.1.2 | ✅ |
-| `@nomicfoundation/solidity-analyzer-win32-arm64-msvc` | 0.1.1 | ✅ |
-| `@nomicfoundation/solidity-analyzer-win32-ia32-msvc` | 0.1.1 | ✅ |
-| `@nomicfoundation/solidity-analyzer-win32-x64-msvc` | 0.1.2 | ✅ |
-| `@nomiclabs/hardhat-docker` | 2.0.2 | ✅ |
-| `@nomiclabs/hardhat-ethers` | 2.2.3 | ✅ |
-| `@nomiclabs/hardhat-etherscan` | latest | ✅ |
-| `@nomiclabs/hardhat-solhint` | 5.0.0 | ✅ |
-| `@nomiclabs/hardhat-waffle` | 2.0.6 | ✅ |
-| `@nomiclabs/hardhat-web3` | 3.0.0 | ✅ |
-| `@nomiclabs/truffle-contract` | 4.5.10 | ✅ |
-| `nomnom` | 1.8.1 | ✅ |
-| `nomnoml` | 1.7.0 | ✅ |
-| `nomnomnomnom` | 2.0.1 | ✅ |
-| `noms` | 0.0.0 | ✅ |
-| `non-layered-tidy-tree-layout` | latest | ✅ |
-| `nonce` | latest | ✅ |
-| `noncharacters` | latest | ✅ |
-| `nookies` | 2.5.2 | ✅ |
-| `@nooks-ai/nooks-logger` | 2.8.0 | ✅ |
-| `noop-fn` | latest | ✅ |
-| `noop-logger` | 0.1.1 | ✅ |
-| `noop2` | 2.0.0 | ✅ |
-| `noop6` | 2.0.0 | ✅ |
-| `nopt` | latest | ✅ |
-| `nopt-defaults` | 0.0.1 | ✅ |
-| `nopt-usage` | 0.1.0 | ✅ |
-| `nopter` | 0.3.0 | ✅ |
-| `noptify` | latest | ✅ |
-| `@noriginmedia/norigin-spatial-navigation` | 3.2.1 | ✅ |
-| `normalize-css-color` | 1.0.2 | ✅ |
-| `normalize-diacritics` | 5.0.0 | ✅ |
-| `normalize-email` | 1.1.1 | ✅ |
-| `normalize-exception` | 4.0.1 | ✅ |
-| `normalize-git-url` | latest | ✅ |
-| `normalize-html-whitespace` | 1.0.0 | ✅ |
-| `normalize-newline` | 5.0.0 | ✅ |
-| `normalize-node-version` | latest | ✅ |
-| `normalize-package-data` | latest | ✅ |
-| `normalize-path` | latest | ✅ |
-| `normalize-pkg` | latest | ✅ |
-| `normalize-range` | latest | ✅ |
-| `normalize-registry-url` | 2.0.1 | ✅ |
-| `normalize-scroll-left` | 0.2.1 | ✅ |
-| `normalize-scss` | 8.0.0 | ✅ |
-| `normalize-selector` | 0.2.0 | ✅ |
-| `normalize-strings` | latest | ✅ |
-| `normalize-svg-path` | latest | ✅ |
-| `normalize-text` | latest | ✅ |
-| `normalize-url` | latest | ✅ |
-| `normalize-version` | 1.0.5 | ✅ |
-| `normalize-wheel` | latest | ✅ |
-| `normalize-wheel-es` | latest | ✅ |
-| `normalize.css` | 8.0.1 | ✅ |
-| `normalizeurl` | 1.0.0 | ✅ |
-| `normalizr` | latest | ✅ |
-| `normals` | latest | ✅ |
-| `norwegian-national-id-validator` | 3.1.3 | ✅ |
-| `@nosana/sdk` | 0.4.86 | ✅ |
-| `nosecone` | 1.8.0 | ✅ |
-| `@nosecone/next` | 1.9.1 | ✅ |
-| `@nosferatu500/react-dnd-scrollzone` | 3.0.0 | ✅ |
-| `@nosferatu500/react-sortable-tree` | 5.0.0 | ✅ |
-| `nosleep.js` | 0.12.0 | ✅ |
-| `nostr-tools` | latest | ✅ |
-| `nostr-wasm` | 0.1.0 | ✅ |
-| `not` | 0.1.0 | ✅ |
-| `not-so-shallow` | latest | ✅ |
-| `@notabene/pii-sdk` | latest | ✅ |
-| `notation` | latest | ✅ |
-| `note-down` | 2.5.0 | ✅ |
-| `notepack.io` | 3.0.1 | ✅ |
-| `notevil` | 1.3.3 | ✅ |
-| `@nothing-but/utils` | 0.17.0 | ✅ |
-| `@notifee/react-native` | 9.1.8 | ✅ |
-| `notifications-node-client` | latest | ✅ |
-| `notifier` | latest | ✅ |
-| `notion-client` | 7.10.0 | ✅ |
-| `notion-md-crawler` | 1.0.2 | ✅ |
-| `notion-to-md` | 3.1.9 | ✅ |
-| `notion-types` | 7.10.0 | ✅ |
-| `notion-utils` | 7.10.0 | ✅ |
-| `@notionhq/client` | 5.23.3 | ✅ |
-| `@notionhq/notion-mcp-server` | 2.4.1 | ✅ |
-| `notistack` | 3.0.2 | ✅ |
-| `notp` | 2.0.3 | ✅ |
-| `noty` | latest | ✅ |
-| `notyf` | latest | ✅ |
-| `nouislider` | latest | ✅ |
-| `nouislider-react` | 3.4.2 | ✅ |
-| `novel` | 1.0.2 | ✅ |
-| `@novnc/novnc` | latest | ✅ |
-| `@novu/api` | 3.17.0 | ✅ |
-| `@novu/client` | 2.6.6 | ✅ |
-| `@novu/js` | latest | ✅ |
-| `@novu/node` | latest | ✅ |
-| `@novu/notification-center` | 2.0.0 | ✅ |
-| `@novu/react` | latest | ✅ |
-| `@novu/shared` | latest | ✅ |
-| `now-and-later` | latest | ✅ |
-| `@nozbe/lokijs` | 1.5.12-wmelon8 | ✅ |
-| `@nozbe/microfuzz` | latest | ✅ |
-| `@nozbe/watermelondb` | 0.28.0 | ✅ |
-| `np` | 11.2.2 | ✅ |
-| `@npeersab/msgreader` | 4.4.0 | ✅ |
-| `npid` | 0.4.0 | ✅ |
-| `npkill` | 0.12.2 | ✅ |
-| `npm` | latest | ✅ |
-| `npm-api` | 1.0.1 | ✅ |
-| `npm-audit-html` | 1.5.0 | ✅ |
-| `npm-audit-report` | 8.0.0 | ✅ |
-| `npm-audit-resolver` | 3.0.0-RC.0 | ✅ |
-| `npm-bundled` | latest | ✅ |
-| `npm-cache-filename` | 1.0.2 | ✅ |
-| `npm-check` | latest | ✅ |
-| `npm-check-updates` | 22.2.9 | ✅ |
-| `npm-cli-login` | 1.0.0 | ✅ |
-| `npm-conf` | latest | ✅ |
-| `npm-dts` | 1.3.13 | ✅ |
-| `npm-force-resolutions` | 0.0.10 | ✅ |
-| `npm-git-info` | latest | ✅ |
-| `npm-groovy-lint` | 18.0.0 | ✅ |
-| `npm-install-checks` | latest | ✅ |
-| `npm-install-package` | latest | ✅ |
-| `npm-install-peers` | latest | ✅ |
-| `npm-java-runner` | 2.0.0 | ✅ |
-| `npm-keyword` | latest | ✅ |
-| `npm-license` | 0.3.3 | ✅ |
-| `npm-license-corrections` | 1.9.0 | ✅ |
-| `npm-license-crawler` | 0.2.1 | ✅ |
-| `npm-lifecycle` | 3.1.5 | ✅ |
-| `npm-lockfile` | latest | ✅ |
-| `npm-logical-tree` | 1.2.1 | ✅ |
-| `npm-name` | 8.1.0 | ✅ |
-| `npm-normalize-package-bin` | 6.0.0 | ✅ |
-| `npm-package-arg` | latest | ✅ |
-| `npm-package-json-lint` | 10.4.1 | ✅ |
-| `npm-package-json-lint-config-default` | 9.0.1 | ✅ |
-| `npm-packlist` | latest | ✅ |
-| `npm-path` | 2.0.4 | ✅ |
-| `npm-paths` | 2.0.0 | ✅ |
-| `npm-pick-manifest` | latest | ✅ |
-| `npm-prefix` | latest | ✅ |
-| `npm-profile` | 13.0.1 | ✅ |
-| `npm-registry-client` | 8.6.0 | ✅ |
-| `npm-registry-fetch` | latest | ✅ |
-| `npm-registry-mock` | latest | ✅ |
-| `npm-registry-utilities` | 1.0.0 | ✅ |
-| `npm-run` | 5.0.1 | ✅ |
-| `npm-run-all` | latest | ✅ |
-| `npm-run-all2` | 9.0.2 | ✅ |
-| `npm-run-parallel` | latest | ✅ |
-| `npm-run-path` | latest | ✅ |
-| `npm-to-yarn` | 3.0.1 | ✅ |
-| `@npm-torg/public-scoped-free-org-test-package-2` | 0.0.2-2022-02-05T02-05-07 | ✅ |
-| `@npm-torg/public-test-package-2` | 0.0.3-1774486553 | ✅ |
-| `npm-user-validate` | 5.0.0 | ✅ |
-| `npm-watch` | 0.13.0 | ✅ |
-| `npm-which` | 3.0.1 | ✅ |
-| `@npm/types` | latest | ✅ |
-| `npm2url` | 0.2.4 | ✅ |
-| `@npm_leadtech/legal-lib-components` | 7.82.0 | ✅ |
-| `@npmcli/agent` | latest | ✅ |
-| `@npmcli/arborist` | latest | ✅ |
-| `@npmcli/ci-detect` | latest | ✅ |
-| `@npmcli/config` | 10.12.0 | ✅ |
-| `@npmcli/disparity-colors` | 3.0.1 | ✅ |
-| `@npmcli/eslint-config` | 7.0.0 | ✅ |
-| `@npmcli/fs` | latest | ✅ |
-| `@npmcli/git` | latest | ✅ |
-| `@npmcli/installed-package-contents` | latest | ✅ |
-| `@npmcli/map-workspaces` | latest | ✅ |
-| `@npmcli/metavuln-calculator` | latest | ✅ |
-| `@npmcli/move-file` | latest | ✅ |
-| `@npmcli/name-from-folder` | latest | ✅ |
-| `@npmcli/node-gyp` | latest | ✅ |
-| `@npmcli/package-json` | latest | ✅ |
-| `@npmcli/promise-spawn` | latest | ✅ |
-| `@npmcli/query` | latest | ✅ |
-| `@npmcli/redact` | latest | ✅ |
-| `@npmcli/release-please` | 14.2.6 | ✅ |
-| `@npmcli/run-script` | latest | ✅ |
-| `@npmcli/template-oss` | latest | ✅ |
-| `npmconf` | latest | ✅ |
-| `@npmcorp/public-test-package` | 0.0.2-2020-11-24T23-03-46 | ✅ |
-| `@npmcorp/public-test-package-2` | 0.0.2-2022-02-01T10-06-37 | ✅ |
-| `npmi` | 4.0.0 | ✅ |
-| `npmignore` | latest | ✅ |
-| `npminstall` | 8.0.1 | ✅ |
-| `npmlog` | latest | ✅ |
-| `npmrc-replace-env` | 1.2.1 | ✅ |
-| `nprogress` | latest | ✅ |
-| `nprogress-v2` | 1.1.10 | ✅ |
-| `nps` | 5.10.0 | ✅ |
-| `nps-utils` | 1.7.0 | ✅ |
-| `npx` | 10.2.2 | ✅ |
-| `npx-import` | 1.1.4 | ✅ |
-| `nqr` | 1.0.0 | ✅ |
-| `nrm` | 2.1.0 | ✅ |
-| `@nrwl/angular` | 19.8.4 | ✅ |
-| `@nrwl/cli` | 15.9.3 | ✅ |
-| `@nrwl/cypress` | latest | ✅ |
-| `@nrwl/detox` | 19.8.4 | ✅ |
-| `@nrwl/devkit` | latest | ✅ |
-| `@nrwl/esbuild` | latest | ✅ |
-| `@nrwl/eslint-plugin-nx` | 19.8.4 | ✅ |
-| `@nrwl/express` | latest | ✅ |
-| `@nrwl/jest` | 19.8.4 | ✅ |
-| `@nrwl/js` | 19.8.4 | ✅ |
-| `@nrwl/linter` | 19.8.4 | ✅ |
-| `@nrwl/nest` | 19.8.4 | ✅ |
-| `@nrwl/next` | 19.8.4 | ✅ |
-| `@nrwl/node` | 19.8.4 | ✅ |
-| `@nrwl/nx-cloud` | 19.1.3 | ✅ |
-| `@nrwl/nx-darwin-arm64` | 15.9.7 | ✅ |
-| `@nrwl/nx-darwin-x64` | 15.9.3 | ✅ |
-| `@nrwl/nx-linux-arm-gnueabihf` | 15.9.3 | ✅ |
-| `@nrwl/nx-linux-arm64-gnu` | 15.9.3 | ✅ |
-| `@nrwl/nx-linux-arm64-musl` | 15.9.3 | ✅ |
-| `@nrwl/nx-linux-x64-musl` | 15.9.3 | ✅ |
-| `@nrwl/nx-plugin` | 19.8.4 | ✅ |
-| `@nrwl/react` | 19.8.4 | ✅ |
-| `@nrwl/react-native` | 19.8.4 | ✅ |
-| `@nrwl/rollup` | 19.8.4 | ✅ |
-| `@nrwl/storybook` | 19.8.4 | ✅ |
-| `@nrwl/tao` | 19.8.4 | ✅ |
-| `@nrwl/vite` | 19.8.4 | ✅ |
-| `@nrwl/web` | 19.8.4 | ✅ |
-| `@nrwl/webpack` | 19.8.4 | ✅ |
-| `@nrwl/workspace` | 19.8.4 | ✅ |
-| `nsdeclare` | 0.1.0 | ✅ |
-| `nsfwjs` | 4.3.0 | ✅ |
-| `nsp` | latest | ✅ |
-| `nspell` | latest | ✅ |
-| `nsqjs` | 0.13.0 | ✅ |
-| `nssocket` | 0.6.0 | ✅ |
-| `nswag` | 14.7.1 | ✅ |
-| `@ntegral/nestjs-sentry` | latest | ✅ |
-| `@nteract/commutable` | latest | ✅ |
-| `@nteract/markdown` | 4.6.2 | ✅ |
-| `@nteract/mathjax` | 4.0.16 | ✅ |
-| `@nteract/messaging` | latest | ✅ |
-| `@nteract/presentational-components` | 3.4.12 | ✅ |
-| `@nteract/transform-vdom` | 4.0.15 | ✅ |
-| `@nteract/types` | latest | ✅ |
-| `nth-check` | latest | ✅ |
-| `nth-log` | 3.0.1 | ✅ |
-| `ntlm` | 0.1.3 | ✅ |
-| `nub` | latest | ✅ |
-| `nugget` | latest | ✅ |
-| `nuid` | latest | ✅ |
-| `@nuintun/qrcode` | latest | ✅ |
-| `nuka-carousel` | 8.2.0 | ✅ |
-| `null-check` | 3.0.0 | ✅ |
-| `null-loader` | 4.0.1 | ✅ |
-| `null-logger` | 2.0.5 | ✅ |
-| `null-prototype-object` | 1.2.7 | ✅ |
-| `nullthrows` | latest | ✅ |
-| `@nullvoxpopuli/ember-composable-helpers` | 5.3.2 | ✅ |
-| `num-sort` | 4.0.0 | ✅ |
-| `num2fraction` | latest | ✅ |
-| `number-allocator` | 1.0.14 | ✅ |
-| `number-flow` | 0.6.1 | ✅ |
-| `@number-flow/react` | 0.6.1 | ✅ |
-| `@number-flow/svelte` | 0.4.2 | ✅ |
-| `@number-flow/vue` | 0.5.1 | ✅ |
-| `number-format.js` | 2.0.9 | ✅ |
-| `number-is-integer` | latest | ✅ |
-| `number-is-nan` | latest | ✅ |
-| `number-precision` | latest | ✅ |
-| `number-to-bn` | 1.7.0 | ✅ |
-| `number-to-words` | latest | ✅ |
-| `numbered` | 1.1.0 | ✅ |
-| `numbro` | latest | ✅ |
-| `numcodecs` | 0.3.2 | ✅ |
-| `numerable` | 0.3.15 | ✅ |
-| `numeral` | 2.0.6 | ✅ |
-| `numeric` | latest | ✅ |
-| `numeric-quantity` | latest | ✅ |
-| `numfmt` | 3.2.6 | ✅ |
-| `nunjucks` | 3.2.4 | ✅ |
-| `nunjucks-markdown` | 2.0.1 | ✅ |
-| `nuntius` | 0.2.1 | ✅ |
-| `nuqs` | 2.9.0 | ✅ |
-| `@nutrient-sdk/viewer` | latest | ✅ |
-| `nuvo-exceljs` | 4.6.0 | ✅ |
-| `nuxi` | 3.36.1 | ✅ |
-| `nuxt` | 4.5.0 | ✅ |
-| `nuxt-auth-utils` | 0.5.29 | ✅ |
-| `nuxt-buefy` | 0.4.29 | ✅ |
-| `nuxt-component-meta` | latest | ✅ |
-| `nuxt-csurf` | latest | ✅ |
-| `nuxt-define` | latest | ✅ |
-| `nuxt-delay-hydration` | 1.3.8 | ✅ |
-| `nuxt-edge` | 2.18.2-28661769.e265ef3 | ✅ |
-| `nuxt-gtag` | latest | ✅ |
-| `nuxt-headlessui` | 1.2.2 | ✅ |
-| `nuxt-i18n` | 6.28.1 | ✅ |
-| `nuxt-icon` | latest | ✅ |
-| `nuxt-jsonld` | latest | ✅ |
-| `nuxt-link-checker` | latest | ✅ |
-| `nuxt-lodash` | latest | ✅ |
-| `nuxt-multi-cache` | 4.0.3 | ✅ |
-| `nuxt-og-image` | 6.7.4 | ✅ |
-| `nuxt-property-decorator` | 2.9.1 | ✅ |
-| `nuxt-purgecss` | 2.0.0 | ✅ |
-| `nuxt-schema-org` | 6.2.3 | ✅ |
-| `nuxt-security` | latest | ✅ |
-| `nuxt-seo-utils` | 8.3.1 | ✅ |
-| `nuxt-site-config` | 4.1.1 | ✅ |
-| `nuxt-site-config-kit` | 4.1.1 | ✅ |
-| `nuxt-svgo` | latest | ✅ |
-| `nuxt-swiper` | latest | ✅ |
-| `nuxt-typed-router` | 4.0.10 | ✅ |
-| `nuxt-viewport` | 2.4.0 | ✅ |
-| `nuxt-vitalizer` | 2.0.0 | ✅ |
-| `@nuxt/babel-preset-app` | 2.18.1 | ✅ |
-| `@nuxt/babel-preset-app-edge` | 2.18.2-28661769.e265ef3 | ✅ |
-| `@nuxt/bridge` | 3.6.1 | ✅ |
-| `@nuxt/builder` | 2.18.1 | ✅ |
-| `@nuxt/cli` | 3.37.0 | ✅ |
-| `@nuxt/components` | 2.2.1 | ✅ |
-| `@nuxt/config` | 2.18.1 | ✅ |
-| `@nuxt/config-edge` | 2.18.2-28661769.e265ef3 | ✅ |
-| `@nuxt/content` | latest | ✅ |
-| `@nuxt/core` | 2.18.1 | ✅ |
-| `@nuxt/devalue` | 2.0.2 | ✅ |
-| `@nuxt/devtools` | 4.0.0-alpha.7 | ✅ |
-| `@nuxt/devtools-kit` | 4.0.0-alpha.7 | ✅ |
-| `@nuxt/devtools-ui-kit` | 4.0.0-alpha.8 | ✅ |
-| `@nuxt/devtools-wizard` | 3.2.4 | ✅ |
-| `@nuxt/eslint` | 1.16.0 | ✅ |
-| `@nuxt/eslint-config` | latest | ✅ |
-| `@nuxt/eslint-plugin` | latest | ✅ |
-| `@nuxt/fonts` | 0.14.0 | ✅ |
-| `@nuxt/friendly-errors-webpack-plugin` | latest | ✅ |
-| `@nuxt/generator` | 2.18.1 | ✅ |
-| `@nuxt/generator-edge` | 2.18.2-28661769.e265ef3 | ✅ |
-| `@nuxt/icon` | 2.3.1 | ✅ |
-| `@nuxt/image` | 2.0.0 | ✅ |
-| `@nuxt/kit` | 4.5.0 | ✅ |
-| `@nuxt/kit-edge` | 3.8.0-28284309.b3d3d7f4 | ✅ |
-| `@nuxt/loading-screen` | 2.0.4 | ✅ |
-| `@nuxt/module-builder` | latest | ✅ |
-| `@nuxt/nitro-server` | 4.5.0 | ✅ |
-| `@nuxt/opencollective` | 0.4.1 | ✅ |
-| `@nuxt/postcss8` | latest | ✅ |
-| `@nuxt/schema` | 4.4.8 | ✅ |
-| `@nuxt/schema-edge` | 3.8.0-28284309.b3d3d7f4 | ✅ |
-| `@nuxt/scripts` | latest | ✅ |
-| `@nuxt/server` | 2.18.1 | ✅ |
-| `@nuxt/server-edge` | 2.18.2-28661769.e265ef3 | ✅ |
-| `@nuxt/telemetry` | 2.8.0 | ✅ |
-| `@nuxt/test-utils` | 4.0.3 | ✅ |
-| `@nuxt/types` | 2.18.1 | ✅ |
-| `@nuxt/typescript-build` | 3.0.2 | ✅ |
-| `@nuxt/typescript-runtime` | 3.0.2 | ✅ |
-| `@nuxt/ui` | 4.10.0 | ✅ |
-| `@nuxt/ui-pro` | 3.3.7 | ✅ |
-| `@nuxt/ui-templates` | 1.3.4 | ✅ |
-| `@nuxt/utils` | 2.18.1 | ✅ |
-| `@nuxt/utils-edge` | 2.18.2-28661769.e265ef3 | ✅ |
-| `@nuxt/vite-builder` | 4.5.0 | ✅ |
-| `@nuxt/vue-app` | 2.18.1 | ✅ |
-| `@nuxt/vue-renderer` | 2.18.1 | ✅ |
-| `@nuxt/webpack` | 2.18.1 | ✅ |
-| `@nuxtjs/apollo` | 4.0.1-rc.5 | ✅ |
-| `@nuxtjs/auth` | 4.9.1 | ✅ |
-| `@nuxtjs/auth-next` | latest | ✅ |
-| `@nuxtjs/axios` | 5.13.6 | ✅ |
-| `@nuxtjs/color-mode` | 4.0.1 | ✅ |
-| `@nuxtjs/composition-api` | latest | ✅ |
-| `@nuxtjs/critters` | 0.9.2 | ✅ |
-| `@nuxtjs/device` | 4.0.0 | ✅ |
-| `@nuxtjs/dotenv` | 1.4.2 | ✅ |
-| `@nuxtjs/eslint-config` | 12.0.0 | ✅ |
-| `@nuxtjs/eslint-config-typescript` | 12.1.0 | ✅ |
-| `@nuxtjs/eslint-module` | 4.1.0 | ✅ |
-| `@nuxtjs/fontaine` | 0.5.0 | ✅ |
-| `@nuxtjs/fontawesome` | 1.1.2 | ✅ |
-| `@nuxtjs/google-analytics` | 2.4.0 | ✅ |
-| `@nuxtjs/google-fonts` | 3.2.0 | ✅ |
-| `@nuxtjs/gtm` | 2.4.0 | ✅ |
-| `@nuxtjs/html-validator` | 2.1.0 | ✅ |
-| `@nuxtjs/i18n` | 10.5.0 | ✅ |
-| `@nuxtjs/mdc` | latest | ✅ |
-| `@nuxtjs/moment` | 1.6.1 | ✅ |
-| `@nuxtjs/opencollective` | latest | ✅ |
-| `@nuxtjs/proxy` | 2.1.0 | ✅ |
-| `@nuxtjs/pwa` | latest | ✅ |
-| `@nuxtjs/recaptcha` | 1.1.2 | ✅ |
-| `@nuxtjs/robots` | 6.1.3 | ✅ |
-| `@nuxtjs/router` | 1.7.0 | ✅ |
-| `@nuxtjs/sentry` | latest | ✅ |
-| `@nuxtjs/seo` | 5.3.2 | ✅ |
-| `@nuxtjs/sitemap` | 8.2.2 | ✅ |
-| `@nuxtjs/storybook` | latest | ✅ |
-| `@nuxtjs/style-resources` | 1.2.2 | ✅ |
-| `@nuxtjs/stylelint-module` | latest | ✅ |
-| `@nuxtjs/supabase` | 2.0.9 | ✅ |
-| `@nuxtjs/svg` | 0.4.1 | ✅ |
-| `@nuxtjs/tailwindcss` | 6.14.0 | ✅ |
-| `@nuxtjs/toast` | 3.3.1 | ✅ |
-| `@nuxtjs/turnstile` | 1.1.3 | ✅ |
-| `@nuxtjs/vuetify` | latest | ✅ |
-| `@nuxtjs/youch` | 4.2.3 | ✅ |
-| `nvd3` | latest | ✅ |
-| `nvd3-fork` | latest | ✅ |
-| `nw-gyp` | 3.6.8 | ✅ |
-| `nwmatcher` | 1.4.4 | ✅ |
-| `nwsapi` | 2.2.24 | ✅ |
-| `nx` | 23.1.0 | ✅ |
-| `@nx-aws-plugin/nx-aws-cache` | latest | ✅ |
-| `nx-cloud` | 19.1.3 | ✅ |
-| `@nx-dotnet/dotnet` | latest | ✅ |
-| `@nx-dotnet/utils` | latest | ✅ |
-| `nx-electron` | 22.0.0 | ✅ |
-| `@nx-extend/core` | 10.1.0 | ✅ |
-| `@nx-go/nx-go` | latest | ✅ |
-| `nx-ignore` | latest | ✅ |
-| `@nx-js/observer-util` | 4.2.2 | ✅ |
-| `nx-mcp` | 0.25.0 | ✅ |
-| `@nx-plus/docusaurus` | 15.0.0-rc.0 | ✅ |
-| `nx-remotecache-azure` | 20.0.0 | ✅ |
-| `nx-remotecache-custom` | latest | ✅ |
-| `nx-stylelint` | 19.0.0 | ✅ |
-| `@nx-tools/ci-context` | 7.3.0 | ✅ |
-| `@nx-tools/container-metadata` | 7.3.0 | ✅ |
-| `@nx-tools/core` | 7.3.0 | ✅ |
-| `@nx-tools/nx-container` | 7.3.0 | ✅ |
-| `@nx-tools/nx-prisma` | 7.3.0 | ✅ |
-| `@nx/angular` | 23.1.0 | ✅ |
-| `@nx/conformance` | 5.0.8 | ✅ |
-| `@nx/cypress` | 11.6.2 | ✅ |
-| `@nx/detox` | 23.1.0 | ✅ |
-| `@nx/enterprise-cloud` | 5.0.9 | ✅ |
-| `@nx/esbuild` | latest | ✅ |
-| `@nx/eslint` | 23.1.0 | ✅ |
-| `@nx/eslint-plugin` | latest | ✅ |
-| `@nx/expo` | latest | ✅ |
-| `@nx/express` | 23.1.0 | ✅ |
-| `@nx/gcs-cache` | 5.0.7 | ✅ |
-| `@nx/gradle` | latest | ✅ |
-| `@nx/graph` | 1.0.5 | ✅ |
-| `@nx/jest` | 23.1.0 | ✅ |
-| `@nx/js` | 23.1.0 | ✅ |
-| `@nx/key-linux-arm64-gnu` | latest | ✅ |
-| `@nx/key-linux-arm64-musl` | latest | ✅ |
-| `@nx/key-linux-x64-gnu` | 5.0.8 | ✅ |
-| `@nx/linter` | 19.8.4 | ✅ |
-| `@nx/module-federation` | 23.1.0 | ✅ |
-| `@nx/nest` | 23.1.0 | ✅ |
-| `@nx/next` | latest | ✅ |
-| `@nx/node` | 23.1.0 | ✅ |
-| `@nx/nx-darwin-arm64` | 23.1.0 | ✅ |
-| `@nx/nx-linux-arm-gnueabihf` | 23.1.0 | ✅ |
-| `@nx/nx-linux-arm64-gnu` | 23.1.0 | ✅ |
-| `@nx/nx-linux-arm64-musl` | 23.1.0 | ✅ |
-| `@nx/nx-linux-x64-gnu` | 23.1.0 | ✅ |
-| `@nx/nx-linux-x64-musl` | 23.1.0 | ✅ |
-| `@nx/nx-win32-arm64-msvc` | 23.1.0 | ✅ |
-| `@nx/playwright` | 23.1.0 | ✅ |
-| `@nx/plugin` | 23.1.0 | ✅ |
-| `@nx/react` | 23.1.0 | ✅ |
-| `@nx/react-native` | 23.1.0 | ✅ |
-| `@nx/remix` | 23.1.0 | ✅ |
-| `@nx/rollup` | 23.0.2 | ✅ |
-| `@nx/rsbuild` | 23.1.0 | ✅ |
-| `@nx/rspack` | latest | ✅ |
-| `@nx/s3-cache` | 5.0.7 | ✅ |
-| `@nx/shared-fs-cache` | 5.0.7 | ✅ |
-| `@nx/storybook` | 23.1.0 | ✅ |
-| `@nx/vite` | 23.1.0 | ✅ |
-| `@nx/vue` | latest | ✅ |
-| `@nx/web` | 23.1.0 | ✅ |
-| `@nx/webpack` | 23.0.1 | ✅ |
-| `@nxext/capacitor` | 23.0.0 | ✅ |
-| `@nxext/common` | 23.0.0 | ✅ |
-| `@nxext/ionic-angular` | 23.0.0 | ✅ |
-| `@nxlv/python` | latest | ✅ |
-| `nxt-json-view` | 22.0.0 | ✅ |
-| `nxt-sortablejs` | 22.0.0 | ✅ |
-| `@nyariv/sandboxjs` | latest | ✅ |
-| `nyc` | 18.0.0 | ✅ |
-| `nyc-config-tsx` | 0.1.0 | ✅ |
-| `nyc-report-lcov-absolute` | 1.0.0 | ✅ |
-| `nylas` | latest | ✅ |
-| `@nylas/web-elements` | 2.5.13 | ✅ |
-| `nypm` | latest | ✅ |
-| `@nytimes/react-prosemirror` | 2.0.1 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `n` | latest |
+| `n-gram` | 2.0.2 |
+| `n-readlines` | latest |
+| `n12` | 1.8.149 |
+| `@n1ru4l/graphql-live-query` | 0.10.0 |
+| `@n1ru4l/json-patch-plus` | 0.2.0 |
+| `@n1ru4l/push-pull-async-iterable-iterator` | latest |
+| `@n1ru4l/toposort` | 0.0.1 |
+| `n3` | 2.1.1 |
+| `n4s` | 6.2.1 |
+| `n8ao` | 2.0.0 |
+| `n8n` | 2.30.5 |
+| `n8n-core` | 2.16.1 |
+| `n8n-editor-ui` | 2.16.2 |
+| `n8n-mcp` | latest |
+| `n8n-nodes-base` | latest |
+| `n8n-nodes-chatwoot` | 0.1.40 |
+| `n8n-nodes-cronlytic` | 0.1.4 |
+| `n8n-nodes-elevenlabs` | 0.0.6 |
+| `n8n-nodes-evolution-api` | 1.0.4 |
+| `n8n-nodes-firecrawl-scraper` | 1.1.7 |
+| `n8n-nodes-hdw` | 0.9.6 |
+| `n8n-nodes-kommo` | 0.0.16 |
+| `n8n-nodes-linked-api` | latest |
+| `n8n-nodes-mcp` | 0.1.37 |
+| `n8n-nodes-mcp-client` | latest |
+| `n8n-nodes-n8ntools-uazapi` | latest |
+| `n8n-nodes-notificame-hub` | latest |
+| `n8n-nodes-pdfkit` | 0.1.2 |
+| `n8n-nodes-pipefy` | 0.1.3 |
+| `n8n-nodes-powerbi` | 2.3.13 |
+| `n8n-nodes-quepasa` | 0.1.85 |
+| `n8n-nodes-serpapi` | 0.1.10 |
+| `n8n-nodes-youtube-transcription` | 1.0.1 |
+| `n8n-nodes-zapi` | 0.1.0 |
+| `n8n-workflow` | latest |
+| `@n8n/ai-workflow-builder` | 1.30.3 |
+| `@n8n/api-types` | 1.30.3 |
+| `@n8n/backend-common` | 1.30.3 |
+| `@n8n/backend-test-utils` | 1.31.3 |
+| `@n8n/chat` | 1.29.1 |
+| `@n8n/client-oauth2` | 1.12.1 |
+| `@n8n/codemirror-lang-sql` | 1.11.0 |
+| `@n8n/config` | 2.28.0 |
+| `@n8n/constants` | 0.30.0 |
+| `@n8n/db` | 1.30.3 |
+| `@n8n/decorators` | 1.30.3 |
+| `@n8n/di` | latest |
+| `@n8n/errors` | latest |
+| `@n8n/imap` | latest |
+| `@n8n/json-schema-to-zod` | latest |
+| `@n8n/localtunnel` | latest |
+| `@n8n/p-retry` | latest |
+| `@n8n/permissions` | 0.67.0 |
+| `@n8n/task-runner` | 2.30.3 |
+| `@n8n/tournament` | latest |
+| `@n8n/typeorm` | 0.4.0 |
+| `@n8n/typescript-config` | latest |
+| `@n8n/vm2` | 3.9.25 |
+| `@n8n_io/ai-assistant-sdk` | latest |
+| `@n8n_io/license-sdk` | latest |
+| `@n8n_io/riot-tmpl` | latest |
+| `@n8tb1t/use-scroll-position` | latest |
+| `@nabla/vite-plugin-eslint` | 3.0.1 |
+| `naive-ui` | 2.44.1 |
+| `najax` | latest |
+| `name-all-modules-plugin` | 1.0.1 |
+| `name-initials` | latest |
+| `named-placeholders` | latest |
+| `namespace-emitter` | latest |
+| `@namnode/store` | 0.1.0 |
+| `namor` | 3.0.3 |
+| `nan` | latest |
+| `@nangohq/frontend` | 0.71.0 |
+| `@nangohq/node` | latest |
+| `@nangohq/types` | latest |
+| `nano` | latest |
+| `nano-base32` | latest |
+| `nano-css` | latest |
+| `nano-json-stream-parser` | 0.1.2 |
+| `nano-memoize` | 3.0.16 |
+| `nano-pubsub` | 3.0.0 |
+| `nano-seconds` | 1.2.2 |
+| `nano-spawn` | latest |
+| `nano-staged` | 1.0.2 |
+| `nano-time` | 1.0.0 |
+| `nanoassert` | 3.1.0 |
+| `nanobench` | 3.0.0 |
+| `nanobus` | 4.5.0 |
+| `nanoclone` | latest |
+| `nanocolors` | latest |
+| `nanocurrency` | 2.5.0 |
+| `nanoevents` | latest |
+| `@nanogiants/nestjs-swagger-api-exception-decorator` | 1.7.4 |
+| `nanohtml` | latest |
+| `nanoid` | latest |
+| `nanoid-dictionary` | latest |
+| `nanolru` | latest |
+| `nanomatch` | latest |
+| `nanopop` | 2.4.2 |
+| `nanoscheduler` | 1.0.3 |
+| `nanoscroller` | 0.8.7 |
+| `nanoseconds` | latest |
+| `nanospinner` | 1.2.2 |
+| `nanostores` | 1.4.0 |
+| `@nanostores/persistent` | latest |
+| `@nanostores/react` | 1.1.0 |
+| `nanotar` | 0.3.0 |
+| `nanotime` | latest |
+| `nanotimer` | 0.3.15 |
+| `nanotiming` | 7.3.1 |
+| `@naoak/workerize-transferable` | 0.1.0 |
+| `napi-build-utils` | latest |
+| `napi-macros` | 2.2.2 |
+| `napi-postinstall` | latest |
+| `@napi-rs/cli` | 3.7.3 |
+| `@napi-rs/cross-toolchain` | 1.0.3 |
+| `@napi-rs/keyring` | 1.3.0 |
+| `@napi-rs/lzma` | 1.5.1 |
+| `@napi-rs/nice` | 1.1.1 |
+| `@napi-rs/nice-darwin-arm64` | latest |
+| `@napi-rs/nice-linux-arm-gnueabihf` | 1.1.1 |
+| `@napi-rs/nice-linux-s390x-gnu` | latest |
+| `@napi-rs/nice-win32-ia32-msvc` | latest |
+| `@napi-rs/simple-git` | 1.1.0 |
+| `@napi-rs/snappy-freebsd-x64` | 7.3.3 |
+| `@napi-rs/snappy-win32-ia32-msvc` | latest |
+| `@napi-rs/triples` | 2.1.13 |
+| `@napi-rs/wasm-runtime` | latest |
+| `@napi-rs/wasm-tools-linux-x64-musl` | latest |
+| `napi-wasm` | latest |
+| `narou` | latest |
+| `nash` | 3.0.0 |
+| `native-abort-controller` | latest |
+| `native-base` | 3.4.28 |
+| `native-dns` | 0.7.0 |
+| `native-dns-cache` | 0.0.2 |
+| `native-duplexpair` | latest |
+| `native-fetch` | 4.0.2 |
+| `native-file-system-adapter` | 3.0.1 |
+| `@native-html/css-processor` | latest |
+| `@native-html/plugins-core` | 1.3.0 |
+| `@native-html/table-plugin` | 5.3.1 |
+| `@native-html/transient-render-engine` | latest |
+| `native-or-bluebird` | latest |
+| `native-promise-only` | latest |
+| `native-request` | 1.1.2 |
+| `@native-to-anchor/buffer-layout` | 0.1.0 |
+| `native-url` | 0.3.4 |
+| `natives` | latest |
+| `nativescript` | 9.0.6 |
+| `nativewind` | latest |
+| `nats` | latest |
+| `@nats-io/jetstream` | latest |
+| `@nats-io/kv` | 3.4.0 |
+| `@nats-io/nats-core` | 3.4.0 |
+| `@nats-io/nkeys` | 2.0.3 |
+| `@nats-io/nuid` | 3.0.0 |
+| `@nats-io/transport-node` | 3.4.0 |
+| `natsort` | latest |
+| `natural` | 8.1.1 |
+| `natural-compare` | 1.4.0 |
+| `natural-compare-lite` | latest |
+| `natural-orderby` | latest |
+| `@naturalcycles/nodejs-lib` | 15.119.0 |
+| `@nautical-commerce/graphql-schema` | 4.3.0 |
+| `nave` | 3.5.6 |
+| `navigation-api-types` | 0.6.1 |
+| `navigator.locks` | latest |
+| `navigator.sendbeacon` | 0.0.20 |
+| `navigo` | 8.11.1 |
+| `@navikt/aksel-icons` | latest |
+| `@naxodev/gonx` | 4.1.0 |
+| `nc-lib-gui-daily` | 0.257.0-pr-8513-20241011-1916 |
+| `ncjsm` | 4.3.2 |
+| `ncname` | 3.0.0 |
+| `nco` | latest |
+| `nconf` | 0.13.0 |
+| `nconf-yaml` | 1.0.2 |
+| `@ncstate/sat-popover` | 16.0.0 |
+| `ndarray` | latest |
+| `ndarray-blas-level1` | latest |
+| `ndarray-cholesky-factorization` | latest |
+| `ndarray-crout-decomposition` | latest |
+| `ndarray-determinant` | latest |
+| `ndarray-diagonal` | latest |
+| `ndarray-fill` | 1.0.2 |
+| `ndarray-gradient` | latest |
+| `ndarray-inv` | latest |
+| `ndarray-lanczos` | latest |
+| `ndarray-linear-interpolate` | latest |
+| `ndarray-ops` | latest |
+| `ndarray-pack` | latest |
+| `ndarray-pixels` | 5.0.1 |
+| `ndarray-scratch` | latest |
+| `ndarray-sort` | latest |
+| `@ndelangen/get-tarball` | 3.0.9 |
+| `@ndhoule/clone` | 1.0.0 |
+| `@ndhoule/defaults` | 2.0.1 |
+| `@ndhoule/drop` | 2.0.0 |
+| `@ndhoule/each` | 2.0.1 |
+| `@ndhoule/every` | 2.0.1 |
+| `@ndhoule/extend` | 2.0.0 |
+| `@ndhoule/foldl` | 2.0.1 |
+| `@ndhoule/includes` | 2.0.1 |
+| `@ndhoule/keys` | 2.0.0 |
+| `@ndhoule/map` | 2.0.1 |
+| `@ndhoule/pick` | 2.0.0 |
+| `@ndhoule/rest` | 2.0.0 |
+| `ndjson` | 2.0.0 |
+| `ndjson-readablestream` | latest |
+| `near-abi` | latest |
+| `near-api-js` | 7.2.0 |
+| `near-hd-key` | 1.2.1 |
+| `@near-js/accounts` | latest |
+| `@near-js/crypto` | 2.5.1 |
+| `@near-js/keystores` | 2.5.1 |
+| `@near-js/keystores-node` | latest |
+| `@near-js/providers` | 2.5.1 |
+| `@near-js/signers` | 2.5.1 |
+| `@near-js/transactions` | 2.5.1 |
+| `@near-js/types` | latest |
+| `@near-js/utils` | 2.5.1 |
+| `@near-js/wallet-account` | latest |
+| `near-seed-phrase` | latest |
+| `@near-wallet-selector/core` | 10.1.4 |
+| `nearby-sort` | 1.1.1 |
+| `nearest-color` | 0.4.4 |
+| `nearest-periodic-value` | latest |
+| `@nearform/heap-profiler` | latest |
+| `nearley` | latest |
+| `neat-csv` | 7.0.0 |
+| `neatequal` | 1.0.0 |
+| `nebula.gl` | 1.0.4 |
+| `@nebula.gl/edit-modes` | latest |
+| `@nebula.gl/layers` | 1.0.4 |
+| `@nebula.js/stardust` | 7.1.1 |
+| `@nebular/eva-icons` | 17.0.0 |
+| `@nebular/theme` | 17.0.0 |
+| `nedb` | latest |
+| `needle` | latest |
+| `negotiator` | latest |
+| `neo-async` | latest |
+| `neo4j-driver` | 6.2.0 |
+| `neo4j-driver-bolt-connection` | 6.2.0 |
+| `neo4j-driver-core` | 6.2.0 |
+| `@neo4j-ndl/base` | 4.15.0 |
+| `@neo4j-ndl/react` | latest |
+| `@neo4j-nvl/layout-workers` | 1.2.0 |
+| `@neo4j/cypher-builder` | latest |
+| `@neo4j/graphql` | latest |
+| `@neoconfetti/react` | 1.0.0 |
+| `@neoconfetti/svelte` | 2.2.2 |
+| `neoip` | 3.1.0 |
+| `@neon-rs/load` | 0.2.6 |
+| `neonctl` | 2.30.1 |
+| `@neondatabase/api-client` | 2.7.3 |
+| `@neondatabase/serverless` | 1.1.0 |
+| `neostandard` | 0.13.0 |
+| `neotraverse` | latest |
+| `neovim` | 5.4.0 |
+| `@nerdwallet/apollo-cache-policies` | 3.3.3 |
+| `nerf-dart` | latest |
+| `@neshca/cache-handler` | 1.9.0 |
+| `@neshca/json-replacer-reviver` | 1.1.3 |
+| `nesity-types` | latest |
+| `nessy` | 6.0.1 |
+| `nest` | 0.1.6 |
+| `nest-aws-sdk` | 3.1.0 |
+| `nest-commander` | latest |
+| `nest-commander-testing` | 3.5.1 |
+| `nest-keycloak-connect` | latest |
+| `nest-knexjs` | 0.0.34 |
+| `@nest-lab/fastify-multer` | 1.3.0 |
+| `@nest-lab/throttler-storage-redis` | latest |
+| `nest-raven` | latest |
+| `nest-router` | 1.0.9 |
+| `nest-typed-config` | 2.10.1 |
+| `nest-winston` | 1.10.2 |
+| `@nest-zod/z` | 2.0.0 |
+| `nested-error-stacks` | latest |
+| `nested-object-assign` | 1.0.4 |
+| `nested-object-diff` | 1.1.0 |
+| `nested-property` | 4.0.0 |
+| `@nestia/fetcher` | 12.0.0 |
+| `nestjs-asyncapi` | 2.0.1 |
+| `nestjs-axios-retry` | 1.0.7 |
+| `nestjs-cls` | 6.2.1 |
+| `@nestjs-cls/transactional` | 3.2.1 |
+| `@nestjs-cls/transactional-adapter-prisma` | 1.3.5 |
+| `@nestjs-cognito/auth` | 2.5.1 |
+| `@nestjs-cognito/core` | 2.4.1 |
+| `nestjs-console` | latest |
+| `nestjs-dynamoose` | 0.6.0 |
+| `nestjs-form-data` | latest |
+| `nestjs-google-pubsub-microservice` | 11.1.0 |
+| `nestjs-graceful-shutdown` | latest |
+| `nestjs-graphql-connection` | 1.1.1 |
+| `nestjs-http-promise` | latest |
+| `nestjs-i18n` | 10.8.5 |
+| `nestjs-kysely` | 3.1.2 |
+| `@nestjs-modules/ioredis` | 2.2.1 |
+| `@nestjs-modules/mailer` | 2.3.7 |
+| `nestjs-opensearch` | 1.4.1 |
+| `nestjs-otel` | 8.1.0 |
+| `nestjs-paginate` | latest |
+| `nestjs-pino` | 4.6.1 |
+| `@nestjs-plus/discovery` | 2.0.2 |
+| `nestjs-prisma` | latest |
+| `nestjs-real-ip` | latest |
+| `nestjs-redis` | 1.3.3 |
+| `nestjs-request-context` | latest |
+| `nestjs-resilience` | 3.1.2 |
+| `nestjs-s3` | 3.0.1 |
+| `nestjs-seeder` | 0.3.2 |
+| `nestjs-slack` | 2.0.0 |
+| `nestjs-spelunker` | latest |
+| `nestjs-telegraf` | 2.9.1 |
+| `nestjs-throttler-storage-redis` | 0.5.1 |
+| `nestjs-twilio` | 4.4.0 |
+| `nestjs-typeorm-paginate` | 4.1.0 |
+| `nestjs-zod` | 5.4.0 |
+| `@nestjs/apollo` | 13.4.2 |
+| `@nestjs/axios` | latest |
+| `@nestjs/bull` | latest |
+| `@nestjs/bull-shared` | 11.0.4 |
+| `@nestjs/bullmq` | latest |
+| `@nestjs/cache-manager` | 3.1.3 |
+| `@nestjs/class-validator` | latest |
+| `@nestjs/cli` | latest |
+| `@nestjs/common` | 11.1.28 |
+| `@nestjs/config` | latest |
+| `@nestjs/core` | latest |
+| `@nestjs/cqrs` | 11.0.3 |
+| `@nestjs/devtools-integration` | latest |
+| `@nestjs/elasticsearch` | latest |
+| `@nestjs/event-emitter` | 3.1.0 |
+| `@nestjs/graphql` | 13.4.2 |
+| `@nestjs/jwt` | latest |
+| `@nestjs/mapped-types` | latest |
+| `@nestjs/mercurius` | 13.4.2 |
+| `@nestjs/microservices` | 11.1.27 |
+| `@nestjs/mongoose` | 11.0.4 |
+| `@nestjs/passport` | 11.0.5 |
+| `@nestjs/platform-express` | latest |
+| `@nestjs/platform-fastify` | latest |
+| `@nestjs/platform-socket.io` | 11.1.27 |
+| `@nestjs/platform-ws` | 11.1.28 |
+| `@nestjs/schedule` | 6.1.3 |
+| `@nestjs/schematics` | latest |
+| `@nestjs/sequelize` | 11.0.1 |
+| `@nestjs/serve-static` | latest |
+| `@nestjs/swagger` | 11.4.6 |
+| `@nestjs/terminus` | 11.1.1 |
+| `@nestjs/testing` | latest |
+| `@nestjs/throttler` | 6.5.0 |
+| `@nestjs/typeorm` | 11.0.3 |
+| `@nestjs/websockets` | 11.1.27 |
+| `@nestjsx/crud` | 5.0.0-alpha.3 |
+| `@nestjsx/crud-request` | latest |
+| `@nestjsx/crud-typeorm` | 5.0.0-alpha.3 |
+| `@nestjsx/util` | latest |
+| `@nestlab/google-recaptcha` | 3.11.2 |
+| `net` | 1.0.2 |
+| `net-browserify` | 0.2.4 |
+| `net-snmp` | 3.26.3 |
+| `@netflix/nerror` | 1.1.3 |
+| `netlify` | 26.2.0 |
+| `netlify-cli` | 27.0.1 |
+| `netlify-headers-parser` | 7.1.4 |
+| `netlify-identity-widget` | 2.0.3 |
+| `netlify-onegraph-internal` | 0.10.1 |
+| `netlify-plugin-cache` | 1.0.3 |
+| `netlify-plugin-cypress` | 2.2.1 |
+| `netlify-redirect-parser` | 14.4.0 |
+| `netlify-redirector` | 0.5.0 |
+| `@netlify/agent-runner-cli` | 1.143.1 |
+| `@netlify/ai` | latest |
+| `@netlify/api` | 15.0.1 |
+| `@netlify/blobs` | 10.7.9 |
+| `@netlify/build` | 36.2.1 |
+| `@netlify/build-info` | 11.0.0 |
+| `@netlify/cache` | latest |
+| `@netlify/cache-utils` | 7.0.0 |
+| `@netlify/config` | latest |
+| `@netlify/content-engine-graphiql-explorer` | 1.1.0 |
+| `@netlify/dev` | latest |
+| `@netlify/dev-utils` | 4.4.6 |
+| `@netlify/edge-bundler` | 15.0.4 |
+| `@netlify/edge-functions` | 3.0.8 |
+| `@netlify/edge-functions-bootstrap` | 3.2.0 |
+| `@netlify/framework-info` | 10.0.5 |
+| `@netlify/functions` | 5.3.0 |
+| `@netlify/functions-utils` | 7.0.3 |
+| `@netlify/git-utils` | 7.0.0 |
+| `@netlify/headers` | latest |
+| `@netlify/headers-parser` | 10.0.0 |
+| `@netlify/images` | latest |
+| `@netlify/integrations` | latest |
+| `@netlify/ipx` | 1.4.6 |
+| `@netlify/local-functions-proxy` | 2.0.3 |
+| `@netlify/local-functions-proxy-linux-arm` | 1.1.1 |
+| `@netlify/local-functions-proxy-openbsd-x64` | 1.1.1 |
+| `@netlify/netlify-design-tokens` | latest |
+| `@netlify/node-cookies` | 0.1.0 |
+| `@netlify/open-api` | 2.57.0 |
+| `@netlify/opentelemetry-utils` | 3.0.0 |
+| `@netlify/otel` | latest |
+| `@netlify/plugin-lighthouse` | latest |
+| `@netlify/plugin-nextjs` | 5.15.12 |
+| `@netlify/plugins-list` | 6.81.8 |
+| `@netlify/redirect-parser` | 16.0.0 |
+| `@netlify/redirects` | latest |
+| `@netlify/run-utils` | 7.0.0 |
+| `@netlify/runtime` | latest |
+| `@netlify/runtime-utils` | latest |
+| `@netlify/sdk` | 5.0.4 |
+| `@netlify/sdk--extension-api-client` | latest |
+| `@netlify/sdk--ui-core` | latest |
+| `@netlify/sdk--ui-functions` | latest |
+| `@netlify/sdk--ui-react` | latest |
+| `@netlify/serverless-functions-api` | 2.17.2 |
+| `@netlify/static` | latest |
+| `@netlify/tailwind-config` | latest |
+| `@netlify/types` | 2.8.0 |
+| `@netlify/ui` | 0.0.23 |
+| `@netlify/vite-plugin` | latest |
+| `@netlify/zip-it-and-ship-it` | 15.2.0 |
+| `netmask` | latest |
+| `netrc` | 0.1.4 |
+| `netrc-parser` | 3.1.6 |
+| `network-information-types` | latest |
+| `network-interfaces` | latest |
+| `@neuralegion/cypress-har-generator` | 5.17.1 |
+| `neverthrow` | 8.2.0 |
+| `@nevware21/ts-async` | 0.6.1 |
+| `@nevware21/ts-utils` | 0.15.0 |
+| `new-array` | 1.0.0 |
+| `new-date` | 1.0.3 |
+| `new-find-package-json` | 2.0.0 |
+| `new-from` | 0.0.3 |
+| `new-github-issue-url` | latest |
+| `new-github-release-url` | 2.0.0 |
+| `new-url-loader` | latest |
+| `@newdash/newdash` | 5.23.1 |
+| `@newhighsco/storybook-addon-svgr` | 4.0.0 |
+| `newline` | 0.0.3 |
+| `newman` | 6.2.2 |
+| `newman-reporter-allure` | 3.10.2 |
+| `newman-reporter-html` | 1.0.5 |
+| `newman-reporter-htmlextra` | 1.23.1 |
+| `newman-reporter-json-summary` | 1.0.14 |
+| `newman-reporter-junitfull` | latest |
+| `newman-reporter-slackmsg` | 1.3.2 |
+| `newman-reporter-xunit` | 2.4.4 |
+| `newrelic` | 14.1.2 |
+| `newrelic-react-native-agent` | 1.8.7 |
+| `@newrelic/apollo-server-plugin` | 8.0.0 |
+| `@newrelic/aws-sdk` | latest |
+| `@newrelic/browser-agent` | 1.318.0 |
+| `@newrelic/koa` | latest |
+| `@newrelic/next` | latest |
+| `@newrelic/publish-sourcemap` | 5.1.4 |
+| `@newrelic/ritm` | 7.2.0 |
+| `@newrelic/security-agent` | 3.0.4 |
+| `@newrelic/superagent` | latest |
+| `@newrelic/telemetry-sdk` | 0.6.0 |
+| `@newrelic/winston-enricher` | 4.0.1 |
+| `@newskit-render/core` | 4.67.0 |
+| `newton-raphson-method` | latest |
+| `newtype-ts` | latest |
+| `nexe` | 5.0.0-beta.4 |
+| `nexmo` | 2.9.1 |
+| `next-absolute-url` | 1.2.2 |
+| `next-applause` | 2.2.4 |
+| `next-auth` | 4.24.15 |
+| `@next-auth/prisma-adapter` | 1.0.7 |
+| `next-axiom` | latest |
+| `next-build-id` | 3.0.0 |
+| `next-client-cookies` | latest |
+| `next-cloudinary` | 6.17.5 |
+| `next-compose-plugins` | 2.2.1 |
+| `next-connect` | latest |
+| `next-contentlayer` | 0.3.4 |
+| `next-contentlayer2` | 0.5.8 |
+| `next-cookies` | latest |
+| `next-drupal` | 2.0.1 |
+| `next-firebase-auth-edge` | 1.12.0 |
+| `next-fonts` | 1.5.1 |
+| `next-global-css` | 1.3.1 |
+| `next-http-proxy-middleware` | 1.2.8 |
+| `next-i18n-router` | 5.5.8 |
+| `next-i18next` | latest |
+| `next-images` | 1.8.5 |
+| `next-international` | latest |
+| `next-intl` | 4.13.4 |
+| `next-intlayer` | 8.12.4 |
+| `next-line` | latest |
+| `next-localization` | latest |
+| `next-logger` | 5.0.2 |
+| `next-mdx-remote` | 6.0.0 |
+| `next-mdx-remote-client` | 2.1.11 |
+| `next-navigation-guard` | latest |
+| `next-nprogress-bar` | 2.4.7 |
+| `next-optimized-images` | 2.6.2 |
+| `next-path` | latest |
+| `next-plausible` | 4.0.0 |
+| `next-plugin-svgr` | 1.1.12 |
+| `next-power-of-two` | latest |
+| `next-pwa` | 5.6.0 |
+| `next-qrcode` | latest |
+| `next-query-params` | latest |
+| `next-recaptcha-v3` | 1.5.3 |
+| `next-redux-wrapper` | 8.1.0 |
+| `next-remove-imports` | 1.0.13 |
+| `next-router-mock` | 1.0.5 |
+| `next-routes` | 1.4.2 |
+| `next-rspack` | latest |
+| `next-runtime-env` | 3.3.0 |
+| `next-safe` | 3.5.0 |
+| `next-safe-action` | 8.5.5 |
+| `@next-safe-action/adapter-react-hook-form` | 2.1.0 |
+| `@next-safe/middleware` | 0.10.0 |
+| `next-sanity-image` | 6.2.0 |
+| `next-secure-headers` | latest |
+| `next-seo` | latest |
+| `next-server` | 9.0.5 |
+| `next-share` | latest |
+| `next-sitemap` | latest |
+| `next-swagger-doc` | latest |
+| `next-test-api-route-handler` | latest |
+| `next-themes` | 0.4.6 |
+| `next-tick` | latest |
+| `next-translate` | 3.2.0 |
+| `next-translate-plugin` | latest |
+| `next-transpile-modules` | latest |
+| `next-unused` | latest |
+| `next-urql` | 5.0.2 |
+| `next-usequerystate` | latest |
+| `next-useragent` | 2.8.0 |
+| `next-video` | 2.8.1 |
+| `next-videos` | 1.4.1 |
+| `next-view-transitions` | latest |
+| `next-with-apollo` | 5.3.0 |
+| `next-with-less` | latest |
+| `next-yak` | 9.6.0 |
+| `@next/bundle-analyzer` | latest |
+| `@next/codemod` | latest |
+| `@next/env` | latest |
+| `@next/eslint-plugin-next` | latest |
+| `@next/font` | 14.2.15 |
+| `@next/mdx` | latest |
+| `@next/polyfill-module` | 16.2.10 |
+| `@next/polyfill-nomodule` | 16.2.10 |
+| `@next/react-dev-overlay` | 14.1.4 |
+| `@next/react-refresh-utils` | 16.2.10 |
+| `@next/swc-wasm-nodejs` | 16.2.11 |
+| `@next/third-parties` | 16.2.10 |
+| `nextafter` | latest |
+| `@nextcloud/auth` | 2.6.0 |
+| `@nextcloud/axios` | 2.6.0 |
+| `@nextcloud/browser-storage` | 0.5.0 |
+| `@nextcloud/browserslist-config` | 3.1.2 |
+| `@nextcloud/capabilities` | 1.2.1 |
+| `@nextcloud/dialogs` | 7.4.1 |
+| `@nextcloud/eslint-config` | 9.0.1 |
+| `@nextcloud/event-bus` | 3.3.3 |
+| `@nextcloud/files` | 4.0.0 |
+| `@nextcloud/initial-state` | latest |
+| `@nextcloud/l10n` | 3.4.1 |
+| `@nextcloud/logger` | 3.0.3 |
+| `@nextcloud/paths` | 3.1.0 |
+| `@nextcloud/router` | 3.1.0 |
+| `@nextcloud/sharing` | 0.4.0 |
+| `@nextcloud/stylelint-config` | 3.2.2 |
+| `@nextcloud/typings` | 1.10.0 |
+| `nextgen-events` | 1.5.3 |
+| `@nextjournal/lang-clojure` | 1.0.0 |
+| `@nextjournal/lezer-clojure` | latest |
+| `nextjs-bundle-analysis` | latest |
+| `nextjs-cors` | 2.2.1 |
+| `nextjs-google-analytics` | 2.3.7 |
+| `nextjs-progressbar` | latest |
+| `nextjs-routes` | 2.2.5 |
+| `nextjs-toploader` | 3.9.17 |
+| `@nextnextools/x-ray-core` | 0.3.5 |
+| `@nextnextools/x-ray-ui` | 3.3.3 |
+| `nextra` | 4.6.1 |
+| `nextra-theme-docs` | 4.6.1 |
+| `@nextui-org/accordion` | latest |
+| `@nextui-org/alert` | latest |
+| `@nextui-org/aria-utils` | latest |
+| `@nextui-org/avatar` | latest |
+| `@nextui-org/badge` | latest |
+| `@nextui-org/breadcrumbs` | 2.2.6 |
+| `@nextui-org/button` | 2.2.9 |
+| `@nextui-org/calendar` | 2.2.9 |
+| `@nextui-org/card` | latest |
+| `@nextui-org/checkbox` | latest |
+| `@nextui-org/chip` | latest |
+| `@nextui-org/code` | latest |
+| `@nextui-org/date-input` | 2.3.8 |
+| `@nextui-org/date-picker` | 2.3.9 |
+| `@nextui-org/divider` | 2.2.5 |
+| `@nextui-org/dom-animation` | latest |
+| `@nextui-org/drawer` | latest |
+| `@nextui-org/dropdown` | 2.3.9 |
+| `@nextui-org/form` | latest |
+| `@nextui-org/framer-utils` | 2.1.6 |
+| `@nextui-org/image` | 2.2.5 |
+| `@nextui-org/input` | 2.4.8 |
+| `@nextui-org/input-otp` | 2.1.8 |
+| `@nextui-org/kbd` | latest |
+| `@nextui-org/link` | latest |
+| `@nextui-org/listbox` | latest |
+| `@nextui-org/menu` | 2.2.9 |
+| `@nextui-org/modal` | latest |
+| `@nextui-org/navbar` | latest |
+| `@nextui-org/pagination` | latest |
+| `@nextui-org/popover` | 2.3.9 |
+| `@nextui-org/progress` | 2.2.6 |
+| `@nextui-org/radio` | latest |
+| `@nextui-org/react` | 2.6.11 |
+| `@nextui-org/react-rsc-utils` | latest |
+| `@nextui-org/react-utils` | 2.1.3 |
+| `@nextui-org/ripple` | 2.2.7 |
+| `@nextui-org/scroll-shadow` | 2.3.5 |
+| `@nextui-org/select` | latest |
+| `@nextui-org/shared-icons` | latest |
+| `@nextui-org/shared-utils` | 2.1.2 |
+| `@nextui-org/skeleton` | 2.2.5 |
+| `@nextui-org/slider` | 2.4.7 |
+| `@nextui-org/snippet` | 2.2.10 |
+| `@nextui-org/spacer` | 2.2.6 |
+| `@nextui-org/spinner` | 2.2.6 |
+| `@nextui-org/switch` | latest |
+| `@nextui-org/system` | latest |
+| `@nextui-org/system-rsc` | latest |
+| `@nextui-org/table` | 2.2.8 |
+| `@nextui-org/tabs` | 2.2.7 |
+| `@nextui-org/theme` | latest |
+| `@nextui-org/tooltip` | 2.2.7 |
+| `@nextui-org/use-aria-accordion` | latest |
+| `@nextui-org/use-aria-button` | 2.2.4 |
+| `@nextui-org/use-aria-link` | 2.2.5 |
+| `@nextui-org/use-aria-menu` | 2.2.2 |
+| `@nextui-org/use-aria-modal-overlay` | latest |
+| `@nextui-org/use-aria-multiselect` | latest |
+| `@nextui-org/use-aria-toggle-button` | latest |
+| `@nextui-org/use-callback-ref` | latest |
+| `@nextui-org/use-clipboard` | latest |
+| `@nextui-org/use-data-scroll-overflow` | latest |
+| `@nextui-org/use-disclosure` | 2.2.2 |
+| `@nextui-org/use-draggable` | 2.1.2 |
+| `@nextui-org/use-image` | latest |
+| `@nextui-org/use-intersection-observer` | 2.2.2 |
+| `@nextui-org/use-is-mobile` | 2.2.2 |
+| `@nextui-org/use-is-mounted` | latest |
+| `@nextui-org/use-measure` | latest |
+| `@nextui-org/use-pagination` | latest |
+| `@nextui-org/use-safe-layout-effect` | latest |
+| `@nextui-org/use-scroll-position` | latest |
+| `@nextui-org/use-update-effect` | 2.1.1 |
+| `@nextui-org/user` | latest |
+| `@nexucis/fuzzy` | 0.5.1 |
+| `@nexucis/kvsearch` | 0.9.1 |
+| `nexus` | 1.3.0 |
+| `nexus-rpc` | 0.0.2 |
+| `@neynar/nodejs-sdk` | 3.177.0 |
+| `nft.storage` | 7.2.0 |
+| `ng-annotate` | 1.2.2 |
+| `ng-annotate-loader` | latest |
+| `ng-annotate-patched` | 1.15.0 |
+| `ng-apexcharts` | 2.4.0 |
+| `@ng-apimock/core` | 3.12.0 |
+| `ng-as` | latest |
+| `ng-block-ui` | latest |
+| `@ng-bootstrap/ng-bootstrap` | 21.0.0 |
+| `ng-bullet` | 1.0.3 |
+| `ng-chartist` | 10.0.0 |
+| `ng-circle-progress` | latest |
+| `ng-click-outside` | 9.0.1 |
+| `ng-click-outside2` | 20.0.0 |
+| `ng-dependencies` | 0.8.1 |
+| `ng-dialog` | 1.4.0 |
+| `ng-dynamic-component` | latest |
+| `ng-extract-i18n-merge` | latest |
+| `ng-file-upload` | 12.2.13 |
+| `ng-gallery` | latest |
+| `ng-http-loader` | 20.0.0 |
+| `@ng-icons/core` | latest |
+| `@ng-icons/heroicons` | 34.0.0 |
+| `@ng-icons/lucide` | 34.0.0 |
+| `ng-idle` | latest |
+| `@ng-idle/core` | 16.0.0 |
+| `@ng-idle/keepalive` | 16.0.0 |
+| `ng-in-viewport` | latest |
+| `ng-infinite-scroll` | latest |
+| `ng-inline-svg` | 13.1.2 |
+| `ng-inline-svg-2` | 20.0.2 |
+| `ng-lazyload-image` | latest |
+| `ng-lint-staged` | 12.0.4 |
+| `@ng-matero/extensions` | latest |
+| `ng-mocks` | latest |
+| `ng-morph` | 5.0.1 |
+| `ng-multiselect-dropdown` | 1.0.0 |
+| `ng-openapi-gen` | 1.0.5 |
+| `ng-otp-input` | latest |
+| `ng-packagr` | 22.0.1 |
+| `ng-pick-datetime` | 7.0.0 |
+| `ng-qrcode` | latest |
+| `ng-recaptcha-2` | latest |
+| `ng-redux` | 4.4.5 |
+| `@ng-select/ng-option-highlight` | latest |
+| `@ng-select/ng-select` | 23.4.0 |
+| `ng-swagger-gen` | 2.3.1 |
+| `ng-table` | 3.0.1 |
+| `ng-table-virtual-scroll` | 1.6.1 |
+| `ng-tags-input` | latest |
+| `ng-toast` | 2.0.0 |
+| `@ng-web-apis/common` | 5.3.0 |
+| `@ng-web-apis/intersection-observer` | 5.3.0 |
+| `@ng-web-apis/mutation-observer` | 5.3.0 |
+| `ng-zorro-antd` | latest |
+| `ng2-charts` | latest |
+| `ng2-ckeditor` | 1.3.7 |
+| `ng2-completer` | 9.0.1 |
+| `ng2-cookies` | 1.0.12 |
+| `ng2-currency-mask` | latest |
+| `ng2-date-picker` | 21.0.1 |
+| `ng2-dragula` | 6.0.0 |
+| `ng2-file-upload` | latest |
+| `ng2-material-dropdown` | latest |
+| `ng2-nouislider` | latest |
+| `ng2-pdf-viewer` | 10.4.0 |
+| `ng2-pdfjs-viewer` | latest |
+| `ng2-search-filter` | 0.5.1 |
+| `ng2-smartworks` | 1.0.81 |
+| `ng2-tooltip-directive` | 2.10.3 |
+| `@ngbracket/ngx-layout` | latest |
+| `ngclipboard` | 2.0.0 |
+| `ngcomponent` | 4.1.0 |
+| `ngeohash` | 0.6.4 |
+| `nginx-conf` | 2.1.0 |
+| `ngmap` | 1.18.5 |
+| `@ngneat/cashew` | 5.3.0 |
+| `@ngneat/content-loader` | 7.0.0 |
+| `@ngneat/elf` | latest |
+| `@ngneat/elf-cli-ng` | 1.0.0 |
+| `@ngneat/elf-devtools` | latest |
+| `@ngneat/elf-entities` | latest |
+| `@ngneat/elf-pagination` | 1.1.0 |
+| `@ngneat/elf-persist-state` | latest |
+| `@ngneat/elf-requests` | 1.9.2 |
+| `@ngneat/falso` | latest |
+| `@ngneat/helipopper` | 13.1.2 |
+| `@ngneat/input-mask` | latest |
+| `@ngneat/overview` | latest |
+| `@ngneat/reactive-forms` | 5.0.2 |
+| `@ngneat/spectator` | 22.1.0 |
+| `@ngneat/svg-icon` | 8.0.0 |
+| `@ngneat/transloco` | latest |
+| `@ngneat/transloco-utils` | latest |
+| `@ngneat/until-destroy` | 10.0.0 |
+| `ngraminator` | 3.0.2 |
+| `ngraph.events` | 1.4.0 |
+| `ngraph.forcelayout` | latest |
+| `ngraph.graph` | 20.1.2 |
+| `ngraph.merge` | latest |
+| `ngraph.random` | 1.2.0 |
+| `@ngraveio/bc-ur` | 1.1.13 |
+| `ngrok` | 5.0.0-beta.2 |
+| `ngrx-immer` | 4.1.1 |
+| `ngrx-store-freeze` | latest |
+| `ngrx-store-localstorage` | 20.1.0 |
+| `ngrx-store-logger` | 0.2.4 |
+| `@ngrx/component` | 21.1.1 |
+| `@ngrx/component-store` | 21.1.1 |
+| `@ngrx/data` | latest |
+| `@ngrx/effects` | 21.1.1 |
+| `@ngrx/entity` | 21.1.1 |
+| `@ngrx/eslint-plugin` | 21.1.1 |
+| `@ngrx/operators` | 21.1.1 |
+| `@ngrx/router-store` | latest |
+| `@ngrx/schematics` | 21.1.1 |
+| `@ngrx/signals` | latest |
+| `@ngrx/store` | 21.1.1 |
+| `@ngrx/store-devtools` | 21.1.1 |
+| `ngstorage` | 0.3.11 |
+| `ngtemplate-loader` | latest |
+| `@ngtools/json-schema` | latest |
+| `@ngtools/webpack` | latest |
+| `@ngu/carousel` | 20.0.1 |
+| `@nguniversal/builders` | 16.2.0 |
+| `@nguniversal/common` | 16.2.0 |
+| `@nguniversal/express-engine` | 16.2.0 |
+| `ngVue` | 2.2.1 |
+| `ngx-autosize` | latest |
+| `ngx-avatars` | 1.10.2 |
+| `ngx-barcode6` | latest |
+| `ngx-bootstrap` | latest |
+| `ngx-captcha` | latest |
+| `ngx-chips` | latest |
+| `ngx-clipboard` | 16.0.0 |
+| `ngx-color` | latest |
+| `ngx-colors` | 3.6.0 |
+| `ngx-cookie` | latest |
+| `ngx-cookie-service` | latest |
+| `ngx-cookieconsent` | 8.0.0 |
+| `ngx-countdown` | latest |
+| `ngx-countup` | 21.0.0 |
+| `ngx-csv` | 0.3.2 |
+| `ngx-currency` | 19.0.0 |
+| `ngx-daterangepicker-material` | 6.0.4 |
+| `ngx-device-detector` | 12.0.0 |
+| `ngx-doc-viewer` | latest |
+| `ngx-drag-drop` | 22.0.0 |
+| `ngx-drag-scroll` | 21.0.0 |
+| `ngx-drag-to-select` | 5.0.1 |
+| `ngx-dropzone` | latest |
+| `ngx-echarts` | 22.0.0 |
+| `ngx-editor` | 18.0.0 |
+| `ngx-ellipsis` | 5.0.4 |
+| `@ngx-env/builder` | latest |
+| `ngx-extended-pdf-viewer` | 28.1.0 |
+| `ngx-file-drop` | latest |
+| `ngx-filesize` | 3.0.7 |
+| `ngx-filter-pipe` | 3.0.1 |
+| `@ngx-formly/bootstrap` | 7.1.0 |
+| `@ngx-formly/core` | 7.1.0 |
+| `@ngx-formly/material` | 7.1.0 |
+| `@ngx-formly/schematics` | 7.1.0 |
+| `ngx-gauge` | 13.3.1 |
+| `ngx-google-analytics` | 14.0.1 |
+| `ngx-highlightjs` | 14.0.1 |
+| `ngx-image-compress` | latest |
+| `ngx-image-cropper` | 9.1.6 |
+| `ngx-image-zoom` | 3.0.0 |
+| `ngx-img-cropper` | 14.0.1 |
+| `ngx-indexed-db` | 22.0.0 |
+| `ngx-infinite-scroll` | 22.0.0 |
+| `ngx-intl-tel-input` | latest |
+| `ngx-joyride` | 2.5.0 |
+| `ngx-json-viewer` | latest |
+| `ngx-loading` | 17.0.0 |
+| `@ngx-loading-bar/core` | latest |
+| `@ngx-loading-bar/http-client` | latest |
+| `@ngx-loading-bar/router` | latest |
+| `ngx-logger` | latest |
+| `ngx-lottie` | 22.0.0 |
+| `ngx-mapbox-gl` | 14.0.0 |
+| `ngx-markdown` | 22.0.0 |
+| `ngx-mask` | latest |
+| `ngx-masonry` | 14.0.1 |
+| `ngx-mat-select-search` | 9.0.0 |
+| `ngx-material-timepicker` | 13.1.1 |
+| `ngx-matomo-client` | latest |
+| `ngx-moment` | 6.0.2 |
+| `ngx-monaco-editor` | 12.0.0 |
+| `ngx-order-pipe` | 3.0.0 |
+| `ngx-owl-carousel-o` | 22.0.0 |
+| `ngx-page-scroll-core` | 17.0.0 |
+| `ngx-pagination` | 6.0.3 |
+| `ngx-papaparse` | 8.0.0 |
+| `ngx-perfect-scrollbar` | 10.1.1 |
+| `ngx-permissions` | 19.0.0 |
+| `ngx-pipes` | latest |
+| `ngx-popperjs` | 17.0.1 |
+| `ngx-print` | latest |
+| `ngx-progressbar` | latest |
+| `ngx-quicklink` | latest |
+| `ngx-quill` | 31.0.1 |
+| `ngx-scrollbar` | latest |
+| `ngx-sharebuttons` | 17.0.0 |
+| `ngx-slick-carousel` | 20.0.0 |
+| `ngx-slider-v2` | 17.0.0 |
+| `ngx-socket-io` | 4.11.0 |
+| `ngx-sonner` | 3.1.0 |
+| `ngx-spinner` | 21.1.0 |
+| `ngx-sse-client` | 21.0.0 |
+| `ngx-stripe` | 21.8.0 |
+| `ngx-summernote` | 1.0.0 |
+| `ngx-swiper-wrapper` | 10.0.0 |
+| `ngx-timeago` | 4.1.0 |
+| `ngx-tippy-wrapper` | 6.3.0 |
+| `ngx-tiptap` | 14.0.1 |
+| `ngx-toastr` | 20.0.5 |
+| `ngx-translate-messageformat-compiler` | 7.3.0 |
+| `ngx-translate-multi-http-loader` | 20.0.0 |
+| `@ngx-translate/core` | 18.0.0 |
+| `@ngx-translate/http-loader` | 18.0.0 |
+| `ngx-trim-directive` | 3.0.1 |
+| `ngx-turnstile` | 1.0.0 |
+| `ngx-ui-loader` | latest |
+| `ngx-ui-switch` | latest |
+| `ngx-ui-tour-core` | 17.0.0 |
+| `ngx-uploader` | 17.0.1 |
+| `ngx-webcam` | 0.4.1 |
+| `ngx-webstorage` | latest |
+| `ngx-window-token` | 7.0.0 |
+| `@ngxs-labs/dispatch-decorator` | 5.0.0 |
+| `@ngxs-labs/select-snapshot` | 5.0.0 |
+| `ngxs-reset-plugin` | 4.0.0 |
+| `@ngxs/devtools-plugin` | 22.0.0 |
+| `@ngxs/form-plugin` | latest |
+| `@ngxs/logger-plugin` | 22.0.0 |
+| `@ngxs/router-plugin` | latest |
+| `@ngxs/storage-plugin` | 22.0.0 |
+| `ngxtension` | latest |
+| `nhsuk-frontend` | latest |
+| `nib` | 1.2.0 |
+| `nice-color-palettes` | latest |
+| `nice-grpc` | 2.1.16 |
+| `nice-grpc-client-middleware-deadline` | 2.0.19 |
+| `nice-grpc-client-middleware-retry` | 3.1.15 |
+| `nice-grpc-common` | 2.0.3 |
+| `nice-grpc-error-details` | 0.2.14 |
+| `nice-grpc-opentelemetry` | 0.1.22 |
+| `nice-grpc-server-health` | 2.0.19 |
+| `nice-grpc-server-reflection` | 3.0.5 |
+| `nice-try` | latest |
+| `@nicky-lenaers/ngx-scroll-to` | 14.0.0 |
+| `@nicolo-ribaudo/eslint-scope-5-internals` | latest |
+| `@nicolo-ribaudo/semver-v6` | latest |
+| `nigel` | latest |
+| `nightwatch` | 3.16.0 |
+| `nightwatch-axe-verbose` | latest |
+| `@nightwatch/chai` | latest |
+| `@nightwatch/html-reporter-template` | 0.3.0 |
+| `@nightwatch/nightwatch-inspector` | latest |
+| `@niieani/scaffold-config-constants` | 1.0.3 |
+| `nimma` | 0.7.2 |
+| `@ninetailed/experience.js` | 7.24.3 |
+| `@ninetailed/experience.js-plugin-analytics` | 7.24.3 |
+| `@ninetailed/experience.js-shared` | 7.24.3 |
+| `@ninetailed/experience.js-utils` | 7.25.0 |
+| `@ninetailed/experience.js-utils-contentful` | 7.25.0 |
+| `ninja-keys` | 1.2.2 |
+| `nipplejs` | latest |
+| `nise` | latest |
+| `nitro-cloudflare-dev` | 0.2.2 |
+| `nitro-nightly` | latest |
+| `nitropack` | 2.13.4 |
+| `@nivo/annotations` | 0.99.0 |
+| `@nivo/arcs` | latest |
+| `@nivo/axes` | 0.99.0 |
+| `@nivo/bar` | latest |
+| `@nivo/bump` | 0.99.0 |
+| `@nivo/calendar` | latest |
+| `@nivo/canvas` | 0.99.0 |
+| `@nivo/circle-packing` | 0.99.0 |
+| `@nivo/colors` | 0.99.0 |
+| `@nivo/core` | 0.99.0 |
+| `@nivo/funnel` | latest |
+| `@nivo/geo` | 0.99.0 |
+| `@nivo/heatmap` | 0.99.0 |
+| `@nivo/legends` | 0.99.0 |
+| `@nivo/line` | latest |
+| `@nivo/pie` | latest |
+| `@nivo/polar-axes` | latest |
+| `@nivo/radar` | latest |
+| `@nivo/radial-bar` | latest |
+| `@nivo/recompose` | 0.86.0 |
+| `@nivo/sankey` | latest |
+| `@nivo/scales` | 0.99.0 |
+| `@nivo/scatterplot` | 0.99.0 |
+| `@nivo/stream` | 0.99.0 |
+| `@nivo/sunburst` | latest |
+| `@nivo/text` | 0.99.0 |
+| `@nivo/theming` | 0.99.0 |
+| `@nivo/tooltip` | 0.99.0 |
+| `@nivo/tree` | 0.99.0 |
+| `@nivo/treemap` | latest |
+| `@nivo/voronoi` | 0.99.0 |
+| `nix-clap` | 1.3.13 |
+| `njre` | latest |
+| `njwt` | latest |
+| `nkeys.js` | latest |
+| `@nktkas/hyperliquid` | 0.33.1 |
+| `@nkzw/create-context-hook` | 1.1.0 |
+| `nlcst-affix-emoticon-modifier` | 3.0.0 |
+| `nlcst-emoji-modifier` | 6.0.2 |
+| `nlcst-emoticon-modifier` | 3.0.1 |
+| `nlcst-is-literal` | 3.0.0 |
+| `nlcst-normalize` | latest |
+| `nlcst-search` | latest |
+| `nlcst-to-string` | 4.0.0 |
+| `nlf` | 2.1.1 |
+| `@nlpjs/builtin-duckling` | 5.0.0-alpha.5 |
+| `@nlpjs/builtin-microsoft` | 5.0.0-alpha.5 |
+| `@nlpjs/core` | latest |
+| `@nlpjs/core-loader` | 5.0.0-alpha.5 |
+| `@nlpjs/emoji` | 4.26.1 |
+| `@nlpjs/evaluator` | 4.26.1 |
+| `@nlpjs/lang-all` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ar` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-bn` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ca` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-cs` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-da` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-de` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-el` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-en` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-en-min` | latest |
+| `@nlpjs/lang-es` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-eu` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-fa` | 4.26.1 |
+| `@nlpjs/lang-fi` | 4.26.1 |
+| `@nlpjs/lang-fr` | 4.26.1 |
+| `@nlpjs/lang-ga` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-gl` | 4.26.1 |
+| `@nlpjs/lang-hi` | 4.26.1 |
+| `@nlpjs/lang-hu` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-hy` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-id` | 4.26.1 |
+| `@nlpjs/lang-it` | 4.26.1 |
+| `@nlpjs/lang-ja` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ko` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-lt` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ms` | 4.26.1 |
+| `@nlpjs/lang-ne` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-nl` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-no` | 4.26.1 |
+| `@nlpjs/lang-pl` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-pt` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ro` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ru` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-sl` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-sr` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-sv` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-ta` | 5.0.0-alpha.5 |
+| `@nlpjs/lang-th` | 4.26.1 |
+| `@nlpjs/lang-tl` | 4.26.1 |
+| `@nlpjs/lang-uk` | 4.26.1 |
+| `@nlpjs/lang-zh` | 5.0.0-alpha.5 |
+| `@nlpjs/language` | 5.0.0-alpha.5 |
+| `@nlpjs/language-min` | 5.0.0-alpha.5 |
+| `@nlpjs/ner` | 5.0.0-alpha.5 |
+| `@nlpjs/neural` | latest |
+| `@nlpjs/nlg` | 5.0.0-alpha.5 |
+| `@nlpjs/nlp` | 5.0.0-alpha.5 |
+| `@nlpjs/nlu` | latest |
+| `@nlpjs/request` | 5.0.0-alpha.5 |
+| `@nlpjs/sentiment` | 4.26.1 |
+| `@nlpjs/similarity` | latest |
+| `@nlpjs/slot` | 4.26.1 |
+| `@nlpjs/xtables` | 4.25.0 |
+| `nmtree` | latest |
+| `no-case` | latest |
+| `no-cliches` | latest |
+| `no-profanity` | 1.5.1 |
+| `no-proxy` | 1.0.3 |
+| `no-scroll` | 2.1.1 |
+| `noble-bls12-381` | latest |
+| `@noble/ciphers` | 2.2.0 |
+| `@noble/curves` | 2.2.0 |
+| `@noble/ed25519` | 3.1.0 |
+| `@noble/hashes` | 2.2.0 |
+| `@noble/secp256k1` | 3.1.0 |
+| `nocache` | latest |
+| `nock` | 14.0.16 |
+| `nocodb-sdk-daily` | latest |
+| `node` | latest |
+| `node-2fa` | latest |
+| `node-7z` | latest |
+| `node-abi` | latest |
+| `node-abort-controller` | 3.1.1 |
+| `node-addon-api` | latest |
+| `node-adm` | 0.9.1 |
+| `node-alias` | 1.0.4 |
+| `node-api-headers` | 1.9.0 |
+| `node-api-version` | 0.2.1 |
+| `node-apk-parser` | 0.2.3 |
+| `node-appwrite` | 26.2.0 |
+| `node-archiver` | 0.3.0 |
+| `node-ask` | 1.0.1 |
+| `node-avo-inspector` | latest |
+| `node-beanstalk` | 1.6.8 |
+| `node-bin-setup` | latest |
+| `node-bitmap` | latest |
+| `node-bourbon` | 4.2.8 |
+| `node-cache` | 5.1.2 |
+| `node-cleanup` | 2.1.2 |
+| `node-cmd` | latest |
+| `node-color-log` | latest |
+| `node-credstasher` | latest |
+| `node-cron` | 4.6.0 |
+| `node-csv` | 0.1.2 |
+| `node-datachannel` | latest |
+| `node-datetime` | 2.1.2 |
+| `node-dev` | 8.0.0 |
+| `node-device-detector` | latest |
+| `node-diff3` | latest |
+| `node-dijkstra` | latest |
+| `node-dir` | latest |
+| `node-docker-api` | 1.1.22 |
+| `node-dogstatsd` | latest |
+| `node-domexception` | 2.0.2 |
+| `node-downloader-helper` | latest |
+| `node-email-reply-parser` | 0.1.4 |
+| `node-email-verifier` | latest |
+| `node-emoji` | 2.2.0 |
+| `node-ensure` | 0.0.0 |
+| `node-env-file` | 0.1.8 |
+| `node-env-run` | 4.0.2 |
+| `node-env-type` | latest |
+| `node-environment-flags` | latest |
+| `node-eta` | 0.9.0 |
+| `node-eval` | 2.0.0 |
+| `node-excel-export` | 1.4.4 |
+| `node-exceptions` | latest |
+| `node-fetch` | latest |
+| `node-fetch-cache` | 5.1.0 |
+| `node-fetch-commonjs` | 3.3.2 |
+| `node-fetch-h2` | latest |
+| `node-fetch-native` | latest |
+| `node-fetch-native-with-agent` | latest |
+| `node-fetch-npm` | 2.0.4 |
+| `node-fetch-retry` | latest |
+| `node-filter-async` | 3.0.0 |
+| `node-fingerprint` | latest |
+| `node-forge` | latest |
+| `node-fs` | 0.1.7 |
+| `node-fzf` | 0.14.0 |
+| `node-gcm` | 1.1.4 |
+| `node-geocoder` | 4.4.1 |
+| `node-getopt` | latest |
+| `node-gettext` | latest |
+| `node-git-hooks` | latest |
+| `node-gtts` | 2.0.2 |
+| `node-gyp` | latest |
+| `node-gyp-build` | latest |
+| `node-gyp-build-optional-packages` | latest |
+| `node-gzip` | latest |
+| `node-hex` | latest |
+| `node-homedir` | latest |
+| `node-hook` | 1.0.0 |
+| `node-html-better-parser` | 1.5.8 |
+| `node-html-markdown` | latest |
+| `node-html-parser` | latest |
+| `node-htmldiff` | 0.9.4 |
+| `node-http-proxy-json` | 0.1.9 |
+| `node-http2` | 4.0.1 |
+| `node-ical` | 0.26.1 |
+| `node-id3` | latest |
+| `node-idevice` | latest |
+| `node-imap` | latest |
+| `node-import-ts` | 1.0.8 |
+| `node-inspect-extracted` | 3.3.2 |
+| `node-int64` | 0.4.0 |
+| `node-interval-tree` | 2.1.2 |
+| `node-ipc` | 11.1.0 |
+| `@node-ipc/js-queue` | latest |
+| `node-ipinfo` | 4.4.0 |
+| `node-irr` | 2.0.5 |
+| `node-jose` | 2.2.0 |
+| `node-jq` | 6.3.1 |
+| `node-json-db` | latest |
+| `node-json2html` | 3.3.3 |
+| `@node-kit/lerna-workspace-root` | 3.3.1 |
+| `@node-kit/pnpm-workspace-root` | 3.3.1 |
+| `@node-kit/yarn-workspace-root` | 3.3.1 |
+| `node-libcurl` | latest |
+| `node-libs-browser` | latest |
+| `node-libs-browser-okam` | latest |
+| `node-libs-react-native` | latest |
+| `node-loader` | latest |
+| `node-loggly-bulk` | 4.0.2 |
+| `node-machine-id` | latest |
+| `node-mailjet` | 6.0.11 |
+| `node-match-path` | 0.6.3 |
+| `node-minify` | 3.6.0 |
+| `@node-minify/core` | 10.5.0 |
+| `@node-minify/terser` | 10.5.0 |
+| `@node-minify/utils` | 10.5.0 |
+| `node-mock-http` | latest |
+| `node-mocks-http` | 1.17.2 |
+| `node-modules-path` | 1.0.2 |
+| `node-modules-regexp` | latest |
+| `node-nats-streaming` | 0.3.2 |
+| `node-ninja` | 1.0.2 |
+| `node-nlp` | 4.27.0 |
+| `node-noop` | latest |
+| `@node-oauth/formats` | latest |
+| `@node-oauth/oauth2-server` | latest |
+| `node-oauth1` | 1.3.0 |
+| `node-object-hash` | 3.1.1 |
+| `node-opcua` | 2.175.6 |
+| `node-opcua-address-space` | 2.175.2 |
+| `node-opcua-address-space-base` | latest |
+| `node-opcua-address-space-for-conformance-testing` | 2.175.2 |
+| `node-opcua-aggregates` | 2.175.2 |
+| `node-opcua-alarm-condition` | 2.175.2 |
+| `node-opcua-assert` | latest |
+| `node-opcua-basic-types` | latest |
+| `node-opcua-binary-stream` | latest |
+| `node-opcua-buffer-utils` | latest |
+| `node-opcua-certificate-manager` | latest |
+| `node-opcua-chunkmanager` | latest |
+| `node-opcua-client` | latest |
+| `node-opcua-client-crawler` | 2.118.0 |
+| `node-opcua-client-proxy` | 2.175.2 |
+| `node-opcua-common` | latest |
+| `node-opcua-constants` | latest |
+| `node-opcua-crypto` | latest |
+| `node-opcua-data-access` | 2.175.2 |
+| `node-opcua-data-model` | latest |
+| `node-opcua-data-value` | latest |
+| `node-opcua-date-time` | latest |
+| `node-opcua-debug` | latest |
+| `node-opcua-enum` | latest |
+| `node-opcua-extension-object` | latest |
+| `node-opcua-factory` | latest |
+| `node-opcua-generator` | latest |
+| `node-opcua-guid` | latest |
+| `node-opcua-hostname` | latest |
+| `node-opcua-nodeid` | latest |
+| `node-opcua-nodeset-ua` | 2.175.2 |
+| `node-opcua-nodesets` | 2.175.1 |
+| `node-opcua-numeric-range` | latest |
+| `node-opcua-object-registry` | latest |
+| `node-opcua-packet-analyzer` | latest |
+| `node-opcua-pki` | latest |
+| `node-opcua-pseudo-session` | latest |
+| `node-opcua-schemas` | latest |
+| `node-opcua-secure-channel` | latest |
+| `node-opcua-server` | 2.175.2 |
+| `node-opcua-server-discovery` | 2.175.2 |
+| `node-opcua-service-endpoints` | latest |
+| `node-opcua-service-node-management` | 2.175.2 |
+| `node-opcua-service-read` | latest |
+| `node-opcua-service-register-node` | 2.175.2 |
+| `node-opcua-service-session` | latest |
+| `node-opcua-service-translate-browse-path` | latest |
+| `node-opcua-status-code` | latest |
+| `node-opcua-transport` | latest |
+| `node-opcua-types` | latest |
+| `node-opcua-utils` | latest |
+| `node-opcua-variant` | latest |
+| `node-opcua-vendor-diagnostic` | 2.175.2 |
+| `node-options` | 0.0.7 |
+| `node-os-utils` | latest |
+| `node-parse-api` | latest |
+| `node-pdftk` | 2.1.3 |
+| `node-persist` | 4.0.4 |
+| `node-pg-migrate` | 8.0.4 |
+| `node-pid-controller` | 1.0.1 |
+| `node-plop` | latest |
+| `node-polyfill-webpack-plugin` | latest |
+| `node-polyglot` | 2.6.0 |
+| `node-poppler` | latest |
+| `node-pre-gyp` | 0.17.0 |
+| `node-preload` | latest |
+| `node-process` | 1.0.1 |
+| `node-process-metrics` | 0.1.0 |
+| `node-promise` | 0.5.14 |
+| `node-prune` | 1.0.2 |
+| `node-pty` | latest |
+| `node-pushnotifications` | 6.0.0 |
+| `node-quickbooks` | latest |
+| `node-range` | latest |
+| `node-rdkafka` | latest |
+| `node-readfiles` | latest |
+| `node-red` | latest |
+| `node-red-admin` | latest |
+| `node-red-contrib-calc` | 1.0.6 |
+| `node-red-contrib-credentials` | 0.2.3 |
+| `node-red-contrib-device-stats` | 1.1.2 |
+| `node-red-contrib-dwd-local-weather` | 1.0.5 |
+| `node-red-contrib-image-tools` | 2.1.1 |
+| `node-red-dashboard` | 3.6.6 |
+| `node-red-node-openweathermap` | 1.0.1 |
+| `node-red-node-test-helper` | 0.3.6 |
+| `node-red-node-ui-table` | 0.4.5 |
+| `@node-red/editor-api` | 5.0.1 |
+| `@node-red/editor-client` | latest |
+| `@node-red/nodes` | latest |
+| `@node-red/registry` | latest |
+| `@node-red/util` | latest |
+| `node-redis-pubsub` | latest |
+| `node-redis-script` | 2.0.1 |
+| `node-redis-warlock` | latest |
+| `@node-redis/bloom` | latest |
+| `@node-redis/client` | latest |
+| `@node-redis/json` | 1.0.2 |
+| `@node-redis/search` | 1.0.5 |
+| `@node-redis/time-series` | latest |
+| `node-releases` | latest |
+| `node-repl-await` | 0.1.2 |
+| `node-req` | 2.1.2 |
+| `node-request-interceptor` | latest |
+| `node-res` | 5.0.1 |
+| `node-resemble-js` | 0.2.0 |
+| `node-resolve-ts` | 1.0.2 |
+| `node-resque` | 9.7.1 |
+| `node-retrieve-globals` | latest |
+| `@node-rs/argon2-linux-arm64-musl` | 2.0.2 |
+| `@node-rs/crc32-linux-arm64-musl` | 1.10.6 |
+| `@node-rs/crc32-linux-x64-gnu` | latest |
+| `@node-rs/xxhash-linux-x64-gnu` | latest |
+| `node-rsa` | latest |
+| `@node-saml/node-saml` | 5.1.0 |
+| `@node-saml/passport-saml` | 5.1.0 |
+| `node-sarif-builder` | 4.1.0 |
+| `node-sass-chokidar` | 2.0.0 |
+| `node-sass-glob-importer` | latest |
+| `node-sass-json-importer` | 4.3.0 |
+| `node-sass-magic-importer` | 5.3.3 |
+| `node-sass-package-importer` | 5.3.3 |
+| `node-sass-tilde-importer` | 1.0.2 |
+| `node-schedule` | 2.1.1 |
+| `node-scp` | latest |
+| `node-sha1` | 1.0.1 |
+| `node-signpdf` | 3.0.0 |
+| `node-slack` | 0.0.7 |
+| `node-source-walk` | latest |
+| `node-sp-auth` | 3.0.9 |
+| `node-sp-auth-config` | 3.0.5 |
+| `node-sparkline` | 1.3.0 |
+| `node-sql-parser` | latest |
+| `node-ssh` | 13.2.1 |
+| `node-state` | 1.4.4 |
+| `node-static` | latest |
+| `node-static-auth` | latest |
+| `node-statsd` | latest |
+| `node-status-codes` | latest |
+| `node-stdlib-browser` | 1.3.1 |
+| `node-storage` | latest |
+| `node-stream` | latest |
+| `node-stream-zip` | latest |
+| `node-stringify` | 0.2.1 |
+| `node-superfetch` | 0.3.5 |
+| `node-telegram-bot-api` | 1.2.0 |
+| `node-tesseract-ocr` | latest |
+| `node-ts` | 8.0.12 |
+| `node-ts-uuid` | 2.0.5 |
+| `node-unzip-2` | latest |
+| `node-upload-images` | 1.0.1 |
+| `node-uuid` | 1.4.8 |
+| `node-vault` | 0.12.0 |
+| `node-version` | latest |
+| `node-version-alias` | latest |
+| `node-version-compare` | 1.0.3 |
+| `node-version-matches` | latest |
+| `node-vibrant` | 4.0.4 |
+| `node-watch` | 0.7.4 |
+| `node-waves` | latest |
+| `node-webpmux` | 3.2.1 |
+| `node-webvtt` | 1.9.4 |
+| `node-worker-threads-pool` | latest |
+| `node-x12` | 1.7.1 |
+| `node-xlsx` | latest |
+| `node-xmllint` | 1.0.0 |
+| `node-xmpp-client` | 3.2.0 |
+| `node-xmpp-core` | 6.1.0 |
+| `node-xmpp-tls-connect` | 1.0.1 |
+| `node-yaml` | 4.0.1 |
+| `node-yaml-config` | 1.0.0 |
+| `node-youtube-music` | 0.10.3 |
+| `node-zendesk` | 6.0.1 |
+| `node-zip` | latest |
+| `node-zookeeper-client` | 1.1.3 |
+| `node.extend` | 2.0.3 |
+| `node.flow` | 1.2.3 |
+| `@nodearch/cli` | 2.2.8 |
+| `@nodearch/core` | 2.2.2 |
+| `@nodearch/express` | 2.1.3 |
+| `nodecredstash` | 3.1.1 |
+| `nodegit-promise` | 4.0.0 |
+| `nodeify` | 1.0.1 |
+| `nodeify-fetch` | latest |
+| `nodeify-ts` | 1.0.6 |
+| `nodejs` | 0.0.0 |
+| `nodejs-base64` | latest |
+| `nodejs-file-downloader` | latest |
+| `@nodelib/fs.scandir` | latest |
+| `@nodelib/fs.stat` | latest |
+| `@nodelib/fs.walk` | latest |
+| `nodelist-foreach-polyfill` | 1.2.0 |
+| `nodemailer-build-attachment` | 3.0.0 |
+| `nodemailer-express-handlebars` | 7.0.0 |
+| `nodemailer-fetch` | latest |
+| `nodemailer-html-to-text` | 3.2.0 |
+| `nodemailer-mailgun-transport` | latest |
+| `nodemailer-mock` | latest |
+| `nodemailer-postmark-transport` | 7.0.0 |
+| `nodemailer-sendgrid` | latest |
+| `nodemailer-ses-transport` | 1.5.1 |
+| `nodemailer-shared` | latest |
+| `nodemailer-smtp-pool` | 2.8.3 |
+| `nodemailer-smtp-transport` | 2.7.4 |
+| `nodemailer-stub-transport` | 1.1.0 |
+| `nodemailer-wellknown` | 0.2.3 |
+| `nodemon` | 3.1.14 |
+| `nodemon-webpack-plugin` | latest |
+| `nodent-compiler` | 3.2.13 |
+| `nodent-runtime` | 3.2.1 |
+| `nodent-transform` | latest |
+| `nodesecurity-npm-utils` | latest |
+| `nodeshift` | latest |
+| `nodeunit` | 0.11.3 |
+| `nodeunit-x` | 0.16.0 |
+| `@nodeutils/defaults-deep` | 1.1.0 |
+| `nofilter` | 6.4.1 |
+| `@nolyfill/array-flatten` | 1.0.44 |
+| `@nolyfill/array-includes` | 1.0.44 |
+| `@nolyfill/array.prototype.findlast` | 1.0.44 |
+| `@nolyfill/array.prototype.flat` | 1.0.44 |
+| `@nolyfill/array.prototype.flatmap` | 1.0.44 |
+| `@nolyfill/array.prototype.tosorted` | 1.0.44 |
+| `@nolyfill/es-iterator-helpers` | 1.0.21 |
+| `@nolyfill/es-set-tostringtag` | latest |
+| `@nolyfill/globalthis` | 1.0.44 |
+| `@nolyfill/hasown` | latest |
+| `@nolyfill/is-arguments` | 1.0.44 |
+| `@nolyfill/is-core-module` | latest |
+| `@nolyfill/is-generator-function` | 1.0.44 |
+| `@nolyfill/is-typed-array` | 1.0.44 |
+| `@nolyfill/isarray` | 1.0.44 |
+| `@nolyfill/json-stable-stringify` | 1.0.44 |
+| `@nolyfill/object.assign` | latest |
+| `@nolyfill/object.entries` | 1.0.44 |
+| `@nolyfill/object.fromentries` | 1.0.44 |
+| `@nolyfill/object.values` | 1.0.44 |
+| `@nolyfill/safe-buffer` | 1.0.44 |
+| `@nolyfill/safer-buffer` | latest |
+| `@nolyfill/shared` | 1.0.44 |
+| `@nolyfill/side-channel` | 1.0.44 |
+| `@nolyfill/string.prototype.matchall` | 1.0.44 |
+| `@nolyfill/string.prototype.repeat` | 1.0.44 |
+| `@nolyfill/typed-array-buffer` | 1.0.44 |
+| `@nolyfill/typedarray` | 1.0.44 |
+| `@nolyfill/which-typed-array` | 1.0.44 |
+| `@nomicfoundation/edr-linux-arm64-musl` | latest |
+| `@nomicfoundation/ethereumjs-block` | 5.0.4 |
+| `@nomicfoundation/ethereumjs-blockchain` | 7.0.4 |
+| `@nomicfoundation/ethereumjs-common` | 4.0.4 |
+| `@nomicfoundation/ethereumjs-ethash` | 3.0.4 |
+| `@nomicfoundation/ethereumjs-evm` | 2.0.4 |
+| `@nomicfoundation/ethereumjs-rlp` | 5.0.4 |
+| `@nomicfoundation/ethereumjs-statemanager` | 2.0.4 |
+| `@nomicfoundation/ethereumjs-trie` | 6.0.4 |
+| `@nomicfoundation/ethereumjs-tx` | 5.0.4 |
+| `@nomicfoundation/ethereumjs-util` | 9.0.4 |
+| `@nomicfoundation/ethereumjs-vm` | 7.0.4 |
+| `@nomicfoundation/hardhat-chai-matchers` | latest |
+| `@nomicfoundation/hardhat-errors` | latest |
+| `@nomicfoundation/hardhat-ethers` | latest |
+| `@nomicfoundation/hardhat-foundry` | 3.0.4 |
+| `@nomicfoundation/hardhat-ignition` | latest |
+| `@nomicfoundation/hardhat-ignition-ethers` | latest |
+| `@nomicfoundation/hardhat-ignition-viem` | 3.1.6 |
+| `@nomicfoundation/hardhat-network-helpers` | 3.0.11 |
+| `@nomicfoundation/hardhat-toolbox-viem` | 5.0.7 |
+| `@nomicfoundation/hardhat-utils` | latest |
+| `@nomicfoundation/hardhat-verify` | 3.0.21 |
+| `@nomicfoundation/hardhat-viem` | 3.0.9 |
+| `@nomicfoundation/hardhat-zod-utils` | latest |
+| `@nomicfoundation/ignition-core` | latest |
+| `@nomicfoundation/ignition-ui` | latest |
+| `@nomicfoundation/solidity-analyzer` | 0.1.2 |
+| `@nomiclabs/hardhat-docker` | 2.0.2 |
+| `@nomiclabs/hardhat-ethers` | 2.2.3 |
+| `@nomiclabs/hardhat-etherscan` | latest |
+| `@nomiclabs/hardhat-solhint` | 5.0.0 |
+| `@nomiclabs/hardhat-waffle` | 2.0.6 |
+| `@nomiclabs/hardhat-web3` | 3.0.0 |
+| `@nomiclabs/truffle-contract` | 4.5.10 |
+| `nomnom` | 1.8.1 |
+| `nomnoml` | 1.7.0 |
+| `nomnomnomnom` | 2.0.1 |
+| `noms` | 0.0.0 |
+| `non-layered-tidy-tree-layout` | latest |
+| `nonce` | latest |
+| `noncharacters` | latest |
+| `nookies` | 2.5.2 |
+| `@nooks-ai/nooks-logger` | 2.8.0 |
+| `noop-fn` | latest |
+| `noop-logger` | 0.1.1 |
+| `noop2` | 2.0.0 |
+| `noop6` | 2.0.0 |
+| `nopt` | latest |
+| `nopt-defaults` | 0.0.1 |
+| `nopt-usage` | 0.1.0 |
+| `nopter` | 0.3.0 |
+| `noptify` | latest |
+| `@noriginmedia/norigin-spatial-navigation` | 3.2.1 |
+| `normalize-css-color` | 1.0.2 |
+| `normalize-diacritics` | 5.0.0 |
+| `normalize-email` | 1.1.1 |
+| `normalize-exception` | 4.0.1 |
+| `normalize-git-url` | latest |
+| `normalize-html-whitespace` | 1.0.0 |
+| `normalize-newline` | 5.0.0 |
+| `normalize-node-version` | latest |
+| `normalize-package-data` | latest |
+| `normalize-path` | latest |
+| `normalize-pkg` | latest |
+| `normalize-range` | latest |
+| `normalize-registry-url` | 2.0.1 |
+| `normalize-scroll-left` | 0.2.1 |
+| `normalize-scss` | 8.0.0 |
+| `normalize-selector` | 0.2.0 |
+| `normalize-strings` | latest |
+| `normalize-svg-path` | latest |
+| `normalize-text` | latest |
+| `normalize-url` | latest |
+| `normalize-version` | 1.0.5 |
+| `normalize-wheel` | latest |
+| `normalize-wheel-es` | latest |
+| `normalize.css` | 8.0.1 |
+| `normalizeurl` | 1.0.0 |
+| `normalizr` | latest |
+| `normals` | latest |
+| `norwegian-national-id-validator` | 3.1.3 |
+| `@nosana/sdk` | 0.4.86 |
+| `nosecone` | 1.8.0 |
+| `@nosecone/next` | 1.9.1 |
+| `@nosferatu500/react-dnd-scrollzone` | 3.0.0 |
+| `@nosferatu500/react-sortable-tree` | 5.0.0 |
+| `nosleep.js` | 0.12.0 |
+| `nostr-tools` | latest |
+| `nostr-wasm` | 0.1.0 |
+| `not` | 0.1.0 |
+| `not-so-shallow` | latest |
+| `@notabene/pii-sdk` | latest |
+| `notation` | latest |
+| `note-down` | 2.5.0 |
+| `notepack.io` | 3.0.1 |
+| `notevil` | 1.3.3 |
+| `@nothing-but/utils` | 0.17.0 |
+| `@notifee/react-native` | 9.1.8 |
+| `notifications-node-client` | latest |
+| `notifier` | latest |
+| `notion-client` | 7.10.0 |
+| `notion-md-crawler` | 1.0.2 |
+| `notion-types` | 7.10.0 |
+| `notion-utils` | 7.10.0 |
+| `@notionhq/client` | 5.23.3 |
+| `@notionhq/notion-mcp-server` | 2.4.1 |
+| `notistack` | 3.0.2 |
+| `notp` | 2.0.3 |
+| `noty` | latest |
+| `notyf` | latest |
+| `nouislider` | latest |
+| `@novnc/novnc` | latest |
+| `@novu/api` | 3.17.0 |
+| `@novu/client` | 2.6.6 |
+| `@novu/js` | latest |
+| `@novu/node` | latest |
+| `@novu/notification-center` | 2.0.0 |
+| `@novu/react` | latest |
+| `@novu/shared` | latest |
+| `now-and-later` | latest |
+| `@nozbe/microfuzz` | latest |
+| `np` | 11.2.2 |
+| `@npeersab/msgreader` | 4.4.0 |
+| `npid` | 0.4.0 |
+| `npm` | latest |
+| `npm-api` | 1.0.1 |
+| `npm-audit-html` | 1.5.0 |
+| `npm-audit-report` | 8.0.0 |
+| `npm-audit-resolver` | 3.0.0-RC.0 |
+| `npm-bundled` | latest |
+| `npm-cache-filename` | 1.0.2 |
+| `npm-check` | latest |
+| `npm-check-updates` | 22.2.9 |
+| `npm-cli-login` | 1.0.0 |
+| `npm-conf` | latest |
+| `npm-dts` | 1.3.13 |
+| `npm-force-resolutions` | 0.0.10 |
+| `npm-git-info` | latest |
+| `npm-groovy-lint` | 18.0.0 |
+| `npm-install-checks` | latest |
+| `npm-install-package` | latest |
+| `npm-install-peers` | latest |
+| `npm-java-runner` | 2.0.0 |
+| `npm-keyword` | latest |
+| `npm-license` | 0.3.3 |
+| `npm-license-corrections` | 1.9.0 |
+| `npm-lifecycle` | 3.1.5 |
+| `npm-lockfile` | latest |
+| `npm-logical-tree` | 1.2.1 |
+| `npm-name` | 8.1.0 |
+| `npm-normalize-package-bin` | 6.0.0 |
+| `npm-package-arg` | latest |
+| `npm-package-json-lint` | 10.4.1 |
+| `npm-packlist` | latest |
+| `npm-path` | 2.0.4 |
+| `npm-paths` | 2.0.0 |
+| `npm-pick-manifest` | latest |
+| `npm-prefix` | latest |
+| `npm-profile` | 13.0.1 |
+| `npm-registry-client` | 8.6.0 |
+| `npm-registry-fetch` | latest |
+| `npm-registry-mock` | latest |
+| `npm-registry-utilities` | 1.0.0 |
+| `npm-run` | 5.0.1 |
+| `npm-run-all` | latest |
+| `npm-run-all2` | 9.0.2 |
+| `npm-run-parallel` | latest |
+| `npm-run-path` | latest |
+| `npm-to-yarn` | 3.0.1 |
+| `@npm-torg/public-scoped-free-org-test-package-2` | 0.0.2-2022-02-05T02-05-07 |
+| `@npm-torg/public-test-package-2` | 0.0.3-1774486553 |
+| `npm-user-validate` | 5.0.0 |
+| `npm-watch` | 0.13.0 |
+| `npm-which` | 3.0.1 |
+| `@npm/types` | latest |
+| `npm2url` | 0.2.4 |
+| `@npm_leadtech/legal-lib-components` | 7.82.0 |
+| `@npmcli/agent` | latest |
+| `@npmcli/arborist` | latest |
+| `@npmcli/ci-detect` | latest |
+| `@npmcli/config` | 10.12.0 |
+| `@npmcli/disparity-colors` | 3.0.1 |
+| `@npmcli/eslint-config` | 7.0.0 |
+| `@npmcli/fs` | latest |
+| `@npmcli/git` | latest |
+| `@npmcli/installed-package-contents` | latest |
+| `@npmcli/map-workspaces` | latest |
+| `@npmcli/metavuln-calculator` | latest |
+| `@npmcli/move-file` | latest |
+| `@npmcli/name-from-folder` | latest |
+| `@npmcli/node-gyp` | latest |
+| `@npmcli/package-json` | latest |
+| `@npmcli/promise-spawn` | latest |
+| `@npmcli/query` | latest |
+| `@npmcli/redact` | latest |
+| `@npmcli/release-please` | 14.2.6 |
+| `@npmcli/run-script` | latest |
+| `@npmcli/template-oss` | latest |
+| `npmconf` | latest |
+| `@npmcorp/public-test-package` | 0.0.2-2020-11-24T23-03-46 |
+| `@npmcorp/public-test-package-2` | 0.0.2-2022-02-01T10-06-37 |
+| `npmignore` | latest |
+| `npminstall` | 8.0.1 |
+| `npmlog` | latest |
+| `npmrc-replace-env` | 1.2.1 |
+| `nprogress` | latest |
+| `nps` | 5.10.0 |
+| `nps-utils` | 1.7.0 |
+| `npx` | 10.2.2 |
+| `npx-import` | 1.1.4 |
+| `nqr` | 1.0.0 |
+| `nrm` | 2.1.0 |
+| `@nrwl/cli` | 15.9.3 |
+| `@nrwl/cypress` | latest |
+| `@nrwl/devkit` | latest |
+| `@nrwl/esbuild` | latest |
+| `@nrwl/eslint-plugin-nx` | 19.8.4 |
+| `@nrwl/express` | latest |
+| `@nrwl/linter` | 19.8.4 |
+| `@nrwl/nx-cloud` | 19.1.3 |
+| `@nrwl/nx-linux-arm-gnueabihf` | 15.9.3 |
+| `@nrwl/storybook` | 19.8.4 |
+| `@nrwl/web` | 19.8.4 |
+| `nsdeclare` | 0.1.0 |
+| `nsfwjs` | 4.3.0 |
+| `nsp` | latest |
+| `nspell` | latest |
+| `nsqjs` | 0.13.0 |
+| `nssocket` | 0.6.0 |
+| `nswag` | 14.7.1 |
+| `@ntegral/nestjs-sentry` | latest |
+| `@nteract/commutable` | latest |
+| `@nteract/markdown` | 4.6.2 |
+| `@nteract/mathjax` | 4.0.16 |
+| `@nteract/messaging` | latest |
+| `@nteract/presentational-components` | 3.4.12 |
+| `@nteract/transform-vdom` | 4.0.15 |
+| `@nteract/types` | latest |
+| `nth-check` | latest |
+| `nth-log` | 3.0.1 |
+| `nub` | latest |
+| `nugget` | latest |
+| `nuid` | latest |
+| `@nuintun/qrcode` | latest |
+| `nuka-carousel` | 8.2.0 |
+| `null-check` | 3.0.0 |
+| `null-loader` | 4.0.1 |
+| `null-logger` | 2.0.5 |
+| `null-prototype-object` | 1.2.7 |
+| `nullthrows` | latest |
+| `@nullvoxpopuli/ember-composable-helpers` | 5.3.2 |
+| `num-sort` | 4.0.0 |
+| `num2fraction` | latest |
+| `number-allocator` | 1.0.14 |
+| `number-flow` | 0.6.1 |
+| `@number-flow/react` | 0.6.1 |
+| `@number-flow/vue` | 0.5.1 |
+| `number-format.js` | 2.0.9 |
+| `number-is-integer` | latest |
+| `number-is-nan` | latest |
+| `number-precision` | latest |
+| `number-to-bn` | 1.7.0 |
+| `number-to-words` | latest |
+| `numbered` | 1.1.0 |
+| `numbro` | latest |
+| `numcodecs` | 0.3.2 |
+| `numerable` | 0.3.15 |
+| `numeral` | 2.0.6 |
+| `numeric` | latest |
+| `numeric-quantity` | latest |
+| `numfmt` | 3.2.6 |
+| `nunjucks` | 3.2.4 |
+| `nuntius` | 0.2.1 |
+| `nuqs` | 2.9.0 |
+| `@nutrient-sdk/viewer` | latest |
+| `nuvo-exceljs` | 4.6.0 |
+| `nuxi` | 3.36.1 |
+| `nuxt-auth-utils` | 0.5.29 |
+| `nuxt-buefy` | 0.4.29 |
+| `nuxt-component-meta` | latest |
+| `nuxt-csurf` | latest |
+| `nuxt-define` | latest |
+| `nuxt-delay-hydration` | 1.3.8 |
+| `nuxt-edge` | 2.18.2-28661769.e265ef3 |
+| `nuxt-gtag` | latest |
+| `nuxt-headlessui` | 1.2.2 |
+| `nuxt-i18n` | 6.28.1 |
+| `nuxt-icon` | latest |
+| `nuxt-jsonld` | latest |
+| `nuxt-link-checker` | latest |
+| `nuxt-lodash` | latest |
+| `nuxt-multi-cache` | 4.0.3 |
+| `nuxt-property-decorator` | 2.9.1 |
+| `nuxt-purgecss` | 2.0.0 |
+| `nuxt-schema-org` | 6.2.3 |
+| `nuxt-security` | latest |
+| `nuxt-seo-utils` | 8.3.1 |
+| `nuxt-site-config` | 4.1.1 |
+| `nuxt-site-config-kit` | 4.1.1 |
+| `nuxt-svgo` | latest |
+| `nuxt-swiper` | latest |
+| `nuxt-typed-router` | 4.0.10 |
+| `nuxt-viewport` | 2.4.0 |
+| `nuxt-vitalizer` | 2.0.0 |
+| `@nuxt/babel-preset-app` | 2.18.1 |
+| `@nuxt/babel-preset-app-edge` | 2.18.2-28661769.e265ef3 |
+| `@nuxt/bridge` | 3.6.1 |
+| `@nuxt/builder` | 2.18.1 |
+| `@nuxt/components` | 2.2.1 |
+| `@nuxt/config` | 2.18.1 |
+| `@nuxt/config-edge` | 2.18.2-28661769.e265ef3 |
+| `@nuxt/content` | latest |
+| `@nuxt/core` | 2.18.1 |
+| `@nuxt/devalue` | 2.0.2 |
+| `@nuxt/devtools` | 4.0.0-alpha.7 |
+| `@nuxt/devtools-kit` | 4.0.0-alpha.7 |
+| `@nuxt/devtools-ui-kit` | 4.0.0-alpha.8 |
+| `@nuxt/devtools-wizard` | 3.2.4 |
+| `@nuxt/eslint` | 1.16.0 |
+| `@nuxt/eslint-config` | latest |
+| `@nuxt/eslint-plugin` | latest |
+| `@nuxt/friendly-errors-webpack-plugin` | latest |
+| `@nuxt/generator` | 2.18.1 |
+| `@nuxt/generator-edge` | 2.18.2-28661769.e265ef3 |
+| `@nuxt/icon` | 2.3.1 |
+| `@nuxt/image` | 2.0.0 |
+| `@nuxt/kit` | 4.5.0 |
+| `@nuxt/kit-edge` | 3.8.0-28284309.b3d3d7f4 |
+| `@nuxt/loading-screen` | 2.0.4 |
+| `@nuxt/module-builder` | latest |
+| `@nuxt/opencollective` | 0.4.1 |
+| `@nuxt/postcss8` | latest |
+| `@nuxt/schema` | 4.4.8 |
+| `@nuxt/schema-edge` | 3.8.0-28284309.b3d3d7f4 |
+| `@nuxt/scripts` | latest |
+| `@nuxt/server` | 2.18.1 |
+| `@nuxt/server-edge` | 2.18.2-28661769.e265ef3 |
+| `@nuxt/telemetry` | 2.8.0 |
+| `@nuxt/test-utils` | 4.0.3 |
+| `@nuxt/types` | 2.18.1 |
+| `@nuxt/typescript-build` | 3.0.2 |
+| `@nuxt/typescript-runtime` | 3.0.2 |
+| `@nuxt/ui-templates` | 1.3.4 |
+| `@nuxt/utils` | 2.18.1 |
+| `@nuxt/utils-edge` | 2.18.2-28661769.e265ef3 |
+| `@nuxt/vite-builder` | 4.5.0 |
+| `@nuxt/vue-app` | 2.18.1 |
+| `@nuxt/vue-renderer` | 2.18.1 |
+| `@nuxt/webpack` | 2.18.1 |
+| `@nuxtjs/apollo` | 4.0.1-rc.5 |
+| `@nuxtjs/auth` | 4.9.1 |
+| `@nuxtjs/auth-next` | latest |
+| `@nuxtjs/axios` | 5.13.6 |
+| `@nuxtjs/color-mode` | 4.0.1 |
+| `@nuxtjs/composition-api` | latest |
+| `@nuxtjs/critters` | 0.9.2 |
+| `@nuxtjs/device` | 4.0.0 |
+| `@nuxtjs/dotenv` | 1.4.2 |
+| `@nuxtjs/eslint-config` | 12.0.0 |
+| `@nuxtjs/eslint-config-typescript` | 12.1.0 |
+| `@nuxtjs/eslint-module` | 4.1.0 |
+| `@nuxtjs/fontaine` | 0.5.0 |
+| `@nuxtjs/fontawesome` | 1.1.2 |
+| `@nuxtjs/google-analytics` | 2.4.0 |
+| `@nuxtjs/google-fonts` | 3.2.0 |
+| `@nuxtjs/gtm` | 2.4.0 |
+| `@nuxtjs/html-validator` | 2.1.0 |
+| `@nuxtjs/mdc` | latest |
+| `@nuxtjs/moment` | 1.6.1 |
+| `@nuxtjs/opencollective` | latest |
+| `@nuxtjs/proxy` | 2.1.0 |
+| `@nuxtjs/pwa` | latest |
+| `@nuxtjs/recaptcha` | 1.1.2 |
+| `@nuxtjs/robots` | 6.1.3 |
+| `@nuxtjs/router` | 1.7.0 |
+| `@nuxtjs/sentry` | latest |
+| `@nuxtjs/seo` | 5.3.2 |
+| `@nuxtjs/sitemap` | 8.2.2 |
+| `@nuxtjs/storybook` | latest |
+| `@nuxtjs/style-resources` | 1.2.2 |
+| `@nuxtjs/stylelint-module` | latest |
+| `@nuxtjs/supabase` | 2.0.9 |
+| `@nuxtjs/svg` | 0.4.1 |
+| `@nuxtjs/tailwindcss` | 6.14.0 |
+| `@nuxtjs/toast` | 3.3.1 |
+| `@nuxtjs/turnstile` | 1.1.3 |
+| `@nuxtjs/vuetify` | latest |
+| `@nuxtjs/youch` | 4.2.3 |
+| `nvd3` | latest |
+| `nvd3-fork` | latest |
+| `nwmatcher` | 1.4.4 |
+| `nwsapi` | 2.2.24 |
+| `@nx-aws-plugin/nx-aws-cache` | latest |
+| `nx-cloud` | 19.1.3 |
+| `@nx-dotnet/dotnet` | latest |
+| `@nx-dotnet/utils` | latest |
+| `@nx-extend/core` | 10.1.0 |
+| `@nx-go/nx-go` | latest |
+| `nx-ignore` | latest |
+| `@nx-js/observer-util` | 4.2.2 |
+| `nx-mcp` | 0.25.0 |
+| `nx-remotecache-custom` | latest |
+| `@nx-tools/nx-prisma` | 7.3.0 |
+| `@nx/conformance` | 5.0.8 |
+| `@nx/esbuild` | latest |
+| `@nx/eslint-plugin` | latest |
+| `@nx/expo` | latest |
+| `@nx/gradle` | latest |
+| `@nx/graph` | 1.0.5 |
+| `@nx/js` | 23.1.0 |
+| `@nx/key-linux-arm64-gnu` | latest |
+| `@nx/key-linux-arm64-musl` | latest |
+| `@nx/key-linux-x64-gnu` | 5.0.8 |
+| `@nx/linter` | 19.8.4 |
+| `@nx/next` | latest |
+| `@nx/playwright` | 23.1.0 |
+| `@nx/rollup` | 23.0.2 |
+| `@nx/rsbuild` | 23.1.0 |
+| `@nx/rspack` | latest |
+| `@nx/vue` | latest |
+| `@nx/webpack` | 23.0.1 |
+| `@nxext/ionic-angular` | 23.0.0 |
+| `@nxlv/python` | latest |
+| `nxt-sortablejs` | 22.0.0 |
+| `@nyariv/sandboxjs` | latest |
+| `nyc` | 18.0.0 |
+| `nyc-config-tsx` | 0.1.0 |
+| `nyc-report-lcov-absolute` | 1.0.0 |
+| `nylas` | latest |
+| `@nylas/web-elements` | 2.5.13 |
+| `nypm` | latest |

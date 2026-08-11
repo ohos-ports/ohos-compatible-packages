@@ -5,15 +5,17 @@
 - data/*.jsonl  JSONL 格式（命令行 grep/jq 查询）
 - data/index.json  索引文件
 - data/stats.md    统计摘要
+
+用法：python gen_packages.py <xlsx文件路径>
 """
 
 import json
 import os
+import sys
 from collections import defaultdict
 from datetime import date
 from openpyxl import load_workbook
 
-XLSX_PATH = "/storage/Users/currentUser/Documents/nodejs.sucess.xlsx"
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(SCRIPT_DIR, "data")
 
@@ -38,12 +40,20 @@ def get_first_letter(name):
 
 
 def main():
-    print(f"Reading {XLSX_PATH}...")
-    wb = load_workbook(XLSX_PATH, read_only=True, data_only=True)
+    if len(sys.argv) < 2:
+        print("用法：python gen_packages.py <xlsx文件路径>")
+        sys.exit(1)
+    xlsx_path = sys.argv[1]
+    if not os.path.isfile(xlsx_path):
+        print(f"文件不存在：{xlsx_path}")
+        sys.exit(1)
+
+    print(f"Reading {xlsx_path}...")
+    wb = load_workbook(xlsx_path, read_only=True, data_only=True)
     ws = wb.active
 
     packages = []
-    for row in ws.iter_rows(min_row=2, max_row=48484, values_only=True):
+    for row in ws.iter_rows(min_row=2, values_only=True):
         if not row or not row[0]:
             continue
         name = str(row[0]).strip()
@@ -72,11 +82,11 @@ def main():
         md_path = os.path.join(DATA_DIR, f"{letter}.md")
         with open(md_path, "w", encoding="utf-8") as f:
             f.write(f"# 字母 {letter.upper()} 开头的兼容包（{len(entries)} 个）\n\n")
-            f.write(f"> [← 返回首页](../../README.md)\n\n")
-            f.write("| 包名 | 版本 | 状态 |\n")
-            f.write("|------|------|------|\n")
+            f.write(f"> [← 返回首页](../README.md)\n\n")
+            f.write("| 包名 | 版本 |\n")
+            f.write("|------|------|\n")
             for p in entries:
-                f.write(f"| `{p['name']}` | {p['version']} | ✅ |\n")
+                f.write(f"| `{p['name']}` | {p['version']} |\n")
 
         # Generate .jsonl (for command-line queries)
         jsonl_path = os.path.join(DATA_DIR, f"{letter}.jsonl")

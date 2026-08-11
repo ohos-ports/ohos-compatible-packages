@@ -1,1024 +1,982 @@
-# 字母 H 开头的兼容包（1018 个）
+# 字母 H 开头的兼容包（976 个）
 
 > [← 返回首页](../README.md)
 
-| 包名 | 版本 | 状态 |
-|------|------|------|
-| `h264-profile-level-id` | 2.3.3 | ✅ |
-| `h2o2` | latest | ✅ |
-| `h2x-core` | 1.1.1 | ✅ |
-| `h2x-generate` | 1.1.0 | ✅ |
-| `h2x-parse` | latest | ✅ |
-| `h2x-plugin-jsx` | 1.2.0 | ✅ |
-| `h2x-traverse` | 1.1.0 | ✅ |
-| `h2x-types` | 1.1.0 | ✅ |
-| `h3` | latest | ✅ |
-| `h3-compression` | 1.0.1 | ✅ |
-| `h3-js` | latest | ✅ |
-| `@h4ad/serverless-adapter` | 4.4.0 | ✅ |
-| `@h6s/calendar` | 2.2.0 | ✅ |
-| `hable` | 3.0.0 | ✅ |
-| `@habx/apollo-multi-endpoint-link` | 2.9.0 | ✅ |
-| `hachure-fill` | 0.5.2 | ✅ |
-| `@hackbg/miscreant-esm` | 0.3.2-patch.3 | ✅ |
-| `hadron-document` | 8.11.8 | ✅ |
-| `hadron-type-checker` | 7.5.8 | ✅ |
-| `haikunator` | latest | ✅ |
-| `hairballs` | 0.3.3 | ✅ |
-| `hamburger-react` | 2.5.2 | ✅ |
-| `hamburgers` | latest | ✅ |
-| `haml-coffee` | 1.14.1 | ✅ |
-| `hamlc-loader` | 0.0.11 | ✅ |
-| `hamljs` | latest | ✅ |
-| `hammer-simulator` | latest | ✅ |
-| `hammerjs` | latest | ✅ |
-| `hamming-distance` | latest | ✅ |
-| `hamt-sharding` | latest | ✅ |
-| `hamt_plus` | latest | ✅ |
-| `handle-backspaces` | latest | ✅ |
-| `handle-thing` | 2.0.1 | ✅ |
-| `handlebars` | 4.7.9 | ✅ |
-| `handlebars-group-by` | latest | ✅ |
-| `handlebars-helper-create-frame` | 0.1.0 | ✅ |
-| `handlebars-helpers` | 0.10.0 | ✅ |
-| `handlebars-i18n` | 1.10.8 | ✅ |
-| `handlebars-intl` | 1.1.2 | ✅ |
-| `handlebars-jest` | 1.0.0 | ✅ |
-| `handlebars-layouts` | latest | ✅ |
-| `handlebars-loader` | 1.7.3 | ✅ |
-| `handlebars-utils` | latest | ✅ |
-| `@handlebars/parser` | 2.2.2 | ✅ |
-| `handler-agent` | 0.2.0 | ✅ |
-| `handsontable` | 18.0.0 | ✅ |
-| `@handsontable/angular` | 16.2.0 | ✅ |
-| `@handsontable/formulajs` | latest | ✅ |
-| `@handsontable/pikaday` | latest | ✅ |
-| `@handsontable/react` | 16.2.0 | ✅ |
-| `@handsontable/react-wrapper` | 18.0.0 | ✅ |
-| `handy` | 0.0.13 | ✅ |
-| `hanji` | latest | ✅ |
-| `hap-nodejs` | 0.14.3 | ✅ |
-| `hapi-auth-bearer-token` | latest | ✅ |
-| `hapi-auth-jwt2` | latest | ✅ |
-| `hapi-capitalize-modules` | 1.1.6 | ✅ |
-| `hapi-cors-headers` | 1.0.3 | ✅ |
-| `hapi-for-you` | 1.0.0 | ✅ |
-| `hapi-pino` | latest | ✅ |
-| `hapi-qs` | 2.0.1 | ✅ |
-| `hapi-scope-start` | 2.1.1 | ✅ |
-| `hapi-swagger` | latest | ✅ |
-| `@hapi/accept` | 6.0.3 | ✅ |
-| `@hapi/address` | latest | ✅ |
-| `@hapi/ammo` | 6.0.1 | ✅ |
-| `@hapi/b64` | 6.0.1 | ✅ |
-| `@hapi/basic` | 7.0.2 | ✅ |
-| `@hapi/bell` | 13.1.0 | ✅ |
-| `@hapi/boom` | latest | ✅ |
-| `@hapi/bossy` | 6.0.1 | ✅ |
-| `@hapi/bounce` | 3.0.2 | ✅ |
-| `@hapi/bourne` | latest | ✅ |
-| `@hapi/call` | 9.0.1 | ✅ |
-| `@hapi/catbox` | 12.1.1 | ✅ |
-| `@hapi/catbox-memory` | 6.0.2 | ✅ |
-| `@hapi/catbox-object` | 3.0.1 | ✅ |
-| `@hapi/catbox-redis` | 7.0.2 | ✅ |
-| `@hapi/code` | latest | ✅ |
-| `@hapi/content` | 6.0.2 | ✅ |
-| `@hapi/cookie` | latest | ✅ |
-| `@hapi/crumb` | 9.0.1 | ✅ |
-| `@hapi/cryptiles` | 6.0.3 | ✅ |
-| `@hapi/eslint-plugin` | latest | ✅ |
-| `@hapi/file` | 3.0.0 | ✅ |
-| `@hapi/formula` | latest | ✅ |
-| `@hapi/glue` | 9.0.1 | ✅ |
-| `@hapi/good` | 9.0.1 | ✅ |
-| `@hapi/good-squeeze` | latest | ✅ |
-| `@hapi/h2o2` | 10.0.4 | ✅ |
-| `@hapi/hapi` | 21.4.9 | ✅ |
-| `@hapi/heavy` | 8.0.1 | ✅ |
-| `@hapi/hoek` | latest | ✅ |
-| `@hapi/inert` | 7.1.2 | ✅ |
-| `@hapi/iron` | 7.0.1 | ✅ |
-| `@hapi/joi` | latest | ✅ |
-| `@hapi/joi-date` | 2.0.1 | ✅ |
-| `@hapi/jwt` | 3.2.4 | ✅ |
-| `@hapi/lab` | latest | ✅ |
-| `@hapi/marker` | latest | ✅ |
-| `@hapi/mimos` | 7.0.1 | ✅ |
-| `@hapi/nes` | 14.0.1 | ✅ |
-| `@hapi/nigel` | 5.0.1 | ✅ |
-| `@hapi/oppsy` | latest | ✅ |
-| `@hapi/pez` | 6.1.1 | ✅ |
-| `@hapi/pinpoint` | latest | ✅ |
-| `@hapi/podium` | 5.0.2 | ✅ |
-| `@hapi/shot` | 6.0.3 | ✅ |
-| `@hapi/somever` | 4.1.1 | ✅ |
-| `@hapi/statehood` | 8.2.1 | ✅ |
-| `@hapi/subtext` | 8.1.3 | ✅ |
-| `@hapi/teamwork` | 6.0.1 | ✅ |
-| `@hapi/tlds` | latest | ✅ |
-| `@hapi/topo` | latest | ✅ |
-| `@hapi/validate` | 2.0.1 | ✅ |
-| `@hapi/vise` | 5.0.1 | ✅ |
-| `@hapi/vision` | 7.0.3 | ✅ |
-| `@hapi/wreck` | 18.1.2 | ✅ |
-| `happened` | 1.0.0 | ✅ |
-| `happo-e2e` | 5.0.0 | ✅ |
-| `happo-plugin-storybook` | 5.0.4 | ✅ |
-| `happo.io` | latest | ✅ |
-| `happy-css-modules` | 5.0.2 | ✅ |
-| `happy-dom` | latest | ✅ |
-| `@happy-dom/global-registrator` | 20.10.6 | ✅ |
-| `@happy-dom/jest-environment` | 20.10.6 | ✅ |
-| `happypack` | 5.0.1 | ✅ |
-| `har-schema` | latest | ✅ |
-| `har-validator` | latest | ✅ |
-| `haraka-config` | 1.6.3 | ✅ |
-| `haraka-constants` | 1.0.8 | ✅ |
-| `haraka-dsn` | 1.2.1 | ✅ |
-| `haraka-email-message` | 1.4.0 | ✅ |
-| `haraka-message-stream` | 2.0.6 | ✅ |
-| `haraka-net-utils` | 1.9.2 | ✅ |
-| `haraka-notes` | 1.1.3 | ✅ |
-| `haraka-plugin-access` | 1.4.0 | ✅ |
-| `haraka-plugin-aliases` | 1.1.0 | ✅ |
-| `haraka-plugin-asn` | 2.2.0 | ✅ |
-| `haraka-plugin-bounce` | 2.2.1 | ✅ |
-| `haraka-plugin-dcc` | 1.1.1 | ✅ |
-| `haraka-plugin-elasticsearch` | 8.2.1 | ✅ |
-| `haraka-plugin-fcrdns` | 1.2.1 | ✅ |
-| `haraka-plugin-geoip` | 1.1.2 | ✅ |
-| `haraka-plugin-graph` | 1.0.6 | ✅ |
-| `haraka-plugin-headers` | 1.2.0 | ✅ |
-| `haraka-plugin-karma` | 2.5.2 | ✅ |
-| `haraka-plugin-known-senders` | 1.2.0 | ✅ |
-| `haraka-plugin-limit` | 1.3.2 | ✅ |
-| `haraka-plugin-p0f` | 1.0.15 | ✅ |
-| `haraka-plugin-qmail-deliverable` | 1.4.0 | ✅ |
-| `haraka-plugin-recipient-routes` | 1.4.0 | ✅ |
-| `haraka-plugin-redis` | latest | ✅ |
-| `haraka-plugin-rspamd` | 1.6.1 | ✅ |
-| `haraka-plugin-spf` | 1.3.0 | ✅ |
-| `haraka-plugin-syslog` | 1.1.2 | ✅ |
-| `haraka-plugin-uribl` | 2.0.0 | ✅ |
-| `haraka-plugin-watch` | 2.2.4 | ✅ |
-| `haraka-test-fixtures` | 1.7.2 | ✅ |
-| `haraka-tld` | 1.3.6 | ✅ |
-| `haraka-utils` | 2.2.1 | ✅ |
-| `harb` | latest | ✅ |
-| `hard-rejection` | latest | ✅ |
-| `hard-source-webpack-plugin` | 0.13.1 | ✅ |
-| `harden-react-markdown` | 1.1.8 | ✅ |
-| `hardhat` | latest | ✅ |
-| `hardhat-abi-exporter` | 2.11.0 | ✅ |
-| `hardhat-contract-sizer` | latest | ✅ |
-| `hardhat-deploy` | 2.0.10 | ✅ |
-| `hardhat-deploy-ethers` | latest | ✅ |
-| `hardhat-gas-reporter` | 2.3.0 | ✅ |
-| `hardhat-ignore-warnings` | 0.3.0 | ✅ |
-| `hardhat-tracer` | 3.4.0 | ✅ |
-| `hardhat-typechain` | 0.3.5 | ✅ |
-| `hardhat-watcher` | latest | ✅ |
-| `harfbuzzjs` | latest | ✅ |
-| `hark` | 1.2.3 | ✅ |
-| `harmony-reflect` | latest | ✅ |
-| `@harnessio/ff-javascript-client-sdk` | 1.32.0 | ✅ |
-| `@harnessio/ff-nodejs-server-sdk` | 1.8.12 | ✅ |
-| `has` | latest | ✅ |
-| `has-ansi` | latest | ✅ |
-| `has-async-hooks` | 1.0.0 | ✅ |
-| `has-bigints` | latest | ✅ |
-| `has-binary` | 0.1.7 | ✅ |
-| `has-binary-data` | 0.1.5 | ✅ |
-| `has-binary2` | 2.0.0 | ✅ |
-| `has-color` | 0.2.0 | ✅ |
-| `has-cors` | 1.1.0 | ✅ |
-| `has-dynamic-import` | 2.1.1 | ✅ |
-| `has-flag` | latest | ✅ |
-| `has-generators` | 1.0.1 | ✅ |
-| `has-glob` | 1.0.0 | ✅ |
-| `has-gulplog` | 1.0.0 | ✅ |
-| `has-hover` | latest | ✅ |
-| `has-only` | latest | ✅ |
-| `has-override-mistake` | 1.0.1 | ✅ |
-| `has-own` | 1.0.1 | ✅ |
-| `has-own-deep` | 1.1.0 | ✅ |
-| `has-own-prop` | latest | ✅ |
-| `has-own-property` | 2.0.0 | ✅ |
-| `has-own-property-x` | 4.1.2 | ✅ |
-| `has-passive-events` | latest | ✅ |
-| `has-property-descriptors` | latest | ✅ |
-| `has-proto` | latest | ✅ |
-| `has-require` | latest | ✅ |
-| `has-strict-mode` | 1.1.0 | ✅ |
-| `has-symbol-support-x` | latest | ✅ |
-| `has-symbols` | latest | ✅ |
-| `has-to-string-tag-x` | latest | ✅ |
-| `has-tostringtag` | latest | ✅ |
-| `has-unicode` | latest | ✅ |
-| `has-value` | latest | ✅ |
-| `has-values` | latest | ✅ |
-| `has-yarn` | latest | ✅ |
-| `hasbin` | 1.2.3 | ✅ |
-| `hase` | latest | ✅ |
-| `hash-base` | 3.1.2 | ✅ |
-| `hash-files` | 1.1.1 | ✅ |
-| `hash-for-dep` | latest | ✅ |
-| `hash-it` | latest | ✅ |
-| `hash-obj` | 5.0.0 | ✅ |
-| `hash-object` | 5.1.0 | ✅ |
-| `hash-stream-validation` | 0.2.4 | ✅ |
-| `hash-string` | latest | ✅ |
-| `hash-sum` | latest | ✅ |
-| `hash-wasm` | latest | ✅ |
-| `hash.js` | latest | ✅ |
-| `hasha` | latest | ✅ |
-| `hasharray` | 1.1.2 | ✅ |
-| `@hashgraph/cryptography` | 1.17.0 | ✅ |
-| `@hashgraph/proto` | 2.25.0 | ✅ |
-| `@hashgraph/sdk` | latest | ✅ |
-| `hashi-vault-js` | 0.5.2 | ✅ |
-| `@hashicorp/design-system-components` | 6.4.0 | ✅ |
-| `@hashicorp/design-system-tokens` | 5.1.0 | ✅ |
-| `@hashicorp/flight-icons` | latest | ✅ |
-| `hashids` | 2.3.0 | ✅ |
-| `hashish` | 0.0.4 | ✅ |
-| `hashlru` | 2.3.0 | ✅ |
-| `hashmap` | 2.4.0 | ✅ |
-| `hashring` | latest | ✅ |
-| `hasown` | latest | ✅ |
-| `@hassanmojab/react-modern-calendar-datepicker` | 3.1.7 | ✅ |
-| `hast` | 1.0.0 | ✅ |
-| `hast-util-classnames` | 3.0.0 | ✅ |
-| `hast-util-embedded` | 3.0.0 | ✅ |
-| `hast-util-excerpt` | 2.0.0 | ✅ |
-| `hast-util-find-and-replace` | 5.0.1 | ✅ |
-| `hast-util-format` | latest | ✅ |
-| `hast-util-from-dom` | 5.0.1 | ✅ |
-| `hast-util-from-html` | latest | ✅ |
-| `hast-util-from-html-isomorphic` | 2.0.0 | ✅ |
-| `hast-util-from-lezer` | 0.5.4 | ✅ |
-| `hast-util-from-parse5` | latest | ✅ |
-| `hast-util-from-string` | latest | ✅ |
-| `hast-util-has-property` | 3.0.0 | ✅ |
-| `hast-util-heading-rank` | 3.0.0 | ✅ |
-| `hast-util-interactive` | 3.0.0 | ✅ |
-| `hast-util-is-body-ok-link` | 3.0.1 | ✅ |
-| `hast-util-is-conditional-comment` | latest | ✅ |
-| `hast-util-is-css-link` | 3.0.1 | ✅ |
-| `hast-util-is-css-style` | latest | ✅ |
-| `hast-util-is-element` | latest | ✅ |
-| `hast-util-is-event-handler` | latest | ✅ |
-| `hast-util-is-javascript` | latest | ✅ |
-| `hast-util-minify-whitespace` | 1.0.1 | ✅ |
-| `hast-util-parse-selector` | latest | ✅ |
-| `hast-util-phrasing` | 3.0.1 | ✅ |
-| `hast-util-properties-to-mdx-jsx-attributes` | latest | ✅ |
-| `hast-util-raw` | latest | ✅ |
-| `hast-util-sanitize` | 5.0.2 | ✅ |
-| `hast-util-select` | 6.0.4 | ✅ |
-| `hast-util-to-dom` | latest | ✅ |
-| `hast-util-to-estree` | latest | ✅ |
-| `hast-util-to-html` | latest | ✅ |
-| `hast-util-to-jsx-runtime` | latest | ✅ |
-| `hast-util-to-mdast` | latest | ✅ |
-| `hast-util-to-nlcst` | 4.0.0 | ✅ |
-| `hast-util-to-parse5` | latest | ✅ |
-| `hast-util-to-string` | latest | ✅ |
-| `hast-util-to-text` | latest | ✅ |
-| `hast-util-truncate` | 2.0.0 | ✅ |
-| `hast-util-whitespace` | latest | ✅ |
-| `hastscript` | latest | ✅ |
-| `hasura-cli` | latest | ✅ |
-| `hasurl` | latest | ✅ |
-| `hat` | 0.0.3 | ✅ |
-| `@hatchet-dev/typescript-sdk` | latest | ✅ |
-| `@hattip/core` | 0.0.49 | ✅ |
-| `haversine` | latest | ✅ |
-| `haversine-distance` | latest | ✅ |
-| `hawk` | latest | ✅ |
-| `haxec` | 2.0.1 | ✅ |
-| `haye` | 3.0.0 | ✅ |
-| `hbo-dnsd` | 0.9.8 | ✅ |
-| `hbs` | 4.2.1 | ✅ |
-| `hcaptcha` | 0.2.0 | ✅ |
-| `@hcaptcha/loader` | 2.3.0 | ✅ |
-| `@hcaptcha/react-hcaptcha` | 2.0.2 | ✅ |
-| `@hcaptcha/types` | 1.2.0 | ✅ |
-| `@hcaptcha/vue3-hcaptcha` | 1.3.0 | ✅ |
-| `hcl-to-json` | 0.1.1 | ✅ |
-| `hcl2-parser` | 1.0.3 | ✅ |
-| `hdkey` | 2.1.0 | ✅ |
-| `hdr-histogram-js` | 3.0.1 | ✅ |
-| `hdr-histogram-percentiles-obj` | 3.0.0 | ✅ |
-| `he` | latest | ✅ |
-| `@he-tree/vue` | 2.10.5 | ✅ |
-| `header-case` | latest | ✅ |
-| `header-case-normalizer` | 1.0.3 | ✅ |
-| `header-generator` | 2.1.82 | ✅ |
-| `header-range-parser` | 2.0.0 | ✅ |
-| `headers-polyfill` | latest | ✅ |
-| `headers-utils` | 3.0.2 | ✅ |
-| `@headless-tree/core` | latest | ✅ |
-| `@headless-tree/react` | latest | ✅ |
-| `@headlessui-float/react` | latest | ✅ |
-| `@headlessui-float/vue` | latest | ✅ |
-| `@headlessui/react` | latest | ✅ |
-| `@headlessui/tailwindcss` | latest | ✅ |
-| `@headlessui/vue` | latest | ✅ |
-| `headroom.js` | latest | ✅ |
-| `health` | 0.3.0 | ✅ |
-| `healthpoint` | 1.0.0 | ✅ |
-| `heap` | 0.2.7 | ✅ |
-| `heap-js` | latest | ✅ |
-| `heapdump` | 0.3.15 | ✅ |
-| `heatmap.js` | latest | ✅ |
-| `heavy` | 6.1.2 | ✅ |
-| `@hediet/node-reload` | 0.8.0 | ✅ |
-| `heic-convert` | 2.1.0 | ✅ |
-| `heic-decode` | 2.1.0 | ✅ |
-| `heic-to` | 1.5.2 | ✅ |
-| `heic2any` | 0.0.4 | ✅ |
-| `heimdalljs` | 0.2.6 | ✅ |
-| `heimdalljs-fs-monitor` | 1.1.2 | ✅ |
-| `heimdalljs-graph` | 1.0.0 | ✅ |
-| `heimdalljs-logger` | 0.1.10 | ✅ |
-| `@helia/bitswap` | 4.0.7 | ✅ |
-| `@helia/block-brokers` | 5.2.4 | ✅ |
-| `@helia/delegated-routing-v1-http-api-client` | 9.0.0 | ✅ |
-| `@helia/interface` | 7.1.0 | ✅ |
-| `@helia/routers` | 5.1.1 | ✅ |
-| `@helia/unixfs` | 8.0.5 | ✅ |
-| `@helia/utils` | 3.0.5 | ✅ |
-| `helius-laserstream` | 0.7.0 | ✅ |
-| `helius-laserstream-linux-x64-gnu` | 0.7.0 | ✅ |
-| `helius-sdk` | 3.0.0 | ✅ |
-| `@hello-pangea/dnd` | 18.0.1 | ✅ |
-| `hellosign-embedded` | 2.12.3 | ✅ |
-| `hellosign-sdk` | 2.1.0 | ✅ |
-| `helmet` | 8.3.0 | ✅ |
-| `helmet-crossdomain` | latest | ✅ |
-| `helmet-csp` | 4.1.0 | ✅ |
-| `help` | 3.0.2 | ✅ |
-| `help-me` | latest | ✅ |
-| `helper-cache` | latest | ✅ |
-| `helper-date` | 1.0.1 | ✅ |
-| `helper-js` | 3.1.6 | ✅ |
-| `helper-markdown` | 1.0.0 | ✅ |
-| `helper-md` | 0.2.2 | ✅ |
-| `helpertypes` | 0.0.19 | ✅ |
-| `hepburn` | latest | ✅ |
-| `hercai` | 14.0.3 | ✅ |
-| `@herd/angular-client` | latest | ✅ |
-| `here` | latest | ✅ |
-| `hereby` | 1.15.1 | ✅ |
-| `heredoc` | 1.3.1 | ✅ |
-| `hermes-compiler` | 250829098.0.2 | ✅ |
-| `hermes-engine` | 0.11.0 | ✅ |
-| `hermes-eslint` | 0.37.0 | ✅ |
-| `hermes-estree` | latest | ✅ |
-| `hermes-parser` | 0.37.0 | ✅ |
-| `hermes-profile-transformer` | 0.0.9 | ✅ |
-| `hermes-transform` | 0.37.0 | ✅ |
-| `heroicons` | latest | ✅ |
-| `@heroicons/react` | latest | ✅ |
-| `@heroicons/vue` | 2.2.0 | ✅ |
-| `heroku` | 11.8.1 | ✅ |
-| `heroku-cli-util` | latest | ✅ |
-| `@heroku-cli/color` | latest | ✅ |
-| `@heroku-cli/command` | 13.0.0 | ✅ |
-| `@heroku-cli/notifications` | 1.2.7 | ✅ |
-| `@heroku-cli/schema` | 2.0.1 | ✅ |
-| `heroku-client` | 3.1.2 | ✅ |
-| `@heroku/heroku-cli-util` | 10.9.1 | ✅ |
-| `@heroku/http-call` | 5.6.0 | ✅ |
-| `@heroku/socksv5` | latest | ✅ |
-| `@heroui/accordion` | 2.2.29 | ✅ |
-| `@heroui/alert` | 2.2.32 | ✅ |
-| `@heroui/aria-utils` | 2.2.29 | ✅ |
-| `@heroui/autocomplete` | 2.3.34 | ✅ |
-| `@heroui/avatar` | 2.2.26 | ✅ |
-| `@heroui/badge` | 2.2.18 | ✅ |
-| `@heroui/breadcrumbs` | 2.2.25 | ✅ |
-| `@heroui/button` | 2.2.32 | ✅ |
-| `@heroui/calendar` | 2.2.32 | ✅ |
-| `@heroui/card` | 2.2.28 | ✅ |
-| `@heroui/checkbox` | 2.3.32 | ✅ |
-| `@heroui/chip` | 2.2.25 | ✅ |
-| `@heroui/code` | 2.2.25 | ✅ |
-| `@heroui/date-input` | 2.3.32 | ✅ |
-| `@heroui/date-picker` | 2.3.33 | ✅ |
-| `@heroui/divider` | 2.2.24 | ✅ |
-| `@heroui/dom-animation` | 2.1.10 | ✅ |
-| `@heroui/drawer` | 2.2.29 | ✅ |
-| `@heroui/dropdown` | 2.3.32 | ✅ |
-| `@heroui/form` | 2.1.32 | ✅ |
-| `@heroui/framer-utils` | 2.1.28 | ✅ |
-| `@heroui/image` | 2.2.19 | ✅ |
-| `@heroui/input` | 2.4.33 | ✅ |
-| `@heroui/input-otp` | 2.1.32 | ✅ |
-| `@heroui/kbd` | 2.2.26 | ✅ |
-| `@heroui/link` | 2.2.26 | ✅ |
-| `@heroui/listbox` | 2.3.31 | ✅ |
-| `@heroui/menu` | 2.2.31 | ✅ |
-| `@heroui/modal` | 2.2.29 | ✅ |
-| `@heroui/navbar` | 2.2.30 | ✅ |
-| `@heroui/number-input` | 2.0.23 | ✅ |
-| `@heroui/pagination` | 2.2.27 | ✅ |
-| `@heroui/popover` | 2.3.32 | ✅ |
-| `@heroui/progress` | 2.2.25 | ✅ |
-| `@heroui/radio` | 2.3.32 | ✅ |
-| `@heroui/react` | 3.2.2 | ✅ |
-| `@heroui/react-rsc-utils` | 2.1.9 | ✅ |
-| `@heroui/react-utils` | latest | ✅ |
-| `@heroui/ripple` | 2.2.21 | ✅ |
-| `@heroui/scroll-shadow` | 2.3.19 | ✅ |
-| `@heroui/select` | 2.4.33 | ✅ |
-| `@heroui/shared-icons` | 2.1.10 | ✅ |
-| `@heroui/shared-utils` | latest | ✅ |
-| `@heroui/skeleton` | 2.2.18 | ✅ |
-| `@heroui/slider` | 2.4.29 | ✅ |
-| `@heroui/snippet` | 2.2.33 | ✅ |
-| `@heroui/spacer` | 2.2.25 | ✅ |
-| `@heroui/spinner` | 2.2.29 | ✅ |
-| `@heroui/switch` | 2.2.27 | ✅ |
-| `@heroui/system` | latest | ✅ |
-| `@heroui/system-rsc` | 2.3.24 | ✅ |
-| `@heroui/table` | 2.2.32 | ✅ |
-| `@heroui/tabs` | 2.2.29 | ✅ |
-| `@heroui/theme` | 2.4.26 | ✅ |
-| `@heroui/toast` | 2.0.22 | ✅ |
-| `@heroui/tooltip` | 2.2.29 | ✅ |
-| `@heroui/use-aria-accordion` | 2.2.20 | ✅ |
-| `@heroui/use-aria-button` | 2.2.22 | ✅ |
-| `@heroui/use-aria-link` | 2.2.23 | ✅ |
-| `@heroui/use-aria-modal-overlay` | 2.2.21 | ✅ |
-| `@heroui/use-aria-multiselect` | 2.4.21 | ✅ |
-| `@heroui/use-aria-overlay` | 2.0.6 | ✅ |
-| `@heroui/use-callback-ref` | 2.1.8 | ✅ |
-| `@heroui/use-clipboard` | 2.1.9 | ✅ |
-| `@heroui/use-data-scroll-overflow` | 2.2.13 | ✅ |
-| `@heroui/use-disclosure` | 2.2.19 | ✅ |
-| `@heroui/use-draggable` | 2.1.20 | ✅ |
-| `@heroui/use-form-reset` | 2.0.1 | ✅ |
-| `@heroui/use-image` | 2.1.14 | ✅ |
-| `@heroui/use-infinite-scroll` | latest | ✅ |
-| `@heroui/use-intersection-observer` | 2.2.14 | ✅ |
-| `@heroui/use-is-mobile` | 2.2.12 | ✅ |
-| `@heroui/use-is-mounted` | 2.1.8 | ✅ |
-| `@heroui/use-measure` | 2.1.8 | ✅ |
-| `@heroui/use-pagination` | 2.2.20 | ✅ |
-| `@heroui/use-resize` | 2.1.8 | ✅ |
-| `@heroui/use-safe-layout-effect` | 2.1.8 | ✅ |
-| `@heroui/use-scroll-position` | 2.1.8 | ✅ |
-| `@heroui/use-update-effect` | 2.1.8 | ✅ |
-| `@heroui/use-viewport-size` | 2.0.1 | ✅ |
-| `@heroui/user` | 2.2.26 | ✅ |
-| `heti` | latest | ✅ |
-| `heti-findandreplacedomtext` | 0.5.0 | ✅ |
-| `hex-color-regex` | latest | ✅ |
-| `hex-rgb` | 5.0.0 | ✅ |
-| `hex-rgba` | latest | ✅ |
-| `hex-to-css-filter` | 6.0.0 | ✅ |
-| `hex-to-hsl` | 1.0.2 | ✅ |
-| `hex-to-rgb` | 1.0.1 | ✅ |
-| `hex-to-rgba` | latest | ✅ |
-| `hex2dec` | 1.1.2 | ✅ |
-| `@hexagon/base64` | 2.0.4 | ✅ |
-| `hexer` | 1.5.0 | ✅ |
-| `hexo` | 8.1.2 | ✅ |
-| `hexo-cli` | 4.3.2 | ✅ |
-| `hexo-deployer-git` | 4.0.0 | ✅ |
-| `hexo-front-matter` | latest | ✅ |
-| `hexo-fs` | latest | ✅ |
-| `hexo-generator-archive` | latest | ✅ |
-| `hexo-generator-category` | latest | ✅ |
-| `hexo-generator-index` | latest | ✅ |
-| `hexo-generator-tag` | latest | ✅ |
-| `hexo-i18n` | 2.0.0 | ✅ |
-| `hexo-log` | latest | ✅ |
-| `hexo-pagination` | 4.0.0 | ✅ |
-| `hexo-renderer-ejs` | latest | ✅ |
-| `hexo-renderer-marked` | latest | ✅ |
-| `hexo-renderer-stylus` | latest | ✅ |
-| `hexo-server` | latest | ✅ |
-| `hexo-theme-landscape` | 1.1.0 | ✅ |
-| `hexo-util` | latest | ✅ |
-| `hexoid` | latest | ✅ |
-| `hexy` | 0.4.0 | ✅ |
-| `@hey-api/client-axios` | 0.9.1 | ✅ |
-| `@hey-api/client-fetch` | latest | ✅ |
-| `@hey-api/client-next` | 0.4.0 | ✅ |
-| `@hey-api/codegen-core` | 0.9.1 | ✅ |
-| `@hey-api/json-schema-ref-parser` | latest | ✅ |
-| `@hey-api/openapi-ts` | 0.99.0 | ✅ |
-| `hey-listen` | 1.0.8 | ✅ |
-| `@heygen/streaming-avatar` | 2.1.1 | ✅ |
-| `heyui` | 1.28.0 | ✅ |
-| `@hhgtech/hhg-components` | 1.29.550 | ✅ |
-| `hi-base32` | latest | ✅ |
-| `hibp` | 15.2.1 | ✅ |
-| `hicat` | latest | ✅ |
-| `hidden-markov-model-tf` | latest | ✅ |
-| `hide-powered-by` | latest | ✅ |
-| `hidefile` | 3.0.0 | ✅ |
-| `highcharts` | latest | ✅ |
-| `highcharts-angular` | 5.4.1 | ✅ |
-| `highcharts-border-radius` | 0.0.4 | ✅ |
-| `highcharts-custom-events` | 4.0.2 | ✅ |
-| `highcharts-export-server` | 5.1.0 | ✅ |
-| `highcharts-more` | 0.1.7 | ✅ |
-| `highcharts-ng` | 1.2.1 | ✅ |
-| `highcharts-pattern-fill` | 3.0.3 | ✅ |
-| `highcharts-react-official` | 3.2.3 | ✅ |
-| `highcharts-rounded-corners` | latest | ✅ |
-| `@highcharts/map-collection` | latest | ✅ |
-| `highland` | 2.13.5 | ✅ |
-| `highlight-es` | 1.0.3 | ✅ |
-| `@highlight-run/node` | 3.12.22 | ✅ |
-| `@highlight-run/react` | 21.0.0 | ✅ |
-| `@highlight-run/sourcemap-uploader` | 0.6.3 | ✅ |
-| `highlight-words` | 2.0.0 | ✅ |
-| `highlight.js` | 11.11.1 | ✅ |
-| `highlightjs` | latest | ✅ |
-| `highlightjs-curl` | 1.3.0 | ✅ |
-| `highlightjs-glimmer` | latest | ✅ |
-| `highlightjs-graphql` | latest | ✅ |
-| `highlightjs-line-numbers.js` | latest | ✅ |
-| `highlightjs-solidity` | latest | ✅ |
-| `highlightjs-veryl` | latest | ✅ |
-| `highlightjs-vue` | latest | ✅ |
-| `@highlightjs/cdn-assets` | 11.11.1 | ✅ |
-| `@highlightjs/vue-plugin` | latest | ✅ |
-| `hijack-stream` | latest | ✅ |
-| `himalaya` | 1.1.1 | ✅ |
-| `hint` | 7.1.13 | ✅ |
-| `@hint/configuration-accessibility` | 2.0.28 | ✅ |
-| `@hint/configuration-development` | 8.3.20 | ✅ |
-| `@hint/configuration-progressive-web-apps` | 7.0.29 | ✅ |
-| `@hint/configuration-web-recommended` | 8.2.24 | ✅ |
-| `@hint/connector-jsdom` | 4.1.28 | ✅ |
-| `@hint/connector-local` | 3.2.28 | ✅ |
-| `@hint/connector-puppeteer` | 2.5.25 | ✅ |
-| `@hint/formatter-html` | 4.3.17 | ✅ |
-| `@hint/formatter-json` | 3.1.36 | ✅ |
-| `@hint/formatter-stylish` | 3.1.36 | ✅ |
-| `@hint/formatter-summary` | 3.0.39 | ✅ |
-| `@hint/hint-apple-touch-icons` | 4.0.23 | ✅ |
-| `@hint/hint-axe` | 4.4.21 | ✅ |
-| `@hint/hint-babel-config` | 2.4.28 | ✅ |
-| `@hint/hint-button-type` | 3.0.23 | ✅ |
-| `@hint/hint-compat-api` | 4.5.8 | ✅ |
-| `@hint/hint-content-type` | 4.2.27 | ✅ |
-| `@hint/hint-create-element-svg` | 1.3.27 | ✅ |
-| `@hint/hint-css-prefix-order` | 1.5.8 | ✅ |
-| `@hint/hint-detect-css-reflows` | 1.0.7 | ✅ |
-| `@hint/hint-disown-opener` | 4.0.23 | ✅ |
-| `@hint/hint-highest-available-document-mode` | 5.0.23 | ✅ |
-| `@hint/hint-html-checker` | 3.3.27 | ✅ |
-| `@hint/hint-http-cache` | 4.0.23 | ✅ |
-| `@hint/hint-http-compression` | 5.2.27 | ✅ |
-| `@hint/hint-image-optimization-cloudinary` | 3.2.27 | ✅ |
-| `@hint/hint-leading-dot-classlist` | 1.0.20 | ✅ |
-| `@hint/hint-manifest-app-name` | 2.4.29 | ✅ |
-| `@hint/hint-manifest-exists` | 2.4.29 | ✅ |
-| `@hint/hint-manifest-file-extension` | 3.0.24 | ✅ |
-| `@hint/hint-manifest-is-valid` | 3.4.20 | ✅ |
-| `@hint/hint-meta-charset-utf-8` | 4.0.23 | ✅ |
-| `@hint/hint-meta-viewport` | 5.0.23 | ✅ |
-| `@hint/hint-no-bom` | 4.2.27 | ✅ |
-| `@hint/hint-no-disallowed-headers` | 3.1.22 | ✅ |
-| `@hint/hint-no-friendly-error-pages` | 3.3.27 | ✅ |
-| `@hint/hint-no-html-only-headers` | 3.0.23 | ✅ |
-| `@hint/hint-no-http-redirects` | 3.0.23 | ✅ |
-| `@hint/hint-no-inline-styles` | 1.0.19 | ✅ |
-| `@hint/hint-no-protocol-relative-urls` | 3.1.7 | ✅ |
-| `@hint/hint-no-vulnerable-javascript-libraries` | 2.12.22 | ✅ |
-| `@hint/hint-scoped-svg-styles` | 1.3.28 | ✅ |
-| `@hint/hint-sri` | 4.0.23 | ✅ |
-| `@hint/hint-ssllabs` | 2.4.27 | ✅ |
-| `@hint/hint-strict-transport-security` | 3.0.23 | ✅ |
-| `@hint/hint-stylesheet-limits` | 3.3.27 | ✅ |
-| `@hint/hint-typescript-config` | 2.5.16 | ✅ |
-| `@hint/hint-validate-set-cookie-header` | 3.0.23 | ✅ |
-| `@hint/hint-webpack-config` | 2.4.30 | ✅ |
-| `@hint/hint-x-content-type-options` | 4.0.23 | ✅ |
-| `@hint/parser-babel-config` | 2.1.43 | ✅ |
-| `@hint/parser-css` | 3.0.39 | ✅ |
-| `@hint/parser-html` | 3.1.4 | ✅ |
-| `@hint/parser-javascript` | 3.1.25 | ✅ |
-| `@hint/parser-jsx` | 1.1.6 | ✅ |
-| `@hint/parser-less` | 1.0.31 | ✅ |
-| `@hint/parser-manifest` | 2.3.20 | ✅ |
-| `@hint/parser-sass` | 1.0.31 | ✅ |
-| `@hint/parser-typescript` | 1.0.26 | ✅ |
-| `@hint/parser-typescript-config` | 2.4.31 | ✅ |
-| `@hint/parser-webpack-config` | 2.1.42 | ✅ |
-| `@hint/utils` | latest | ✅ |
-| `@hint/utils-compat-data` | 1.1.13 | ✅ |
-| `@hint/utils-connector-tools` | 4.0.42 | ✅ |
-| `@hint/utils-css` | 1.0.15 | ✅ |
-| `@hint/utils-debug` | latest | ✅ |
-| `@hint/utils-dom` | 2.2.4 | ✅ |
-| `@hint/utils-fs` | latest | ✅ |
-| `@hint/utils-i18n` | latest | ✅ |
-| `@hint/utils-json` | 1.0.28 | ✅ |
-| `@hint/utils-network` | 1.0.27 | ✅ |
-| `@hint/utils-string` | latest | ✅ |
-| `@hint/utils-types` | latest | ✅ |
-| `hipchat-notifier` | latest | ✅ |
-| `hiredis` | 0.5.0 | ✅ |
-| `hirestime` | 7.0.4 | ✅ |
-| `@hirez_io/auto-spies-core` | latest | ✅ |
-| `@hirez_io/observer-spy` | 2.2.0 | ✅ |
-| `histoire` | 1.0.0-beta.1 | ✅ |
-| `@histoire/controls` | 1.0.0-beta.1 | ✅ |
-| `@histoire/plugin-vue` | 1.0.0-beta.1 | ✅ |
-| `@histoire/shared` | 1.0.0-beta.1 | ✅ |
-| `@histoire/vendors` | 1.0.0-beta.1 | ✅ |
-| `history` | latest | ✅ |
-| `hjson` | latest | ✅ |
-| `hls-parser` | 0.16.1 | ✅ |
-| `hls-video-element` | 1.5.11 | ✅ |
-| `hls.js` | 1.6.16 | ✅ |
-| `hmac-drbg` | 1.0.1 | ✅ |
-| `hmacsha1` | latest | ✅ |
-| `@hmcts/ccd-case-ui-toolkit` | 7.3.74 | ✅ |
-| `@hmcts/nodejs-logging` | 4.0.4 | ✅ |
-| `hmrc-frontend` | 7.26.0 | ✅ |
-| `hnswlib-node` | 3.0.0 | ✅ |
-| `hock` | latest | ✅ |
-| `@hocuspocus/common` | 4.4.0 | ✅ |
-| `@hocuspocus/extension-database` | 4.4.0 | ✅ |
-| `@hocuspocus/extension-logger` | 4.4.0 | ✅ |
-| `@hocuspocus/extension-redis` | latest | ✅ |
-| `@hocuspocus/provider` | 4.4.0 | ✅ |
-| `@hocuspocus/server` | 4.4.0 | ✅ |
-| `@hocuspocus/transformer` | latest | ✅ |
-| `hoek` | latest | ✅ |
-| `hogan.js` | 3.0.2 | ✅ |
-| `hoist-non-react-statics` | latest | ✅ |
-| `hoister` | 0.0.2 | ✅ |
-| `@hokify/agenda` | 6.3.0 | ✅ |
-| `@hokify/eslint-config` | 2.20.10 | ✅ |
-| `@hokify/job-ats-interface` | latest | ✅ |
-| `hold-event` | 1.1.2 | ✅ |
-| `holderjs` | 2.9.9 | ✅ |
-| `@holiday-jp/holiday_jp` | 2.5.1 | ✅ |
-| `holidayapi` | latest | ✅ |
-| `home-dir` | 1.0.0 | ✅ |
-| `home-or-tmp` | latest | ✅ |
-| `home-path` | latest | ✅ |
-| `homebridge` | 2.1.1 | ✅ |
-| `homebridge-enphase-envoy` | latest | ✅ |
-| `homebridge-melcloud-control` | 4.10.17 | ✅ |
-| `homebridge-xbox-tv` | 4.1.21 | ✅ |
-| `@homebridge/ciao` | 1.3.10 | ✅ |
-| `@homebridge/dbus-native` | 0.7.7 | ✅ |
-| `@homebridge/long` | 5.2.1 | ✅ |
-| `@homebridge/node-pty-prebuilt-multiarch` | 0.13.1 | ✅ |
-| `@homebridge/plugin-ui-utils` | 2.2.5 | ✅ |
-| `@homebridge/put` | 0.0.8 | ✅ |
-| `homedir` | 0.6.0 | ✅ |
-| `homedir-polyfill` | latest | ✅ |
-| `@honeybadger-io/core` | 6.9.0 | ✅ |
-| `@honeybadger-io/js` | latest | ✅ |
-| `@honeybadger-io/plugin-core` | 1.4.2 | ✅ |
-| `@honeybadger-io/react` | latest | ✅ |
-| `@honeybadger-io/webpack` | 6.3.2 | ✅ |
-| `honeycomb-beeline` | latest | ✅ |
-| `@honeycombio/opentelemetry-node` | 0.7.2 | ✅ |
-| `@honeycombio/opentelemetry-web` | latest | ✅ |
-| `@hongzhiyuan/preact` | 10.28.0-fc4af453 | ✅ |
-| `hono` | 4.12.32 | ✅ |
-| `hono-openapi` | 1.3.1 | ✅ |
-| `hono-pino` | latest | ✅ |
-| `hono-rate-limiter` | latest | ✅ |
-| `@hono/clerk-auth` | 3.1.1 | ✅ |
-| `@hono/mcp` | 0.3.1 | ✅ |
-| `@hono/node-server` | 2.0.12 | ✅ |
-| `@hono/node-ws` | latest | ✅ |
-| `@hono/otel` | latest | ✅ |
-| `@hono/prometheus` | latest | ✅ |
-| `@hono/sentry` | 1.2.2 | ✅ |
-| `@hono/standard-validator` | latest | ✅ |
-| `@hono/swagger-ui` | 0.6.1 | ✅ |
-| `@hono/trpc-server` | 0.4.2 | ✅ |
-| `@hono/valibot-validator` | 0.6.1 | ✅ |
-| `@hono/vite-build` | latest | ✅ |
-| `@hono/vite-dev-server` | 0.26.1 | ✅ |
-| `@hono/zod-openapi` | latest | ✅ |
-| `@hono/zod-validator` | 0.8.0 | ✅ |
-| `hook-conditional` | 0.2.0 | ✅ |
-| `hook-std` | latest | ✅ |
-| `hookable` | latest | ✅ |
-| `hooker` | 0.2.3 | ✅ |
-| `@hookform/devtools` | latest | ✅ |
-| `@hookform/error-message` | latest | ✅ |
-| `@hookform/lenses` | 0.9.0 | ✅ |
-| `@hookform/resolvers` | 5.5.7 | ✅ |
-| `hookified` | latest | ✅ |
-| `hooks` | 0.3.2 | ✅ |
-| `hooks-fixed` | latest | ✅ |
-| `@hookstate/core` | latest | ✅ |
-| `host-validation-middleware` | 0.1.4 | ✅ |
-| `hosted-git-info` | latest | ✅ |
-| `hostile` | latest | ✅ |
-| `hot-accept-webpack-plugin` | latest | ✅ |
-| `hot-formula-parser` | latest | ✅ |
-| `hot-hook` | 1.0.0 | ✅ |
-| `@hot-loader/react-dom` | 17.0.2 | ✅ |
-| `hot-patcher` | latest | ✅ |
-| `hot-shots` | latest | ✅ |
-| `@hotjar/browser` | 1.0.9 | ✅ |
-| `hotkeys-js` | latest | ✅ |
-| `hotscript` | latest | ✅ |
-| `@hotwired/stimulus` | 3.2.2 | ✅ |
-| `@hotwired/stimulus-webpack-helpers` | 1.0.1 | ✅ |
-| `@hotwired/turbo` | 8.0.23 | ✅ |
-| `hoverintent` | latest | ✅ |
-| `howler` | 2.2.4 | ✅ |
-| `hpack` | 1.0.0 | ✅ |
-| `hpack.js` | latest | ✅ |
-| `hpagent` | latest | ✅ |
-| `@hpcc-js/wasm` | latest | ✅ |
-| `@hpcc-js/wasm-graphviz` | latest | ✅ |
-| `hpke-js` | 1.8.0 | ✅ |
-| `@hpke/chacha20poly1305` | latest | ✅ |
-| `@hpke/common` | latest | ✅ |
-| `@hpke/core` | 1.9.0 | ✅ |
-| `@hpke/dhkem-x25519` | 1.8.0 | ✅ |
-| `@hpke/dhkem-x448` | 1.8.0 | ✅ |
-| `hpkp` | latest | ✅ |
-| `hpp` | 0.2.3 | ✅ |
-| `hpq` | 1.4.0 | ✅ |
-| `href-content` | 2.0.3 | ✅ |
-| `hsl-regex` | latest | ✅ |
-| `hsl-to-hex` | 1.0.0 | ✅ |
-| `hsl-to-rgb-for-reals` | 1.1.1 | ✅ |
-| `hsla-regex` | latest | ✅ |
-| `hsluv` | 1.0.2 | ✅ |
-| `hsts` | latest | ✅ |
-| `@ht-sdks/events-sdk-js-core` | 1.1.1 | ✅ |
-| `htl` | latest | ✅ |
-| `htm` | 3.1.1 | ✅ |
-| `html` | 1.0.0 | ✅ |
-| `html-aria` | 0.5.3 | ✅ |
-| `html-attribute-sorter` | 0.4.3 | ✅ |
-| `html-attributes` | latest | ✅ |
-| `html-bundler-webpack-plugin` | latest | ✅ |
-| `html-comment-regex` | 1.1.2 | ✅ |
-| `html-crush` | latest | ✅ |
-| `html-dir-content` | 0.3.2 | ✅ |
-| `html-dnd` | 1.2.1 | ✅ |
-| `html-docx-js` | 0.3.1 | ✅ |
-| `html-docx-js-typescript` | latest | ✅ |
-| `html-dom-parser` | latest | ✅ |
-| `html-element` | latest | ✅ |
-| `html-element-attributes` | latest | ✅ |
-| `html-element-map` | 1.4.0 | ✅ |
-| `html-encoder-decoder` | latest | ✅ |
-| `html-encoding-sniffer` | 6.0.0 | ✅ |
-| `html-entities` | 2.6.0 | ✅ |
-| `html-enumerated-attributes` | 1.1.1 | ✅ |
-| `html-escaper` | latest | ✅ |
-| `@html-eslint/eslint-plugin` | 0.64.0 | ✅ |
-| `@html-eslint/parser` | 0.64.0 | ✅ |
-| `@html-eslint/template-parser` | latest | ✅ |
-| `@html-eslint/template-syntax-parser` | latest | ✅ |
-| `@html-eslint/types` | latest | ✅ |
-| `html-format` | 1.1.7 | ✅ |
-| `html-inline-css-webpack-plugin` | latest | ✅ |
-| `html-inline-script-webpack-plugin` | 3.2.1 | ✅ |
-| `html-janitor` | latest | ✅ |
-| `html-link-extractor` | 1.0.5 | ✅ |
-| `html-loader` | 5.1.0 | ✅ |
-| `html-loader-jest` | latest | ✅ |
-| `html-minifier` | 4.0.0 | ✅ |
-| `html-minifier-terser` | 7.2.0 | ✅ |
-| `html-minimizer-webpack-plugin` | 6.0.0 | ✅ |
-| `@html-next/vertical-collection` | latest | ✅ |
-| `@html-ng/bounding-client-rect-observer` | 0.1.3 | ✅ |
-| `html-parse-stringify` | latest | ✅ |
-| `html-parse-stringify2` | 2.0.2 | ✅ |
-| `html-pdf-node` | latest | ✅ |
-| `html-prettify` | 1.0.7 | ✅ |
-| `html-progress-indicator-plugin` | 0.4.0 | ✅ |
-| `html-react-parser` | latest | ✅ |
-| `html-replace-webpack-plugin` | latest | ✅ |
-| `html-rewriter-wasm` | 0.4.1 | ✅ |
-| `html-rspack-plugin` | latest | ✅ |
-| `html-select` | 2.3.24 | ✅ |
-| `html-styles` | latest | ✅ |
-| `html-tag` | latest | ✅ |
-| `html-tag-names` | 2.1.0 | ✅ |
-| `html-tags` | latest | ✅ |
-| `html-to-docx` | 1.8.0 | ✅ |
-| `html-to-draftjs` | 1.5.0 | ✅ |
-| `html-to-image` | 1.11.13 | ✅ |
-| `html-to-json-parser` | latest | ✅ |
-| `html-to-md` | latest | ✅ |
-| `html-to-pdfmake` | latest | ✅ |
-| `html-to-react` | 1.7.0 | ✅ |
-| `html-to-text` | 10.0.0 | ✅ |
-| `html-to-vdom` | latest | ✅ |
-| `html-tokenize` | 2.0.1 | ✅ |
-| `html-truncate` | 1.2.2 | ✅ |
-| `html-url-attributes` | latest | ✅ |
-| `html-validator` | 6.0.1 | ✅ |
-| `html-void-elements` | latest | ✅ |
-| `html-webpack-exclude-assets-plugin` | 0.0.7 | ✅ |
-| `html-webpack-harddisk-plugin` | 2.0.0 | ✅ |
-| `html-webpack-inject-attributes-plugin` | 1.0.6 | ✅ |
-| `html-webpack-injector` | latest | ✅ |
-| `html-webpack-inline-source-plugin` | latest | ✅ |
-| `html-webpack-plugin` | 5.6.8 | ✅ |
-| `html-webpack-skip-assets-plugin` | 1.0.4 | ✅ |
-| `html-webpack-tags-plugin` | latest | ✅ |
-| `html-whitespace-sensitive-tag-names` | latest | ✅ |
-| `html-wiring` | 2.0.0 | ✅ |
-| `html2canvas` | latest | ✅ |
-| `html2pdf` | 0.0.11 | ✅ |
-| `html2pdf.js` | 0.14.0 | ✅ |
-| `html2plaintext` | 2.1.4 | ✅ |
-| `html2sketch` | 1.0.2 | ✅ |
-| `html5-file-selector` | 2.1.2 | ✅ |
-| `html5-qrcode` | 2.3.8 | ✅ |
-| `html5parser` | latest | ✅ |
-| `html5shiv` | 3.7.3 | ✅ |
-| `html5sortable` | 0.14.0 | ✅ |
-| `html_codesniffer` | 2.5.1 | ✅ |
-| `htmldiff-js` | latest | ✅ |
-| `htmlencode` | 0.0.5 | ✅ |
-| `htmlescape` | 1.1.1 | ✅ |
-| `htmlfy` | 1.0.2 | ✅ |
-| `htmlhint` | 1.9.2 | ✅ |
-| `htmljs-parser` | 5.12.1 | ✅ |
-| `htmllint` | 0.8.0 | ✅ |
-| `htmlnano` | latest | ✅ |
-| `htmlparser` | 1.7.7 | ✅ |
-| `htmlparser2` | latest | ✅ |
-| `htmlparser2-svelte` | 4.1.1 | ✅ |
-| `htmlparser2-without-node-native` | latest | ✅ |
-| `htmlspecialchars` | 1.0.5 | ✅ |
-| `htmr` | latest | ✅ |
-| `htmx.org` | latest | ✅ |
-| `http-assert` | latest | ✅ |
-| `http-auth` | 4.2.1 | ✅ |
-| `http-auth-connect` | latest | ✅ |
-| `http-aws-es` | latest | ✅ |
-| `http-basic` | 8.1.3 | ✅ |
-| `http-browserify` | 1.7.0 | ✅ |
-| `http-cache-semantics` | latest | ✅ |
-| `http-call` | 5.3.0 | ✅ |
-| `http-cas-client` | latest | ✅ |
-| `http-client` | latest | ✅ |
-| `http-close` | 1.0.0 | ✅ |
-| `http-compression` | 1.1.3 | ✅ |
-| `http-cookie-agent` | 8.0.0 | ✅ |
-| `http-deceiver` | 1.2.7 | ✅ |
-| `http-encoding` | 2.2.0 | ✅ |
-| `http-equiv-refresh` | 2.0.1 | ✅ |
-| `http-errors` | latest | ✅ |
-| `http-graceful-shutdown` | 3.1.16 | ✅ |
-| `http-headers` | latest | ✅ |
-| `http-https` | 1.0.0 | ✅ |
-| `http-link-dataloader` | 0.1.6 | ✅ |
-| `http-link-header` | 1.1.3 | ✅ |
-| `http-message-parser` | 0.0.34 | ✅ |
-| `http-method-enum` | 1.0.0 | ✅ |
-| `http-parser-js` | latest | ✅ |
-| `http-post-message` | 0.3.0 | ✅ |
-| `http-proxy` | 1.18.1 | ✅ |
-| `http-proxy-3` | 1.23.3 | ✅ |
-| `http-proxy-agent` | latest | ✅ |
-| `http-proxy-middleware` | 4.2.0 | ✅ |
-| `http-reasons` | 0.1.0 | ✅ |
-| `http-request-mock` | 2.0.2 | ✅ |
-| `http-response-object` | 3.0.2 | ✅ |
-| `http-server` | latest | ✅ |
-| `http-shutdown` | 1.2.2 | ✅ |
-| `http-signature` | latest | ✅ |
-| `http-status` | 2.1.0 | ✅ |
-| `http-status-code` | 2.1.0 | ✅ |
-| `http-status-codes` | latest | ✅ |
-| `http-status-emojis` | 2.2.0 | ✅ |
-| `http-string-parser` | latest | ✅ |
-| `http-terminator` | 3.2.0 | ✅ |
-| `http-z` | latest | ✅ |
-| `http2-client` | latest | ✅ |
-| `http2-proxy` | 5.0.53 | ✅ |
-| `http2-wrapper` | latest | ✅ |
-| `http_ece` | 1.2.1 | ✅ |
-| `httperrors` | latest | ✅ |
-| `httpie` | latest | ✅ |
-| `httpntlm` | 1.8.13 | ✅ |
-| `httpntlm-maa` | 2.0.6 | ✅ |
-| `httpolyglot` | latest | ✅ |
-| `httpplease` | latest | ✅ |
-| `httpreq` | 1.1.1 | ✅ |
-| `https-browserify` | latest | ✅ |
-| `https-localhost` | 4.7.1 | ✅ |
-| `https-proxy-agent` | latest | ✅ |
-| `httpsnippet` | 3.0.10 | ✅ |
-| `httpsnippet-lite` | 3.0.5 | ✅ |
-| `@httptoolkit/httpolyglot` | 3.1.0 | ✅ |
-| `@httptoolkit/subscriptions-transport-ws` | 0.11.2 | ✅ |
-| `@httptoolkit/util` | 0.1.9 | ✅ |
-| `@httptoolkit/websocket-stream` | 6.0.1 | ✅ |
-| `httpx` | latest | ✅ |
-| `httpxy` | 0.5.4 | ✅ |
-| `hubot` | 14.1.0 | ✅ |
-| `hubot-diagnostics` | latest | ✅ |
-| `hubot-zmachine` | 0.1.0 | ✅ |
-| `@hubspot/api-client` | 14.0.1 | ✅ |
-| `@hubspot/cli` | 8.10.0 | ✅ |
-| `@hubspot/cms-components` | 1.2.60 | ✅ |
-| `@hubspot/local-dev-lib` | 5.9.0 | ✅ |
-| `@hubspot/ui-extensions` | 0.15.0 | ✅ |
-| `hud-sdk` | 1.8.17 | ✅ |
-| `hugeicons-react` | 0.4.0 | ✅ |
-| `@hugeicons/core-free-icons` | latest | ✅ |
-| `@hugeicons/react` | 1.1.9 | ✅ |
-| `hugerte` | 1.0.12 | ✅ |
-| `@huggingface/hub` | latest | ✅ |
-| `@huggingface/inference` | 4.13.23 | ✅ |
-| `@huggingface/jinja` | 0.5.9 | ✅ |
-| `@huggingface/tasks` | latest | ✅ |
-| `hugo-bin` | latest | ✅ |
-| `hugo-extended` | 0.164.0 | ✅ |
-| `hugo-lunr-indexer` | 1.1.3 | ✅ |
-| `hull.js` | 1.0.6 | ✅ |
-| `hullabaloo-config-manager` | latest | ✅ |
-| `human-format` | latest | ✅ |
-| `human-id` | latest | ✅ |
-| `human-interval` | 2.0.1 | ✅ |
-| `human-readable` | latest | ✅ |
-| `human-readable-numbers` | 0.9.5 | ✅ |
-| `human-signals` | latest | ✅ |
-| `human-standard-token-abi` | 2.0.0 | ✅ |
-| `human-time` | latest | ✅ |
-| `@humanfs/core` | latest | ✅ |
-| `@humanfs/node` | latest | ✅ |
-| `humanize` | 0.0.9 | ✅ |
-| `humanize-bytes` | 1.0.1 | ✅ |
-| `humanize-duration` | latest | ✅ |
-| `humanize-duration-ts` | 2.1.1 | ✅ |
-| `humanize-list` | 1.0.1 | ✅ |
-| `humanize-ms` | latest | ✅ |
-| `humanize-number` | 0.0.2 | ✅ |
-| `humanize-plus` | 1.8.2 | ✅ |
-| `humanize-string` | latest | ✅ |
-| `humanize-url` | 3.0.0 | ✅ |
-| `humanparser` | 2.7.0 | ✅ |
-| `@humanwhocodes/config-array` | 0.13.0 | ✅ |
-| `@humanwhocodes/gitignore-to-minimatch` | 1.0.2 | ✅ |
-| `@humanwhocodes/momoa` | latest | ✅ |
-| `@humanwhocodes/object-schema` | 2.0.3 | ✅ |
-| `@humanwhocodes/retry` | latest | ✅ |
-| `hume` | 0.16.0 | ✅ |
-| `humps` | 2.0.1 | ✅ |
-| `hunspell-spellchecker` | 1.0.2 | ✅ |
-| `husky` | 9.1.7 | ✅ |
-| `husky-init` | 8.0.0 | ✅ |
-| `@hutson/parse-repository-url` | latest | ✅ |
-| `hydrogen-sanity` | 6.3.0 | ✅ |
-| `hygen` | 6.2.11 | ✅ |
-| `hyochan-welcome` | latest | ✅ |
-| `hyparquet` | latest | ✅ |
-| `hyparquet-compressors` | 1.1.1 | ✅ |
-| `hyper-express` | 7.0.2 | ✅ |
-| `@hyperbrowser/sdk` | 0.91.3 | ✅ |
-| `hypercore` | 11.35.0 | ✅ |
-| `@hyperdx/browser` | 0.25.1 | ✅ |
-| `@hyperdx/instrumentation-exception` | latest | ✅ |
-| `@hyperdx/instrumentation-sentry-node` | latest | ✅ |
-| `@hyperdx/node-opentelemetry` | latest | ✅ |
-| `@hyperdx/otel-web` | 0.19.0 | ✅ |
-| `hyperdyperid` | latest | ✅ |
-| `hyperform` | 0.12.1 | ✅ |
-| `hyperformula` | 3.3.0 | ✅ |
-| `hyperhtml-style` | 0.1.3 | ✅ |
-| `hyperid` | latest | ✅ |
-| `@hyperjump/browser` | 1.4.0 | ✅ |
-| `@hyperjump/json` | latest | ✅ |
-| `@hyperjump/json-pointer` | 1.1.2 | ✅ |
-| `@hyperjump/json-schema` | 1.17.7 | ✅ |
-| `@hyperjump/json-schema-core` | 0.28.5 | ✅ |
-| `@hyperjump/pact` | 1.4.0 | ✅ |
-| `@hyperjump/uri` | latest | ✅ |
-| `@hyperjump/uri-template` | latest | ✅ |
-| `@hyperledger/fabric-protos` | latest | ✅ |
-| `hyperlinker` | latest | ✅ |
-| `hyperlist` | latest | ✅ |
-| `hyperquest` | 2.1.3 | ✅ |
-| `hyperscript` | latest | ✅ |
-| `hyperscript-attribute-to-property` | latest | ✅ |
-| `hypertune` | 2.10.1 | ✅ |
-| `hyperx` | latest | ✅ |
-| `hyphen` | 1.14.1 | ✅ |
-| `hyphenate-style-name` | latest | ✅ |
-| `@hypnosphi/create-react-context` | 0.3.1 | ✅ |
-| `hysnappy` | 1.1.1 | ✅ |
-| `@hyva-themes/hyva-modules` | 1.4.0 | ✅ |
-| `@hyzyla/pdfium` | 2.1.13 | ✅ |
+| 包名 | 版本 |
+|------|------|
+| `h264-profile-level-id` | 2.3.3 |
+| `h2o2` | latest |
+| `h2x-core` | 1.1.1 |
+| `h2x-generate` | 1.1.0 |
+| `h2x-parse` | latest |
+| `h2x-plugin-jsx` | 1.2.0 |
+| `h2x-traverse` | 1.1.0 |
+| `h2x-types` | 1.1.0 |
+| `h3` | latest |
+| `h3-compression` | 1.0.1 |
+| `h3-js` | latest |
+| `@h4ad/serverless-adapter` | 4.4.0 |
+| `@h6s/calendar` | 2.2.0 |
+| `hable` | 3.0.0 |
+| `@habx/apollo-multi-endpoint-link` | 2.9.0 |
+| `hachure-fill` | 0.5.2 |
+| `@hackbg/miscreant-esm` | 0.3.2-patch.3 |
+| `hadron-document` | 8.11.8 |
+| `hadron-type-checker` | 7.5.8 |
+| `haikunator` | latest |
+| `hairballs` | 0.3.3 |
+| `hamburger-react` | 2.5.2 |
+| `hamburgers` | latest |
+| `haml-coffee` | 1.14.1 |
+| `hamlc-loader` | 0.0.11 |
+| `hamljs` | latest |
+| `hammer-simulator` | latest |
+| `hammerjs` | latest |
+| `hamming-distance` | latest |
+| `hamt-sharding` | latest |
+| `hamt_plus` | latest |
+| `handle-backspaces` | latest |
+| `handlebars` | 4.7.9 |
+| `handlebars-group-by` | latest |
+| `handlebars-helper-create-frame` | 0.1.0 |
+| `handlebars-helpers` | 0.10.0 |
+| `handlebars-i18n` | 1.10.8 |
+| `handlebars-intl` | 1.1.2 |
+| `handlebars-jest` | 1.0.0 |
+| `handlebars-layouts` | latest |
+| `handlebars-loader` | 1.7.3 |
+| `handlebars-utils` | latest |
+| `@handlebars/parser` | 2.2.2 |
+| `handler-agent` | 0.2.0 |
+| `handsontable` | 18.0.0 |
+| `@handsontable/formulajs` | latest |
+| `@handsontable/pikaday` | latest |
+| `@handsontable/react` | 16.2.0 |
+| `@handsontable/react-wrapper` | 18.0.0 |
+| `handy` | 0.0.13 |
+| `hanji` | latest |
+| `hap-nodejs` | 0.14.3 |
+| `hapi-auth-bearer-token` | latest |
+| `hapi-auth-jwt2` | latest |
+| `hapi-capitalize-modules` | 1.1.6 |
+| `hapi-cors-headers` | 1.0.3 |
+| `hapi-for-you` | 1.0.0 |
+| `hapi-pino` | latest |
+| `hapi-qs` | 2.0.1 |
+| `hapi-scope-start` | 2.1.1 |
+| `hapi-swagger` | latest |
+| `@hapi/accept` | 6.0.3 |
+| `@hapi/address` | latest |
+| `@hapi/ammo` | 6.0.1 |
+| `@hapi/b64` | 6.0.1 |
+| `@hapi/basic` | 7.0.2 |
+| `@hapi/bell` | 13.1.0 |
+| `@hapi/boom` | latest |
+| `@hapi/bossy` | 6.0.1 |
+| `@hapi/bounce` | 3.0.2 |
+| `@hapi/bourne` | latest |
+| `@hapi/call` | 9.0.1 |
+| `@hapi/catbox` | 12.1.1 |
+| `@hapi/catbox-memory` | 6.0.2 |
+| `@hapi/catbox-object` | 3.0.1 |
+| `@hapi/catbox-redis` | 7.0.2 |
+| `@hapi/code` | latest |
+| `@hapi/content` | 6.0.2 |
+| `@hapi/cookie` | latest |
+| `@hapi/crumb` | 9.0.1 |
+| `@hapi/cryptiles` | 6.0.3 |
+| `@hapi/eslint-plugin` | latest |
+| `@hapi/file` | 3.0.0 |
+| `@hapi/formula` | latest |
+| `@hapi/glue` | 9.0.1 |
+| `@hapi/good` | 9.0.1 |
+| `@hapi/good-squeeze` | latest |
+| `@hapi/h2o2` | 10.0.4 |
+| `@hapi/hapi` | 21.4.9 |
+| `@hapi/heavy` | 8.0.1 |
+| `@hapi/hoek` | latest |
+| `@hapi/inert` | 7.1.2 |
+| `@hapi/iron` | 7.0.1 |
+| `@hapi/joi` | latest |
+| `@hapi/joi-date` | 2.0.1 |
+| `@hapi/jwt` | 3.2.4 |
+| `@hapi/lab` | latest |
+| `@hapi/marker` | latest |
+| `@hapi/mimos` | 7.0.1 |
+| `@hapi/nes` | 14.0.1 |
+| `@hapi/nigel` | 5.0.1 |
+| `@hapi/oppsy` | latest |
+| `@hapi/pez` | 6.1.1 |
+| `@hapi/pinpoint` | latest |
+| `@hapi/podium` | 5.0.2 |
+| `@hapi/shot` | 6.0.3 |
+| `@hapi/somever` | 4.1.1 |
+| `@hapi/statehood` | 8.2.1 |
+| `@hapi/subtext` | 8.1.3 |
+| `@hapi/teamwork` | 6.0.1 |
+| `@hapi/tlds` | latest |
+| `@hapi/topo` | latest |
+| `@hapi/validate` | 2.0.1 |
+| `@hapi/vise` | 5.0.1 |
+| `@hapi/vision` | 7.0.3 |
+| `@hapi/wreck` | 18.1.2 |
+| `happened` | 1.0.0 |
+| `happo-plugin-storybook` | 5.0.4 |
+| `happo.io` | latest |
+| `happy-css-modules` | 5.0.2 |
+| `happy-dom` | latest |
+| `@happy-dom/global-registrator` | 20.10.6 |
+| `@happy-dom/jest-environment` | 20.10.6 |
+| `har-schema` | latest |
+| `har-validator` | latest |
+| `haraka-config` | 1.6.3 |
+| `haraka-constants` | 1.0.8 |
+| `haraka-dsn` | 1.2.1 |
+| `haraka-email-message` | 1.4.0 |
+| `haraka-message-stream` | 2.0.6 |
+| `haraka-net-utils` | 1.9.2 |
+| `haraka-notes` | 1.1.3 |
+| `haraka-plugin-access` | 1.4.0 |
+| `haraka-plugin-aliases` | 1.1.0 |
+| `haraka-plugin-asn` | 2.2.0 |
+| `haraka-plugin-bounce` | 2.2.1 |
+| `haraka-plugin-dcc` | 1.1.1 |
+| `haraka-plugin-elasticsearch` | 8.2.1 |
+| `haraka-plugin-fcrdns` | 1.2.1 |
+| `haraka-plugin-geoip` | 1.1.2 |
+| `haraka-plugin-graph` | 1.0.6 |
+| `haraka-plugin-headers` | 1.2.0 |
+| `haraka-plugin-karma` | 2.5.2 |
+| `haraka-plugin-known-senders` | 1.2.0 |
+| `haraka-plugin-limit` | 1.3.2 |
+| `haraka-plugin-p0f` | 1.0.15 |
+| `haraka-plugin-qmail-deliverable` | 1.4.0 |
+| `haraka-plugin-recipient-routes` | 1.4.0 |
+| `haraka-plugin-redis` | latest |
+| `haraka-plugin-rspamd` | 1.6.1 |
+| `haraka-plugin-spf` | 1.3.0 |
+| `haraka-plugin-syslog` | 1.1.2 |
+| `haraka-plugin-uribl` | 2.0.0 |
+| `haraka-plugin-watch` | 2.2.4 |
+| `haraka-test-fixtures` | 1.7.2 |
+| `haraka-tld` | 1.3.6 |
+| `haraka-utils` | 2.2.1 |
+| `harb` | latest |
+| `hard-rejection` | latest |
+| `hard-source-webpack-plugin` | 0.13.1 |
+| `harden-react-markdown` | 1.1.8 |
+| `hardhat` | latest |
+| `hardhat-abi-exporter` | 2.11.0 |
+| `hardhat-contract-sizer` | latest |
+| `hardhat-deploy` | 2.0.10 |
+| `hardhat-deploy-ethers` | latest |
+| `hardhat-gas-reporter` | 2.3.0 |
+| `hardhat-ignore-warnings` | 0.3.0 |
+| `hardhat-tracer` | 3.4.0 |
+| `hardhat-typechain` | 0.3.5 |
+| `hardhat-watcher` | latest |
+| `harfbuzzjs` | latest |
+| `hark` | 1.2.3 |
+| `harmony-reflect` | latest |
+| `@harnessio/ff-javascript-client-sdk` | 1.32.0 |
+| `@harnessio/ff-nodejs-server-sdk` | 1.8.12 |
+| `has` | latest |
+| `has-ansi` | latest |
+| `has-async-hooks` | 1.0.0 |
+| `has-bigints` | latest |
+| `has-binary` | 0.1.7 |
+| `has-binary-data` | 0.1.5 |
+| `has-binary2` | 2.0.0 |
+| `has-color` | 0.2.0 |
+| `has-cors` | 1.1.0 |
+| `has-flag` | latest |
+| `has-generators` | 1.0.1 |
+| `has-glob` | 1.0.0 |
+| `has-gulplog` | 1.0.0 |
+| `has-hover` | latest |
+| `has-only` | latest |
+| `has-override-mistake` | 1.0.1 |
+| `has-own` | 1.0.1 |
+| `has-own-deep` | 1.1.0 |
+| `has-own-prop` | latest |
+| `has-own-property` | 2.0.0 |
+| `has-own-property-x` | 4.1.2 |
+| `has-passive-events` | latest |
+| `has-property-descriptors` | latest |
+| `has-proto` | latest |
+| `has-require` | latest |
+| `has-strict-mode` | 1.1.0 |
+| `has-symbol-support-x` | latest |
+| `has-symbols` | latest |
+| `has-to-string-tag-x` | latest |
+| `has-tostringtag` | latest |
+| `has-unicode` | latest |
+| `has-value` | latest |
+| `has-values` | latest |
+| `has-yarn` | latest |
+| `hasbin` | 1.2.3 |
+| `hase` | latest |
+| `hash-base` | 3.1.2 |
+| `hash-files` | 1.1.1 |
+| `hash-for-dep` | latest |
+| `hash-it` | latest |
+| `hash-obj` | 5.0.0 |
+| `hash-object` | 5.1.0 |
+| `hash-stream-validation` | 0.2.4 |
+| `hash-string` | latest |
+| `hash-sum` | latest |
+| `hash-wasm` | latest |
+| `hash.js` | latest |
+| `hasha` | latest |
+| `hasharray` | 1.1.2 |
+| `@hashgraph/cryptography` | 1.17.0 |
+| `@hashgraph/proto` | 2.25.0 |
+| `@hashgraph/sdk` | latest |
+| `hashi-vault-js` | 0.5.2 |
+| `@hashicorp/design-system-components` | 6.4.0 |
+| `@hashicorp/design-system-tokens` | 5.1.0 |
+| `@hashicorp/flight-icons` | latest |
+| `hashids` | 2.3.0 |
+| `hashish` | 0.0.4 |
+| `hashlru` | 2.3.0 |
+| `hashmap` | 2.4.0 |
+| `hashring` | latest |
+| `hasown` | latest |
+| `@hassanmojab/react-modern-calendar-datepicker` | 3.1.7 |
+| `hast` | 1.0.0 |
+| `hast-util-classnames` | 3.0.0 |
+| `hast-util-embedded` | 3.0.0 |
+| `hast-util-excerpt` | 2.0.0 |
+| `hast-util-find-and-replace` | 5.0.1 |
+| `hast-util-format` | latest |
+| `hast-util-from-dom` | 5.0.1 |
+| `hast-util-from-html` | latest |
+| `hast-util-from-html-isomorphic` | 2.0.0 |
+| `hast-util-from-lezer` | 0.5.4 |
+| `hast-util-from-parse5` | latest |
+| `hast-util-from-string` | latest |
+| `hast-util-has-property` | 3.0.0 |
+| `hast-util-heading-rank` | 3.0.0 |
+| `hast-util-interactive` | 3.0.0 |
+| `hast-util-is-body-ok-link` | 3.0.1 |
+| `hast-util-is-conditional-comment` | latest |
+| `hast-util-is-css-style` | latest |
+| `hast-util-is-element` | latest |
+| `hast-util-is-event-handler` | latest |
+| `hast-util-is-javascript` | latest |
+| `hast-util-minify-whitespace` | 1.0.1 |
+| `hast-util-parse-selector` | latest |
+| `hast-util-phrasing` | 3.0.1 |
+| `hast-util-properties-to-mdx-jsx-attributes` | latest |
+| `hast-util-raw` | latest |
+| `hast-util-sanitize` | 5.0.2 |
+| `hast-util-select` | 6.0.4 |
+| `hast-util-to-dom` | latest |
+| `hast-util-to-estree` | latest |
+| `hast-util-to-html` | latest |
+| `hast-util-to-jsx-runtime` | latest |
+| `hast-util-to-mdast` | latest |
+| `hast-util-to-nlcst` | 4.0.0 |
+| `hast-util-to-parse5` | latest |
+| `hast-util-to-string` | latest |
+| `hast-util-to-text` | latest |
+| `hast-util-truncate` | 2.0.0 |
+| `hast-util-whitespace` | latest |
+| `hastscript` | latest |
+| `hasura-cli` | latest |
+| `hasurl` | latest |
+| `hat` | 0.0.3 |
+| `@hatchet-dev/typescript-sdk` | latest |
+| `@hattip/core` | 0.0.49 |
+| `haversine` | latest |
+| `haversine-distance` | latest |
+| `hawk` | latest |
+| `haxec` | 2.0.1 |
+| `hbo-dnsd` | 0.9.8 |
+| `hbs` | 4.2.1 |
+| `hcaptcha` | 0.2.0 |
+| `@hcaptcha/loader` | 2.3.0 |
+| `@hcaptcha/react-hcaptcha` | 2.0.2 |
+| `@hcaptcha/types` | 1.2.0 |
+| `@hcaptcha/vue3-hcaptcha` | 1.3.0 |
+| `hcl-to-json` | 0.1.1 |
+| `hcl2-parser` | 1.0.3 |
+| `hdkey` | 2.1.0 |
+| `hdr-histogram-js` | 3.0.1 |
+| `hdr-histogram-percentiles-obj` | 3.0.0 |
+| `he` | latest |
+| `@he-tree/vue` | 2.10.5 |
+| `header-case` | latest |
+| `header-case-normalizer` | 1.0.3 |
+| `header-generator` | 2.1.82 |
+| `header-range-parser` | 2.0.0 |
+| `headers-polyfill` | latest |
+| `headers-utils` | 3.0.2 |
+| `@headless-tree/core` | latest |
+| `@headless-tree/react` | latest |
+| `@headlessui-float/react` | latest |
+| `@headlessui-float/vue` | latest |
+| `@headlessui/react` | latest |
+| `@headlessui/tailwindcss` | latest |
+| `@headlessui/vue` | latest |
+| `headroom.js` | latest |
+| `health` | 0.3.0 |
+| `healthpoint` | 1.0.0 |
+| `heap` | 0.2.7 |
+| `heap-js` | latest |
+| `heatmap.js` | latest |
+| `heavy` | 6.1.2 |
+| `@hediet/node-reload` | 0.8.0 |
+| `heic-convert` | 2.1.0 |
+| `heic-decode` | 2.1.0 |
+| `heic-to` | 1.5.2 |
+| `heimdalljs` | 0.2.6 |
+| `heimdalljs-fs-monitor` | 1.1.2 |
+| `heimdalljs-graph` | 1.0.0 |
+| `heimdalljs-logger` | 0.1.10 |
+| `@helia/bitswap` | 4.0.7 |
+| `@helia/block-brokers` | 5.2.4 |
+| `@helia/delegated-routing-v1-http-api-client` | 9.0.0 |
+| `@helia/interface` | 7.1.0 |
+| `@helia/routers` | 5.1.1 |
+| `@helia/unixfs` | 8.0.5 |
+| `@helia/utils` | 3.0.5 |
+| `helius-laserstream` | 0.7.0 |
+| `helius-sdk` | 3.0.0 |
+| `@hello-pangea/dnd` | 18.0.1 |
+| `hellosign-embedded` | 2.12.3 |
+| `helmet` | 8.3.0 |
+| `helmet-crossdomain` | latest |
+| `helmet-csp` | 4.1.0 |
+| `help` | 3.0.2 |
+| `help-me` | latest |
+| `helper-cache` | latest |
+| `helper-date` | 1.0.1 |
+| `helper-markdown` | 1.0.0 |
+| `helper-md` | 0.2.2 |
+| `helpertypes` | 0.0.19 |
+| `hepburn` | latest |
+| `hercai` | 14.0.3 |
+| `@herd/angular-client` | latest |
+| `here` | latest |
+| `hereby` | 1.15.1 |
+| `heredoc` | 1.3.1 |
+| `hermes-eslint` | 0.37.0 |
+| `hermes-estree` | latest |
+| `hermes-profile-transformer` | 0.0.9 |
+| `hermes-transform` | 0.37.0 |
+| `heroicons` | latest |
+| `@heroicons/react` | latest |
+| `@heroicons/vue` | 2.2.0 |
+| `heroku` | 11.8.1 |
+| `heroku-cli-util` | latest |
+| `@heroku-cli/color` | latest |
+| `@heroku-cli/command` | 13.0.0 |
+| `@heroku-cli/notifications` | 1.2.7 |
+| `@heroku-cli/schema` | 2.0.1 |
+| `heroku-client` | 3.1.2 |
+| `@heroku/heroku-cli-util` | 10.9.1 |
+| `@heroku/socksv5` | latest |
+| `@heroui/accordion` | 2.2.29 |
+| `@heroui/alert` | 2.2.32 |
+| `@heroui/aria-utils` | 2.2.29 |
+| `@heroui/autocomplete` | 2.3.34 |
+| `@heroui/avatar` | 2.2.26 |
+| `@heroui/badge` | 2.2.18 |
+| `@heroui/breadcrumbs` | 2.2.25 |
+| `@heroui/button` | 2.2.32 |
+| `@heroui/calendar` | 2.2.32 |
+| `@heroui/card` | 2.2.28 |
+| `@heroui/checkbox` | 2.3.32 |
+| `@heroui/chip` | 2.2.25 |
+| `@heroui/code` | 2.2.25 |
+| `@heroui/date-input` | 2.3.32 |
+| `@heroui/date-picker` | 2.3.33 |
+| `@heroui/divider` | 2.2.24 |
+| `@heroui/dom-animation` | 2.1.10 |
+| `@heroui/drawer` | 2.2.29 |
+| `@heroui/dropdown` | 2.3.32 |
+| `@heroui/form` | 2.1.32 |
+| `@heroui/framer-utils` | 2.1.28 |
+| `@heroui/image` | 2.2.19 |
+| `@heroui/input` | 2.4.33 |
+| `@heroui/input-otp` | 2.1.32 |
+| `@heroui/kbd` | 2.2.26 |
+| `@heroui/link` | 2.2.26 |
+| `@heroui/listbox` | 2.3.31 |
+| `@heroui/menu` | 2.2.31 |
+| `@heroui/modal` | 2.2.29 |
+| `@heroui/navbar` | 2.2.30 |
+| `@heroui/number-input` | 2.0.23 |
+| `@heroui/pagination` | 2.2.27 |
+| `@heroui/popover` | 2.3.32 |
+| `@heroui/progress` | 2.2.25 |
+| `@heroui/radio` | 2.3.32 |
+| `@heroui/react` | 3.2.2 |
+| `@heroui/react-rsc-utils` | 2.1.9 |
+| `@heroui/react-utils` | latest |
+| `@heroui/ripple` | 2.2.21 |
+| `@heroui/scroll-shadow` | 2.3.19 |
+| `@heroui/select` | 2.4.33 |
+| `@heroui/shared-icons` | 2.1.10 |
+| `@heroui/shared-utils` | latest |
+| `@heroui/skeleton` | 2.2.18 |
+| `@heroui/slider` | 2.4.29 |
+| `@heroui/snippet` | 2.2.33 |
+| `@heroui/spacer` | 2.2.25 |
+| `@heroui/spinner` | 2.2.29 |
+| `@heroui/switch` | 2.2.27 |
+| `@heroui/system` | latest |
+| `@heroui/system-rsc` | 2.3.24 |
+| `@heroui/table` | 2.2.32 |
+| `@heroui/tabs` | 2.2.29 |
+| `@heroui/theme` | 2.4.26 |
+| `@heroui/toast` | 2.0.22 |
+| `@heroui/tooltip` | 2.2.29 |
+| `@heroui/use-aria-accordion` | 2.2.20 |
+| `@heroui/use-aria-button` | 2.2.22 |
+| `@heroui/use-aria-link` | 2.2.23 |
+| `@heroui/use-aria-modal-overlay` | 2.2.21 |
+| `@heroui/use-aria-multiselect` | 2.4.21 |
+| `@heroui/use-aria-overlay` | 2.0.6 |
+| `@heroui/use-callback-ref` | 2.1.8 |
+| `@heroui/use-clipboard` | 2.1.9 |
+| `@heroui/use-data-scroll-overflow` | 2.2.13 |
+| `@heroui/use-disclosure` | 2.2.19 |
+| `@heroui/use-draggable` | 2.1.20 |
+| `@heroui/use-form-reset` | 2.0.1 |
+| `@heroui/use-image` | 2.1.14 |
+| `@heroui/use-infinite-scroll` | latest |
+| `@heroui/use-intersection-observer` | 2.2.14 |
+| `@heroui/use-is-mobile` | 2.2.12 |
+| `@heroui/use-is-mounted` | 2.1.8 |
+| `@heroui/use-measure` | 2.1.8 |
+| `@heroui/use-pagination` | 2.2.20 |
+| `@heroui/use-resize` | 2.1.8 |
+| `@heroui/use-safe-layout-effect` | 2.1.8 |
+| `@heroui/use-scroll-position` | 2.1.8 |
+| `@heroui/use-update-effect` | 2.1.8 |
+| `@heroui/use-viewport-size` | 2.0.1 |
+| `@heroui/user` | 2.2.26 |
+| `heti` | latest |
+| `heti-findandreplacedomtext` | 0.5.0 |
+| `hex-color-regex` | latest |
+| `hex-rgb` | 5.0.0 |
+| `hex-rgba` | latest |
+| `hex-to-css-filter` | 6.0.0 |
+| `hex-to-hsl` | 1.0.2 |
+| `hex-to-rgba` | latest |
+| `hex2dec` | 1.1.2 |
+| `@hexagon/base64` | 2.0.4 |
+| `hexer` | 1.5.0 |
+| `hexo` | 8.1.2 |
+| `hexo-cli` | 4.3.2 |
+| `hexo-deployer-git` | 4.0.0 |
+| `hexo-front-matter` | latest |
+| `hexo-fs` | latest |
+| `hexo-generator-archive` | latest |
+| `hexo-generator-category` | latest |
+| `hexo-generator-index` | latest |
+| `hexo-generator-tag` | latest |
+| `hexo-i18n` | 2.0.0 |
+| `hexo-log` | latest |
+| `hexo-pagination` | 4.0.0 |
+| `hexo-renderer-ejs` | latest |
+| `hexo-renderer-marked` | latest |
+| `hexo-renderer-stylus` | latest |
+| `hexo-server` | latest |
+| `hexo-theme-landscape` | 1.1.0 |
+| `hexo-util` | latest |
+| `hexoid` | latest |
+| `hexy` | 0.4.0 |
+| `@hey-api/client-axios` | 0.9.1 |
+| `@hey-api/client-fetch` | latest |
+| `@hey-api/client-next` | 0.4.0 |
+| `@hey-api/codegen-core` | 0.9.1 |
+| `@hey-api/json-schema-ref-parser` | latest |
+| `@hey-api/openapi-ts` | 0.99.0 |
+| `hey-listen` | 1.0.8 |
+| `heyui` | 1.28.0 |
+| `hi-base32` | latest |
+| `hibp` | 15.2.1 |
+| `hicat` | latest |
+| `hidden-markov-model-tf` | latest |
+| `hide-powered-by` | latest |
+| `hidefile` | 3.0.0 |
+| `highcharts` | latest |
+| `highcharts-angular` | 5.4.1 |
+| `highcharts-border-radius` | 0.0.4 |
+| `highcharts-custom-events` | 4.0.2 |
+| `highcharts-export-server` | 5.1.0 |
+| `highcharts-more` | 0.1.7 |
+| `highcharts-ng` | 1.2.1 |
+| `highcharts-pattern-fill` | 3.0.3 |
+| `highcharts-react-official` | 3.2.3 |
+| `highcharts-rounded-corners` | latest |
+| `@highcharts/map-collection` | latest |
+| `highland` | 2.13.5 |
+| `highlight-es` | 1.0.3 |
+| `@highlight-run/node` | 3.12.22 |
+| `@highlight-run/react` | 21.0.0 |
+| `@highlight-run/sourcemap-uploader` | 0.6.3 |
+| `highlight-words` | 2.0.0 |
+| `highlight.js` | 11.11.1 |
+| `highlightjs` | latest |
+| `highlightjs-curl` | 1.3.0 |
+| `highlightjs-glimmer` | latest |
+| `highlightjs-graphql` | latest |
+| `highlightjs-line-numbers.js` | latest |
+| `highlightjs-solidity` | latest |
+| `highlightjs-veryl` | latest |
+| `highlightjs-vue` | latest |
+| `@highlightjs/cdn-assets` | 11.11.1 |
+| `@highlightjs/vue-plugin` | latest |
+| `hijack-stream` | latest |
+| `himalaya` | 1.1.1 |
+| `@hint/configuration-accessibility` | 2.0.28 |
+| `@hint/configuration-development` | 8.3.20 |
+| `@hint/configuration-progressive-web-apps` | 7.0.29 |
+| `@hint/configuration-web-recommended` | 8.2.24 |
+| `@hint/connector-jsdom` | 4.1.28 |
+| `@hint/connector-local` | 3.2.28 |
+| `@hint/connector-puppeteer` | 2.5.25 |
+| `@hint/formatter-html` | 4.3.17 |
+| `@hint/formatter-json` | 3.1.36 |
+| `@hint/formatter-stylish` | 3.1.36 |
+| `@hint/formatter-summary` | 3.0.39 |
+| `@hint/hint-apple-touch-icons` | 4.0.23 |
+| `@hint/hint-axe` | 4.4.21 |
+| `@hint/hint-babel-config` | 2.4.28 |
+| `@hint/hint-button-type` | 3.0.23 |
+| `@hint/hint-compat-api` | 4.5.8 |
+| `@hint/hint-content-type` | 4.2.27 |
+| `@hint/hint-create-element-svg` | 1.3.27 |
+| `@hint/hint-css-prefix-order` | 1.5.8 |
+| `@hint/hint-detect-css-reflows` | 1.0.7 |
+| `@hint/hint-disown-opener` | 4.0.23 |
+| `@hint/hint-highest-available-document-mode` | 5.0.23 |
+| `@hint/hint-html-checker` | 3.3.27 |
+| `@hint/hint-http-cache` | 4.0.23 |
+| `@hint/hint-http-compression` | 5.2.27 |
+| `@hint/hint-image-optimization-cloudinary` | 3.2.27 |
+| `@hint/hint-leading-dot-classlist` | 1.0.20 |
+| `@hint/hint-manifest-app-name` | 2.4.29 |
+| `@hint/hint-manifest-exists` | 2.4.29 |
+| `@hint/hint-manifest-file-extension` | 3.0.24 |
+| `@hint/hint-manifest-is-valid` | 3.4.20 |
+| `@hint/hint-meta-charset-utf-8` | 4.0.23 |
+| `@hint/hint-meta-viewport` | 5.0.23 |
+| `@hint/hint-no-bom` | 4.2.27 |
+| `@hint/hint-no-disallowed-headers` | 3.1.22 |
+| `@hint/hint-no-friendly-error-pages` | 3.3.27 |
+| `@hint/hint-no-html-only-headers` | 3.0.23 |
+| `@hint/hint-no-http-redirects` | 3.0.23 |
+| `@hint/hint-no-inline-styles` | 1.0.19 |
+| `@hint/hint-no-protocol-relative-urls` | 3.1.7 |
+| `@hint/hint-no-vulnerable-javascript-libraries` | 2.12.22 |
+| `@hint/hint-scoped-svg-styles` | 1.3.28 |
+| `@hint/hint-sri` | 4.0.23 |
+| `@hint/hint-stylesheet-limits` | 3.3.27 |
+| `@hint/hint-typescript-config` | 2.5.16 |
+| `@hint/hint-webpack-config` | 2.4.30 |
+| `@hint/hint-x-content-type-options` | 4.0.23 |
+| `@hint/parser-babel-config` | 2.1.43 |
+| `@hint/parser-css` | 3.0.39 |
+| `@hint/parser-html` | 3.1.4 |
+| `@hint/parser-javascript` | 3.1.25 |
+| `@hint/parser-jsx` | 1.1.6 |
+| `@hint/parser-less` | 1.0.31 |
+| `@hint/parser-manifest` | 2.3.20 |
+| `@hint/parser-sass` | 1.0.31 |
+| `@hint/parser-typescript` | 1.0.26 |
+| `@hint/parser-webpack-config` | 2.1.42 |
+| `@hint/utils` | latest |
+| `@hint/utils-compat-data` | 1.1.13 |
+| `@hint/utils-connector-tools` | 4.0.42 |
+| `@hint/utils-css` | 1.0.15 |
+| `@hint/utils-debug` | latest |
+| `@hint/utils-fs` | latest |
+| `@hint/utils-i18n` | latest |
+| `@hint/utils-json` | 1.0.28 |
+| `@hint/utils-network` | 1.0.27 |
+| `@hint/utils-string` | latest |
+| `@hint/utils-types` | latest |
+| `hipchat-notifier` | latest |
+| `hirestime` | 7.0.4 |
+| `@hirez_io/auto-spies-core` | latest |
+| `@hirez_io/observer-spy` | 2.2.0 |
+| `histoire` | 1.0.0-beta.1 |
+| `@histoire/controls` | 1.0.0-beta.1 |
+| `@histoire/plugin-vue` | 1.0.0-beta.1 |
+| `@histoire/shared` | 1.0.0-beta.1 |
+| `@histoire/vendors` | 1.0.0-beta.1 |
+| `history` | latest |
+| `hjson` | latest |
+| `hls-parser` | 0.16.1 |
+| `hls-video-element` | 1.5.11 |
+| `hls.js` | 1.6.16 |
+| `hmac-drbg` | 1.0.1 |
+| `hmacsha1` | latest |
+| `@hmcts/ccd-case-ui-toolkit` | 7.3.74 |
+| `@hmcts/nodejs-logging` | 4.0.4 |
+| `hock` | latest |
+| `@hocuspocus/common` | 4.4.0 |
+| `@hocuspocus/extension-database` | 4.4.0 |
+| `@hocuspocus/extension-logger` | 4.4.0 |
+| `@hocuspocus/extension-redis` | latest |
+| `@hocuspocus/provider` | 4.4.0 |
+| `@hocuspocus/server` | 4.4.0 |
+| `@hocuspocus/transformer` | latest |
+| `hoek` | latest |
+| `hogan.js` | 3.0.2 |
+| `hoist-non-react-statics` | latest |
+| `hoister` | 0.0.2 |
+| `@hokify/agenda` | 6.3.0 |
+| `@hokify/eslint-config` | 2.20.10 |
+| `@hokify/job-ats-interface` | latest |
+| `hold-event` | 1.1.2 |
+| `holderjs` | 2.9.9 |
+| `@holiday-jp/holiday_jp` | 2.5.1 |
+| `holidayapi` | latest |
+| `home-dir` | 1.0.0 |
+| `home-or-tmp` | latest |
+| `home-path` | latest |
+| `homebridge` | 2.1.1 |
+| `homebridge-enphase-envoy` | latest |
+| `homebridge-melcloud-control` | 4.10.17 |
+| `homebridge-xbox-tv` | 4.1.21 |
+| `@homebridge/ciao` | 1.3.10 |
+| `@homebridge/dbus-native` | 0.7.7 |
+| `@homebridge/long` | 5.2.1 |
+| `@homebridge/plugin-ui-utils` | 2.2.5 |
+| `@homebridge/put` | 0.0.8 |
+| `homedir` | 0.6.0 |
+| `homedir-polyfill` | latest |
+| `@honeybadger-io/core` | 6.9.0 |
+| `@honeybadger-io/js` | latest |
+| `@honeybadger-io/plugin-core` | 1.4.2 |
+| `@honeybadger-io/react` | latest |
+| `@honeybadger-io/webpack` | 6.3.2 |
+| `honeycomb-beeline` | latest |
+| `@honeycombio/opentelemetry-node` | 0.7.2 |
+| `@honeycombio/opentelemetry-web` | latest |
+| `@hongzhiyuan/preact` | 10.28.0-fc4af453 |
+| `hono` | 4.12.32 |
+| `hono-openapi` | 1.3.1 |
+| `hono-pino` | latest |
+| `hono-rate-limiter` | latest |
+| `@hono/clerk-auth` | 3.1.1 |
+| `@hono/mcp` | 0.3.1 |
+| `@hono/node-server` | 2.0.12 |
+| `@hono/node-ws` | latest |
+| `@hono/otel` | latest |
+| `@hono/prometheus` | latest |
+| `@hono/sentry` | 1.2.2 |
+| `@hono/standard-validator` | latest |
+| `@hono/swagger-ui` | 0.6.1 |
+| `@hono/trpc-server` | 0.4.2 |
+| `@hono/valibot-validator` | 0.6.1 |
+| `@hono/vite-build` | latest |
+| `@hono/vite-dev-server` | 0.26.1 |
+| `@hono/zod-openapi` | latest |
+| `@hono/zod-validator` | 0.8.0 |
+| `hook-conditional` | 0.2.0 |
+| `hook-std` | latest |
+| `hookable` | latest |
+| `hooker` | 0.2.3 |
+| `@hookform/devtools` | latest |
+| `@hookform/error-message` | latest |
+| `@hookform/lenses` | 0.9.0 |
+| `@hookform/resolvers` | 5.5.7 |
+| `hookified` | latest |
+| `hooks` | 0.3.2 |
+| `hooks-fixed` | latest |
+| `@hookstate/core` | latest |
+| `host-validation-middleware` | 0.1.4 |
+| `hosted-git-info` | latest |
+| `hostile` | latest |
+| `hot-accept-webpack-plugin` | latest |
+| `hot-formula-parser` | latest |
+| `@hot-loader/react-dom` | 17.0.2 |
+| `hot-patcher` | latest |
+| `hot-shots` | latest |
+| `@hotjar/browser` | 1.0.9 |
+| `hotkeys-js` | latest |
+| `hotscript` | latest |
+| `@hotwired/stimulus` | 3.2.2 |
+| `@hotwired/stimulus-webpack-helpers` | 1.0.1 |
+| `@hotwired/turbo` | 8.0.23 |
+| `hoverintent` | latest |
+| `howler` | 2.2.4 |
+| `hpack` | 1.0.0 |
+| `hpack.js` | latest |
+| `hpagent` | latest |
+| `@hpcc-js/wasm` | latest |
+| `@hpcc-js/wasm-graphviz` | latest |
+| `hpke-js` | 1.8.0 |
+| `@hpke/chacha20poly1305` | latest |
+| `@hpke/common` | latest |
+| `@hpke/core` | 1.9.0 |
+| `@hpke/dhkem-x25519` | 1.8.0 |
+| `@hpke/dhkem-x448` | 1.8.0 |
+| `hpkp` | latest |
+| `hpp` | 0.2.3 |
+| `hpq` | 1.4.0 |
+| `href-content` | 2.0.3 |
+| `hsl-regex` | latest |
+| `hsl-to-hex` | 1.0.0 |
+| `hsl-to-rgb-for-reals` | 1.1.1 |
+| `hsla-regex` | latest |
+| `hsluv` | 1.0.2 |
+| `hsts` | latest |
+| `@ht-sdks/events-sdk-js-core` | 1.1.1 |
+| `htl` | latest |
+| `htm` | 3.1.1 |
+| `html` | 1.0.0 |
+| `html-aria` | 0.5.3 |
+| `html-attributes` | latest |
+| `html-bundler-webpack-plugin` | latest |
+| `html-comment-regex` | 1.1.2 |
+| `html-crush` | latest |
+| `html-dir-content` | 0.3.2 |
+| `html-dnd` | 1.2.1 |
+| `html-docx-js` | 0.3.1 |
+| `html-docx-js-typescript` | latest |
+| `html-dom-parser` | latest |
+| `html-element` | latest |
+| `html-element-attributes` | latest |
+| `html-element-map` | 1.4.0 |
+| `html-encoder-decoder` | latest |
+| `html-encoding-sniffer` | 6.0.0 |
+| `html-entities` | 2.6.0 |
+| `html-enumerated-attributes` | 1.1.1 |
+| `html-escaper` | latest |
+| `@html-eslint/eslint-plugin` | 0.64.0 |
+| `@html-eslint/parser` | 0.64.0 |
+| `@html-eslint/template-parser` | latest |
+| `@html-eslint/template-syntax-parser` | latest |
+| `@html-eslint/types` | latest |
+| `html-format` | 1.1.7 |
+| `html-inline-css-webpack-plugin` | latest |
+| `html-inline-script-webpack-plugin` | 3.2.1 |
+| `html-janitor` | latest |
+| `html-link-extractor` | 1.0.5 |
+| `html-loader` | 5.1.0 |
+| `html-loader-jest` | latest |
+| `html-minifier` | 4.0.0 |
+| `html-minifier-terser` | 7.2.0 |
+| `html-minimizer-webpack-plugin` | 6.0.0 |
+| `@html-next/vertical-collection` | latest |
+| `@html-ng/bounding-client-rect-observer` | 0.1.3 |
+| `html-parse-stringify` | latest |
+| `html-parse-stringify2` | 2.0.2 |
+| `html-pdf-node` | latest |
+| `html-prettify` | 1.0.7 |
+| `html-progress-indicator-plugin` | 0.4.0 |
+| `html-react-parser` | latest |
+| `html-replace-webpack-plugin` | latest |
+| `html-rewriter-wasm` | 0.4.1 |
+| `html-rspack-plugin` | latest |
+| `html-select` | 2.3.24 |
+| `html-styles` | latest |
+| `html-tag` | latest |
+| `html-tag-names` | 2.1.0 |
+| `html-tags` | latest |
+| `html-to-docx` | 1.8.0 |
+| `html-to-draftjs` | 1.5.0 |
+| `html-to-image` | 1.11.13 |
+| `html-to-json-parser` | latest |
+| `html-to-md` | latest |
+| `html-to-pdfmake` | latest |
+| `html-to-react` | 1.7.0 |
+| `html-to-text` | 10.0.0 |
+| `html-to-vdom` | latest |
+| `html-tokenize` | 2.0.1 |
+| `html-url-attributes` | latest |
+| `html-validator` | 6.0.1 |
+| `html-void-elements` | latest |
+| `html-webpack-exclude-assets-plugin` | 0.0.7 |
+| `html-webpack-harddisk-plugin` | 2.0.0 |
+| `html-webpack-inject-attributes-plugin` | 1.0.6 |
+| `html-webpack-injector` | latest |
+| `html-webpack-inline-source-plugin` | latest |
+| `html-webpack-plugin` | 5.6.8 |
+| `html-webpack-skip-assets-plugin` | 1.0.4 |
+| `html-webpack-tags-plugin` | latest |
+| `html-whitespace-sensitive-tag-names` | latest |
+| `html-wiring` | 2.0.0 |
+| `html2canvas` | latest |
+| `html2pdf` | 0.0.11 |
+| `html2pdf.js` | 0.14.0 |
+| `html2plaintext` | 2.1.4 |
+| `html2sketch` | 1.0.2 |
+| `html5-file-selector` | 2.1.2 |
+| `html5-qrcode` | 2.3.8 |
+| `html5parser` | latest |
+| `html5shiv` | 3.7.3 |
+| `html5sortable` | 0.14.0 |
+| `htmldiff-js` | latest |
+| `htmlencode` | 0.0.5 |
+| `htmlescape` | 1.1.1 |
+| `htmlfy` | 1.0.2 |
+| `htmlhint` | 1.9.2 |
+| `htmljs-parser` | 5.12.1 |
+| `htmllint` | 0.8.0 |
+| `htmlnano` | latest |
+| `htmlparser` | 1.7.7 |
+| `htmlparser2` | latest |
+| `htmlparser2-svelte` | 4.1.1 |
+| `htmlparser2-without-node-native` | latest |
+| `htmlspecialchars` | 1.0.5 |
+| `htmr` | latest |
+| `htmx.org` | latest |
+| `http-assert` | latest |
+| `http-auth` | 4.2.1 |
+| `http-auth-connect` | latest |
+| `http-aws-es` | latest |
+| `http-basic` | 8.1.3 |
+| `http-browserify` | 1.7.0 |
+| `http-cache-semantics` | latest |
+| `http-call` | 5.3.0 |
+| `http-cas-client` | latest |
+| `http-client` | latest |
+| `http-close` | 1.0.0 |
+| `http-compression` | 1.1.3 |
+| `http-cookie-agent` | 8.0.0 |
+| `http-encoding` | 2.2.0 |
+| `http-equiv-refresh` | 2.0.1 |
+| `http-errors` | latest |
+| `http-graceful-shutdown` | 3.1.16 |
+| `http-headers` | latest |
+| `http-https` | 1.0.0 |
+| `http-link-dataloader` | 0.1.6 |
+| `http-link-header` | 1.1.3 |
+| `http-message-parser` | 0.0.34 |
+| `http-method-enum` | 1.0.0 |
+| `http-parser-js` | latest |
+| `http-post-message` | 0.3.0 |
+| `http-proxy` | 1.18.1 |
+| `http-proxy-3` | 1.23.3 |
+| `http-proxy-agent` | latest |
+| `http-proxy-middleware` | 4.2.0 |
+| `http-reasons` | 0.1.0 |
+| `http-request-mock` | 2.0.2 |
+| `http-response-object` | 3.0.2 |
+| `http-server` | latest |
+| `http-shutdown` | 1.2.2 |
+| `http-signature` | latest |
+| `http-status` | 2.1.0 |
+| `http-status-code` | 2.1.0 |
+| `http-status-codes` | latest |
+| `http-status-emojis` | 2.2.0 |
+| `http-string-parser` | latest |
+| `http-terminator` | 3.2.0 |
+| `http-z` | latest |
+| `http2-client` | latest |
+| `http2-proxy` | 5.0.53 |
+| `http2-wrapper` | latest |
+| `http_ece` | 1.2.1 |
+| `httperrors` | latest |
+| `httpie` | latest |
+| `httpntlm` | 1.8.13 |
+| `httpntlm-maa` | 2.0.6 |
+| `httpolyglot` | latest |
+| `httpplease` | latest |
+| `httpreq` | 1.1.1 |
+| `https-browserify` | latest |
+| `https-proxy-agent` | latest |
+| `httpsnippet` | 3.0.10 |
+| `httpsnippet-lite` | 3.0.5 |
+| `@httptoolkit/httpolyglot` | 3.1.0 |
+| `@httptoolkit/subscriptions-transport-ws` | 0.11.2 |
+| `@httptoolkit/util` | 0.1.9 |
+| `@httptoolkit/websocket-stream` | 6.0.1 |
+| `httpx` | latest |
+| `httpxy` | 0.5.4 |
+| `hubot` | 14.1.0 |
+| `hubot-diagnostics` | latest |
+| `@hubspot/api-client` | 14.0.1 |
+| `@hubspot/cli` | 8.10.0 |
+| `@hubspot/cms-components` | 1.2.60 |
+| `@hubspot/local-dev-lib` | 5.9.0 |
+| `@hubspot/ui-extensions` | 0.15.0 |
+| `hugeicons-react` | 0.4.0 |
+| `@hugeicons/core-free-icons` | latest |
+| `@hugeicons/react` | 1.1.9 |
+| `hugerte` | 1.0.12 |
+| `@huggingface/hub` | latest |
+| `@huggingface/inference` | 4.13.23 |
+| `@huggingface/jinja` | 0.5.9 |
+| `@huggingface/tasks` | latest |
+| `hugo-bin` | latest |
+| `hugo-extended` | 0.164.0 |
+| `hugo-lunr-indexer` | 1.1.3 |
+| `hull.js` | 1.0.6 |
+| `hullabaloo-config-manager` | latest |
+| `human-format` | latest |
+| `human-id` | latest |
+| `human-interval` | 2.0.1 |
+| `human-readable` | latest |
+| `human-readable-numbers` | 0.9.5 |
+| `human-signals` | latest |
+| `human-standard-token-abi` | 2.0.0 |
+| `human-time` | latest |
+| `@humanfs/core` | latest |
+| `@humanfs/node` | latest |
+| `humanize` | 0.0.9 |
+| `humanize-bytes` | 1.0.1 |
+| `humanize-duration` | latest |
+| `humanize-duration-ts` | 2.1.1 |
+| `humanize-list` | 1.0.1 |
+| `humanize-ms` | latest |
+| `humanize-number` | 0.0.2 |
+| `humanize-plus` | 1.8.2 |
+| `humanize-string` | latest |
+| `humanize-url` | 3.0.0 |
+| `humanparser` | 2.7.0 |
+| `@humanwhocodes/config-array` | 0.13.0 |
+| `@humanwhocodes/gitignore-to-minimatch` | 1.0.2 |
+| `@humanwhocodes/momoa` | latest |
+| `@humanwhocodes/object-schema` | 2.0.3 |
+| `@humanwhocodes/retry` | latest |
+| `hume` | 0.16.0 |
+| `humps` | 2.0.1 |
+| `hunspell-spellchecker` | 1.0.2 |
+| `husky` | 9.1.7 |
+| `husky-init` | 8.0.0 |
+| `@hutson/parse-repository-url` | latest |
+| `hydrogen-sanity` | 6.3.0 |
+| `hygen` | 6.2.11 |
+| `hyochan-welcome` | latest |
+| `hyparquet` | latest |
+| `hyparquet-compressors` | 1.1.1 |
+| `@hyperbrowser/sdk` | 0.91.3 |
+| `@hyperdx/browser` | 0.25.1 |
+| `@hyperdx/instrumentation-exception` | latest |
+| `@hyperdx/instrumentation-sentry-node` | latest |
+| `@hyperdx/node-opentelemetry` | latest |
+| `@hyperdx/otel-web` | 0.19.0 |
+| `hyperdyperid` | latest |
+| `hyperformula` | 3.3.0 |
+| `hyperhtml-style` | 0.1.3 |
+| `hyperid` | latest |
+| `@hyperjump/browser` | 1.4.0 |
+| `@hyperjump/json` | latest |
+| `@hyperjump/json-pointer` | 1.1.2 |
+| `@hyperjump/json-schema` | 1.17.7 |
+| `@hyperjump/json-schema-core` | 0.28.5 |
+| `@hyperjump/uri` | latest |
+| `@hyperjump/uri-template` | latest |
+| `@hyperledger/fabric-protos` | latest |
+| `hyperlinker` | latest |
+| `hyperlist` | latest |
+| `hyperquest` | 2.1.3 |
+| `hyperscript` | latest |
+| `hyperscript-attribute-to-property` | latest |
+| `hypertune` | 2.10.1 |
+| `hyperx` | latest |
+| `hyphen` | 1.14.1 |
+| `hyphenate-style-name` | latest |
+| `@hypnosphi/create-react-context` | 0.3.1 |
+| `hysnappy` | 1.1.1 |
+| `@hyva-themes/hyva-modules` | 1.4.0 |
