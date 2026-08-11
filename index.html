@@ -59,7 +59,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
   </div>
   <div class="result-info" id="resultInfo"></div>
   <table class="result-table" id="resultTable">
-    <thead><tr><th style="width:55%">包名</th><th style="width:25%">版本</th><th style="width:20%">状态</th></tr></thead>
+    <thead><tr><th style="width:70%">包名</th><th style="width:30%">版本</th></tr></thead>
     <tbody id="resultBody"></tbody>
   </table>
   <div class="pagination" id="pagination" style="display:none">
@@ -109,22 +109,22 @@ function renderPage(infoText) {
   var tbody = document.getElementById('resultBody');
   var info = document.getElementById('resultInfo');
   var pagination = document.getElementById('pagination');
-  
+
   if (!data.length) {
     tbody.innerHTML = '';
     info.textContent = '无数据';
     pagination.style.display = 'none';
     return;
   }
-  
+
   var totalPages = Math.ceil(data.length / pageSize);
   if (currentPage > totalPages) currentPage = totalPages;
   if (currentPage < 1) currentPage = 1;
-  
+
   var start = (currentPage - 1) * pageSize;
   var end = Math.min(start + pageSize, data.length);
   var disp = data.slice(start, end);
-  
+
   var html = '';
   for (var i = 0; i < disp.length; i++) {
     var p = disp[i];
@@ -134,7 +134,7 @@ function renderPage(infoText) {
   }
   tbody.innerHTML = html;
   info.textContent = infoText + '（第 ' + currentPage + '/' + totalPages + ' 页，当前 ' + disp.length + ' 条，共 ' + data.length + ' 条）';
-  
+
   // 翻页按钮
   pagination.style.display = totalPages > 1 ? 'flex' : 'none';
   document.getElementById('prevPage').disabled = (currentPage <= 1);
@@ -184,7 +184,7 @@ async function loadLetter(letter) {
   for (var i = 0; i < links.length; i++) links[i].classList.remove('active');
   var activeLink = document.querySelector('.letter-nav a[data-letter="' + letter + '"]');
   if (activeLink) activeLink.classList.add('active');
-  
+
   document.getElementById('loading').classList.add('show');
   var data = await loadFile(letter + '.jsonl');
   document.getElementById('loading').classList.remove('show');
@@ -193,25 +193,25 @@ async function loadLetter(letter) {
 
 async function doSearch(query) {
   query = query.trim();
-  
+
   // Empty: restore letter view
   if (query.length === 0) {
     if (currentLetter) await loadLetter(currentLetter);
     return;
   }
-  
+
   document.getElementById('loading').classList.add('show');
-  
+
   // Determine which file to load based on first char
   var fileName = getFileName(query);
-  
+
   // Clear nav active state
   var links = document.querySelectorAll('.letter-nav a');
   for (var i = 0; i < links.length; i++) links[i].classList.remove('active');
-  
+
   var data = await loadFile(fileName);
   document.getElementById('loading').classList.remove('show');
-  
+
   // Filter
   var q = query.toLowerCase();
   var results = [];
@@ -220,19 +220,19 @@ async function doSearch(query) {
       results.push(data[i]);
     }
   }
-  
+
   if (results.length === 0) {
     document.getElementById('resultBody').innerHTML = '';
     document.getElementById('resultInfo').textContent = '未找到 "' + query + '" 的匹配结果';
     return;
   }
-  
+
   displayData(results, '搜索 "' + query + '" 找到 ' + results.length + ' 个结果');
 }
 
 function renderStats() {
   var t = indexData.total;
-  document.getElementById('statsBar').innerHTML = 
+  document.getElementById('statsBar').innerHTML =
     '<div class="stat-card"><div class="num">' + t.toLocaleString() + '</div><div class="label">兼容包总数</div></div>' +
     '<div class="stat-card"><div class="num">' + Object.keys(indexData.files).length + '</div><div class="label">数据文件数</div></div>' +
     '<div class="stat-card"><div class="num">' + indexData.last_updated + '</div><div class="label">最后更新</div></div>';
@@ -246,7 +246,7 @@ function renderLetterNav() {
     var fileName = ch + '.jsonl';
     var count = indexData.files[fileName] || 0;
     if (count > 0) {
-      html += '<a data-letter="' + ch + '" onclick="loadLetter(\'' + ch + '\')">' + 
+      html += '<a data-letter="' + ch + '" onclick="loadLetter(\'' + ch + '\')">' +
               ch.toUpperCase() + ' <span style="font-size:10px;color:#999">(' + count + ')</span></a>';
     }
   }
@@ -255,7 +255,7 @@ function renderLetterNav() {
 
 async function loadIndex() {
   try {
-    var resp = await fetch(DATA_DIR + '/index.json');
+    var resp = await fetch(DATA_DIR + '/index.json' + CACHE_BUST);
     indexData = await resp.json();
     renderStats();
     renderLetterNav();
@@ -287,5 +287,13 @@ document.getElementById('searchInput').addEventListener('keydown', function(e) {
 // Init
 loadIndex();
 </script>
+</body>
+</html>
+/ Init
+loadIndex();
+</script>
+</body>
+</html>
+script>
 </body>
 </html>
