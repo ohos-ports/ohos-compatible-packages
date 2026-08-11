@@ -4,7 +4,7 @@
 
 ## 📊 统计摘要
 
-> 更新日期：2026-08-10 | 兼容包总数：**48,482**
+> 更新日期：2026-08-11 | 兼容包总数：**45,802**
 
 ## 🔍 在线查询
 
@@ -14,32 +14,33 @@
 
 | 字母 | 包数量 | 浏览表格 |
 |------|--------|---------|
-| A | 3,377 | [A](data/a.md) |
-| B | 1,927 | [B](data/b.md) |
-| C | 3,187 | [C](data/c.md) |
-| D | 1,454 | [D](data/d.md) |
-| E | 2,410 | [E](data/e.md) |
-| F | 1,479 | [F](data/f.md) |
-| G | 1,733 | [G](data/g.md) |
-| H | 1,018 | [H](data/h.md) |
-| I | 1,351 | [I](data/i.md) |
-| J | 1,163 | [J](data/j.md) |
-| K | 437 | [K](data/k.md) |
-| L | 1,781 | [L](data/l.md) |
-| M | 2,473 | [M](data/m.md) |
-| N | 2,172 | [N](data/n.md) |
-| O | 959 | [O](data/o.md) |
-| P | 2,954 | [P](data/p.md) |
-| Q | 157 | [Q](data/q.md) |
-| R | 4,184 | [R](data/r.md) |
-| S | 4,414 | [S](data/s.md) |
-| T | 5,559 | [T](data/t.md) |
-| U | 1,141 | [U](data/u.md) |
-| V | 1,417 | [V](data/v.md) |
-| W | 955 | [W](data/w.md) |
-| X | 210 | [X](data/x.md) |
-| Y | 194 | [Y](data/y.md) |
-| Z | 324 | [Z](data/z.md) |
+| 0-9 | 47 | [0-9](data/0-9.md) |
+| A | 3,236 | [A](data/a.md) |
+| B | 1,815 | [B](data/b.md) |
+| C | 3,007 | [C](data/c.md) |
+| D | 1,362 | [D](data/d.md) |
+| E | 2,262 | [E](data/e.md) |
+| F | 1,411 | [F](data/f.md) |
+| G | 1,660 | [G](data/g.md) |
+| H | 976 | [H](data/h.md) |
+| I | 1,287 | [I](data/i.md) |
+| J | 1,115 | [J](data/j.md) |
+| K | 420 | [K](data/k.md) |
+| L | 1,682 | [L](data/l.md) |
+| M | 2,356 | [M](data/m.md) |
+| N | 1,865 | [N](data/n.md) |
+| O | 875 | [O](data/o.md) |
+| P | 2,780 | [P](data/p.md) |
+| Q | 148 | [Q](data/q.md) |
+| R | 3,935 | [R](data/r.md) |
+| S | 4,139 | [S](data/s.md) |
+| T | 5,417 | [T](data/t.md) |
+| U | 1,068 | [U](data/u.md) |
+| V | 1,345 | [V](data/v.md) |
+| W | 897 | [W](data/w.md) |
+| X | 197 | [X](data/x.md) |
+| Y | 183 | [Y](data/y.md) |
+| Z | 317 | [Z](data/z.md) |
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
 
@@ -109,8 +110,5 @@ git push
 ```
 
 ## 许可证
-
-MIT
-�可证
 
 MIT
