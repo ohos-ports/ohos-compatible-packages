@@ -1,4 +1,4 @@
-# 字母 N 开头的兼容包（1865 个）
+# 字母 N 开头的兼容包（1858 个）
 
 > [← 返回首页](../README.md)
 
@@ -121,7 +121,6 @@
 | `napi-postinstall` | latest |
 | `@napi-rs/cli` | 3.7.3 |
 | `@napi-rs/cross-toolchain` | 1.0.3 |
-| `@napi-rs/keyring` | 1.3.0 |
 | `@napi-rs/lzma` | 1.5.1 |
 | `@napi-rs/nice` | 1.1.1 |
 | `@napi-rs/nice-darwin-arm64` | latest |
@@ -258,7 +257,6 @@
 | `@neoconfetti/react` | 1.0.0 |
 | `@neoconfetti/svelte` | 2.2.2 |
 | `neoip` | 3.1.0 |
-| `@neon-rs/load` | 0.2.6 |
 | `neonctl` | 2.30.1 |
 | `@neondatabase/api-client` | 2.7.3 |
 | `@neondatabase/serverless` | 1.1.0 |
@@ -499,7 +497,6 @@
 | `next-i18next` | latest |
 | `next-images` | 1.8.5 |
 | `next-international` | latest |
-| `next-intl` | 4.13.4 |
 | `next-intlayer` | 8.12.4 |
 | `next-line` | latest |
 | `next-localization` | latest |
@@ -775,7 +772,6 @@
 | `ngraph.merge` | latest |
 | `ngraph.random` | 1.2.0 |
 | `@ngraveio/bc-ur` | 1.1.13 |
-| `ngrok` | 5.0.0-beta.2 |
 | `ngrx-immer` | 4.1.1 |
 | `ngrx-store-freeze` | latest |
 | `ngrx-store-localstorage` | 20.1.0 |
@@ -1066,7 +1062,6 @@
 | `nocache` | latest |
 | `nock` | 14.0.16 |
 | `nocodb-sdk-daily` | latest |
-| `node` | latest |
 | `node-2fa` | latest |
 | `node-7z` | latest |
 | `node-abi` | latest |
@@ -1261,7 +1256,6 @@
 | `node-process-metrics` | 0.1.0 |
 | `node-promise` | 0.5.14 |
 | `node-prune` | 1.0.2 |
-| `node-pty` | latest |
 | `node-pushnotifications` | 6.0.0 |
 | `node-quickbooks` | latest |
 | `node-range` | latest |
@@ -1464,7 +1458,6 @@
 | `@nomicfoundation/hardhat-zod-utils` | latest |
 | `@nomicfoundation/ignition-core` | latest |
 | `@nomicfoundation/ignition-ui` | latest |
-| `@nomicfoundation/solidity-analyzer` | 0.1.2 |
 | `@nomiclabs/hardhat-docker` | 2.0.2 |
 | `@nomiclabs/hardhat-ethers` | 2.2.3 |
 | `@nomiclabs/hardhat-etherscan` | latest |

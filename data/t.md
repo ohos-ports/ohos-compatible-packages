@@ -1,4 +1,4 @@
-# 字母 T 开头的兼容包（5417 个）
+# 字母 T 开头的兼容包（5414 个）
 
 > [← 返回首页](../README.md)
 
@@ -92,7 +92,6 @@
 | `@tailwindcss/nesting` | 0.0.0-insiders.565cd3e |
 | `@tailwindcss/node` | 4.3.3 |
 | `@tailwindcss/oxide-linux-x64-gnu` | 4.3.3 |
-| `@tailwindcss/postcss` | latest |
 | `@tailwindcss/postcss7-compat` | 2.2.17 |
 | `@tailwindcss/typography` | latest |
 | `taketalk` | latest |
@@ -1421,11 +1420,9 @@
 | `tree-kit` | 0.8.10 |
 | `tree-model` | latest |
 | `tree-node-cli` | 3.0.0 |
-| `tree-sitter` | 0.25.1 |
 | `tree-sitter-bash` | 0.25.1 |
 | `@tree-sitter-grammars/tree-sitter-yaml` | latest |
 | `tree-sitter-java` | latest |
-| `tree-sitter-javascript` | 0.25.0 |
 | `tree-sitter-python` | latest |
 | `tree-sitter-yaml` | 0.5.0 |
 | `tree-sync` | latest |

@@ -1,4 +1,4 @@
-# 字母 R 开头的兼容包（3935 个）
+# 字母 R 开头的兼容包（3930 个）
 
 > [← 返回首页](../README.md)
 
@@ -2484,7 +2484,6 @@
 | `@redwoodjs/telemetry` | latest |
 | `@redwoodjs/web` | latest |
 | `@redwoodjs/web-server` | 8.9.0 |
-| `ref-napi` | latest |
 | `ref-struct-di` | latest |
 | `refa` | 0.12.1 |
 | `referrer-policy` | latest |
@@ -3216,7 +3215,6 @@
 | `resumable-stream` | 2.2.12 |
 | `resumablejs` | latest |
 | `resumer` | latest |
-| `@resvg/resvg-js` | 2.6.2 |
 | `@resvg/resvg-js-linux-x64-gnu` | latest |
 | `@resvg/resvg-wasm` | 2.6.2 |
 | `resx` | 2.0.4 |
@@ -3496,7 +3494,6 @@
 | `rolldown-plugin-dts` | latest |
 | `@rolldown/binding-android-arm64` | latest |
 | `@rolldown/binding-darwin-arm64` | 1.2.0 |
-| `@rolldown/binding-openharmony-arm64` | latest |
 | `@rolldown/binding-wasm32-wasi` | 1.2.0 |
 | `@rolldown/binding-win32-ia32-msvc` | latest |
 | `@rolldown/pluginutils` | latest |
@@ -3619,7 +3616,6 @@
 | `@rollup/pluginutils` | latest |
 | `@rollup/rollup-freebsd-x64` | 4.62.2 |
 | `@rollup/rollup-linux-arm-gnueabihf` | 4.62.2 |
-| `@rollup/rollup-openharmony-arm64` | 4.62.2 |
 | `@rollup/wasm-node` | 4.62.2 |
 | `@ronin-dist/render` | 1.0.490 |
 | `@ronradtke/react-native-markdown-display` | 9.0.3 |
@@ -3835,7 +3831,6 @@
 | `ruhend-scraper` | latest |
 | `rulesync` | 9.5.0 |
 | `run` | latest |
-| `run-applescript` | latest |
 | `run-async` | latest |
 | `run-auto` | latest |
 | `run-con` | 1.3.2 |

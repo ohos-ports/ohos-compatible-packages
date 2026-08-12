@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（3007 个）
+# 字母 C 开头的兼容包（3005 个）
 
 > [← 返回首页](../README.md)
 
@@ -182,7 +182,6 @@
 | `@capacitor/action-sheet` | 8.1.1 |
 | `@capacitor/app-launcher` | 8.0.1 |
 | `@capacitor/browser` | 8.0.3 |
-| `@capacitor/cli` | latest |
 | `@capacitor/clipboard` | 8.0.1 |
 | `@capacitor/core` | latest |
 | `@capacitor/device` | 8.0.2 |
@@ -2871,7 +2870,6 @@
 | `cva` | 1.0.0-beta.7 |
 | `cvss` | latest |
 | `cwait` | 1.1.2 |
-| `@cwasm/webp` | 0.1.5 |
 | `cwd` | latest |
 | `cwise` | latest |
 | `cwise-compiler` | latest |

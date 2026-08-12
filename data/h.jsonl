@@ -335,7 +335,6 @@
 {"name": "@helia/routers", "version": "5.1.1"}
 {"name": "@helia/unixfs", "version": "8.0.5"}
 {"name": "@helia/utils", "version": "3.0.5"}
-{"name": "helius-laserstream", "version": "0.7.0"}
 {"name": "helius-sdk", "version": "3.0.0"}
 {"name": "@hello-pangea/dnd", "version": "18.0.1"}
 {"name": "hellosign-embedded", "version": "2.12.3"}

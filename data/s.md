@@ -1,4 +1,4 @@
-# 字母 S 开头的兼容包（4139 个）
+# 字母 S 开头的兼容包（4130 个）
 
 > [← 返回首页](../README.md)
 
@@ -624,7 +624,6 @@
 | `@sebgroup/green-core` | 3.17.4 |
 | `sec` | latest |
 | `@sec-ant/readable-stream` | latest |
-| `secp256k1` | 5.0.1 |
 | `secretjs` | 1.22.1 |
 | `secretlint` | latest |
 | `@secretlint/config-creator` | latest |
@@ -795,7 +794,6 @@
 | `sentiment` | 5.0.2 |
 | `@sentry-internal/browser-utils` | latest |
 | `@sentry-internal/feedback` | latest |
-| `@sentry-internal/node-cpu-profiler` | latest |
 | `@sentry-internal/replay` | latest |
 | `@sentry-internal/replay-canvas` | latest |
 | `@sentry-internal/rrdom` | latest |
@@ -832,7 +830,6 @@
 | `@sentry/nuxt` | latest |
 | `@sentry/opentelemetry` | latest |
 | `@sentry/opentelemetry-node` | latest |
-| `@sentry/profiling-node` | 10.69.0 |
 | `@sentry/react` | latest |
 | `@sentry/react-router` | 10.65.0 |
 | `@sentry/remix` | 10.67.0 |
@@ -885,7 +882,6 @@
 | `@serialport/binding-abstract` | 9.2.4 |
 | `@serialport/binding-mock` | 10.2.2 |
 | `@serialport/bindings` | 9.2.9 |
-| `@serialport/bindings-cpp` | latest |
 | `@serialport/bindings-interface` | 1.2.2 |
 | `@serialport/parser-byte-length` | 13.0.0 |
 | `@serialport/parser-cctalk` | 13.0.0 |
@@ -1093,7 +1089,6 @@
 | `shared-zustand` | 2.1.0 |
 | `sharedb` | 6.0.1 |
 | `sharkdown` | latest |
-| `sharp` | latest |
 | `sharp-cli` | latest |
 | `sharp-phash` | 2.2.0 |
 | `shasum` | 1.0.2 |
@@ -1122,7 +1117,6 @@
 | `shellwords-ts` | latest |
 | `shelving-mock-event` | 1.0.12 |
 | `shelving-mock-indexeddb` | 1.1.0 |
-| `shepherd.js` | latest |
 | `sherif-linux-x64` | 1.13.0 |
 | `shift-ast` | 7.0.0 |
 | `shift-codegen` | 8.1.0 |
@@ -2243,7 +2237,6 @@
 | `sql.js` | 1.14.1 |
 | `sqlite-async` | 1.2.2 |
 | `sqlite-wasm-kysely` | 0.3.0 |
-| `sqlite3` | latest |
 | `sqlstring` | latest |
 | `sqlstring-sqlite` | latest |
 | `@sqltools/formatter` | 1.2.5 |
@@ -2274,7 +2267,6 @@
 | `ssf` | 0.11.2 |
 | `ssh-config` | 5.2.0 |
 | `ssh-remote-port-forward` | 1.0.4 |
-| `ssh2` | 1.17.0 |
 | `ssh2-sftp-client` | 12.1.1 |
 | `ssh2-streams` | 0.4.10 |
 | `sshpk` | latest |
@@ -3974,7 +3966,6 @@
 | `swc-plugin-coverage-instrument` | latest |
 | `swc-walk` | 2.1.1 |
 | `@swc/cli` | 0.8.1 |
-| `@swc/core` | 1.15.43 |
 | `@swc/core-darwin-x64` | 1.15.46 |
 | `@swc/counter` | latest |
 | `@swc/helpers` | latest |

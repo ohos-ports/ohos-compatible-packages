@@ -1,4 +1,4 @@
-# 字母 V 开头的兼容包（1345 个）
+# 字母 V 开头的兼容包（1343 个）
 
 > [← 返回首页](../README.md)
 
@@ -848,10 +848,8 @@
 | `@vscode/lsif-language-service` | latest |
 | `@vscode/lsif-protocol` | 0.6.0-next.8 |
 | `@vscode/markdown-it-katex` | latest |
-| `@vscode/policy-watcher` | 1.4.0 |
 | `@vscode/prompt-tsx` | latest |
 | `@vscode/proxy-agent` | latest |
-| `@vscode/sqlite3` | 5.1.14-vscode |
 | `@vscode/sync-api-client` | 0.9.1 |
 | `@vscode/sync-api-common` | 0.9.1 |
 | `@vscode/sync-api-service` | 0.9.1 |

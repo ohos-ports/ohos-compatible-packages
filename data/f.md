@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（1411 个）
+# 字母 F 开头的兼容包（1410 个）
 
 > [← 返回首页](../README.md)
 
@@ -359,7 +359,6 @@
 | `fetch-to-node` | latest |
 | `fetchdts` | 0.1.7 |
 | `fets` | 0.8.7 |
-| `ffi-napi` | latest |
 | `ffjavascript` | 0.3.1 |
 | `fflate` | 0.8.3 |
 | `ffmpeg` | 0.0.4 |

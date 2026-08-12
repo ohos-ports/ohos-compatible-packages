@@ -1,4 +1,4 @@
-# 字母 E 开头的兼容包（2262 个）
+# 字母 E 开头的兼容包（2260 个）
 
 > [← 返回首页](../README.md)
 
@@ -1023,7 +1023,6 @@
 | `esanimate` | 2.0.0 |
 | `esast-util-from-estree` | 2.0.0 |
 | `esast-util-from-js` | 2.0.1 |
-| `esbuild` | 0.28.1 |
 | `esbuild-code-inspector-plugin` | 1.0.5 |
 | `esbuild-copy-static-files` | 0.1.0 |
 | `esbuild-jest` | 0.5.0 |
@@ -1071,7 +1070,6 @@
 | `esbuild-style-plugin` | 1.6.3 |
 | `esbuild-svelte` | latest |
 | `esbuild-visualizer` | 0.7.0 |
-| `@esbuild/openharmony-arm64` | 0.28.1 |
 | `escalade` | latest |
 | `escallmatch` | 1.5.0 |
 | `escape-carriage` | 1.3.1 |

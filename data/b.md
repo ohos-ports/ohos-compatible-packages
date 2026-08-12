@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（1815 个）
+# 字母 B 开头的兼容包（1811 个）
 
 > [← 返回首页](../README.md)
 
@@ -873,7 +873,6 @@
 | `bcp-47-match` | 2.0.3 |
 | `bcp-47-normalize` | 2.3.0 |
 | `bcp47` | 1.1.2 |
-| `bcrypt` | 6.0.0 |
 | `bcrypt-nodejs` | 0.0.3 |
 | `bcrypt-pbkdf` | latest |
 | `bcrypt-ts` | latest |
@@ -1665,7 +1664,6 @@
 | `bufferpack` | 0.0.6 |
 | `bufferput` | 0.1.3 |
 | `bufferstreams` | 6.0.1 |
-| `bufferutil` | latest |
 | `@buffetjs/core` | 3.3.8 |
 | `@buffetjs/custom` | 3.3.8 |
 | `@buffetjs/hooks` | 3.3.8 |
@@ -1742,7 +1740,6 @@
 | `bulma` | 1.0.4 |
 | `bump-regex` | latest |
 | `bumpp` | latest |
-| `bun` | 1.3.14 |
 | `bun-git-hooks` | 0.3.2 |
 | `bun-match-svg` | 0.0.15 |
 | `bun-plugin-dts` | 0.4.0 |
@@ -1753,7 +1750,6 @@
 | `bundle-collapser` | 1.4.0 |
 | `bundle-loader` | 0.5.6 |
 | `bundle-n-require` | 1.1.2 |
-| `bundle-name` | latest |
 | `bundle-require` | 5.1.0 |
 | `bundle-squeeze` | 0.2.1 |
 | `bundle-stats` | latest |

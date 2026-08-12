@@ -192,7 +192,6 @@
 {"name": "@zeroio/type-definitions", "version": "latest"}
 {"name": "@zerollup/ts-helpers", "version": "1.7.18"}
 {"name": "@zerollup/ts-transform-paths", "version": "1.7.18"}
-{"name": "zeromq", "version": "latest"}
 {"name": "zhead", "version": "2.2.4"}
 {"name": "@zhead/schema", "version": "latest"}
 {"name": "@zhongnansu/http-aws-es", "version": "latest"}

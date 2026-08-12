@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（2780 个）
+# 字母 P 开头的兼容包（2777 个）
 
 > [← 返回首页](../README.md)
 
@@ -215,7 +215,6 @@
 | `@parcel/runtime-js` | 2.16.4 |
 | `@parcel/runtime-rsc` | 2.16.4 |
 | `@parcel/runtime-service-worker` | latest |
-| `@parcel/rust` | latest |
 | `@parcel/rust-win32-x64-msvc` | 2.16.4 |
 | `@parcel/source-map` | 2.1.1 |
 | `@parcel/transformer-babel` | 2.16.4 |
@@ -803,7 +802,6 @@
 | `pid-from-port` | 1.1.3 |
 | `pidof` | latest |
 | `pidtree` | latest |
-| `pidusage` | latest |
 | `piece-length` | 2.0.1 |
 | `@pieh/friendly-errors-webpack-plugin` | latest |
 | `piexifjs` | latest |
@@ -2044,7 +2042,6 @@
 | `prism-svelte` | latest |
 | `prism-theme-vars` | 0.2.5 |
 | `prism-themes` | 1.9.0 |
-| `prisma` | latest |
 | `prisma-case-format` | latest |
 | `prisma-client-lib` | 1.34.12 |
 | `prisma-datamodel` | 1.34.12 |

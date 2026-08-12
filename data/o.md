@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（875 个）
+# 字母 O 开头的兼容包（873 个）
 
 > [← 返回首页](../README.md)
 
@@ -359,7 +359,6 @@
 | `onmount` | 2.0.0 |
 | `onnx-proto` | latest |
 | `onnxruntime-common` | latest |
-| `onnxruntime-node` | 1.27.0 |
 | `onnxruntime-web` | 1.27.0 |
 | `ono` | 7.1.3 |
 | `onscan.js` | latest |
@@ -471,7 +470,6 @@
 | `@opencensus/core` | 0.1.0 |
 | `@opencensus/propagation-b3` | latest |
 | `@opencensus/propagation-stackdriver` | 0.1.0 |
-| `opencode-ai` | latest |
 | `@opencode-ai/plugin` | 1.18.1 |
 | `opencode-anthropic-auth` | latest |
 | `opencode-copilot-auth` | latest |

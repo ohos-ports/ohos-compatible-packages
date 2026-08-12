@@ -4,7 +4,7 @@
 
 ## 📊 统计摘要
 
-> 更新日期：2026-08-11 | 兼容包总数：**45,802**
+> 更新日期：2026-08-12 | 兼容包总数：**45,748**
 
 ## 🔍 在线查询
 
@@ -14,33 +14,33 @@
 
 | 字母 | 包数量 | 浏览表格 |
 |------|--------|---------|
-| 0-9 | 47 | [0-9](data/0-9.md) |
+| 0-9 | 45 | [0-9](data/0-9.md) |
 | A | 3,236 | [A](data/a.md) |
-| B | 1,815 | [B](data/b.md) |
-| C | 3,007 | [C](data/c.md) |
-| D | 1,362 | [D](data/d.md) |
-| E | 2,262 | [E](data/e.md) |
-| F | 1,411 | [F](data/f.md) |
+| B | 1,811 | [B](data/b.md) |
+| C | 3,005 | [C](data/c.md) |
+| D | 1,360 | [D](data/d.md) |
+| E | 2,260 | [E](data/e.md) |
+| F | 1,410 | [F](data/f.md) |
 | G | 1,660 | [G](data/g.md) |
-| H | 976 | [H](data/h.md) |
-| I | 1,287 | [I](data/i.md) |
+| H | 975 | [H](data/h.md) |
+| I | 1,285 | [I](data/i.md) |
 | J | 1,115 | [J](data/j.md) |
-| K | 420 | [K](data/k.md) |
-| L | 1,682 | [L](data/l.md) |
-| M | 2,356 | [M](data/m.md) |
-| N | 1,865 | [N](data/n.md) |
-| O | 875 | [O](data/o.md) |
-| P | 2,780 | [P](data/p.md) |
+| K | 418 | [K](data/k.md) |
+| L | 1,679 | [L](data/l.md) |
+| M | 2,355 | [M](data/m.md) |
+| N | 1,858 | [N](data/n.md) |
+| O | 873 | [O](data/o.md) |
+| P | 2,777 | [P](data/p.md) |
 | Q | 148 | [Q](data/q.md) |
-| R | 3,935 | [R](data/r.md) |
-| S | 4,139 | [S](data/s.md) |
-| T | 5,417 | [T](data/t.md) |
+| R | 3,930 | [R](data/r.md) |
+| S | 4,130 | [S](data/s.md) |
+| T | 5,414 | [T](data/t.md) |
 | U | 1,068 | [U](data/u.md) |
-| V | 1,345 | [V](data/v.md) |
+| V | 1,343 | [V](data/v.md) |
 | W | 897 | [W](data/w.md) |
 | X | 197 | [X](data/x.md) |
 | Y | 183 | [Y](data/y.md) |
-| Z | 317 | [Z](data/z.md) |
+| Z | 316 | [Z](data/z.md) |
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
 
@@ -55,6 +55,7 @@
 ```
 ├── index.html               # GitHub Pages 搜索页
 ├── gen_packages.py           # 数据生成脚本
+├── exclude.txt               # 需鸿蒙化适配的排除列表
 └── data/
     ├── index.json            # 索引（总条目数、各文件条目数）
     ├── *.md                  # Markdown 表格（GitHub 在线浏览）
@@ -102,7 +103,7 @@ const packages = fs.readFileSync('data/l.jsonl', 'utf8')
 
 ```bash
 # 1. 更新 xlsx 源数据
-# 2. 运行生成脚本
+# 2. 运行生成脚本（自动排除 exclude.txt 中的包）
 python3 gen_packages.py <xlsx文件路径>
 # 3. 提交
 git add -A && git commit -m "update: 新增 N 个验证通过的包"

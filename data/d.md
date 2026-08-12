@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（1362 个）
+# 字母 D 开头的兼容包（1360 个）
 
 > [← 返回首页](../README.md)
 
@@ -496,8 +496,6 @@
 | `deepmerge-json` | latest |
 | `deepmerge-ts` | latest |
 | `deepsignal` | latest |
-| `default-browser` | latest |
-| `default-browser-id` | latest |
 | `default-compare` | latest |
 | `default-gateway` | 7.2.2 |
 | `default-passive-events` | 4.0.0 |

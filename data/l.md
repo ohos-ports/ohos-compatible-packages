@@ -1,4 +1,4 @@
-# 字母 L 开头的兼容包（1682 个）
+# 字母 L 开头的兼容包（1679 个）
 
 > [← 返回首页](../README.md)
 
@@ -485,7 +485,6 @@
 | `level-transcoder` | 1.0.1 |
 | `level-write-stream` | latest |
 | `level-ws` | 4.0.0 |
-| `leveldown` | latest |
 | `levelup` | latest |
 | `leven` | latest |
 | `levenary` | 1.1.1 |
@@ -639,7 +638,6 @@
 | `libsodium-sumo` | 0.8.4 |
 | `libsodium-wrappers` | 0.8.4 |
 | `libsodium-wrappers-sumo` | 0.8.4 |
-| `libsql` | latest |
 | `@libsql/client-wasm` | latest |
 | `@libsql/core` | latest |
 | `@libsql/hrana-client` | latest |
@@ -949,7 +947,6 @@
 | `@llm-ui/markdown` | 0.13.3 |
 | `@llm-ui/react` | 0.13.3 |
 | `@llm-ui/shared` | 0.13.3 |
-| `lmdb` | 2.8.5 |
 | `@lmdb/lmdb-darwin-arm64` | latest |
 | `@lmdb/lmdb-linux-arm` | latest |
 | `@lmdb/lmdb-linux-arm64` | latest |

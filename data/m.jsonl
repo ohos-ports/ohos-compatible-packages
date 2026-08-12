@@ -2168,7 +2168,6 @@
 {"name": "@msgpack/msgpack", "version": "3.1.3"}
 {"name": "msgpack5", "version": "6.0.2"}
 {"name": "msgpackr", "version": "latest"}
-{"name": "msgpackr-extract", "version": "3.0.4"}
 {"name": "@msimerson/stun", "version": "3.2.1"}
 {"name": "msrcrypto", "version": "1.5.8"}
 {"name": "mssql", "version": "12.7.0"}

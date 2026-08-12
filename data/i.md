@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（1287 个）
+# 字母 I 开头的兼容包（1285 个）
 
 > [← 返回首页](../README.md)
 
@@ -135,7 +135,6 @@
 | `@icons/material` | 0.4.1 |
 | `iconsax-react` | latest |
 | `@iconscout/react-unicons` | 2.2.5 |
-| `iconv` | 3.0.1 |
 | `iconv-lite` | latest |
 | `@icp-sdk/core` | 6.0.0 |
 | `ics` | latest |
@@ -763,7 +762,6 @@
 | `@ionic/utils-process` | 2.1.12 |
 | `@ionic/utils-stream` | 3.1.7 |
 | `@ionic/utils-subprocess` | 3.0.1 |
-| `@ionic/utils-terminal` | 2.3.5 |
 | `@ionic/vue-router` | latest |
 | `ionicons` | 8.0.13 |
 | `ionstore` | 1.0.1 |

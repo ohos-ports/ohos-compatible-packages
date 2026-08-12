@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（976 个）
+# 字母 H 开头的兼容包（975 个）
 
 > [← 返回首页](../README.md)
 
@@ -341,7 +341,6 @@
 | `@helia/routers` | 5.1.1 |
 | `@helia/unixfs` | 8.0.5 |
 | `@helia/utils` | 3.0.5 |
-| `helius-laserstream` | 0.7.0 |
 | `helius-sdk` | 3.0.0 |
 | `@hello-pangea/dnd` | 18.0.1 |
 | `hellosign-embedded` | 2.12.3 |

@@ -18,6 +18,7 @@ from openpyxl import load_workbook
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(SCRIPT_DIR, "data")
+EXCLUDE_FILE = os.path.join(SCRIPT_DIR, "exclude.txt")
 
 
 def get_sort_key(name):
@@ -52,7 +53,18 @@ def main():
     wb = load_workbook(xlsx_path, read_only=True, data_only=True)
     ws = wb.active
 
+    # Load exclude list
+    exclude_set = set()
+    if os.path.isfile(EXCLUDE_FILE):
+        with open(EXCLUDE_FILE, "r", encoding="utf-8") as f:
+            for line in f:
+                name = line.strip()
+                if name and not name.startswith("#"):
+                    exclude_set.add(name)
+        print(f"Loaded {len(exclude_set)} packages to exclude")
+
     packages = []
+    excluded = 0
     for row in ws.iter_rows(min_row=2, values_only=True):
         if not row or not row[0]:
             continue
@@ -60,10 +72,15 @@ def main():
         version = str(row[1]).strip() if row[1] else ""
         if not name or name == "None":
             continue
+        if name in exclude_set:
+            excluded += 1
+            continue
         if not version:
             version = "latest"
         packages.append({"name": name, "version": version})
     wb.close()
+    if excluded:
+        print(f"Excluded {excluded} packages")
     print(f"Read {len(packages)} packages")
 
     packages.sort(key=lambda p: get_sort_key(p["name"]))

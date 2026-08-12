@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（317 个）
+# 字母 Z 开头的兼容包（316 个）
 
 > [← 返回首页](../README.md)
 
@@ -198,7 +198,6 @@
 | `@zeroio/type-definitions` | latest |
 | `@zerollup/ts-helpers` | 1.7.18 |
 | `@zerollup/ts-transform-paths` | 1.7.18 |
-| `zeromq` | latest |
 | `zhead` | 2.2.4 |
 | `@zhead/schema` | latest |
 | `@zhongnansu/http-aws-es` | latest |

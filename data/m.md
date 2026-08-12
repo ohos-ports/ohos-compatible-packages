@@ -1,4 +1,4 @@
-# 字母 M 开头的兼容包（2356 个）
+# 字母 M 开头的兼容包（2355 个）
 
 > [← 返回首页](../README.md)
 
@@ -2174,7 +2174,6 @@
 | `@msgpack/msgpack` | 3.1.3 |
 | `msgpack5` | 6.0.2 |
 | `msgpackr` | latest |
-| `msgpackr-extract` | 3.0.4 |
 | `@msimerson/stun` | 3.2.1 |
 | `msrcrypto` | 1.5.8 |
 | `mssql` | 12.7.0 |

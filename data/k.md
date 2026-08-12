@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（420 个）
+# 字母 K 开头的兼容包（418 个）
 
 > [← 返回首页](../README.md)
 
@@ -106,7 +106,6 @@
 | `kea` | 3.1.7 |
 | `kebab-case` | latest |
 | `kebab-hash` | latest |
-| `keccak` | 3.0.4 |
 | `keccak256` | 1.0.6 |
 | `keen-core` | 0.2.0 |
 | `keen-slider` | 6.8.6 |
@@ -345,7 +344,6 @@
 | `@koale/useworker` | 4.1.2 |
 | `@kobalte/core` | 0.13.12 |
 | `@kobalte/utils` | 0.9.2 |
-| `koffi` | latest |
 | `@koj/config` | latest |
 | `@kolkov/angular-editor` | 3.0.5 |
 | `kolorist` | latest |
