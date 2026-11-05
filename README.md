@@ -10,6 +10,10 @@
 
 👉 **[点击打开搜索页](https://ohos-ports.github.io/ohos-compatible-packages/)**（支持按包名搜索 + 按字母浏览）
 
+页面提供两个页签：
+- **Node 验证结果**：在 HarmonyOS Node.js 运行时验证通过的包（数据在 `data/`）
+- **Electron 验证结果**：在鸿蒙 PC Electron 环境验证通过的包（数据在 `data-electron/`）
+
 **按字母浏览**（GitHub Markdown 表格）：
 
 | 字母 | 包数量 | 浏览表格 |

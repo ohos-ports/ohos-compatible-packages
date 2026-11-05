@@ -17,6 +17,12 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .stat-card{background:#fff;border-radius:8px;padding:16px 20px;box-shadow:0 1px 3px rgba(0,0,0,.08);text-align:center;min-width:100px}
 .stat-card .num{font-size:22px;font-weight:700;color:#4f46e5}
 .stat-card .label{font-size:11px;color:#999;margin-top:4px}
+.env-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:20px}
+.env-tab{padding:8px 22px;border-radius:20px;border:1px solid #e0e0e0;background:#fff;cursor:pointer;font-size:14px;color:#555;transition:all .15s}
+.env-tab:hover{border-color:#4f46e5;color:#4f46e5}
+.env-tab.active{background:#4f46e5;color:#fff;border-color:#4f46e5;font-weight:600}
+.env-tab .badge-env{font-size:10px;color:#999;margin-left:4px}
+.env-tab.active .badge-env{color:#c7d2fe}
 .letter-nav{display:flex;justify-content:center;gap:4px;margin-bottom:20px;flex-wrap:wrap;max-width:600px;margin-left:auto;margin-right:auto}
 .letter-nav a{display:inline-block;padding:4px 10px;border-radius:4px;font-size:13px;text-decoration:none;color:#555;background:#fff;border:1px solid #e0e0e0;cursor:pointer;transition:all .15s}
 .letter-nav a:hover,.letter-nav a.active{background:#4f46e5;color:#fff;border-color:#4f46e5}
@@ -50,6 +56,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
     <p>以下 npm 包已在 HarmonyOS 平台验证通过，可直接使用</p>
     <div class="disclaimer">⚠️ 兼容性验证由 AI 自动完成，可能存在部分与实际不符的情况。如发现错误，欢迎 <a href="https://github.com/ohos-ports/ohos-compatible-packages/issues" target="_blank">提交 Issue</a> 反馈，或使用 <a href="https://gitcode.com/OpenHarmonyPCDeveloper/JavaScript_Package_For_HarmonyOS" target="_blank">迁移工具链</a> 自行验证后提交 PR 更新。</div>
   </div>
+  <div class="env-tabs">
+    <button class="env-tab active" data-env="node" onclick="switchEnv('node')">Node 验证结果</button>
+    <button class="env-tab" data-env="electron" onclick="switchEnv('electron')">Electron 验证结果</button>
+  </div>
   <div class="stats-bar" id="statsBar"><div class="stat-card"><div class="num">-</div><div class="label">加载中</div></div></div>
   <div class="letter-nav" id="letterNav"></div>
   <div class="search-box">
@@ -70,7 +80,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
   <div class="footer">数据来源：<a href="https://github.com/ohos-ports/ohos-compatible-packages" target="_blank">ohos-ports/ohos-compatible-packages</a><span id="lastUpdated"></span></div>
 </div>
 <script>
-var DATA_DIR = 'data';
+var ENV_DIRS = { node: 'data', electron: 'data-electron' };
+var currentEnv = 'node';
 var CACHE_BUST = '?v=' + Date.now();
 var indexData = null;
 var fileCache = {};
@@ -155,7 +166,7 @@ function changePage(delta) {
 async function loadFile(fileName) {
   if (fileCache[fileName]) return fileCache[fileName];
   try {
-    var resp = await fetch(DATA_DIR + '/' + fileName + CACHE_BUST);
+    var resp = await fetch(ENV_DIRS[currentEnv] + '/' + fileName + CACHE_BUST);
     var text = await resp.text();
     var lines = text.trim().split('\n');
     var data = [];
@@ -254,13 +265,36 @@ function renderLetterNav() {
   document.getElementById('letterNav').innerHTML = html;
 }
 
+function switchEnv(env) {
+  if (currentEnv === env) return;
+  currentEnv = env;
+  document.getElementById('searchInput').value = '';
+  clearTimeout(searchTimer);
+  fileCache = {};
+  indexData = null;
+  currentLetter = null;
+  currentData = [];
+  var tabs = document.querySelectorAll('.env-tab');
+  for (var i = 0; i < tabs.length; i++) {
+    tabs[i].classList.toggle('active', tabs[i].getAttribute('data-env') === env);
+  }
+  document.getElementById('resultBody').innerHTML = '';
+  document.getElementById('letterNav').innerHTML = '';
+  loadIndex();
+}
+
 async function loadIndex() {
   try {
-    var resp = await fetch(DATA_DIR + '/index.json' + CACHE_BUST);
+    var resp = await fetch(ENV_DIRS[currentEnv] + '/index.json' + CACHE_BUST);
     indexData = await resp.json();
     renderStats();
     renderLetterNav();
     document.getElementById('lastUpdated').textContent = ' · 更新日期：' + indexData.last_updated;
+    if (!indexData.total) {
+      document.getElementById('resultInfo').textContent = currentEnv === 'electron' ? '暂无 Electron 验证数据，数据准备中…' : '无数据';
+      document.getElementById('pagination').style.display = 'none';
+      return;
+    }
     await loadLetter('a');
   } catch(e) {
     console.error('Failed to load index:', e);
