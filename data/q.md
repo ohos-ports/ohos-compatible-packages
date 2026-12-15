@@ -1,4 +1,4 @@
-# 字母 Q 开头的兼容包（247 个）
+# 字母 Q 开头的兼容包（252 个）
 
 > [← 返回首页](../README.md)
 
@@ -22,9 +22,11 @@
 | `@qb/use-mailcheck` | 1.0.3 |
 | `qbox` | 0.1.7 |
 | `qcobjects` | 2.7.7 |
+| `@qdrant/js-client-grpc` | 1.19.0 |
 | `@qdrant/js-client-rest` | 1.18.0 |
 | `@qdrant/openapi-typescript-fetch` | 1.2.6 |
 | `@qdrant/qdrant-js` | 1.20.0 |
+| `qfn` | 1.0.1 |
 | `qheap` | 1.4.0 |
 | `qhistory` | 1.1.0 |
 | `qiao-ajax` | 5.2.4 |
@@ -49,6 +51,7 @@
 | `qm-legacy` | 1.2.0 |
 | `@qnighy/marshal` | 0.1.3 |
 | `qoa-format` | 1.0.1 |
+| `@qonto/login-button` | 0.5.1 |
 | `qovery-typescript-axios` | 1.1.1062 |
 | `qpp-style` | 9.57.1 |
 | `qqjs` | latest |
@@ -94,6 +97,7 @@
 | `quagga` | latest |
 | `@qualdesk/firestore-big-batch` | 0.0.2 |
 | `@quancheng/gsk-service` | 1.0.202403011104 |
+| `@quancheng/hades-service` | 1.0.202308161714 |
 | `@quancheng/meeting-service` | 1.0.202308091340 |
 | `quansync` | latest |
 | `@quansync/fs` | latest |
@@ -204,6 +208,7 @@
 | `quill-markdown-shortcuts` | 0.0.10 |
 | `quill-paste-smart` | 2.0.0 |
 | `quill-resize-image` | latest |
+| `quill-table-ui` | 1.0.7 |
 | `quilljs-markdown` | 1.2.0 |
 | `quilljs-parser` | 1.0.14 |
 | `@quilted/preact-testing` | 0.1.10 |

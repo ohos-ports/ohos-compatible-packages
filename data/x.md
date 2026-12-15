@@ -1,4 +1,4 @@
-# 字母 X 开头的兼容包（519 个）
+# 字母 X 开头的兼容包（529 个）
 
 > [← 返回首页](../README.md)
 
@@ -96,6 +96,7 @@
 | `@xdn/prefetch` | latest |
 | `@xdn/sapper` | 2.53.6 |
 | `@xdn/spartacus` | 2.53.6 |
+| `@xdn/vue` | 2.53.6 |
 | `@xdn/vue-storefront` | 2.53.6 |
 | `xe-utils` | latest |
 | `@xeedware/cognito-jwt` | 1.2.4 |
@@ -137,6 +138,8 @@
 | `@xiaogaozi/emoji-js` | 3.7.2 |
 | `@xiechao/codemirror-lang-handlebars` | latest |
 | `xirr` | latest |
+| `@xkit/popover` | 0.1.24 |
+| `xlf-translate` | 2.0.7 |
 | `xliff` | 6.4.0 |
 | `xliff-simple-merge` | 1.3.0 |
 | `xlogger` | 1.0.6 |
@@ -158,6 +161,7 @@
 | `xmcp` | 1.9.0 |
 | `xml` | latest |
 | `xml-beautifier` | 0.5.0 |
+| `xml-beautify` | 1.2.3 |
 | `xml-but-prettier` | latest |
 | `xml-char-classes` | 3.0.0 |
 | `xml-core` | 1.2.6 |
@@ -344,6 +348,7 @@
 | `xrpl-secret-numbers` | 0.3.5 |
 | `@xrplf/isomorphic` | 1.0.2 |
 | `@xrplf/secret-numbers` | 3.0.0 |
+| `xrs` | 1.2.2 |
 | `@xsai-ext/shared-providers` | 0.4.0-beta.12 |
 | `@xsai/embed` | 1.0.0-beta.10 |
 | `@xsai/generate-speech` | 0.5.1 |
@@ -429,6 +434,7 @@
 | `@xylabs/base` | 8.0.2 |
 | `@xylabs/config` | 7.2.32 |
 | `@xylabs/creatable` | 8.0.2 |
+| `@xylabs/delay` | 8.0.2 |
 | `@xylabs/enum` | 8.0.2 |
 | `@xylabs/error` | 8.0.2 |
 | `@xylabs/exists` | 8.0.2 |
@@ -448,7 +454,9 @@
 | `@xylabs/tsconfig-dom` | 8.7.0 |
 | `@xylabs/tsconfig-jest` | 4.1.0 |
 | `@xylabs/typeof` | 8.0.2 |
+| `@xyo-network/abstract-bridge` | 2.105.1 |
 | `@xyo-network/abstract-witness` | 5.3.30 |
+| `@xyo-network/account` | 7.0.15 |
 | `@xyo-network/account-model` | 7.0.15 |
 | `@xyo-network/address-payload-plugin` | 7.0.10 |
 | `@xyo-network/archivist` | 7.0.10 |
@@ -497,8 +505,10 @@
 | `@xyo-network/node-memory` | 7.0.10 |
 | `@xyo-network/node-model` | 7.0.10 |
 | `@xyo-network/node-wrapper` | 7.0.10 |
+| `@xyo-network/payload` | 7.0.15 |
 | `@xyo-network/payload-model` | 7.0.15 |
 | `@xyo-network/payload-plugin` | 7.0.15 |
+| `@xyo-network/payload-validator` | 7.0.15 |
 | `@xyo-network/payload-wrapper` | 7.0.15 |
 | `@xyo-network/payloadset-plugin` | 7.0.10 |
 | `@xyo-network/previous-hash-store` | 7.0.15 |

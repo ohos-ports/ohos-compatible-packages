@@ -1,4 +1,4 @@
-# 字母 L 开头的兼容包（2493 个）
+# 字母 L 开头的兼容包（2543 个）
 
 > [← 返回首页](../README.md)
 
@@ -74,6 +74,7 @@
 | `@langchain/cohere` | 1.1.0 |
 | `@langchain/core` | 1.2.3 |
 | `@langchain/deepseek` | 1.1.4 |
+| `@langchain/exa` | 1.0.2 |
 | `@langchain/google-common` | 2.2.0 |
 | `@langchain/google-vertexai` | 2.2.0 |
 | `@langchain/google-vertexai-web` | 2.3.4 |
@@ -200,6 +201,7 @@
 | `@latticexyz/abi-ts` | 2.2.23 |
 | `@latticexyz/block-logs-stream` | 2.2.23 |
 | `@latticexyz/common` | 2.2.23 |
+| `@latticexyz/dev-tools` | 2.2.23 |
 | `@latticexyz/explorer` | 2.2.23 |
 | `@latticexyz/gas-report` | 2.2.23 |
 | `@latticexyz/noise` | 1.43.0 |
@@ -233,6 +235,7 @@
 | `@launchdarkly/observability` | 1.1.16 |
 | `@launchdarkly/openfeature-node-server` | latest |
 | `@launchdarkly/power-analysis` | 1.0.12 |
+| `@launchdarkly/session-replay` | 1.1.23 |
 | `@launchdarkly/vercel-server-sdk` | 1.3.50 |
 | `@launchpad-ui/box` | 0.4.9 |
 | `@launchpad-ui/button` | 0.15.22 |
@@ -285,6 +288,7 @@
 | `@layer0/nuxt` | 4.20.0 |
 | `@layer0/razzle` | 4.20.0 |
 | `@layer0/react` | 4.20.0 |
+| `@layer0/sapper` | 4.20.0 |
 | `@layer0/shopify-hydrogen` | 4.20.0 |
 | `@layer0/spartacus` | 4.20.0 |
 | `@layer0/svelte` | 4.20.0 |
@@ -294,6 +298,7 @@
 | `@layer5/schemas` | 0.0.6-17 |
 | `layercake` | 10.0.3 |
 | `layerchart` | latest |
+| `@layercode/node-server-sdk` | 1.2.2 |
 | `layered-loader` | 17.0.0 |
 | `layerr` | 3.0.0 |
 | `@layerstack/svelte-state` | 0.1.0-next.23 |
@@ -307,6 +312,7 @@
 | `@layerzerolabs/lz-evm-oapp-v2` | 3.0.168 |
 | `@layerzerolabs/lz-evm-protocol-v2` | 3.0.168 |
 | `@layerzerolabs/lz-evm-sdk-v1` | 3.1.19 |
+| `@layerzerolabs/lz-evm-sdk-v1-0.7` | 1.5.16 |
 | `@layerzerolabs/lz-evm-sdk-v2` | 3.1.21 |
 | `@layerzerolabs/lz-foundation` | 3.0.168 |
 | `@layerzerolabs/lz-serdes` | 3.0.168 |
@@ -317,6 +323,7 @@
 | `@layerzerolabs/oapp-evm` | 0.4.1 |
 | `@layerzerolabs/oft-evm` | 4.0.1 |
 | `@layerzerolabs/oft-v2-solana-sdk` | 3.0.168 |
+| `@layerzerolabs/solidity-examples` | 1.1.0 |
 | `@layerzerolabs/tron-utilities` | 3.0.168 |
 | `@laynezh/vite-plugin-lib-assets` | latest |
 | `layout` | 2.2.0 |
@@ -387,6 +394,7 @@
 | `ldap-server-mock` | 6.0.1 |
 | `ldapauth-fork` | latest |
 | `ldapjs` | 3.0.7 |
+| `ldapjs-promise` | 4.0.0 |
 | `@ldapjs/asn1` | 2.0.0 |
 | `@ldapjs/attribute` | 1.0.0 |
 | `@ldapjs/change` | 1.0.0 |
@@ -429,6 +437,7 @@
 | `leaflet.locatecontrol` | 0.90.0 |
 | `leaflet.markercluster` | latest |
 | `leaflet.markercluster.layersupport` | 2.0.1 |
+| `leaflet.vectorgrid` | 1.3.0 |
 | `@leaflink/snitch` | 2.0.2 |
 | `@leaflink/stash` | latest |
 | `@leafygreen-ui/a11y` | 3.0.5 |
@@ -516,6 +525,7 @@
 | `@leanup/stack-vue` | 1.3.54 |
 | `leasot` | 14.4.0 |
 | `@leather.io/models` | 0.56.0 |
+| `@leavittsoftware/lg-core-typescript` | 6.97.0 |
 | `leb` | 1.0.0 |
 | `lebab` | 3.2.9 |
 | `leche` | 2.3.0 |
@@ -576,6 +586,7 @@
 | `@leeoniya/ufuzzy` | 1.0.19 |
 | `leetcode-query` | 2.0.1 |
 | `left-pad` | latest |
+| `@left4code/tw-starter` | 5.0.3 |
 | `lefthook-openbsd-arm64` | latest |
 | `leftpad` | 0.0.1 |
 | `legacy-encoding` | 3.0.0 |
@@ -592,6 +603,8 @@
 | `@leichtgewicht/ip-codec` | latest |
 | `@leichtgewicht/readable-stream` | 3.6.1 |
 | `lemmy-js-client` | 1.0.16 |
+| `lemonadejs` | 5.3.6 |
+| `@lemonadejs/modal` | 5.8.3 |
 | `@lemonadejs/tabs` | 5.8.0 |
 | `lemons` | 1.6.0 |
 | `@lemonsqueezy/lemonsqueezy.js` | latest |
@@ -836,6 +849,7 @@
 | `@liaoliaots/nestjs-redis` | latest |
 | `@liaoliaots/nestjs-redis-health` | 9.0.4 |
 | `@liara/cli` | 9.7.0 |
+| `lib` | 5.1.0 |
 | `lib-esm` | 0.4.2 |
 | `lib-font` | 3.0.1 |
 | `lib-r-math.js` | 3.0.2 |
@@ -847,6 +861,7 @@
 | `libflacjs` | 5.6.0 |
 | `libheif-js` | 1.19.8 |
 | `libhoney` | latest |
+| `@libj/http` | 0.13.12 |
 | `@libj/http-meta` | 0.4.7 |
 | `@libj/logger` | 0.4.24 |
 | `@libj/make-uri` | 1.3.12 |
@@ -1011,8 +1026,10 @@
 | `liferay-npm-bundler-plugin-resolve-linked-dependencies` | 2.32.2 |
 | `liferay-npm-bundler-plugin-tweak-sourcemaps` | 2.32.2 |
 | `liferay-theme-tasks` | 11.5.6 |
+| `@liff/activity` | 2.31.0 |
 | `@liff/add-to-home-screen` | 2.29.1 |
 | `@liff/analytics` | 2.29.1 |
+| `@liff/calendar` | 2.31.0 |
 | `@liff/close-window` | 2.29.1 |
 | `@liff/consts` | 2.29.1 |
 | `@liff/core` | latest |
@@ -1050,6 +1067,7 @@
 | `@liff/types` | 2.29.1 |
 | `@liff/use` | 2.29.1 |
 | `@liff/util` | 2.29.1 |
+| `@liff/verify-id-token` | 2.31.2 |
 | `@liff/window-postmessage` | latest |
 | `@lifi/sdk` | latest |
 | `@lifi/types` | 17.85.0 |
@@ -1133,6 +1151,7 @@
 | `line-awesome` | 1.3.0 |
 | `line-buffer` | 0.1.4 |
 | `line-by-line` | latest |
+| `line-clamp` | 1.0.0 |
 | `line-column` | 1.0.2 |
 | `line-column-path` | 4.0.0 |
 | `line-counter` | 1.1.0 |
@@ -1253,6 +1272,7 @@
 | `@lion/core` | 0.24.0 |
 | `@lion/fieldset` | 0.22.1 |
 | `@lion/localize` | 0.26.0 |
+| `@lion/ui` | 0.27.0 |
 | `@lionweb/core` | 0.10.2 |
 | `@lionweb/utilities` | 0.10.2 |
 | `liqe` | 3.8.7 |
@@ -1424,6 +1444,7 @@
 | `@lk77/vue3-color` | 3.0.6 |
 | `@llama-flow/core` | 0.4.4 |
 | `llama-stack-client` | 0.7.3 |
+| `llama-tokenizer-js` | 1.2.2 |
 | `llama3-tokenizer-js` | 1.2.0 |
 | `llamaindex` | latest |
 | `@llamaindex/anthropic` | 0.3.27 |
@@ -1435,13 +1456,17 @@
 | `@llamaindex/core` | 0.6.23 |
 | `@llamaindex/deepinfra` | 0.0.79 |
 | `@llamaindex/env` | 0.1.31 |
+| `@llamaindex/google` | 0.4.1 |
+| `@llamaindex/groq` | 0.0.95 |
 | `@llamaindex/llama-deploy` | 0.0.2 |
 | `@llamaindex/mistral` | 0.1.23 |
 | `@llamaindex/mixedbread` | 0.0.37 |
 | `@llamaindex/node-parser` | latest |
+| `@llamaindex/ollama` | 0.1.24 |
 | `@llamaindex/openai` | latest |
 | `@llamaindex/pdf-viewer` | 1.3.0 |
 | `@llamaindex/pinecone` | 0.1.23 |
+| `@llamaindex/qdrant` | 0.1.33 |
 | `@llamaindex/readers` | 3.1.22 |
 | `@llamaindex/replicate` | 0.0.65 |
 | `@llamaindex/vllm` | 0.0.65 |
@@ -1514,8 +1539,10 @@
 | `@loaders.gl/loader-utils` | 4.4.3 |
 | `@loaders.gl/math` | 4.4.3 |
 | `@loaders.gl/mvt` | 4.4.3 |
+| `@loaders.gl/obj` | 4.5.2 |
 | `@loaders.gl/pmtiles` | 4.5.5 |
 | `@loaders.gl/schema` | 4.4.3 |
+| `@loaders.gl/schema-utils` | 4.5.4 |
 | `@loaders.gl/shapefile` | 4.4.3 |
 | `@loaders.gl/tables` | 5.0.5 |
 | `@loaders.gl/terrain` | 4.4.3 |
@@ -1545,6 +1572,7 @@
 | `@lobehub/fluent-emoji` | 4.1.0 |
 | `@lobehub/i18n-cli` | 1.27.0 |
 | `@lobehub/icons` | 5.14.0 |
+| `@lobehub/icons-static-svg` | 1.107.0 |
 | `@lobehub/market-sdk` | 0.39.2 |
 | `@lobehub/market-types` | 1.17.1 |
 | `@lobehub/seo-cli` | 1.7.0 |
@@ -1598,6 +1626,7 @@
 | `@locator/runtime` | latest |
 | `@locator/shared` | latest |
 | `locize-cli` | 12.4.0 |
+| `locize-editor` | 3.1.1 |
 | `locize-lastused` | 5.0.0 |
 | `locize-xcstrings` | 2.0.0 |
 | `lock` | 1.1.0 |
@@ -1925,6 +1954,7 @@
 | `lodash.toarray` | 4.4.0 |
 | `lodash.tofinite` | 4.12.1 |
 | `lodash.tointeger` | 4.0.4 |
+| `lodash.tolower` | 4.1.2 |
 | `lodash.tonumber` | 4.18.0 |
 | `lodash.topairs` | 4.3.0 |
 | `lodash.topath` | latest |
@@ -2141,6 +2171,7 @@
 | `lookup-dns-cache` | 2.1.0 |
 | `lookup-path` | 0.3.1 |
 | `@loomhq/loom-embed` | 1.7.0 |
+| `loong-component` | 0.11.41 |
 | `loop` | 3.3.6 |
 | `loopback` | latest |
 | `loopback-boot` | 3.3.1 |
@@ -2148,6 +2179,7 @@
 | `loopback-component-passport` | 3.12.0 |
 | `loopback-component-storage` | 3.7.0 |
 | `loopback-connector` | latest |
+| `loopback-connector-composer` | 0.20.9 |
 | `loopback-connector-kv-redis` | 4.0.0 |
 | `loopback-connector-mongodb` | 8.0.1 |
 | `loopback-connector-postgresql` | 9.0.4 |
@@ -2184,6 +2216,7 @@
 | `@loopback/rest` | latest |
 | `@loopback/rest-explorer` | 8.0.14 |
 | `@loopback/security` | 0.12.16 |
+| `@loopback/sequelize` | 0.9.1 |
 | `@loopback/service-proxy` | latest |
 | `@loopback/testlab` | latest |
 | `loopback4-authentication` | 14.0.1 |
@@ -2207,12 +2240,14 @@
 | `loro-crdt` | 1.17.1 |
 | `lossless-json` | latest |
 | `lost` | 9.0.2 |
+| `@lottie-animation-community/lottie-types` | 1.3.0 |
 | `lottie-api` | 1.0.3 |
 | `lottie-colorify` | 0.8.0 |
 | `lottie-light-react` | 2.4.0 |
 | `lottie-react` | latest |
 | `lottie-react-web` | 2.2.2 |
 | `lottie-web` | latest |
+| `lottie-web-light` | 1.1.0 |
 | `lottie-web-vue` | latest |
 | `@lottiefiles/dotlottie-react` | latest |
 | `@lottiefiles/dotlottie-vue` | 0.11.20 |
@@ -2222,6 +2257,7 @@
 | `loupe` | latest |
 | `lout` | 11.2.3 |
 | `lovable-tagger` | latest |
+| `@lowcodeunit/lcu-map-demo` | 1.18.754 |
 | `lowdb` | latest |
 | `@lowdefy/helpers` | 7.2.0 |
 | `@lowdefy/node-utils` | 7.4.0 |
@@ -2311,6 +2347,7 @@
 | `@lucide/vue` | 1.47.0 |
 | `@luckycatfactory/esbuild-graphql-loader` | latest |
 | `luckyexcel` | 1.0.1 |
+| `@lugia/lugia-web` | 1.2.41 |
 | `luhn` | 2.4.1 |
 | `luhn-generator` | 0.6.0 |
 | `luhn-js` | 1.1.2 |
@@ -2321,10 +2358,12 @@
 | `@lukeed/uuid` | 2.0.1 |
 | `@lukemorales/query-key-factory` | 1.3.4 |
 | `lum_lokijs` | 1.5.11 |
+| `@luma.gl/addons` | 7.3.2 |
 | `@luma.gl/constants` | latest |
 | `@luma.gl/core` | latest |
 | `@luma.gl/engine` | latest |
 | `@luma.gl/gltf` | 9.3.6 |
+| `@luma.gl/gpgpu` | 9.4.1 |
 | `@luma.gl/shadertools` | latest |
 | `@luma.gl/webgl` | latest |
 | `@luma.gl/webgl-state-tracker` | 7.3.2 |
@@ -2366,6 +2405,7 @@
 | `@luvio/graphql-parser` | 0.161.2 |
 | `@luvio/onestore-graphql-parser` | 5.66.0 |
 | `@luxass/eslint-config` | 7.4.2 |
+| `@luxass/strip-json-comments` | 2.0.2 |
 | `luxon` | 3.7.2 |
 | `luxon-angular` | 6.0.0 |
 | `luxon-business-days` | latest |
@@ -2378,6 +2418,7 @@
 | `@lvce-editor/extension-host` | 0.24.6 |
 | `@lvce-editor/extension-host-helper-process` | 0.107.4 |
 | `@lvce-editor/verror` | 1.7.0 |
+| `@lvchengbin/escape` | 0.0.3 |
 | `lvovich` | 2.1.0 |
 | `lwc` | latest |
 | `lwc-webpack-plugin` | 3.1.0 |
@@ -2469,10 +2510,19 @@
 | `lynx` | 0.2.0 |
 | `@lynx-dev/react-rsbuild-plugin-canary` | 0.9.0 |
 | `@lynx-dev/web-constants-canary` | 0.6.2 |
+| `@lynx-example/animation` | 0.7.1 |
+| `@lynx-example/image` | 0.7.0 |
+| `@lynx-example/layout` | 0.7.2 |
+| `@lynx-example/lazy-bundle` | 0.7.0 |
+| `@lynx-example/list` | 0.7.2 |
+| `@lynx-example/scroll-view` | 0.7.1 |
+| `@lynx-example/text` | 0.7.1 |
+| `@lynx-example/view` | 0.7.0 |
 | `lynx-intlayer` | 9.7.0 |
 | `@lynx-js/chunk-loading-webpack-plugin` | 0.4.3 |
 | `@lynx-js/css-extract-webpack-plugin` | 0.11.1 |
 | `@lynx-js/css-serializer` | 0.1.9 |
+| `@lynx-js/react-alias-rsbuild-plugin` | 0.22.4 |
 | `@lynx-js/react-refresh-webpack-plugin` | 0.4.6 |
 | `@lynx-js/react-webpack-plugin` | 0.15.0 |
 | `@lynx-js/runtime-wrapper-webpack-plugin` | 0.2.4 |

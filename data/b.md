@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3172 个）
+# 字母 B 开头的兼容包（3229 个）
 
 > [← 返回首页](../README.md)
 
@@ -200,6 +200,7 @@
 | `babel-plugin-minify-replace` | 0.5.0 |
 | `babel-plugin-minify-simplify` | 0.5.1 |
 | `babel-plugin-minify-type-constructors` | 0.4.3 |
+| `babel-plugin-mjsx` | 4.1.1 |
 | `babel-plugin-mobx-deep-action` | 1.6.1 |
 | `babel-plugin-mockable-imports` | 2.0.1 |
 | `babel-plugin-module-alias` | 1.6.0 |
@@ -346,6 +347,7 @@
 | `babel-plugin-transform-es2015-template-literals` | latest |
 | `babel-plugin-transform-es2015-typeof-symbol` | latest |
 | `babel-plugin-transform-es2015-unicode-regex` | latest |
+| `babel-plugin-transform-es2017-object-entries` | 0.0.5 |
 | `babel-plugin-transform-es3-member-expression-literals` | 6.22.0 |
 | `babel-plugin-transform-es3-property-literals` | 6.22.0 |
 | `babel-plugin-transform-es5-property-mutators` | 6.24.1 |
@@ -357,6 +359,7 @@
 | `babel-plugin-transform-for-of-as-array` | 1.1.1 |
 | `babel-plugin-transform-format-message` | 6.2.4 |
 | `babel-plugin-transform-function-bind` | latest |
+| `babel-plugin-transform-glob-import` | 1.0.1 |
 | `babel-plugin-transform-global-system-wrapper` | 0.3.4 |
 | `babel-plugin-transform-hook-names` | 1.0.2 |
 | `babel-plugin-transform-html-import-to-string` | 2.0.0 |
@@ -406,6 +409,7 @@
 | `babel-plugin-transform-remove-strict-mode` | 0.0.2 |
 | `babel-plugin-transform-remove-undefined` | 0.5.0 |
 | `babel-plugin-transform-rename-import` | latest |
+| `babel-plugin-transform-rename-properties` | 0.1.0 |
 | `babel-plugin-transform-replace-expressions` | 0.2.0 |
 | `babel-plugin-transform-replace-object-assign` | 2.0.0 |
 | `babel-plugin-transform-require-context` | latest |
@@ -476,6 +480,7 @@
 | `babel-preset-kyt-core` | 2.0.1 |
 | `babel-preset-kyt-react` | 1.3.20 |
 | `babel-preset-latest` | 6.24.1 |
+| `babel-preset-latest-node` | 5.5.1 |
 | `babel-preset-medusa-package` | 1.1.19 |
 | `babel-preset-meteor` | 8.0.3 |
 | `babel-preset-minify` | 0.5.2 |
@@ -504,6 +509,7 @@
 | `babel-preset-stage-2` | latest |
 | `babel-preset-stage-3` | latest |
 | `babel-preset-sui` | 3.55.0 |
+| `babel-preset-taro` | 4.3.3 |
 | `babel-preset-transform-ui5` | 7.8.1 |
 | `babel-preset-typescript` | 7.0.0-alpha.19 |
 | `babel-preset-typescript-vue` | latest |
@@ -746,9 +752,11 @@
 | `babylonjs-materials` | 9.38.1 |
 | `babylonjs-serializers` | 9.38.1 |
 | `@babylonjs/core` | latest |
+| `@babylonjs/havok` | 1.3.14 |
 | `@babylonjs/inspector` | 9.16.2 |
 | `@babylonjs/loaders` | latest |
 | `@babylonjs/materials` | latest |
+| `@babylonjs/post-processes` | 9.32.1 |
 | `@babylonjs/procedural-textures` | 9.39.0 |
 | `@babylonjs/serializers` | 9.16.2 |
 | `@babylonlabs-io/babylon-proto-ts` | 1.22.1 |
@@ -774,6 +782,7 @@
 | `backbone.radio` | 2.0.0 |
 | `backbone.stickit` | 0.9.2 |
 | `backbone.subroute` | 0.4.6 |
+| `backbone.syphon` | 0.8.0 |
 | `backbone.wreqr` | latest |
 | `backburner.js` | 2.8.0 |
 | `backendless` | 8.0.0 |
@@ -803,6 +812,7 @@
 | `@backstage-community/plugin-announcements-backend` | 0.30.0 |
 | `@backstage-community/plugin-announcements-common` | 0.25.0 |
 | `@backstage-community/plugin-announcements-node` | 0.23.0 |
+| `@backstage-community/plugin-azure-devops` | 0.37.0 |
 | `@backstage-community/plugin-azure-devops-backend` | 0.33.1 |
 | `@backstage-community/plugin-azure-devops-common` | 0.27.0 |
 | `@backstage-community/plugin-badges-backend` | 0.30.0 |
@@ -810,6 +820,7 @@
 | `@backstage-community/plugin-cost-insights-common` | 0.17.0 |
 | `@backstage-community/plugin-entity-feedback-backend` | 0.26.0 |
 | `@backstage-community/plugin-entity-feedback-common` | 0.22.0 |
+| `@backstage-community/plugin-entity-validation` | 0.25.0 |
 | `@backstage-community/plugin-explore-backend` | 0.16.0 |
 | `@backstage-community/plugin-explore-common` | 0.13.0 |
 | `@backstage-community/plugin-explore-node` | 0.15.0 |
@@ -855,6 +866,7 @@
 | `@backstage/catalog-client` | 1.16.0 |
 | `@backstage/catalog-model` | 1.9.0 |
 | `@backstage/cli-common` | 0.3.0 |
+| `@backstage/cli-defaults` | 0.1.7 |
 | `@backstage/cli-module-actions` | 0.1.3 |
 | `@backstage/cli-module-auth` | 0.1.4 |
 | `@backstage/cli-module-build` | 0.1.8 |
@@ -892,6 +904,7 @@
 | `@backstage/integration-react` | latest |
 | `@backstage/module-federation-common` | 0.1.5 |
 | `@backstage/plugin-adr-backend` | 0.4.15 |
+| `@backstage/plugin-airbrake` | 0.3.35 |
 | `@backstage/plugin-analytics-module-ga` | 0.2.5 |
 | `@backstage/plugin-analytics-module-ga4` | 0.2.5 |
 | `@backstage/plugin-api-docs` | latest |
@@ -955,6 +968,7 @@
 | `@backstage/plugin-events-backend-module-gitlab` | 0.3.17 |
 | `@backstage/plugin-events-backend-test-utils` | 0.1.61 |
 | `@backstage/plugin-events-node` | 0.4.23 |
+| `@backstage/plugin-gcp-projects` | 0.3.51 |
 | `@backstage/plugin-github-actions` | 0.6.16 |
 | `@backstage/plugin-github-pull-requests-board` | 0.2.1 |
 | `@backstage/plugin-home` | latest |
@@ -1215,6 +1229,7 @@
 | `@bartholomej/ngx-translate-extract` | 8.0.2 |
 | `@barusu/template-ts-package` | 0.0.47 |
 | `barycentric` | latest |
+| `@basalt/twig-renderer` | 3.2.12 |
 | `base` | latest |
 | `base-58` | 0.0.1 |
 | `base-64` | latest |
@@ -1299,6 +1314,7 @@
 | `@baselime/react-rum` | 0.3.1 |
 | `@baselime/trpc-opentelemetry-middleware` | 0.1.2 |
 | `baseline-browser-mapping` | latest |
+| `@baseline-ui/core` | 3.12.0 |
 | `@baseline-ui/css` | 3.4.0 |
 | `@baseline-ui/icons` | 3.5.0 |
 | `@baseline-ui/tokens` | 3.5.0 |
@@ -1324,6 +1340,7 @@
 | `basicauth-middleware` | 3.1.1 |
 | `basicprimitivesreact` | 6.6.1 |
 | `basicscroll` | 3.0.4 |
+| `basil.js` | 0.4.11 |
 | `@basis-theory/basis-theory-js` | 4.30.2 |
 | `@basis-theory/basis-theory-react` | 1.32.5 |
 | `@basis-theory/basis-theory-reactor-formulas-sdk-js` | 1.5.3 |
@@ -1364,6 +1381,7 @@
 | `bats-support` | 0.3.0 |
 | `@bavard/agent-config` | 0.1.61 |
 | `@bazel/concatjs` | 5.8.1 |
+| `@bazel/esbuild` | 5.8.1 |
 | `@bazel/hide-bazel-files` | 1.7.0 |
 | `@bazel/jasmine` | 5.8.1 |
 | `@bazel/runfiles` | 6.5.0 |
@@ -1395,6 +1413,7 @@
 | `bc-css-flags` | 3.0.0 |
 | `bcac-carbon-lib` | 0.3.81 |
 | `bcbp` | 6.0.2 |
+| `@bcc-code/icons-vue` | 1.5.4 |
 | `bcfg` | 0.2.2 |
 | `@bcgov/bc-sans` | 2.1.2 |
 | `bchaddrjs` | 0.5.2 |
@@ -1421,8 +1440,10 @@
 | `bddgen` | 1.0.5 |
 | `@bdelab/jscat` | 5.3.2 |
 | `@bdellegrazie/playwright-sonar-reporter` | 0.5.2 |
+| `be-navigation` | 6.5.2 |
 | `beachball` | latest |
 | `@beam-australia/react-env` | latest |
+| `beam-wasm-client-masternet` | 7.3.13648 |
 | `beasties` | latest |
 | `@beatchainmusic/core` | 1.1.15-429 |
 | `beautiful-error` | 2.2.0 |
@@ -1437,6 +1458,8 @@
 | `@becklyn/typescript-error-formatter` | 1.0.4 |
 | `@bedrock-layout/use-forwarded-ref` | latest |
 | `@bedrock-layout/use-stateful-ref` | 2.0.17 |
+| `bee-animate` | 1.0.0 |
+| `bee-button` | 2.0.20 |
 | `bee-checkbox` | 2.0.11 |
 | `bee-datepicker` | 2.3.12-nc.7 |
 | `bee-dnd` | 2.0.2 |
@@ -1445,13 +1468,16 @@
 | `bee-form-control` | 2.0.28 |
 | `bee-icon` | 1.0.15 |
 | `bee-input-group` | 2.0.4 |
+| `bee-input-number` | 2.2.47 |
 | `bee-label` | 1.0.1 |
 | `bee-layout` | 1.2.8 |
 | `bee-loading` | 3.0.1 |
 | `bee-locale` | 1.0.6 |
 | `bee-menus` | 2.0.14 |
 | `bee-message` | 2.1.7 |
+| `bee-modal` | 2.2.17 |
 | `bee-notification` | 2.0.5 |
+| `bee-panel` | 2.0.2 |
 | `bee-progress-bar` | 2.0.2 |
 | `bee-queue` | latest |
 | `bee-radio` | 2.1.6 |
@@ -1459,11 +1485,13 @@
 | `bee-tooltip` | 2.2.3 |
 | `bee-transition` | 0.2.5 |
 | `beedle` | 0.8.1 |
+| `beefy` | 2.1.8 |
 | `@beehiiv/sdk` | 0.1.9 |
 | `@beeman/repokit` | 0.0.0-canary-20250717040047 |
 | `@beemo/cli` | 2.0.6 |
 | `@beemo/config-constants` | 2.2.0 |
 | `@beemo/core` | 2.1.4 |
+| `@beemo/dependency-graph` | 1.1.1 |
 | `@beemo/driver-babel` | 2.0.6 |
 | `@beemo/driver-eslint` | 2.0.5 |
 | `@beemo/driver-jest` | 2.0.5 |
@@ -1504,6 +1532,7 @@
 | `belter` | 1.0.190 |
 | `bem-cn` | 3.0.1 |
 | `bem-cn-lite` | 4.1.0 |
+| `bem-naming` | 1.0.1 |
 | `@bem-react/classname` | 1.8.0 |
 | `@bem-react/classnames` | 1.5.0 |
 | `bem-ts` | 0.15.2 |
@@ -1600,8 +1629,10 @@
 | `better-typescript-lib` | 2.12.0 |
 | `@better-typescript-lib/decorators` | 2.12.0 |
 | `@better-typescript-lib/dom` | 2.12.0 |
+| `@better-typescript-lib/es2015` | 2.12.0 |
 | `@better-typescript-lib/es2016` | 2.12.0 |
 | `@better-typescript-lib/es2017` | 2.12.0 |
+| `@better-typescript-lib/es2018` | 2.12.0 |
 | `@better-typescript-lib/es2019` | 2.12.0 |
 | `@better-typescript-lib/es2020` | 2.12.0 |
 | `@better-typescript-lib/es2021` | 2.12.0 |
@@ -1675,9 +1706,11 @@
 | `@bigbinary/neetoui` | 8.13.3 |
 | `bigbuffer` | 0.0.5 |
 | `@bigcommerce/big-design-icons` | 3.0.0 |
+| `@bigcommerce/bigpay-client` | 5.31.0 |
 | `@bigcommerce/citadel` | 2.16.1 |
 | `@bigcommerce/data-store` | 1.0.3 |
 | `@bigcommerce/eslint-plugin` | 1.4.1 |
+| `@bigcommerce/form-poster` | 1.5.3 |
 | `@bigcommerce/handlebars-v4` | 4.8.1 |
 | `@bigcommerce/memoize` | 1.0.2 |
 | `@bigcommerce/request-sender` | 1.3.0 |
@@ -1732,6 +1765,7 @@
 | `bin-version-check-cli` | 4.0.0 |
 | `binance` | 3.6.11 |
 | `binance-api-node` | 0.13.10 |
+| `@binance-chain/javascript-sdk` | 4.2.2 |
 | `@binance/common` | 2.5.8 |
 | `@binance/connector` | 3.6.1 |
 | `@binance/w3w-core` | 1.1.10 |
@@ -1791,6 +1825,7 @@
 | `@biomejs/js-api` | 6.0.0 |
 | `@biomejs/wasm-bundler` | 2.6.10 |
 | `@biomejs/wasm-web` | 2.5.1 |
+| `biomsa` | 0.3.3 |
 | `bip-schnorr` | latest |
 | `bip174` | latest |
 | `bip174-liquid` | 1.0.3 |
@@ -1812,6 +1847,7 @@
 | `@birdeye-so/tokenlist` | 1.0.3235 |
 | `@birdeye-so/tokenswap` | 1.0.40527 |
 | `@birdie-so/snippet` | 1.1.10 |
+| `birdpaper-icon` | 1.0.0 |
 | `birecord` | latest |
 | `birnam` | 1.0.0 |
 | `birpc` | latest |
@@ -1829,6 +1865,7 @@
 | `bitcoin-address-validation` | 3.0.0 |
 | `@bitcoin-js/tiny-secp256k1-asmjs` | 2.2.4 |
 | `bitcoin-ops` | 1.4.1 |
+| `bitcoincom-link` | 0.4.0 |
 | `@bitcoinerlab/descriptors` | 3.2.0 |
 | `@bitcoinerlab/miniscript` | 2.0.0 |
 | `@bitcoinerlab/secp256k1` | 1.2.0 |
@@ -1844,6 +1881,7 @@
 | `bitecs` | 0.4.0 |
 | `bitfield` | 5.0.1 |
 | `bitfield-rle` | 2.2.1 |
+| `@bitget-wallet/web3-sdk` | 0.0.8 |
 | `bitgo` | 54.2.3 |
 | `@bitgo-beta/abstract-cosmos` | latest |
 | `@bitgo-beta/abstract-eth` | latest |
@@ -1901,6 +1939,7 @@
 | `@bitgo-beta/sdk-coin-injective` | latest |
 | `@bitgo-beta/sdk-coin-iota` | latest |
 | `@bitgo-beta/sdk-coin-islm` | latest |
+| `@bitgo-beta/sdk-coin-lnbtc` | 1.0.0 |
 | `@bitgo-beta/sdk-coin-ltc` | 1.1.0 |
 | `@bitgo-beta/sdk-coin-mantra` | 1.0.0 |
 | `@bitgo-beta/sdk-coin-mon` | latest |
@@ -2019,6 +2058,7 @@
 | `@bitgo/sdk-core` | 38.4.0 |
 | `@bitgo/sdk-hmac` | 1.10.1 |
 | `@bitgo/secp256k1` | 1.11.1 |
+| `@bitgo/sjcl` | 1.1.0 |
 | `@bitgo/statics` | 58.57.0 |
 | `@bitgo/unspents` | 0.51.10 |
 | `@bitgo/utxo-lib` | 11.24.0 |
@@ -2056,6 +2096,7 @@
 | `black-hole-stream` | latest |
 | `@blackbaud/skyux-design-tokens` | 7.4.0 |
 | `@blackbaud/skyux-logger` | 1.2.2 |
+| `@blackflux/eslint-plugin-rules` | 4.0.1 |
 | `@blackflux/robo-config-plugin` | 10.0.8 |
 | `@blackglory/prelude` | 0.5.1 |
 | `blacklist` | 1.1.4 |
@@ -2076,8 +2117,10 @@
 | `blankie` | 5.0.0 |
 | `@blaxel/core` | 0.3.29 |
 | `@blaze-react/button` | 0.8.0-alpha.112 |
+| `blaze-slider` | 1.9.3 |
 | `@blazediff/core` | 1.9.3 |
 | `@blazediff/types` | 1.4.1 |
+| `@blazity/nest-file-fastify` | 1.0.0 |
 | `ble-host` | 1.0.3 |
 | `blech32` | 1.1.2 |
 | `blend-promise-utils` | 1.29.2 |
@@ -2140,6 +2183,7 @@
 | `@blockly/theme-dark` | 13.1.0 |
 | `@blockly/theme-highcontrast` | 13.5.0 |
 | `@blockly/theme-tritanopia` | 13.5.1 |
+| `blockmap` | 4.0.3 |
 | `@blocknote/code-block` | 0.57.0 |
 | `@blocknote/core` | latest |
 | `@blocknote/mantine` | 0.52.1 |
@@ -2160,6 +2204,7 @@
 | `@blocto/sdk` | 0.10.4 |
 | `bloodhound-js` | 1.2.3 |
 | `bloodline` | 1.0.1 |
+| `bloody-offset` | 0.0.0 |
 | `bloom-filter` | 0.2.0 |
 | `bloom-filters` | 3.0.4 |
 | `@bloomberg/record-tuple-polyfill` | 0.0.4 |
@@ -2183,6 +2228,7 @@
 | `bluebird-global` | 1.0.1 |
 | `bluebird-lst` | latest |
 | `bluebird-retry` | 0.11.0 |
+| `@bluefin-exchange/bluefin7k-aggregator-sdk` | 7.7.0 |
 | `@bluehalo/ngx-leaflet` | latest |
 | `@bluehalo/ngx-leaflet-draw` | 22.0.0 |
 | `@bluehalo/ngx-leaflet-markercluster` | 22.0.0 |
@@ -2324,7 +2370,9 @@
 | `bootstrap-input-spinner` | 5.1.4 |
 | `bootstrap-less` | latest |
 | `bootstrap-less-port` | 2.5.1 |
+| `bootstrap-loader` | 4.0.5 |
 | `bootstrap-maxlength` | 2.0.0 |
+| `bootstrap-mireco` | 4.1.0 |
 | `bootstrap-notify` | latest |
 | `bootstrap-react-treetable` | 2.0.2 |
 | `bootstrap-rtl` | 3.3.4 |
@@ -2348,11 +2396,13 @@
 | `@bootstrap-vue-next/nuxt` | 1.0.0 |
 | `bootstrap-webpack` | 0.0.6 |
 | `bootstrap.native` | latest |
+| `bootstrap3-dialog` | 1.35.4 |
 | `bootstrap3-sass` | 3.4.4 |
 | `bootstrap4-duallistbox` | 4.0.2 |
 | `bootswatch` | 5.3.8 |
 | `bops` | latest |
 | `borc` | 3.0.0 |
+| `@borderless/ts-scripts` | 0.15.0 |
 | `@borewit/text-codec` | latest |
 | `boring` | 1.1.1 |
 | `boring-avatars` | latest |
@@ -2399,6 +2449,7 @@
 | `bottom-sheet-vue3` | 2.0.5 |
 | `@bottom-tabs/react-navigation` | 1.4.0 |
 | `bounce` | 1.2.3 |
+| `bouncy` | 3.2.2 |
 | `bound-points` | 1.0.0 |
 | `boundary` | 2.0.0 |
 | `boundary-cells` | latest |
@@ -2480,6 +2531,7 @@
 | `bpmnlint-plugin-camunda` | 0.6.1 |
 | `bpmnlint-plugin-camunda-compat` | 2.63.2 |
 | `bpmnlint-utils` | 1.1.1 |
+| `@bpnetguy/webpack-inject-plugin` | 2.0.4 |
 | `@bprogress/core` | latest |
 | `@bprogress/next` | 3.2.12 |
 | `@bprogress/react` | 1.2.7 |
@@ -2522,6 +2574,7 @@
 | `branch-sdk` | 2.87.1 |
 | `brandi` | 5.1.0 |
 | `brandi-react` | 5.1.0 |
+| `@brandless/tsutility` | 0.1.11141 |
 | `@brandonblack/musig` | 0.0.1-alpha.1 |
 | `@brandondunc/typescript-rest` | 3.0.7 |
 | `@brandontom/prettier` | 2.0.2 |
@@ -2529,6 +2582,7 @@
 | `@braneframe/plugin-github` | 0.6.7 |
 | `@braneframe/plugin-graph` | 0.6.7 |
 | `@braneframe/plugin-grid` | 0.6.7 |
+| `@braneframe/plugin-kanban` | 0.6.7 |
 | `@braneframe/plugin-markdown` | 0.6.7 |
 | `@braneframe/plugin-navtree` | 0.6.7 |
 | `@braneframe/plugin-observability` | 0.6.7 |
@@ -2758,6 +2812,7 @@
 | `browserify-rsa` | 4.1.1 |
 | `browserify-shim` | latest |
 | `browserify-sign` | 4.2.6 |
+| `browserify-transform-machinepack` | 1.0.4 |
 | `browserify-versionify` | 1.0.6 |
 | `browserify-wrap` | 1.0.2 |
 | `browserify-zlib` | latest |
@@ -2776,6 +2831,7 @@
 | `browserslist-config-seek` | 3.4.1 |
 | `browserslist-config-single-spa` | 1.0.1 |
 | `browserslist-config-wikimedia` | 0.7.0 |
+| `browserslist-ga` | 0.0.13 |
 | `browserslist-ga-export` | 5.0.0 |
 | `browserslist-generator` | 3.0.0 |
 | `browserslist-lint` | 0.4.0 |
@@ -3056,6 +3112,7 @@
 | `bun-bagel` | 1.2.0 |
 | `bun-git-hooks` | 0.3.2 |
 | `bun-match-svg` | 0.0.15 |
+| `bun-only` | 0.0.1 |
 | `bun-types` | 1.3.14 |
 | `bunchee` | 6.12.0 |
 | `@bunchtogether/vite-plugin-flow` | 1.0.2 |

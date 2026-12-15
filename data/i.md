@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2069 个）
+# 字母 I 开头的兼容包（2098 个）
 
 > [← 返回首页](../README.md)
 
@@ -7,6 +7,7 @@
 | `i` | 0.3.7 |
 | `i18n` | 0.15.3 |
 | `i18n-2` | latest |
+| `@i18n-agent/mcp-client` | 1.16.3 |
 | `i18n-auto-translation` | 2.2.3 |
 | `i18n-calypso` | 8.1.0 |
 | `i18n-iso-countries` | 7.14.0 |
@@ -95,6 +96,7 @@
 | `ibm-cos-sdk` | 1.15.1 |
 | `ibm-openapi-validator` | latest |
 | `ibm-vpc` | 0.33.0 |
+| `ibm-watson` | 12.2.0 |
 | `@ibm/plex` | 6.4.1 |
 | `@ibm/plex-mono` | 2.5.0 |
 | `@ibm/plex-sans` | 1.1.0 |
@@ -137,6 +139,7 @@
 | `icon-chrome` | 0.0.1 |
 | `icon-firefox` | 0.0.1 |
 | `icon-font-generator` | 2.1.11 |
+| `icon-ie` | 0.0.1 |
 | `icon-ios` | 0.0.1 |
 | `icon-linux` | 0.0.1 |
 | `icon-opera` | 0.0.1 |
@@ -385,6 +388,7 @@
 | `image-conversion` | 2.1.1 |
 | `image-data-uri` | latest |
 | `image-decode` | 1.2.2 |
+| `image-diff` | 2.0.0 |
 | `image-dimensions` | 2.5.1 |
 | `image-equal` | 4.3.1 |
 | `image-extensions` | latest |
@@ -464,6 +468,7 @@
 | `immupdate` | 1.3.1 |
 | `immutability-helper` | 3.1.1 |
 | `immutable` | latest |
+| `immutable-assign` | 2.1.5 |
 | `immutable-class` | 0.11.4 |
 | `immutable-devtools` | latest |
 | `immutable-ics` | 0.4.0 |
@@ -538,6 +543,7 @@
 | `@imtbl/metrics` | 2.26.0 |
 | `@imtbl/minting-backend` | 2.25.1 |
 | `@imtbl/orderbook` | 2.24.10 |
+| `@imtbl/passport` | 2.24.9 |
 | `@imtbl/sdk` | 2.21.0 |
 | `@imtbl/toolkit` | 2.22.0 |
 | `@imtbl/wallet` | 2.24.10 |
@@ -625,6 +631,7 @@
 | `@infineon/design-system-tokens` | 7.1.0 |
 | `@infineon/infineon-design-system-react` | 41.1.1 |
 | `@infineon/infineon-design-system-stencil` | latest |
+| `@infineon/infineon-design-system-vue` | 41.0.2 |
 | `@infinex/evm-sdk` | 0.0.76 |
 | `@infinex/manifest` | 0.0.74 |
 | `infinispan` | latest |
@@ -773,12 +780,14 @@
 | `@inngest/ai` | 0.1.7 |
 | `@inngest/eslint-plugin` | 0.0.7 |
 | `@inngest/middleware-encryption` | 2.0.0 |
+| `@inngest/middleware-validation` | 0.0.5 |
 | `@inngest/realtime` | latest |
 | `@inngest/test` | latest |
 | `@inngest/workflow-kit` | 0.1.3 |
 | `@innocells/branch-naming-check` | 1.0.0 |
 | `@innovationson/cdk-iamuserwithaccesskey` | 1.2.999 |
 | `@innovorder/serverless-resize-bucket-images` | latest |
+| `inobounce` | 0.2.1 |
 | `inorder-tree-layout` | 1.0.0 |
 | `@inovex.de/elements` | 9.3.1 |
 | `@inovua/reactdatagrid-community` | 5.10.2 |
@@ -898,6 +907,7 @@
 | `@instana/serverless` | 6.11.0 |
 | `@instana/shared-metrics` | latest |
 | `instant-cli` | 1.0.67 |
+| `instant.page` | 5.2.0 |
 | `@instantdb/admin` | 1.0.66 |
 | `@instantdb/core` | 1.0.49 |
 | `@instantdb/mcp` | 1.0.67 |
@@ -918,6 +928,7 @@
 | `@instructure/browserslist-config-instui` | 11.7.10 |
 | `@instructure/canvas-high-contrast-theme` | 11.7.3 |
 | `@instructure/canvas-theme` | 11.7.3 |
+| `@instructure/command-utils` | 11.7.10 |
 | `@instructure/config-loader` | 8.39.0 |
 | `@instructure/console` | 11.7.3 |
 | `@instructure/debounce` | latest |
@@ -974,6 +985,7 @@
 | `@instructure/ui-heading` | 11.7.4 |
 | `@instructure/ui-icons-build` | 9.11.1 |
 | `@instructure/ui-img` | 11.7.3 |
+| `@instructure/ui-instructure` | 11.7.11 |
 | `@instructure/ui-link` | 11.7.3 |
 | `@instructure/ui-list` | 11.7.3 |
 | `@instructure/ui-metric` | 11.7.6 |
@@ -1023,6 +1035,7 @@
 | `@instructure/uid` | latest |
 | `insync` | latest |
 | `int` | 0.2.0 |
+| `int24` | 0.0.1 |
 | `int32-encoding` | 1.0.1 |
 | `int53` | 1.0.0 |
 | `int64-buffer` | 1.1.0 |
@@ -1032,6 +1045,7 @@
 | `@integration-app/sdk` | 1.14.1 |
 | `@integromat/proto` | 2.18.1 |
 | `intelephense` | 1.18.5 |
+| `@intelligentgrowthsolutions/eco` | 17.7.13 |
 | `@intelligentgrowthsolutions/eco-angular` | 17.7.13 |
 | `@intentui/icons` | 1.11.3 |
 | `inter` | 2.1.0 |
@@ -1230,6 +1244,7 @@
 | `@iobroker/db-states-jsonl` | 7.2.2 |
 | `@iobroker/db-states-redis` | 7.2.2 |
 | `@iobroker/dm-utils` | 3.2.2 |
+| `@iobroker/js-controller-adapter` | 7.2.5 |
 | `@iobroker/js-controller-cli` | 7.2.3 |
 | `@iobroker/js-controller-common` | 7.2.5 |
 | `@iobroker/js-controller-common-db` | 7.2.2 |
@@ -1249,9 +1264,14 @@
 | `ion-rangeslider` | 2.3.1 |
 | `ionic` | 5.4.16 |
 | `ionic-angular` | 3.9.10 |
+| `@ionic-native/app-version` | 5.36.0 |
 | `@ionic-native/core` | latest |
+| `@ionic-native/geolocation` | 5.36.0 |
+| `@ionic-native/http` | 5.36.0 |
 | `@ionic-native/in-app-browser` | 5.36.0 |
+| `@ionic-native/network` | 5.36.0 |
 | `@ionic-native/splash-screen` | 5.36.0 |
+| `ionic-plugin-deeplinks` | 1.0.24 |
 | `@ionic/angular` | 8.8.13 |
 | `@ionic/angular-server` | 8.8.15 |
 | `@ionic/angular-toolkit` | 12.3.0 |
@@ -1306,6 +1326,7 @@
 | `@iota/kerl` | 1.0.0-beta.30 |
 | `@iota/pad` | 1.0.0-beta.30 |
 | `@iota/signing` | 1.0.0-beta.30 |
+| `@iota/validators` | 1.0.0-beta.30 |
 | `@iotexproject/iotex-address-ts` | 1.0.4 |
 | `@iov/crypto` | 2.5.0 |
 | `@iov/encoding` | latest |
@@ -1405,6 +1426,7 @@
 | `@irys/query` | latest |
 | `@irys/sdk` | latest |
 | `@irys/upload` | 0.0.15 |
+| `@irys/upload-core` | 0.0.10 |
 | `@irys/web-upload` | 0.0.15 |
 | `is` | latest |
 | `is-absolute` | latest |
@@ -1725,6 +1747,7 @@
 | `is-upper-case` | latest |
 | `is-uri` | latest |
 | `is-url` | latest |
+| `is-url-http` | 2.3.13 |
 | `is-url-superb` | latest |
 | `is-urlsearchparams` | 2.0.0 |
 | `is-utf8` | latest |
@@ -1910,7 +1933,9 @@
 | `@istanbuljs/nyc-config-babel` | latest |
 | `@istanbuljs/nyc-config-typescript` | latest |
 | `@istanbuljs/schema` | latest |
+| `isteven-angular-multiselect` | 4.0.0 |
 | `istextorbinary` | latest |
+| `istox-shared` | 6.3.23 |
 | `isurl` | latest |
 | `isutf8` | 4.0.1 |
 | `isuuid` | 0.1.0 |
@@ -2029,7 +2054,9 @@
 | `@itwin/editor-common` | 5.15.2 |
 | `@itwin/eslint-plugin` | 6.1.0 |
 | `@itwin/express-server` | 5.15.2 |
+| `@itwin/imodel-browser-react` | 4.8.0 |
 | `@itwin/imodel-components-react` | 5.35.0 |
+| `@itwin/imodels-access-backend` | 6.1.3 |
 | `@itwin/imodels-access-common` | 6.1.2 |
 | `@itwin/imodels-client-authoring` | 6.2.2 |
 | `@itwin/imodels-client-management` | 6.2.1 |
@@ -2052,12 +2079,14 @@
 | `@itwin/presentation-common` | 5.11.3 |
 | `@itwin/presentation-components` | 6.0.1 |
 | `@itwin/presentation-core-interop` | 2.0.0 |
+| `@itwin/presentation-frontend` | 5.13.4 |
 | `@itwin/presentation-hierarchies` | 2.0.1 |
 | `@itwin/presentation-hierarchies-react` | 1.11.7 |
 | `@itwin/presentation-shared` | 1.2.18 |
 | `@itwin/reality-data-client` | 1.6.0 |
 | `@itwin/saved-views-client` | 0.7.2 |
 | `@itwin/service-authorization` | 2.1.2 |
+| `@itwin/tree-widget-react` | 4.0.0 |
 | `@itwin/unified-selection` | 1.8.3 |
 | `@itwin/unified-selection-react` | 2.0.0 |
 | `@itwin/webgl-compatibility` | 5.11.3 |

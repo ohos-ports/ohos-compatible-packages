@@ -1,4 +1,4 @@
-# 字母 J 开头的兼容包（1738 个）
+# 字母 J 开头的兼容包（1757 个）
 
 > [← 返回首页](../README.md)
 
@@ -44,6 +44,7 @@
 | `@japa/base-reporter` | 1.1.2 |
 | `@japa/core` | latest |
 | `@japa/errors-printer` | latest |
+| `@japa/expect` | 3.0.7 |
 | `@japa/expect-type` | 2.0.4 |
 | `@japa/file-system` | 3.0.0 |
 | `@japa/plugin-adonisjs` | latest |
@@ -138,6 +139,7 @@
 | `jeet` | 7.2.0 |
 | `@jeffreyvr/tailwindcss-tailpress` | 2.0.0 |
 | `@jellyfin/sdk` | 1.0.2 |
+| `jenesius-vue-modal` | 1.11.9 |
 | `jenkins` | 1.1.0 |
 | `@jenkins-cd/blueocean-material-icons` | 0.0.8 |
 | `@jenkins-cd/design-language` | 1.10.4 |
@@ -267,6 +269,7 @@
 | `jest-mock-axios` | 4.9.0 |
 | `jest-mock-console` | 2.0.0 |
 | `jest-mock-extended` | 4.0.1 |
+| `jest-mock-fetch` | 2.0.5 |
 | `jest-mock-knex` | 1.18.0 |
 | `jest-mock-now` | 1.3.0 |
 | `jest-mock-process` | 2.0.0 |
@@ -527,6 +530,7 @@
 | `jito-ts` | 4.2.1 |
 | `@jitsi/eslint-config` | 6.0.4 |
 | `@jitsi/js-utils` | 6.3.2 |
+| `@jitsi/logger` | 2.1.1 |
 | `@jitsi/react-sdk` | 1.4.4 |
 | `@jitsi/sdp-interop` | 1.0.5 |
 | `@jitsu/js` | 1.11.0 |
@@ -669,10 +673,12 @@
 | `jquery-ajax-unobtrusive` | 3.2.6 |
 | `jquery-autosize` | 1.18.18 |
 | `jquery-bar-rating` | 1.2.2 |
+| `jquery-base64` | 1.0.0 |
 | `jquery-color` | 3.0.0 |
 | `jquery-contextmenu` | 2.10.1 |
 | `jquery-countdown` | 2.2.0 |
 | `jquery-csv` | 1.0.40 |
+| `jquery-datepicker` | 1.12.3 |
 | `jquery-datetimepicker` | 2.5.21 |
 | `jquery-deparam` | 0.5.3 |
 | `jquery-easing` | 0.0.1 |
@@ -694,8 +700,10 @@
 | `jquery-simulate-ext` | 1.3.0 |
 | `jquery-sparkline` | latest |
 | `jquery-steps` | 1.1.0 |
+| `jquery-textcomplete` | 1.8.5 |
 | `jquery-touchswipe` | latest |
 | `jquery-ui-dist` | 1.13.3 |
+| `jquery-ui-sortable` | 1.0.0 |
 | `jquery-ui-themes` | 1.12.0 |
 | `jquery-validation-unobtrusive` | latest |
 | `jquery.animate-number` | 0.0.14 |
@@ -707,6 +715,7 @@
 | `jquery.growl` | 1.3.5 |
 | `jquery.maskedinput` | 1.4.1 |
 | `jquery.payment` | 3.0.0 |
+| `jquery.rateit` | 1.1.6 |
 | `jquery.scrollto` | latest |
 | `jquery.ui.widget` | 1.10.3 |
 | `jqvmap-novulnerability` | 1.5.1 |
@@ -735,6 +744,7 @@
 | `js-confetti` | latest |
 | `js-confuser` | latest |
 | `js-convert-case` | latest |
+| `js-cookies` | 1.0.4 |
 | `js-crc` | 0.3.1 |
 | `js-crypto-aes` | 1.0.6 |
 | `js-crypto-ec` | 1.0.7 |
@@ -812,6 +822,7 @@
 | `js-sha256` | 0.11.1 |
 | `js-sha3` | 0.12.0 |
 | `js-sha512` | 0.9.0 |
+| `js-snip` | 1.2.0 |
 | `@js-soft/docdb-access-abstractions` | 1.4.7 |
 | `js-sql-parser` | latest |
 | `js-string-escape` | latest |
@@ -834,6 +845,7 @@
 | `js-yaml-js-types` | 1.0.1 |
 | `js-yaml-loader` | 1.2.2 |
 | `js-yaml-source-map` | 0.2.2 |
+| `js-year-calendar` | 2.0.0 |
 | `js.foresight` | 4.2.1 |
 | `@js.properties/properties` | latest |
 | `js2coffee` | 2.2.0 |
@@ -1110,6 +1122,7 @@
 | `@json-schema-spec/json-pointer` | latest |
 | `json-schema-strictly-typed` | latest |
 | `json-schema-test` | 2.0.0 |
+| `json-schema-to-markdown` | 1.1.1 |
 | `json-schema-to-openapi-schema` | 0.4.0 |
 | `json-schema-to-ts` | latest |
 | `json-schema-to-typescript` | 15.0.4 |
@@ -1194,6 +1207,7 @@
 | `json5-loader` | 4.0.1 |
 | `json5-writer` | 0.2.0 |
 | `json8-patch` | 1.0.6 |
+| `json8-pointer` | 1.0.6 |
 | `json_` | 3.0.1 |
 | `json_typegen_wasm` | 0.7.0 |
 | `jsona` | 1.14.0 |
@@ -1236,6 +1250,7 @@
 | `jsonh` | 0.0.6 |
 | `@jsonhero/json-infer-types` | 1.2.11 |
 | `@jsonhero/path` | latest |
+| `@jsonhero/schema-infer` | 0.1.5 |
 | `jsonic` | latest |
 | `jsonify` | latest |
 | `jsonist` | latest |
@@ -1294,6 +1309,7 @@
 | `jsonpath-rfc9535` | 1.3.0 |
 | `jsonpath-ts` | 0.1.1 |
 | `jsonpathly` | 3.0.0 |
+| `jsonpipe` | 2.2.0 |
 | `jsonpointer` | latest |
 | `jsonpointer.js` | 0.4.0 |
 | `jsonpos` | latest |
@@ -1317,6 +1333,7 @@
 | `jsonwebtoken` | 9.0.3 |
 | `@jsopen/objects` | 2.3.4 |
 | `jsosort` | 0.0.0 |
+| `jsotp` | 1.0.4 |
 | `jsox` | 1.2.125 |
 | `jspath` | latest |
 | `jspdf` | latest |
@@ -1431,6 +1448,7 @@
 | `jstransformer-ejs` | 0.2.0 |
 | `jstransformer-handlebars` | 1.2.0 |
 | `jstransformer-markdown` | 1.2.1 |
+| `jstransformer-markdown-it` | 3.0.0 |
 | `jstransformer-marked` | 1.4.0 |
 | `jstransformer-nunjucks` | 1.2.0 |
 | `jstransformer-stylus` | 1.5.0 |
@@ -1693,6 +1711,7 @@
 | `just-performance` | 4.4.0 |
 | `just-performance-es6-compat` | latest |
 | `just-pick` | latest |
+| `just-pnpm` | 1.0.2 |
 | `just-range` | 4.2.0 |
 | `just-reduce-object` | 2.3.0 |
 | `just-remove` | 3.2.0 |

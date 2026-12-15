@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（5432 个）
+# 字母 C 开头的兼容包（5543 个）
 
 > [← 返回首页](../README.md)
 
@@ -130,10 +130,12 @@
 | `callbag-filter` | 1.1.0 |
 | `callbag-flatten` | 1.7.0 |
 | `callbag-for-each` | 1.1.0 |
+| `callbag-from-event` | 1.3.0 |
 | `callbag-interval` | 1.2.0 |
 | `callbag-lazy` | 2.0.2 |
 | `callbag-map` | 1.1.0 |
 | `callbag-merge` | 3.2.2 |
+| `callbag-of` | 2.0.1 |
 | `callbag-pipe` | 1.2.0 |
 | `callbag-share` | 1.3.0 |
 | `callbag-subject` | 2.1.0 |
@@ -152,6 +154,7 @@
 | `callsites` | latest |
 | `@callstack/eslint-config` | 15.0.0 |
 | `@callstack/licenses` | 1.0.0 |
+| `@callstack/react-native-visionos` | 0.79.6 |
 | `@callstack/react-theme-provider` | 3.0.9 |
 | `@callstack/reassure-cli` | 1.5.1 |
 | `@callstack/reassure-danger` | 1.5.1 |
@@ -200,10 +203,13 @@
 | `can-cid` | 1.3.1 |
 | `can-component` | 5.0.1 |
 | `can-compute` | 4.1.1 |
+| `can-construct` | 3.5.7 |
 | `can-construct-super` | 3.2.1 |
+| `can-control` | 5.0.1 |
 | `can-define` | 2.8.1 |
 | `can-define-lazy-value` | 1.1.1 |
 | `can-deparam` | 1.2.3 |
+| `can-dom-data-state` | 1.1.2 |
 | `can-dom-events` | 1.3.13 |
 | `can-dom-mutate` | 2.0.9 |
 | `can-event-dom-enter` | 2.2.1 |
@@ -226,6 +232,7 @@
 | `can-observation` | 4.2.0 |
 | `can-observation-recorder` | 1.3.1 |
 | `can-param` | 1.2.0 |
+| `can-parse-uri` | 1.2.2 |
 | `can-promise` | 0.0.1 |
 | `can-queues` | 1.3.2 |
 | `can-reflect` | 1.19.2 |
@@ -245,6 +252,7 @@
 | `can-use-dom` | 0.1.0 |
 | `can-util` | 3.14.0 |
 | `can-validate-interface` | 1.0.3 |
+| `can-view-callbacks` | 5.0.0 |
 | `can-view-import` | 5.0.1 |
 | `can-view-live` | 5.0.5 |
 | `can-view-model` | 4.0.3 |
@@ -270,6 +278,7 @@
 | `canonical-path` | latest |
 | `@canonical/cookie-policy` | 3.10.0 |
 | `@canonical/jujulib` | 9.1.0 |
+| `@canonical/macaroon-bakery` | 1.3.2 |
 | `@canonical/react-components` | 4.8.1 |
 | `@canonical/typescript-config-base` | 0.12.0 |
 | `@canonical/typescript-config-react` | 0.45.0 |
@@ -281,8 +290,10 @@
 | `@canton-network/core-types` | 2.6.0 |
 | `@canton-network/core-wallet-auth` | 2.6.0 |
 | `@cantoo/pdf-lib` | 2.7.3 |
+| `@canva/app-ui-kit` | 5.16.2 |
 | `@canva/dependency-tree` | 3.3.3 |
 | `@canva/design` | 2.13.1 |
+| `@canva/error` | 2.2.2 |
 | `@canva/prettier` | 3.3.2-canva.0 |
 | `canvas-5-polyfill` | 0.1.5 |
 | `canvas-color-tracker` | latest |
@@ -317,10 +328,12 @@
 | `capability` | 0.2.5 |
 | `capacitor-blob-writer` | 1.1.20 |
 | `@capacitor-community/apple-sign-in` | 7.1.0 |
+| `@capacitor-community/background-geolocation` | 1.3.1 |
 | `@capacitor-community/barcode-scanner` | 4.0.1 |
 | `@capacitor-community/file-opener` | 8.0.1 |
 | `@capacitor-community/http` | 1.4.1 |
 | `@capacitor-community/intercom` | 8.0.0 |
+| `@capacitor-community/native-market` | 8.0.0 |
 | `@capacitor-community/screen-brightness` | 8.0.0 |
 | `@capacitor-community/speech-recognition` | 7.0.1 |
 | `@capacitor-community/sqlite` | 8.1.0 |
@@ -329,6 +342,7 @@
 | `@capacitor-firebase/crashlytics` | 8.3.0 |
 | `@capacitor-firebase/messaging` | latest |
 | `capacitor-plugin-safe-area` | 5.0.0 |
+| `capacitor-rate-app` | 4.0.3 |
 | `capacitor-secure-storage-plugin` | latest |
 | `capacitor-set-version` | 2.2.0 |
 | `@capacitor/action-sheet` | 8.1.1 |
@@ -370,6 +384,7 @@
 | `@capsizecss/metrics` | 4.1.0 |
 | `@capsizecss/unpack` | 4.0.1 |
 | `@capsizecss/vanilla-extract` | 2.0.4 |
+| `capsolver` | 1.0.1 |
 | `captains-log` | latest |
 | `@captchafox/types` | 1.7.0 |
 | `capture-console` | 1.0.2 |
@@ -425,6 +440,7 @@
 | `@cardano-sdk/core` | 0.47.0 |
 | `@cardano-sdk/crypto` | 0.4.7 |
 | `@cardano-sdk/input-selection` | 0.14.35 |
+| `@cardano-sdk/key-management` | 0.29.19 |
 | `@cardano-sdk/util` | 0.17.2 |
 | `@cardanosolutions/json-bigint` | 1.1.0 |
 | `cardboard-vr-display` | 1.0.19 |
@@ -452,6 +468,7 @@
 | `cartesian-product` | latest |
 | `carto` | 1.2.0 |
 | `@carto/api-client` | latest |
+| `@carto/react-api` | 3.1.0-alpha.16 |
 | `@carto/react-core` | 3.1.0-alpha.16 |
 | `@carto/react-redux` | 3.1.0-alpha.16 |
 | `cartocolor` | 5.0.2 |
@@ -621,6 +638,7 @@
 | `@cdklabs/tskb` | 0.0.4 |
 | `@cdklabs/typewriter` | 0.0.16 |
 | `cdktf` | 0.21.0 |
+| `cdktf-cdk8s` | 0.11.27 |
 | `@cdktf/commons` | 0.21.0 |
 | `@cdktf/hcl-tools` | 0.21.0 |
 | `@cdktf/hcl2json` | latest |
@@ -745,6 +763,7 @@
 | `@ceramicnetwork/stream-model` | 5.4.0 |
 | `@ceramicnetwork/stream-model-handler` | 5.4.0 |
 | `@ceramicnetwork/stream-model-instance` | 5.4.0 |
+| `@ceramicnetwork/stream-tile` | 6.4.0 |
 | `@ceramicnetwork/streamid` | 5.6.0 |
 | `cerberus-node-client` | 4.0.0 |
 | `@cerbos/core` | latest |
@@ -753,6 +772,7 @@
 | `@cerbos/orm-prisma` | 6.0.2 |
 | `cerebral` | 6.0.0 |
 | `@cerebras/cerebras_cloud_sdk` | 1.64.1 |
+| `@cerebruminc/cerebellum` | 20.6.0 |
 | `cerialize` | 0.1.18 |
 | `@cerner/duplicate-package-checker-webpack-plugin` | latest |
 | `cert-info` | 1.5.1 |
@@ -846,6 +866,7 @@
 | `chai-like` | latest |
 | `chai-match` | 1.1.1 |
 | `chai-match-pattern` | 1.3.0 |
+| `chai-moment` | 0.1.0 |
 | `chai-nightwatch` | 0.5.3 |
 | `chai-nock` | 1.3.0 |
 | `chai-oauth2orize-grant` | 0.3.0 |
@@ -874,6 +895,7 @@
 | `@chain-registry/utils` | 2.0.284 |
 | `@chain-registry/v2` | 1.71.237 |
 | `@chain-registry/v2-types` | 0.53.146 |
+| `chained-error` | 1.0.0 |
 | `chained-function` | 0.5.0 |
 | `@chainflip/bitcoin` | 2.3.3 |
 | `@chainflip/rpc` | 2.3.5 |
@@ -893,6 +915,7 @@
 | `@chainlink/evm-gauntlet-token` | 1.0.1 |
 | `@chainlink/evm-gauntlet-vrfv2plus` | 5.13.0 |
 | `@chainlink/gauntlet-contracts-link` | 0.1.3 |
+| `@chainlink/gauntlet-contracts-ocr2` | 0.2.3 |
 | `@chainlink/gauntlet-core` | 0.9.0 |
 | `@chainsafe/as-chacha20poly1305` | latest |
 | `@chainsafe/as-sha256` | 1.2.4 |
@@ -1009,6 +1032,7 @@
 | `@chakra-ui/transition` | latest |
 | `@chakra-ui/utils` | 2.2.2 |
 | `@chakra-ui/visually-hidden` | latest |
+| `chal` | 0.0.1-security.0 |
 | `chalk` | latest |
 | `chalk-cli` | 6.0.0 |
 | `chalk-pipe` | 6.2.0 |
@@ -1024,6 +1048,7 @@
 | `@champ-r/murderbridge` | 15.16.1-v1755634769441 |
 | `@champ-r/op.gg` | 14.5.1-v1710792774957 |
 | `@champ-r/op.gg-aram` | 14.6.1-v1710965595520 |
+| `@champ-r/u.gg-aram` | 14.22.1-v1731961059465 |
 | `chan` | latest |
 | `chance` | latest |
 | `chanfana` | latest |
@@ -1106,6 +1131,7 @@
 | `charset` | 1.0.1 |
 | `charset-detector` | 0.0.2 |
 | `chart.js` | latest |
+| `chart.piecelabel.js` | 0.15.0 |
 | `chart2music` | 1.20.0 |
 | `chartist` | latest |
 | `chartist-hover` | 1.0.5 |
@@ -1133,6 +1159,7 @@
 | `chartjs-plugin-crosshair` | 2.0.0 |
 | `chartjs-plugin-datalabels` | 2.2.0 |
 | `chartjs-plugin-datasource-prometheus` | 2.4.3 |
+| `chartjs-plugin-deferred` | 2.0.0 |
 | `chartjs-plugin-doughnutlabel` | 2.0.3 |
 | `chartjs-plugin-doughnutlabel-rebourne` | 3.0.0-beta.4 |
 | `chartjs-plugin-dragdata` | 2.3.1 |
@@ -1301,6 +1328,7 @@
 | `@chronark/zod-bird` | 1.0.0 |
 | `chrono-node` | 2.10.1 |
 | `chronokinesis` | 8.1.0 |
+| `chronoshift` | 1.2.3 |
 | `@chronus/chronus` | 1.5.1 |
 | `@chronus/github` | 1.2.1 |
 | `chs` | 1.1.0 |
@@ -1315,6 +1343,7 @@
 | `chunks-2-json-webpack-plugin` | 1.0.4 |
 | `chunks-webpack-plugin` | 13.1.0 |
 | `chunky` | 0.0.0 |
+| `chunky-stream` | 0.3.0 |
 | `@churchapps/helpers` | 2.18.0 |
 | `@churchillliving/se-ui-toolkit` | 6.56.33 |
 | `ci` | 2.3.0 |
@@ -1408,6 +1437,7 @@
 | `citty` | latest |
 | `city-timezones` | 1.3.4 |
 | `@civic/auth-verify` | 0.0.5 |
+| `@cjanietz/cls-rtracer` | 2.6.0 |
 | `cjk-conv` | 1.2.153 |
 | `cjk-length` | 1.0.0 |
 | `cjk-regex` | 3.4.0 |
@@ -1570,6 +1600,7 @@
 | `@classmethod/athena-query` | 1.4.0 |
 | `classname-variants` | 1.7.1 |
 | `classnames` | latest |
+| `@classtinginc/design-system` | 11.12.1 |
 | `classy-forms` | 3.2.16 |
 | `classybrew` | 0.0.3 |
 | `claude-autopm` | 4.0.0 |
@@ -1677,6 +1708,7 @@
 | `@cleartrip/ct-design-ct-calendar-pwa` | 2.32.0 |
 | `@cleartrip/ct-design-ct-react-day-picker` | 2.32.0 |
 | `@cleartrip/ct-design-dialog` | 5.32.0 |
+| `@cleartrip/ct-design-dotted-loader` | 5.32.0 |
 | `@cleartrip/ct-design-drawer` | 3.32.0 |
 | `@cleartrip/ct-design-field` | 5.32.0 |
 | `@cleartrip/ct-design-focus-lock` | 5.32.0 |
@@ -1906,6 +1938,7 @@
 | `@cloudamqp/amqp-client` | latest |
 | `cloudant-follow` | 0.18.2 |
 | `@cloudbase/adapter-interface` | 0.7.2 |
+| `@cloudbase/adapter-wx_mp` | 1.3.1 |
 | `@cloudbase/auth` | 3.9.5 |
 | `@cloudbase/cals` | 1.2.25 |
 | `@cloudbase/cloud-api` | 0.5.5 |
@@ -1935,6 +1968,7 @@
 | `@cloudflare/component-arrow-swivel` | 9.0.28 |
 | `@cloudflare/component-box` | 5.1.3 |
 | `@cloudflare/component-button` | 9.5.3 |
+| `@cloudflare/component-card` | 12.0.5 |
 | `@cloudflare/component-checkbox` | 6.0.7 |
 | `@cloudflare/component-code-block` | 6.0.36 |
 | `@cloudflare/component-color-picker` | 6.0.8 |
@@ -1960,6 +1994,8 @@
 | `@cloudflare/component-scroll-anchor` | 2.1.3 |
 | `@cloudflare/component-select` | 6.0.6 |
 | `@cloudflare/component-sortable` | 6.0.36 |
+| `@cloudflare/component-table` | 11.1.10 |
+| `@cloudflare/component-tabs` | 7.0.43 |
 | `@cloudflare/component-text` | 5.1.4 |
 | `@cloudflare/component-textarea` | 5.0.6 |
 | `@cloudflare/component-toast` | 6.0.6 |
@@ -1976,6 +2012,7 @@
 | `@cloudflare/pages-plugin-cloudflare-access` | 1.0.5 |
 | `@cloudflare/puppeteer` | latest |
 | `@cloudflare/realtimekit-react` | 2.0.4 |
+| `@cloudflare/realtimekit-ui` | 2.1.0 |
 | `@cloudflare/redux-fields` | 2.5.6 |
 | `@cloudflare/stream-angular` | 1.0.1 |
 | `@cloudflare/stream-react` | latest |
@@ -2020,6 +2057,7 @@
 | `cloudmersive-convert-api-client` | 2.8.0 |
 | `@cloudnative/health-connect` | 2.1.0 |
 | `@cloudscape-design/board-components` | 3.0.252 |
+| `@cloudscape-design/browser-test-tools` | 3.0.157 |
 | `@cloudscape-design/build-tools` | 3.0.17 |
 | `@cloudscape-design/chat-components` | 1.0.193 |
 | `@cloudscape-design/code-view` | 3.0.200 |
@@ -2028,6 +2066,7 @@
 | `@cloudscape-design/components` | latest |
 | `@cloudscape-design/components-themeable` | 3.0.1422 |
 | `@cloudscape-design/design-tokens` | 3.0.103 |
+| `@cloudscape-design/documenter` | 1.0.94 |
 | `@cloudscape-design/global-styles` | latest |
 | `@cloudscape-design/jest-preset` | 2.0.64 |
 | `@cloudscape-design/test-utils-converter` | 1.0.94 |
@@ -2341,6 +2380,7 @@
 | `codex-tooltip` | 1.0.6 |
 | `@codexteam/icons` | latest |
 | `codice-fiscale-js` | 2.3.23 |
+| `@codingame/monaco-editor-treemended` | 1.85.6 |
 | `@codingame/monaco-jsonrpc` | 0.4.1 |
 | `@codingame/monaco-languageclient` | 0.17.4 |
 | `@codingame/monaco-vscode-0139c6af-2375-559c-af57-b738f2fd6d8e-common` | 13.1.7 |
@@ -2350,6 +2390,7 @@
 | `@codingame/monaco-vscode-08fd81c0-7fd8-5f7c-9776-f918dd532714-common` | 23.3.0 |
 | `@codingame/monaco-vscode-09f99a3e-bf90-51d4-ab34-acea412359d2-common` | 23.3.0 |
 | `@codingame/monaco-vscode-0af61f78-dfc5-57ba-8d32-66268c8de38d-common` | latest |
+| `@codingame/monaco-vscode-0b011daf-0f15-57de-bd5b-8953592c556c-common` | 23.3.0 |
 | `@codingame/monaco-vscode-0b087f42-a5a3-5eb9-9bfd-1eebc1bba163-common` | 19.1.4 |
 | `@codingame/monaco-vscode-0c06bfba-d24d-5c4d-90cd-b40cefb7f811-common` | 23.3.0 |
 | `@codingame/monaco-vscode-0cc5da60-f921-59b9-bd8c-a018e93c0a6f-common` | 23.3.0 |
@@ -2357,12 +2398,16 @@
 | `@codingame/monaco-vscode-0f5ced28-abde-558b-8652-db8e7d4d64aa-common` | 17.2.1 |
 | `@codingame/monaco-vscode-1021b67c-93e5-5c78-a270-cbdb2574d980-common` | 23.3.0 |
 | `@codingame/monaco-vscode-10418ae3-ee63-5700-a757-89cbe6564ee4-common` | 17.2.1 |
+| `@codingame/monaco-vscode-12c5f9eb-72d3-57ca-babd-5bef7aa9de3b-common` | 16.1.1 |
 | `@codingame/monaco-vscode-15626ec7-b165-51e1-8caf-7bcc2ae9b95a-common` | latest |
 | `@codingame/monaco-vscode-158b9837-fc78-5d9c-86f5-9134e4358643-common` | 23.3.0 |
+| `@codingame/monaco-vscode-16b9b017-9377-5198-9904-c344b3b2ad14-common` | 23.3.0 |
 | `@codingame/monaco-vscode-1ae7d696-d960-5ac6-97a3-9fe7c8c3a793-common` | 17.2.1 |
 | `@codingame/monaco-vscode-1b4486de-4fe4-59c4-9e6d-34f265ff6625-common` | 23.3.0 |
 | `@codingame/monaco-vscode-1cb11a73-359e-5a2f-9e95-6989cc9858ee-common` | 18.4.0 |
 | `@codingame/monaco-vscode-1cc4ea0a-c5b6-54ed-bb60-078a99119b55-common` | 19.1.4 |
+| `@codingame/monaco-vscode-1f37b5fb-f500-54d2-b98a-d12d100cafca-common` | 23.3.0 |
+| `@codingame/monaco-vscode-210e86a9-a91b-5273-b05d-390c776dde1f-common` | 19.1.4 |
 | `@codingame/monaco-vscode-219d9a5f-b446-507b-a188-1178a0867c75-common` | 13.1.7 |
 | `@codingame/monaco-vscode-23aade48-f094-5c08-9555-97fc9cca96c9-common` | 23.3.0 |
 | `@codingame/monaco-vscode-23b6fb38-5e58-5886-b34b-27abc4f5df02-common` | 21.6.0 |
@@ -2370,14 +2415,17 @@
 | `@codingame/monaco-vscode-256d5b78-0649-50e9-8354-2807f95f68f4-common` | 23.3.0 |
 | `@codingame/monaco-vscode-262ed59d-4f76-57cd-9e9f-1877f26ae049-common` | latest |
 | `@codingame/monaco-vscode-271a23cd-c7d7-5761-ae35-a923a42987b8-common` | 19.1.4 |
+| `@codingame/monaco-vscode-2726569c-a06b-5f25-b851-14311bef12fa-common` | 19.1.4 |
 | `@codingame/monaco-vscode-2a22c7b4-b906-5914-8cd1-3ed912fb738f-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2a94c04a-b85b-5669-b06b-89c1bfa11cb9-common` | 23.3.0 |
+| `@codingame/monaco-vscode-2c64d2c2-fdf7-5675-a2fe-f6f65fbdedbf-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2e67e044-0db9-5fa6-8bd1-3737a7d586d4-common` | 16.1.1 |
 | `@codingame/monaco-vscode-33833ac7-3af3-5e9d-8fb9-11838d852c59-common` | 23.3.0 |
 | `@codingame/monaco-vscode-33de3d75-8b1a-53f0-9e27-0c71c327e1a1-common` | 19.1.4 |
 | `@codingame/monaco-vscode-34a0ffd3-b9f5-5699-b43b-38af5732f38a-common` | latest |
 | `@codingame/monaco-vscode-3607c442-ae7a-594b-b840-038378c24fef-common` | 16.0.6 |
 | `@codingame/monaco-vscode-37e80bf5-92f5-5e4c-8b6d-98e0bb89dbef-common` | 13.1.7 |
+| `@codingame/monaco-vscode-3b5a5cd1-d4ff-500a-b609-57e0cd4afa0a-common` | 23.3.0 |
 | `@codingame/monaco-vscode-3cf6a388-482f-5484-a806-0525ad9ad8af-common` | 18.4.0 |
 | `@codingame/monaco-vscode-40cada32-7e9c-528a-81fc-766e4da54147-common` | 23.3.0 |
 | `@codingame/monaco-vscode-411e0589-fa79-504b-b32c-80a88847b23a-common` | 16.1.1 |
@@ -2387,6 +2435,7 @@
 | `@codingame/monaco-vscode-45a408c6-90ed-5d8b-801d-f3f69c7a97f2-common` | 23.3.0 |
 | `@codingame/monaco-vscode-464d4abe-0937-5367-af84-1b9279e14ea3-common` | 14.0.6 |
 | `@codingame/monaco-vscode-47923ab1-c4c8-58b5-89ac-fa1b998eb5dd-common` | 13.1.7 |
+| `@codingame/monaco-vscode-4893679b-56e5-52c5-a8fb-c366cce9660f-common` | 16.1.1 |
 | `@codingame/monaco-vscode-4a316137-39d1-5d77-8b53-112db3547c1e-common` | 23.3.0 |
 | `@codingame/monaco-vscode-4a36e358-d94d-55e0-86ee-3bcd543d9d3f-common` | 13.1.7 |
 | `@codingame/monaco-vscode-4a3ac544-9a61-534c-88df-756262793ef7-common` | 23.3.0 |
@@ -2413,9 +2462,11 @@
 | `@codingame/monaco-vscode-6db1b967-5327-5c5c-8c17-bd92774c0fb2-common` | latest |
 | `@codingame/monaco-vscode-6f931a91-88ea-5232-897f-a17ec3929ba5-common` | 23.3.0 |
 | `@codingame/monaco-vscode-6f9bc782-77e0-5716-93bd-b05210c768c5-common` | 23.3.0 |
+| `@codingame/monaco-vscode-71c8dbff-4c98-552f-aef0-e72b00fdcfc0-common` | 21.6.0 |
 | `@codingame/monaco-vscode-72a1b7d3-3f58-5545-9b7e-f579bd003081-common` | latest |
 | `@codingame/monaco-vscode-7443a901-21f6-577a-9674-42893b997ee0-common` | 17.2.1 |
 | `@codingame/monaco-vscode-7869cfe8-f42c-5721-9f2b-7d04a6a41f16-common` | 23.3.0 |
+| `@codingame/monaco-vscode-7aa7b0aa-41af-57b3-860a-86d2f987a6c8-common` | 23.3.0 |
 | `@codingame/monaco-vscode-7bbc9e7d-eeae-55fc-8bf9-dc2f66e0dc73-common` | 19.1.4 |
 | `@codingame/monaco-vscode-82e231ca-6ed7-5920-b2b8-1874ccc0be07-common` | 13.1.7 |
 | `@codingame/monaco-vscode-85886bdb-61c5-52f1-8eb7-d1d32f6f8cbd-common` | 23.3.0 |
@@ -2426,11 +2477,14 @@
 | `@codingame/monaco-vscode-8ccb7637-50ea-5359-97bf-00015d7fe567-common` | latest |
 | `@codingame/monaco-vscode-96e83782-7f38-572e-8787-02e981f1c54f-common` | latest |
 | `@codingame/monaco-vscode-97284942-b044-5fbb-b53b-3f46d2468746-common` | 18.4.0 |
+| `@codingame/monaco-vscode-9911aec2-e4dd-5483-8369-9d695cc70d8a-common` | 19.1.4 |
 | `@codingame/monaco-vscode-99f24462-c56d-5407-83fb-2ea9dd33cc8c-common` | 14.0.6 |
 | `@codingame/monaco-vscode-9a1a5840-af83-5d07-a156-ba32a36c5c4b-common` | 23.3.0 |
 | `@codingame/monaco-vscode-9a5ab9e7-d838-5831-9eb4-e79ea3764dcb-common` | 21.6.0 |
+| `@codingame/monaco-vscode-9c72783f-914c-50be-b9ef-da16356d81a8-common` | 19.1.4 |
 | `@codingame/monaco-vscode-9c84f943-bcb5-5bcf-92a6-91f66a732f26-common` | 23.3.0 |
 | `@codingame/monaco-vscode-9d0168a3-519b-57f3-9bcc-89efc41f951a-common` | 23.3.0 |
+| `@codingame/monaco-vscode-9d2c06d1-1f89-51a5-9964-aa01fe50c198-common` | 23.3.0 |
 | `@codingame/monaco-vscode-9e888134-1a6f-58d9-b0e6-0fc047448366-common` | 13.1.7 |
 | `@codingame/monaco-vscode-9ebd6daf-8734-5a28-ad24-b238f5e5819d-common` | 19.1.4 |
 | `@codingame/monaco-vscode-9ed6fe06-a052-57c2-a234-5d9b94d2e7e0-common` | 23.3.0 |
@@ -2439,6 +2493,7 @@
 | `@codingame/monaco-vscode-a022e9a8-b522-5ea2-97c7-f3dda2b0b597-common` | 23.3.0 |
 | `@codingame/monaco-vscode-a175bd1a-4858-5944-9ae5-fb73305dcb13-common` | 22.1.9 |
 | `@codingame/monaco-vscode-a17e9d37-b6c1-5556-8402-5db73960fae3-common` | latest |
+| `@codingame/monaco-vscode-a17f5129-e16c-5dac-857e-dcd91bfeffa2-common` | 14.0.6 |
 | `@codingame/monaco-vscode-a2719803-af40-5ae9-a29f-8a2231c33056-common` | 17.2.1 |
 | `@codingame/monaco-vscode-a3eaa464-944c-5b8f-8886-213068ba4897-common` | 23.3.0 |
 | `@codingame/monaco-vscode-a4683c2b-a0d2-5112-96ba-eedc605346d2-common` | 18.4.0 |
@@ -2450,6 +2505,7 @@
 | `@codingame/monaco-vscode-abed5a84-8a82-5f84-9412-88a736235bae-common` | 23.3.0 |
 | `@codingame/monaco-vscode-ac93482b-2178-52df-a200-ba0d1a4963fb-common` | latest |
 | `@codingame/monaco-vscode-acd79e2c-c7e3-5594-873a-427e3006b3d8-common` | 21.6.0 |
+| `@codingame/monaco-vscode-b1110435-a331-5549-ab1e-aa3d763c3a1f-common` | 16.0.6 |
 | `@codingame/monaco-vscode-b1e8558d-1726-5299-bc75-e43ee6d1a124-common` | 23.3.0 |
 | `@codingame/monaco-vscode-b4efa70b-52b9-5670-ab5c-f10b10b6834e-common` | 17.2.1 |
 | `@codingame/monaco-vscode-b6d52a6d-8c8e-51f5-bcd2-1722295e31d9-common` | 23.3.0 |
@@ -2467,6 +2523,7 @@
 | `@codingame/monaco-vscode-c3c61c00-c254-5856-9dc9-d7929c1f9062-common` | 18.4.0 |
 | `@codingame/monaco-vscode-c465110a-57c0-59d7-a6b2-be0a4db7e517-common` | 19.1.4 |
 | `@codingame/monaco-vscode-c87fff3a-2aa9-52ab-ba4d-17e8d1e5e185-common` | 18.4.0 |
+| `@codingame/monaco-vscode-ca445022-b812-53ca-a041-e46c7e0b13de-common` | 19.1.4 |
 | `@codingame/monaco-vscode-caeb744c-8e3f-5c11-80fb-0f057d24d544-common` | latest |
 | `@codingame/monaco-vscode-cb805e61-7d70-50d9-b937-bf6481ea0c17-common` | 13.1.4 |
 | `@codingame/monaco-vscode-cc2a4237-8890-5664-9fcf-a56ecd22e3ef-common` | 23.3.0 |
@@ -2495,14 +2552,18 @@
 | `@codingame/monaco-vscode-eba0b9b3-174c-5dae-9867-a37810ca1808-common` | latest |
 | `@codingame/monaco-vscode-ebba7d85-8a22-5735-adf4-8299cd976dce-common` | latest |
 | `@codingame/monaco-vscode-eda30bac-0984-5b42-9362-c68996b85232-common` | latest |
+| `@codingame/monaco-vscode-ef156ae1-7926-5925-b78f-228b206ed123-common` | 23.3.0 |
 | `@codingame/monaco-vscode-extension-api` | latest |
 | `@codingame/monaco-vscode-f1bbc6d3-6129-583c-a2ba-c80b832993d2-common` | 23.3.0 |
+| `@codingame/monaco-vscode-f24b7f0a-ceeb-5877-9148-81eb98a4f5d7-common` | 18.4.0 |
 | `@codingame/monaco-vscode-f24e325c-2ce0-5bba-8236-bfc4f53180ab-common` | latest |
 | `@codingame/monaco-vscode-f405f7ba-995b-5117-bc17-5bc7f77d92e9-common` | 19.1.4 |
 | `@codingame/monaco-vscode-f48982c4-9e82-55e2-b800-20e6d1e6096f-common` | 18.4.0 |
+| `@codingame/monaco-vscode-f5d4b045-44e8-55a8-b683-308656a412fa-common` | 18.4.0 |
 | `@codingame/monaco-vscode-fab30422-b487-5f4e-8d30-8b4d266e3fcd-common` | 18.4.0 |
 | `@codingame/monaco-vscode-fc42f049-7883-579d-bb0b-2aa1010a19a8-common` | 20.5.0 |
 | `@codingame/monaco-vscode-fc985c90-0334-5b62-88bc-73e2efa0b80b-common` | 16.0.6 |
+| `@codingame/monaco-vscode-fdf643f9-94dd-5510-b97a-408abf26ad92-common` | 16.1.1 |
 | `@codingame/monaco-vscode-ff9fa663-eae3-5274-8573-c2b918871e4b-common` | 22.1.9 |
 | `@codingame/monaco-vscode-html-default-extension` | 35.0.1 |
 | `@codingame/monaco-vscode-javascript-default-extension` | 36.0.0 |
@@ -2531,6 +2592,7 @@
 | `@codingame/monaco-vscode-preferences-service-override` | 35.0.1 |
 | `@codingame/monaco-vscode-python-default-extension` | 38.1.3 |
 | `@codingame/monaco-vscode-rollup-vsix-plugin` | 40.1.1 |
+| `@codingame/monaco-vscode-storage-service-override` | 40.1.0 |
 | `@codingame/monaco-vscode-textmate-service-override` | latest |
 | `@codingame/monaco-vscode-theme-defaults-default-extension` | latest |
 | `@codingame/monaco-vscode-theme-service-override` | latest |
@@ -2682,6 +2744,7 @@
 | `@column-resizer/core` | 1.4.0 |
 | `@column-resizer/react` | 1.4.0 |
 | `columnify` | latest |
+| `colyseus` | 0.18.7 |
 | `colyseus.js` | 0.16.22 |
 | `@colyseus/auth` | 0.18.4 |
 | `@colyseus/clock` | 2.0.3 |
@@ -2696,6 +2759,7 @@
 | `@colyseus/schema` | 4.0.27 |
 | `@colyseus/testing` | 0.18.6 |
 | `@colyseus/timer` | 2.0.3 |
+| `@colyseus/tools` | 0.18.11 |
 | `@colyseus/ws-transport` | 0.18.4 |
 | `comandante` | 0.0.1 |
 | `@comandeer/babel-plugin-banner` | 5.0.0 |
@@ -2725,6 +2789,7 @@
 | `@comet/site-nextjs` | 9.5.0 |
 | `@comet/site-react` | 9.5.0 |
 | `@cometchat/chat-uikit-react` | 7.2.4 |
+| `@cometchat/uikit-elements` | 4.3.30 |
 | `@cometchat/uikit-resources` | 4.3.25 |
 | `@cometchat/uikit-shared` | 4.3.31 |
 | `cometd` | 9.0.1 |
@@ -2798,6 +2863,7 @@
 | `@commercetools-frontend/permissions` | 27.17.0 |
 | `@commercetools-frontend/react-notifications` | 27.10.0 |
 | `@commercetools-frontend/sdk` | 27.15.0 |
+| `@commercetools-frontend/sentry` | 27.14.0 |
 | `@commercetools-frontend/ui-kit` | 20.6.7 |
 | `@commercetools-frontend/url-utils` | 27.14.0 |
 | `@commercetools-test-data/category` | 10.18.2 |
@@ -2810,6 +2876,7 @@
 | `@commercetools-uikit/accessible-hidden` | 20.6.7 |
 | `@commercetools-uikit/async-creatable-select-field` | 20.6.7 |
 | `@commercetools-uikit/async-creatable-select-input` | 20.6.7 |
+| `@commercetools-uikit/async-select-field` | 20.6.8 |
 | `@commercetools-uikit/async-select-input` | 20.6.7 |
 | `@commercetools-uikit/avatar` | 20.6.7 |
 | `@commercetools-uikit/buttons` | 20.6.7 |
@@ -2850,6 +2917,7 @@
 | `@commercetools-uikit/localized-multiline-text-field` | 20.6.7 |
 | `@commercetools-uikit/localized-rich-text-input` | 20.6.7 |
 | `@commercetools-uikit/localized-text-field` | 20.6.7 |
+| `@commercetools-uikit/localized-utils` | 20.6.8 |
 | `@commercetools-uikit/messages` | 20.6.7 |
 | `@commercetools-uikit/money-field` | 20.6.7 |
 | `@commercetools-uikit/multiline-text-field` | 20.6.7 |
@@ -3018,6 +3086,7 @@
 | `compare-semver` | latest |
 | `compare-urls` | latest |
 | `compare-utf8` | 0.2.0 |
+| `compare-ver` | 2.0.2 |
 | `compare-version` | 0.1.2 |
 | `compare-versions` | latest |
 | `comparejs` | latest |
@@ -3097,12 +3166,14 @@
 | `composer-connector-embedded` | 0.20.9 |
 | `composer-connector-proxy` | 0.20.9 |
 | `composer-connector-server` | 0.20.9 |
+| `composer-connector-web` | 0.20.9 |
 | `composer-cucumber-steps` | 0.20.9 |
 | `composer-playground` | 0.20.9 |
 | `composer-playground-api` | 0.20.9 |
 | `composer-runtime` | 0.20.9 |
 | `composer-runtime-embedded` | 0.20.9 |
 | `composer-runtime-pouchdb` | 0.20.9 |
+| `composer-runtime-web` | 0.20.9 |
 | `composio-core` | 0.5.39 |
 | `@composio/client` | 0.1.0-alpha.76 |
 | `@composio/core` | 0.13.1 |
@@ -3328,10 +3399,13 @@
 | `@comunica/actor-query-source-identify-hypermedia-sparql` | 5.5.1 |
 | `@comunica/actor-query-source-identify-rdfjs` | 5.5.1 |
 | `@comunica/actor-rdf-join-entries-sort-cardinality` | 5.5.1 |
+| `@comunica/actor-rdf-join-inner-hash` | 5.4.0 |
 | `@comunica/actor-rdf-join-inner-multi-bind` | 5.4.0 |
 | `@comunica/actor-rdf-join-inner-multi-bind-source` | 5.4.0 |
 | `@comunica/actor-rdf-join-inner-multi-empty` | 5.5.1 |
+| `@comunica/actor-rdf-join-inner-multi-smallest` | 5.5.1 |
 | `@comunica/actor-rdf-join-inner-multi-smallest-filter-bindings` | 5.5.1 |
+| `@comunica/actor-rdf-join-inner-nestedloop` | 5.4.0 |
 | `@comunica/actor-rdf-join-inner-none` | 5.4.0 |
 | `@comunica/actor-rdf-join-inner-single` | 5.4.0 |
 | `@comunica/actor-rdf-join-inner-symmetrichash` | 5.5.1 |
@@ -3588,6 +3662,7 @@
 | `@consensys/on-ramp-sdk` | latest |
 | `consent-string` | 1.5.2 |
 | `@consento/sync-randombytes` | 1.0.5 |
+| `consign` | 0.2.0 |
 | `consola` | latest |
 | `console` | latest |
 | `console-assert` | 1.0.0 |
@@ -3605,7 +3680,9 @@
 | `console-stamp` | 3.1.2 |
 | `console-stream` | latest |
 | `console-table-printer` | latest |
+| `console-timestamp` | 0.3.0 |
 | `console-title` | 1.1.0 |
+| `console.mute` | 0.3.0 |
 | `console.table` | latest |
 | `consolidate` | latest |
 | `consolidated-events` | 2.0.2 |
@@ -3622,6 +3699,7 @@
 | `constrained-editor-plugin` | 1.4.0 |
 | `construct-hub` | 0.4.440 |
 | `construct-hub-probe` | 0.0.13199 |
+| `construct-hub-webapp` | 0.1.1482 |
 | `@constructor-io/constructorio-client-javascript` | 2.93.1 |
 | `@constructor-io/constructorio-id` | 2.8.0 |
 | `@constructor-io/constructorio-node` | 5.10.2 |
@@ -3983,6 +4061,7 @@
 | `@coral-xyz/common` | 0.10.174-latest.7244 |
 | `@coral-xyz/spl-token` | 0.32.1 |
 | `@coral-xyz/themes` | 0.9.9-latest.52 |
+| `@coral-xyz/xnft` | 0.2.60 |
 | `coralogix-logger` | 1.2.2 |
 | `coralogix-logger-bunyan` | 1.0.10 |
 | `@coralogix/browser` | latest |
@@ -4014,9 +4093,13 @@
 | `cordova-plugin-add-swift-support` | 2.0.2 |
 | `cordova-plugin-advanced-http` | 3.3.1 |
 | `cordova-plugin-androidx-adapter` | 1.1.3 |
+| `cordova-plugin-apprate` | 1.8.0 |
+| `cordova-plugin-email-composer` | 0.10.1 |
 | `cordova-plugin-file` | 8.1.3 |
 | `cordova-plugin-file-opener2` | 4.0.0 |
+| `cordova-plugin-file-transfer` | 2.0.1 |
 | `cordova-plugin-geolocation` | 5.0.0 |
+| `cordova-plugin-globalization` | 1.11.0 |
 | `cordova-plugin-network-information` | 3.1.0 |
 | `cordova-plugin-purchase` | 13.18.0 |
 | `cordova-plugin-screen-orientation` | 3.0.4 |
@@ -4027,6 +4110,7 @@
 | `cordova-serve` | latest |
 | `cordova-sqlite-storage` | 7.0.0 |
 | `cordova-sqlite-storage-dependencies` | latest |
+| `cordova-support-google-services` | 1.4.1 |
 | `@cordova/eslint-config` | 6.0.1 |
 | `core-decorators` | 0.20.0 |
 | `core-js` | latest |
@@ -4119,6 +4203,7 @@
 | `@cosmology/protobufjs` | 7.3.2 |
 | `@cosmology/telescope` | 2.1.0 |
 | `@cosmology/utils` | 2.3.0 |
+| `@cosmos-kit/core` | 2.18.2 |
 | `@cosmos-kit/cosmostation` | 2.17.2 |
 | `@cosmos-kit/react-lite` | 2.18.2 |
 | `@cosmos-kit/trust` | 2.16.2 |
@@ -4215,6 +4300,7 @@
 | `coverify` | 1.5.1 |
 | `covert` | 1.1.1 |
 | `coverup` | 0.1.1 |
+| `@cowprotocol/contracts` | 1.8.0 |
 | `@cowprotocol/cow-sdk` | 9.3.0 |
 | `@cowprotocol/events` | 5.1.0 |
 | `@cowprotocol/types` | 5.1.0 |
@@ -4243,6 +4329,7 @@
 | `@coze-editor/utils` | 0.1.0-alpha.0fd19e |
 | `@coze/api` | 1.3.9 |
 | `cozy-client` | 61.0.1 |
+| `cozy-device-helper` | 4.0.5 |
 | `cozy-doctypes` | 1.99.4 |
 | `cozy-flags` | 4.9.2 |
 | `cozy-logger` | 1.18.1 |
@@ -4256,6 +4343,7 @@
 | `cp-sugar` | 1.0.1 |
 | `@cparra/apex-reflection` | 4.0.0 |
 | `@cparra/apexdocs` | 3.24.2 |
+| `cpass` | 2.3.0 |
 | `cpf` | 2.0.1 |
 | `cpf-cnpj-validator` | latest |
 | `cpf_cnpj` | 0.2.0 |
@@ -4374,6 +4462,7 @@
 | `create-kolibri` | 2.1.6 |
 | `create-listening-server` | 2.1.0 |
 | `create-ls` | 1.2.2 |
+| `create-maizzle` | 1.1.0 |
 | `create-mastra` | 1.41.0 |
 | `create-medusa-app` | 2.17.2 |
 | `create-mixin` | 3.0.0 |
@@ -4396,6 +4485,7 @@
 | `create-react-ref` | 0.1.0 |
 | `create-react-router` | 8.4.0 |
 | `create-redwood-app` | 8.9.0 |
+| `create-remix` | 2.17.5 |
 | `create-require` | 1.1.1 |
 | `create-rstack` | 3.4.4 |
 | `create-server` | 1.0.2 |
@@ -4476,6 +4566,7 @@
 | `croact-moveable` | 0.9.0 |
 | `crockford-base32` | 2.1.0 |
 | `crocks` | 0.12.4 |
+| `@crocsx/scss-to-json` | 3.0.0 |
 | `@croct/sdk` | 0.23.0 |
 | `cron` | 4.4.0 |
 | `cron-builder` | 0.3.0 |
@@ -4500,6 +4591,7 @@
 | `@cropper/utils` | latest |
 | `cropperjs` | 2.1.1 |
 | `croppie` | 2.6.5 |
+| `croppr` | 2.3.1 |
 | `cross-argv` | 2.0.0 |
 | `cross-blob` | 3.0.2 |
 | `cross-conf-env` | 1.3.0 |
@@ -4565,6 +4657,7 @@
 | `crypto-miller-rabin` | 1.0.1 |
 | `crypto-pbkdf2-hmac` | 2.2.2 |
 | `crypto-puzzle` | 5.0.3 |
+| `crypto-rand` | 0.0.2 |
 | `crypto-random-bigint` | 2.1.1 |
 | `crypto-random-hex` | 1.0.0 |
 | `crypto-random-in-range` | 2.0.1 |
@@ -4594,7 +4687,9 @@
 | `@crystaldesign/product-gallery` | 26.12.3 |
 | `@crystaldesign/product-handler` | 26.12.2 |
 | `@crystaldesign/real-time-viewer` | 26.7.7 |
+| `@crystaldesign/searchfield` | 26.12.2 |
 | `@crystaldesign/web-planner-logic` | latest |
+| `@crystaldesign/widget-library` | 26.12.4 |
 | `csextends` | latest |
 | `@csmith/release-it-calver-plugin` | 2026.9.0 |
 | `cson` | latest |
@@ -4609,6 +4704,7 @@
 | `cspell` | 10.0.1 |
 | `cspell-ban-words` | 0.0.4 |
 | `cspell-check-unused-words` | 1.6.3 |
+| `cspell-cli` | 10.2.0 |
 | `cspell-config-lib` | 10.0.1 |
 | `cspell-dict-aws` | 1.1.3 |
 | `cspell-dict-bash` | 1.1.6 |
@@ -4839,6 +4935,7 @@
 | `css-to-tailwind-translator` | 1.2.8 |
 | `css-to-tailwindcss` | 1.1.2 |
 | `css-to-xpath` | 0.1.0 |
+| `css-toggle-switch` | 4.1.0 |
 | `css-tokenize` | latest |
 | `css-tree` | latest |
 | `css-unicode-loader` | 1.0.3 |
@@ -4984,6 +5081,7 @@
 | `csv-writer` | 1.6.0 |
 | `csv2geojson` | 5.1.2 |
 | `csv2json` | 2.0.2 |
+| `@csvbox/react` | 1.1.15 |
 | `csvjson` | latest |
 | `csvjson-csv2json` | 5.0.6 |
 | `csvtojson` | 2.0.14 |
@@ -5141,6 +5239,7 @@
 | `currency-cloud` | 9.1.0 |
 | `currency-codes` | latest |
 | `currency-codes-ts` | 3.0.0 |
+| `currency-converter-lt` | 2.0.1 |
 | `currency-flags` | 4.0.7 |
 | `currency-format` | 1.0.13 |
 | `currency-formatter` | latest |
@@ -5227,6 +5326,7 @@
 | `cwise-compiler` | latest |
 | `cwise-parser` | latest |
 | `@cwoebker/capacitor-start-navigation` | 7.0.0 |
+| `cx` | 26.11.0 |
 | `cxs` | 6.2.0 |
 | `cy-spok` | latest |
 | `cy-verify-downloads` | 0.3.0 |
@@ -5285,6 +5385,7 @@
 | `@cypress-design/react-button` | 1.15.1 |
 | `@cypress-design/react-icon` | 3.8.1 |
 | `@cypress-design/vue-button` | 1.13.2 |
+| `@cypress-design/vue-icon` | 3.5.0 |
 | `@cypress-design/vue-spinner` | 1.0.3 |
 | `@cypress-design/vue-tabs` | 1.2.6 |
 | `@cypress-design/vue-tag` | 1.1.0 |
@@ -5294,12 +5395,14 @@
 | `cypress-email-results` | 1.8.0 |
 | `cypress-esbuild-preprocessor` | 1.0.2 |
 | `cypress-eslint-preprocessor` | 1.2.2 |
+| `cypress-example-kitchensink` | 7.0.5 |
 | `cypress-fail-fast` | 8.1.0 |
 | `cypress-fail-on-console-error` | 5.1.3 |
 | `cypress-file-upload` | 5.0.8 |
 | `cypress-firebase` | 4.4.0 |
 | `cypress-fs` | 0.2.8 |
 | `cypress-grep` | 3.0.4 |
+| `cypress-high-resolution` | 2.1.0 |
 | `cypress-if` | 1.16.1 |
 | `cypress-image-diff-html-report` | latest |
 | `cypress-image-diff-js` | 2.8.0 |
@@ -5310,6 +5413,7 @@
 | `cypress-json-results` | 1.5.0 |
 | `cypress-junit-reporter` | 1.3.1 |
 | `cypress-keycloak` | 2.0.2 |
+| `cypress-keycloak-commands` | 1.2.0 |
 | `cypress-ld-control` | 2.0.0 |
 | `cypress-lit` | 0.0.8 |
 | `cypress-localstorage-commands` | 2.3.0 |
@@ -5330,10 +5434,12 @@
 | `cypress-plugin-api` | 2.12.0 |
 | `cypress-plugin-config` | latest |
 | `cypress-plugin-init` | 0.0.10 |
+| `cypress-plugin-retries` | 1.5.2 |
 | `cypress-plugin-snapshots` | latest |
 | `cypress-plugin-steps` | latest |
 | `cypress-plugin-tab` | latest |
 | `cypress-plugin-xhr-toggle` | 1.3.0 |
+| `cypress-postgres` | 1.1.1 |
 | `cypress-postgresql` | 1.0.8 |
 | `cypress-qase-reporter` | 3.6.4 |
 | `cypress-react-selector` | latest |
@@ -5363,7 +5469,9 @@
 | `cypress-v10-preserve-cookie` | latest |
 | `cypress-vite` | 1.10.2 |
 | `cypress-wait-for-stable-dom` | 0.1.0 |
+| `cypress-wait-if-happens` | 1.3.3 |
 | `cypress-wait-until` | 3.0.2 |
+| `cypress-watch-and-reload` | 2.1.8 |
 | `cypress-web-vitals` | 4.3.0 |
 | `cypress-xml-reporter` | 1.0.2 |
 | `cypress-xray-junit-reporter` | 1.3.0 |
@@ -5389,6 +5497,7 @@
 | `@cypress/puppeteer` | 0.1.8 |
 | `@cypress/questions-remain` | 1.0.1 |
 | `@cypress/react` | 9.0.2 |
+| `@cypress/react-tooltip` | 0.5.4 |
 | `@cypress/request` | latest |
 | `@cypress/request-promise` | 5.0.0 |
 | `@cypress/schema-tools` | latest |
@@ -5414,6 +5523,7 @@
 | `cytoscape-cose-bilkent` | latest |
 | `cytoscape-d3-force` | 1.1.4 |
 | `cytoscape-dagre` | latest |
+| `cytoscape-edgehandles` | 4.0.1 |
 | `cytoscape-elk` | 2.3.0 |
 | `cytoscape-euler` | 1.2.4 |
 | `cytoscape-expand-collapse` | 4.1.1 |
@@ -5421,6 +5531,7 @@
 | `cytoscape-grid-guide` | 2.3.3 |
 | `cytoscape-klay` | 3.1.4 |
 | `cytoscape-no-overlap` | 1.0.1 |
+| `cytoscape-panzoom` | 2.5.3 |
 | `cytoscape-popper` | latest |
 | `cytoscape-spread` | 3.0.0 |
 | `cz-conventional-changelog` | 3.3.0 |

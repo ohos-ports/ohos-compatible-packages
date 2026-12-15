@@ -1,4 +1,4 @@
-# 字母 S 开头的兼容包（6807 个）
+# 字母 S 开头的兼容包（6969 个）
 
 > [← 返回首页](../README.md)
 
@@ -23,17 +23,20 @@
 | `@s-ui/logger` | 1.8.0 |
 | `@s-ui/mono` | 2.46.0 |
 | `@s-ui/pde` | 3.3.0 |
+| `@s-ui/polyfills` | 1.24.0 |
 | `@s-ui/precommit` | 3.4.0 |
 | `@s-ui/react-atom-action-button` | 1.11.0 |
 | `@s-ui/react-atom-badge` | 2.6.0 |
 | `@s-ui/react-atom-button` | 2.5.0 |
 | `@s-ui/react-atom-checkbox` | 3.11.0 |
+| `@s-ui/react-atom-help-text` | 1.14.0 |
 | `@s-ui/react-atom-icon` | 1.28.0 |
 | `@s-ui/react-atom-image` | 2.18.0 |
 | `@s-ui/react-atom-input` | 5.51.0 |
 | `@s-ui/react-atom-label` | 1.34.0 |
 | `@s-ui/react-atom-pin-input` | 1.12.0 |
 | `@s-ui/react-atom-popover` | 3.18.0 |
+| `@s-ui/react-atom-progress-bar` | 2.20.0 |
 | `@s-ui/react-atom-radio-button` | 1.13.0 |
 | `@s-ui/react-atom-skeleton` | 1.7.0 |
 | `@s-ui/react-atom-slider` | 1.33.0 |
@@ -52,12 +55,14 @@
 | `@s-ui/react-gigya-loader` | latest |
 | `@s-ui/react-gigya-screenset` | 1.5.0 |
 | `@s-ui/react-google-one-tap-loader` | 1.2.0 |
+| `@s-ui/react-hook-use-portal` | 1.3.0 |
 | `@s-ui/react-hooks` | 1.38.0 |
 | `@s-ui/react-icons` | 1.9.1 |
 | `@s-ui/react-layout-grid` | 2.15.0 |
 | `@s-ui/react-link-basic` | 2.4.0 |
 | `@s-ui/react-list-link` | 2.2.0 |
 | `@s-ui/react-map-basic` | 1.55.0 |
+| `@s-ui/react-molecule-accordion` | 2.19.0 |
 | `@s-ui/react-molecule-avatar` | 1.18.0 |
 | `@s-ui/react-molecule-badge-counter` | 1.18.0 |
 | `@s-ui/react-molecule-breadcrumb` | 1.34.0 |
@@ -70,6 +75,7 @@
 | `@s-ui/react-molecule-drawer` | 4.10.0 |
 | `@s-ui/react-molecule-dropdown-list` | 2.7.0 |
 | `@s-ui/react-molecule-field` | 1.42.0 |
+| `@s-ui/react-molecule-input-field` | 4.8.0 |
 | `@s-ui/react-molecule-input-tags` | 3.2.0 |
 | `@s-ui/react-molecule-modal` | 2.5.0 |
 | `@s-ui/react-molecule-notification` | 1.36.0 |
@@ -79,6 +85,7 @@
 | `@s-ui/react-molecule-radio-button-group` | 2.0.0 |
 | `@s-ui/react-molecule-select` | 2.7.0 |
 | `@s-ui/react-molecule-select-field` | 2.2.0 |
+| `@s-ui/react-molecule-select-popover` | 1.56.0 |
 | `@s-ui/react-molecule-stepper` | 2.14.0 |
 | `@s-ui/react-molecule-tabs` | 2.46.0 |
 | `@s-ui/react-molecule-textarea-field` | 3.14.0 |
@@ -164,6 +171,7 @@
 | `@safe-global/protocol-kit` | 8.0.4 |
 | `@safe-global/safe-apps-provider` | latest |
 | `@safe-global/safe-apps-sdk` | latest |
+| `@safe-global/safe-core-sdk` | 3.3.5 |
 | `@safe-global/safe-core-sdk-types` | latest |
 | `@safe-global/safe-core-sdk-utils` | 1.7.4 |
 | `@safe-global/safe-deployments` | 1.37.59 |
@@ -222,6 +230,7 @@
 | `sails-disk` | 2.1.2 |
 | `sails-env-switch` | 1.0.0 |
 | `sails-generate` | latest |
+| `sails-generate-adapter` | 0.10.7 |
 | `sails-generate-api` | 0.10.1 |
 | `sails-generate-controller` | 0.10.9 |
 | `sails-generate-frontend` | 0.12.3 |
@@ -309,6 +318,7 @@
 | `@salesforce/label` | 0.0.21 |
 | `@salesforce/lazy-require` | 0.4.21 |
 | `@salesforce/lds-bindings` | 1.466.0 |
+| `@salesforce/lds-graphql-parser` | 1.470.0 |
 | `@salesforce/lds-luvio-onestore-graphql-parser` | 1.470.0 |
 | `@salesforce/lightning-lsp-common` | 4.12.13 |
 | `@salesforce/lightning-types` | 0.10.1 |
@@ -400,6 +410,7 @@
 | `@salutejs/plasma-tokens-b2c` | 0.85.0 |
 | `@salutejs/plasma-tokens-web` | 1.86.0 |
 | `@salutejs/plasma-typo` | 0.54.0 |
+| `@salutejs/plasma-ui` | 1.354.0 |
 | `@salutejs/plasma-web` | 1.628.0 |
 | `@salutejs/react-maskinput` | 3.4.0 |
 | `@salutejs/scenario` | 1.3.0 |
@@ -411,6 +422,7 @@
 | `@salutejs/sdds-serv` | 0.373.0 |
 | `@salutejs/sdds-themes` | 0.87.0 |
 | `salvageunion-reference` | 2.4.0 |
+| `samba-client` | 7.2.0 |
 | `@sambego/storybook-state` | 2.0.1 |
 | `@sambego/storybook-styles` | 1.0.0 |
 | `@samchon/openapi` | 6.0.1 |
@@ -442,6 +454,7 @@
 | `sanctuary-pair` | 2.1.0 |
 | `sanctuary-scripts` | 7.0.0 |
 | `sanctuary-show` | latest |
+| `sanctuary-style` | 8.0.0 |
 | `sanctuary-type-classes` | 13.0.0 |
 | `sanctuary-type-identifiers` | latest |
 | `sandbox-cli-detector` | 0.2.0 |
@@ -476,6 +489,7 @@
 | `sanity-plugin-asset-source-unsplash` | 7.0.19 |
 | `sanity-plugin-cloudinary` | 2.1.9 |
 | `sanity-plugin-dashboard-widget-document-list` | 3.0.24 |
+| `sanity-plugin-documents-pane` | 4.1.20 |
 | `sanity-plugin-hotspot-array` | 5.0.22 |
 | `sanity-plugin-icon-picker` | 4.0.0 |
 | `sanity-plugin-iframe-pane` | 5.0.26 |
@@ -503,6 +517,7 @@
 | `@sanity/blueprints-parser` | latest |
 | `@sanity/browserslist-config` | latest |
 | `@sanity/cli` | 7.12.0 |
+| `@sanity/cli-build` | 6.4.0 |
 | `@sanity/cli-core` | 3.7.0 |
 | `@sanity/client` | 7.26.0 |
 | `@sanity/code-input` | latest |
@@ -517,6 +532,7 @@
 | `@sanity/css-in-js` | 6.2.1 |
 | `@sanity/css-loader` | 0.28.12 |
 | `@sanity/dashboard` | 6.0.14 |
+| `@sanity/default-layout` | 2.36.2 |
 | `@sanity/descriptors` | 1.3.0 |
 | `@sanity/diff` | 6.4.0 |
 | `@sanity/diff-match-patch` | 3.2.0 |
@@ -562,6 +578,7 @@
 | `@sanity/overlays` | 2.3.59 |
 | `@sanity/pkg-utils` | 10.9.1 |
 | `@sanity/plugin-kit` | 10.1.0 |
+| `@sanity/plugin-loader` | 2.36.2 |
 | `@sanity/portable-text-editor` | 3.48.1 |
 | `@sanity/presentation` | latest |
 | `@sanity/presentation-comlink` | 2.1.0 |
@@ -602,6 +619,7 @@
 | `@sanity/worker-channels` | 2.0.0 |
 | `@sankhyalabs/ezui` | 7.1.11 |
 | `@sankhyalabs/ezui-docs` | 7.3.5 |
+| `@sankhyalabs/sankhyablocks` | 10.0.37 |
 | `@sankhyalabs/sankhyablocks-docs` | 10.0.37 |
 | `sao` | 1.7.1 |
 | `@sap-ai-sdk/ai-api` | 2.16.0 |
@@ -681,6 +699,7 @@
 | `@sap/ams` | 3.10.0 |
 | `@sap/appfront-cli` | 1.16.1 |
 | `@sap/approuter` | 22.0.3 |
+| `@sap/artifact-management-base` | 1.53.4 |
 | `@sap/audit-logging` | latest |
 | `@sap/bas-sdk` | 3.13.10 |
 | `@sap/cds-compiler` | 7.0.1 |
@@ -761,7 +780,11 @@
 | `@sapphire/utilities` | 3.18.2 |
 | `@sapse/business-application-studio-extension-management` | 1.2.0 |
 | `@sapui5/distribution-metadata` | 1.150.0 |
+| `@sapui5/sap.chart` | 1.153.0 |
+| `@sapui5/sap.collaboration` | 1.154.0 |
 | `@sapui5/sap.suite.ui.microchart` | 1.150.0 |
+| `@sapui5/sap.ui.generic.app` | 1.154.0 |
+| `@sapui5/sap.ui.vbm` | 1.154.0 |
 | `@sapui5/ts-types` | 1.153.0 |
 | `@sapui5/ts-types-esm` | 1.148.1 |
 | `@sapui5/types` | latest |
@@ -791,6 +814,7 @@
 | `sass-hex-rgb` | 1.0.1 |
 | `sass-import-modules` | 8.0.0 |
 | `sass-lint` | 1.13.1 |
+| `sass-lint-auto-fix` | 0.21.2 |
 | `sass-loader` | latest |
 | `sass-lookup` | latest |
 | `sass-material-colors` | 0.0.5 |
@@ -832,6 +856,7 @@
 | `@saucelabs/visual` | 0.16.0 |
 | `sav-reader` | 2.0.8 |
 | `save-file` | 2.3.1 |
+| `save-order-datastore` | 2.1244.0 |
 | `save-pixels` | 2.3.6 |
 | `save-pixels-jpeg-js-upgrade` | 2.3.4-jpeg-js-upgrade.0 |
 | `save-remote-file-webpack-plugin` | 1.1.0 |
@@ -865,6 +890,7 @@
 | `@sbzen/re-cron` | 2.0.7 |
 | `sc-auth` | 6.0.0 |
 | `sc-broker` | 8.0.0 |
+| `sc-broker-cluster` | 9.0.0 |
 | `sc-channel` | 2.0.0 |
 | `sc-emitter` | 1.1.0 |
 | `sc-errors` | 3.0.0 |
@@ -971,6 +997,7 @@
 | `schedule` | 0.5.0 |
 | `@schedule-x/calendar` | 4.6.1 |
 | `@schedule-x/calendar-controls` | 4.8.0 |
+| `@schedule-x/current-time` | 4.9.1 |
 | `@schedule-x/date-picker` | 4.9.1 |
 | `@schedule-x/event-modal` | 4.6.1 |
 | `@schedule-x/event-recurrence` | 4.9.2 |
@@ -1042,9 +1069,11 @@
 | `scrapingbee` | latest |
 | `scratch-l10n` | 6.1.94 |
 | `scratch-parser` | 6.0.1 |
+| `scratch-render-fonts` | 1.0.260 |
 | `scratch-sb1-converter` | 2.0.283 |
 | `scratch-semantic-release-config` | 4.0.2 |
 | `scratch-storage` | 6.2.1 |
+| `scratch-svg-renderer` | 3.1.19 |
 | `scratch-translate-extension-languages` | 1.0.7 |
 | `@scratch/paper` | 0.11.20221201200345 |
 | `screenfull` | latest |
@@ -1066,6 +1095,7 @@
 | `screwdriver-workflow-parser` | 6.2.0 |
 | `scribe-editor` | 3.3.0 |
 | `scribe-plugin-sanitizer` | 0.1.11 |
+| `@scribe.js/tesseract.js-core` | 7.0.1 |
 | `script-ext-html-webpack-plugin` | 2.1.5 |
 | `script-injector` | 1.0.0 |
 | `script-loader` | 0.7.2 |
@@ -1109,6 +1139,7 @@
 | `scss-tokenizer` | 0.4.3 |
 | `scuid` | latest |
 | `scule` | latest |
+| `@scullyio/ng-lib` | 2.1.41 |
 | `@scure/base` | 2.2.0 |
 | `@scure/bip32` | 2.2.0 |
 | `@scure/bip39` | 2.2.0 |
@@ -1150,6 +1181,7 @@
 | `@seald-io/binary-search-tree` | 1.0.3 |
 | `@seald-io/nedb` | 4.1.2 |
 | `seam` | 1.267.0 |
+| `@seamapi/http` | 2.52.0 |
 | `@seamapi/types` | 1.1135.0 |
 | `@seamapi/url-search-params-serializer` | 3.1.0 |
 | `@seamapi/webhook` | 1.6.0 |
@@ -1177,6 +1209,7 @@
 | `@sebastianwessel/quickjs` | 3.1.0 |
 | `@sebgroup/bootstrap` | 6.0.4 |
 | `@sebgroup/chlorophyll` | 4.0.5 |
+| `@sebgroup/extract` | 3.0.4 |
 | `@sebgroup/fonts` | 3.0.1 |
 | `@sebgroup/green-core` | 3.17.4 |
 | `@sebgroup/green-react` | 5.4.1 |
@@ -1222,6 +1255,7 @@
 | `sectxt` | 0.7.0 |
 | `secure-compare` | latest |
 | `secure-e2ee` | 0.4.0 |
+| `secure-env` | 1.2.0 |
 | `secure-json-parse` | latest |
 | `secure-ls` | 2.0.0 |
 | `secure-password-utilities` | 0.2.1 |
@@ -1249,6 +1283,7 @@
 | `seedable-random` | 0.0.1 |
 | `seedr` | 1.1.2 |
 | `seedrandom` | latest |
+| `seedsui-react` | 6.2.31 |
 | `seek-bzip` | latest |
 | `seek-datadog-custom-metrics` | 9.2.0 |
 | `seek-koala` | 9.0.1 |
@@ -1260,6 +1295,7 @@
 | `segflip` | 0.0.2 |
 | `segment-dict` | 2.3.210 |
 | `segment-sort` | 1.0.9 |
+| `@segment/a1-notation` | 2.1.4 |
 | `@segment/action-destinations` | 3.497.0 |
 | `@segment/action-emitters` | 1.3.12 |
 | `@segment/actions-shared` | 1.156.0 |
@@ -1365,6 +1401,7 @@
 | `semantic-release-plugin-update-version-in-files` | 2.1.0 |
 | `semantic-release-plus` | 20.0.0 |
 | `@semantic-release-plus/core` | 1.0.1 |
+| `semantic-release-preconfigured-conventional-commits` | 1.1.159 |
 | `semantic-release-replace-plugin` | 1.2.7 |
 | `semantic-release-slack-bot` | 4.0.2 |
 | `semantic-release-unsquash` | 0.4.0 |
@@ -1519,6 +1556,7 @@
 | `sendmessage` | latest |
 | `sendpulse-api` | 1.1.7 |
 | `seneca` | 3.38.0 |
+| `seneca-entity` | 28.1.0 |
 | `seneca-mem-store` | 9.4.0 |
 | `seneca-promisify` | 3.7.2 |
 | `seneca-transport` | 8.3.0 |
@@ -1537,6 +1575,8 @@
 | `@sentio/runtime` | 4.6.0 |
 | `@sentio/sdk` | 4.5.0 |
 | `@sentrei/blog` | 1.42.0 |
+| `@sentrei/functions` | 1.131.0 |
+| `@sentrei/pioneer` | 1.131.0 |
 | `@sentrei/typedoc` | 1.131.0 |
 | `sentry` | 0.47.0 |
 | `@sentry-internal/browser-utils` | latest |
@@ -1591,6 +1631,7 @@
 | `@sentry/rollup-plugin` | 5.4.0 |
 | `@sentry/server-utils` | 10.75.0 |
 | `@sentry/serverless` | 7.120.4 |
+| `@sentry/solid` | 11.22.0 |
 | `@sentry/status-page-list` | 0.6.1 |
 | `@sentry/svelte` | latest |
 | `@sentry/sveltekit` | latest |
@@ -1616,6 +1657,7 @@
 | `sequelize` | latest |
 | `sequelize-auto` | latest |
 | `sequelize-cli` | 6.6.5 |
+| `sequelize-cursor-pagination` | 3.5.1 |
 | `sequelize-erd` | 1.3.1 |
 | `sequelize-fixtures` | 1.2.0 |
 | `sequelize-hierarchy` | 2.0.4 |
@@ -1724,6 +1766,7 @@
 | `serverless-associate-waf` | latest |
 | `serverless-attach-managed-policy` | 0.0.7 |
 | `serverless-auto-swagger` | 3.1.0 |
+| `serverless-aws-alias` | 1.8.0 |
 | `serverless-aws-documentation` | 1.1.0 |
 | `serverless-aws-nested-stacks` | 0.1.2 |
 | `serverless-aws-resource-names` | 0.1.2 |
@@ -1737,6 +1780,7 @@
 | `serverless-cloudside-plugin` | 1.1.0 |
 | `@serverless-components/utils-aws` | latest |
 | `serverless-content-encoding` | 1.1.0 |
+| `serverless-create-global-dynamodb-table-tags` | 1.0.2 |
 | `serverless-default-aws-resource-attributes` | 0.1.1 |
 | `serverless-delete-loggroups` | 0.3.1 |
 | `serverless-deployment-bucket` | latest |
@@ -1747,6 +1791,7 @@
 | `serverless-dynamodb-autoscaling` | 0.6.2 |
 | `serverless-esbuild` | latest |
 | `serverless-export-env` | 2.2.0 |
+| `serverless-export-outputs` | 1.0.2 |
 | `serverless-fargate` | 1.1.0 |
 | `serverless-functions-base-path` | 1.0.33 |
 | `serverless-go-plugin` | 2.4.1 |
@@ -1833,6 +1878,7 @@
 | `serverless-s3-remover` | 0.6.0 |
 | `serverless-s3-sync` | latest |
 | `serverless-scriptable-plugin` | 1.3.1 |
+| `serverless-seed` | 0.3.15 |
 | `serverless-sentry` | 2.5.3 |
 | `serverless-sentry-lib` | 2.5.2 |
 | `serverless-single-page-app-plugin` | 1.0.4 |
@@ -1849,9 +1895,11 @@
 | `serverless-tag-cloud-watch-logs` | 1.0.0 |
 | `serverless-v3-aws-lambda-runtime-schema-override` | 1.0.2 |
 | `serverless-vpc-discovery` | 8.0.0 |
+| `serverless-vpc-plugin` | 1.0.6 |
 | `serverless-webpack` | 5.16.2 |
 | `serverless-wsgi` | 3.1.0 |
 | `@serverless/aws-iam-role` | 1.0.0 |
+| `@serverless/aws-lambda-layer` | 1.0.0 |
 | `@serverless/aws-lambda-otel-extension-dist` | 0.4.6 |
 | `@serverless/aws-s3` | 4.2.0 |
 | `@serverless/cli` | latest |
@@ -1886,14 +1934,18 @@
 | `@servicetitan/anvil-fonts` | 14.5.12 |
 | `@servicetitan/anvil-icons` | 14.5.12 |
 | `@servicetitan/anvil-themes` | 14.5.12 |
+| `@servicetitan/anvil2` | 3.18.0 |
+| `@servicetitan/confirm` | 44.5.3 |
 | `@servicetitan/culture` | 44.5.0 |
 | `@servicetitan/data-query` | 44.5.0 |
 | `@servicetitan/datetime-utils` | 44.5.0 |
 | `@servicetitan/error-boundary` | 40.2.2 |
 | `@servicetitan/eslint-plugin` | 39.3.0 |
+| `@servicetitan/form-state` | 44.5.3 |
 | `@servicetitan/hammer-icon` | 1.3.0 |
 | `@servicetitan/hammer-react` | 1.42.1 |
 | `@servicetitan/link-item` | 45.0.0 |
+| `@servicetitan/log-service` | 39.3.0 |
 | `@servicetitan/onboarding-ui` | 20.2.0 |
 | `@servicetitan/react-hooks` | 9.1.0 |
 | `@servicetitan/react-ioc` | 40.2.2 |
@@ -1928,6 +1980,7 @@
 | `set-cookie` | 0.0.4 |
 | `set-cookie-parser` | latest |
 | `set-cookie-serde` | latest |
+| `set-delayed-interval` | 1.0.0 |
 | `set-error-class` | 3.0.1 |
 | `set-error-message` | 3.0.1 |
 | `set-error-props` | 6.0.1 |
@@ -2062,6 +2115,7 @@
 | `shared-zustand` | 2.1.0 |
 | `sharedb` | 6.0.1 |
 | `sharedb-logger` | 0.1.4 |
+| `sharedb-mongo` | 6.0.4 |
 | `sharedb-redis-pubsub` | 6.0.3 |
 | `sharetribe-flex-integration-sdk` | 1.14.1 |
 | `sharetribe-flex-sdk` | 1.24.2 |
@@ -2164,6 +2218,7 @@
 | `@shinami/clients` | 0.12.0 |
 | `shineout` | 3.10.2 |
 | `shins` | 2.6.0 |
+| `@shinyoshiaki/binary-data` | 0.6.1 |
 | `@shinyoshiaki/ebml-builder` | 0.0.1 |
 | `@shinyoshiaki/jspack` | 0.0.6 |
 | `shipengine` | 1.0.7 |
@@ -2174,6 +2229,7 @@
 | `shipjs` | 0.28.4 |
 | `shipjs-lib` | 0.28.4 |
 | `shippo` | 2.18.0 |
+| `shiro-trie` | 0.4.10 |
 | `shlex` | 3.0.0 |
 | `@shlinkio/shlink-js-sdk` | 3.2.1 |
 | `@shoelace-style/animations` | latest |
@@ -2211,6 +2267,7 @@
 | `@shopify/create-app` | 4.5.2 |
 | `@shopify/css-utilities` | 3.2.0 |
 | `@shopify/dates` | 2.1.1 |
+| `@shopify/decorators` | 4.0.0 |
 | `@shopify/discount-app-components` | 3.0.3 |
 | `@shopify/draggable` | 1.2.1 |
 | `@shopify/flash-list` | 2.3.2 |
@@ -2299,6 +2356,7 @@
 | `@shopware-pwa/api-client` | 1.0.2 |
 | `@shopware-pwa/cms-base` | 1.3.0 |
 | `@shopware-pwa/composables-next` | 1.6.1 |
+| `@shopware-pwa/helpers` | 1.6.2 |
 | `@shopware-pwa/helpers-next` | 1.3.0 |
 | `@shopware-pwa/nuxt-module` | 1.6.2 |
 | `@shopware-pwa/shopware-6-client` | 1.6.2 |
@@ -2342,6 +2400,7 @@
 | `showdown-xss-filter` | 0.2.0 |
 | `shp-write` | 0.3.2 |
 | `shpjs` | 6.2.0 |
+| `shred` | 1.1.0-alpha-10 |
 | `shrink-ray-current` | 4.1.3 |
 | `@shuding/opentype.js` | latest |
 | `shuffle-array` | 1.0.1 |
@@ -2380,6 +2439,7 @@
 | `@sidvind/better-ajv-errors` | 7.0.0 |
 | `@sidx1024/object-sizeof` | 1.6.4 |
 | `@siedlerchr/types-ol-ext` | 3.6.8 |
+| `siema` | 1.5.1 |
 | `@siemens/commitlint-config` | 5.2.0 |
 | `@siemens/element-theme` | 51.6.0 |
 | `@siemens/element-translate-ng` | 51.6.0 |
@@ -2441,6 +2501,7 @@
 | `@sigstore/tuf` | latest |
 | `@sigstore/verify` | latest |
 | `sigyan` | 0.2.0 |
+| `@sikka/hawa` | 0.43.0 |
 | `@sikt/sds-input-file` | 2.0.1 |
 | `@silencelaboratories/dkls-wasm-ll-node` | latest |
 | `@silencelaboratories/dkls-wasm-ll-web` | latest |
@@ -2455,6 +2516,7 @@
 | `@silverhand/essentials` | latest |
 | `@silvermine/serverless-plugin-cloudfront-lambda-edge` | 2.2.3 |
 | `@silvermine/toolbox` | 0.9.0 |
+| `@silvermine/videojs-airplay` | 1.3.0 |
 | `@silvermine/videojs-chromecast` | 1.5.0 |
 | `@silvermine/videojs-quality-selector` | 1.3.1 |
 | `@silvia-odwyer/photon` | 0.3.3 |
@@ -2514,6 +2576,7 @@
 | `simple-hl7` | 3.3.0 |
 | `simple-html-tokenizer` | 0.5.11 |
 | `simple-icons` | latest |
+| `simple-icons-astro` | 16.1.0 |
 | `simple-ini` | 1.0.4 |
 | `simple-invariant` | 2.0.1 |
 | `simple-is` | 0.2.0 |
@@ -2535,6 +2598,7 @@
 | `simple-mock` | 0.8.0 |
 | `simple-nunjucks-loader` | 3.2.0 |
 | `simple-oauth2` | latest |
+| `simple-odata-server` | 1.2.2 |
 | `simple-output` | 3.0.0 |
 | `simple-peer` | 9.11.1 |
 | `simple-plist` | latest |
@@ -2679,6 +2743,7 @@
 | `@sisense/sdk-data` | 2.36.0 |
 | `@sisense/sdk-pivot-client` | 2.16.1 |
 | `@sisense/sdk-query-client` | 2.38.0 |
+| `@sisense/sdk-shared-ui` | 2.40.0 |
 | `@sisense/sdk-tracking` | 2.39.0 |
 | `@sisense/sdk-ui` | 2.39.0 |
 | `@sista/ai-assistant-react` | 3.7.18 |
@@ -2744,6 +2809,7 @@
 | `size-plugin-store` | 0.0.5 |
 | `size-sensor` | 1.0.4 |
 | `size-table` | 0.2.0 |
+| `sizeist` | 1.0.1 |
 | `sizeof` | 1.0.0 |
 | `sizzle` | latest |
 | `sjcl` | 1.0.9 |
@@ -2751,6 +2817,7 @@
 | `sjcl-bit-array` | 1.0.0 |
 | `sjcl-codec-hex` | 1.0.0 |
 | `sjcl-es` | 2.0.0 |
+| `@sjmc11/tourguidejs` | 0.0.27 |
 | `@skanda-yutori/mcp-send-email` | 1.0.0 |
 | `@skedulo/sdk-utilities` | 1.0.2 |
 | `@skeet-framework/cli` | 2.2.24 |
@@ -2812,8 +2879,10 @@
 | `skyux-stylelint` | 15.8.0 |
 | `@skyux/a11y` | 15.3.0 |
 | `@skyux/action-bars` | 15.19.0 |
+| `@skyux/ag-grid` | 15.12.1 |
 | `@skyux/animations` | 14.21.0 |
 | `@skyux/assets` | 14.7.0 |
+| `@skyux/autonumeric` | 15.14.2 |
 | `@skyux/avatar` | 15.8.0 |
 | `@skyux/colorpicker` | 15.19.1 |
 | `@skyux/config` | 14.21.0 |
@@ -2821,15 +2890,19 @@
 | `@skyux/data-manager` | 15.14.1 |
 | `@skyux/errors` | 15.8.0 |
 | `@skyux/forms` | 15.7.0 |
+| `@skyux/grids` | 15.12.1 |
 | `@skyux/help-inline` | 14.21.0 |
 | `@skyux/i18n` | 14.6.2 |
 | `@skyux/icon` | 15.7.0 |
+| `@skyux/indicators` | 15.4.0 |
 | `@skyux/inline-form` | 15.6.0 |
 | `@skyux/list-builder` | 15.4.0 |
+| `@skyux/list-builder-common` | 15.14.2 |
 | `@skyux/list-builder-view-checklist` | 15.8.0 |
 | `@skyux/list-builder-view-grids` | 15.15.0 |
 | `@skyux/manifest` | 15.8.0 |
 | `@skyux/modals` | 15.3.0 |
+| `@skyux/navbar` | 15.14.2 |
 | `@skyux/packages` | 15.4.0 |
 | `@skyux/pages` | 15.14.0 |
 | `@skyux/popovers` | 14.21.0 |
@@ -2897,6 +2970,7 @@
 | `slate-html-serializer` | latest |
 | `slate-hyperprint` | 2.3.0 |
 | `slate-hyperscript` | latest |
+| `slate-node-validator` | 1.0.9 |
 | `slate-paste-linkify` | 0.7.0 |
 | `slate-plain-serializer` | 0.7.13 |
 | `slate-react` | 0.125.1 |
@@ -2935,6 +3009,7 @@
 | `@slicemachine/plugin-kit` | latest |
 | `slick-carousel` | 1.8.1 |
 | `slick-toc` | 1.0.7 |
+| `slickgrid` | 5.20.2 |
 | `@slickgrid-universal/binding` | 10.11.2 |
 | `@slickgrid-universal/common` | 10.8.3 |
 | `@slickgrid-universal/custom-footer-component` | 10.11.3 |
@@ -2948,6 +3023,7 @@
 | `@slide-computer/signer` | 4.2.2 |
 | `@slide-computer/signer-web` | 4.2.2 |
 | `slidetoggle` | 4.0.0 |
+| `@slidev/client` | 53.0.0 |
 | `@slidev/parser` | 52.18.0 |
 | `@slidev/theme-seriph` | 0.25.0 |
 | `@slidev/types` | 52.18.0 |
@@ -3017,9 +3093,11 @@
 | `@smallstack/axios-api-client` | 1.132.0 |
 | `@smallstack/checkin-client` | 1.133.0-rc.0 |
 | `@smallstack/checkin-shared` | 1.133.0-rc.0 |
+| `@smallstack/common-components` | latest |
 | `@smallstack/content-stage-shared` | 1.133.0-rc.0 |
 | `@smallstack/core-server` | 1.90.0-rc.3 |
 | `@smallstack/external-api` | 1.132.0 |
+| `@smallstack/form-components` | latest |
 | `@smallstack/form-shared` | 1.133.0-rc.0 |
 | `@smallstack/i18n-components` | 1.133.0-rc.0 |
 | `@smallstack/language-packs` | 1.133.0-rc.0 |
@@ -3028,6 +3106,7 @@
 | `@smallstack/typesystem` | 1.133.0-rc.0 |
 | `@smallstack/utils` | 3.0.13 |
 | `@smallstack/workflow` | 1.133.0-rc.0 |
+| `smart-app-banner` | 2.0.0 |
 | `smart-array-filter` | 5.0.0 |
 | `smart-buffer` | latest |
 | `smart-fs` | 5.0.2 |
@@ -3142,6 +3221,7 @@
 | `smooth-progress` | 1.1.0 |
 | `smooth-scroll` | latest |
 | `smooth-scroll-into-view-if-needed` | latest |
+| `smooth-scroll-to` | 0.5.1 |
 | `smooth-scrollbar` | latest |
 | `smoothie` | 1.36.1 |
 | `@smoya/asyncapi-adoption-metrics` | 2.4.9 |
@@ -3266,6 +3346,7 @@
 | `@snowplow/browser-plugin-link-click-tracking` | 4.8.4 |
 | `@snowplow/browser-plugin-media` | 4.8.4 |
 | `@snowplow/browser-plugin-media-tracking` | 4.8.4 |
+| `@snowplow/browser-plugin-optimizely-x` | 4.10.3 |
 | `@snowplow/browser-plugin-performance-timing` | 4.8.4 |
 | `@snowplow/browser-plugin-screen-tracking` | 4.10.2 |
 | `@snowplow/browser-plugin-site-tracking` | 4.8.4 |
@@ -3350,6 +3431,7 @@
 | `@socialgouv/codes-naf` | 1.1.1 |
 | `@socialgouv/eslint-config-recommended` | 1.131.0 |
 | `@socialgouv/fiches-travail-data-types` | 4.1375.0 |
+| `@socialgouv/fiches-vdd` | 2.1930.0 |
 | `@socialgouv/kali-data` | 3.518.0 |
 | `@socialgouv/kosko-charts` | 9.19.2 |
 | `@socialgouv/matomo-next` | 1.13.1 |
@@ -3428,6 +3510,8 @@
 | `sodium-chloride` | 1.1.2 |
 | `sodium-javascript` | 0.8.0 |
 | `sodium-plus` | 0.9.0 |
+| `sodium-secretstream` | 1.2.0 |
+| `@soerenmartius/vue3-clipboard` | 0.1.2 |
 | `sofa-api` | 0.18.10 |
 | `@sofie-automation/code-standard-preset` | 4.0.3 |
 | `soft-assert` | 0.2.7 |
@@ -3481,6 +3565,7 @@
 | `@solana/prettier-config-solana` | 0.0.7 |
 | `@solana/programs` | 7.0.0 |
 | `@solana/promises` | 7.0.0 |
+| `@solana/qr-code-styling` | 1.6.0 |
 | `@solana/react` | 8.6.0 |
 | `@solana/rpc` | 7.0.0 |
 | `@solana/rpc-api` | 7.0.0 |
@@ -3573,6 +3658,7 @@
 | `solid-bootstrap` | 1.0.21 |
 | `solid-devtools` | 0.34.5 |
 | `@solid-devtools/debugger` | 0.28.1 |
+| `@solid-devtools/logger` | 0.9.11 |
 | `@solid-devtools/shared` | 0.20.0 |
 | `solid-dismissible` | 0.1.1 |
 | `solid-element` | 1.9.2 |
@@ -3599,6 +3685,7 @@
 | `@solid-primitives/map` | 0.7.4 |
 | `@solid-primitives/memo` | 1.5.0 |
 | `@solid-primitives/mouse` | 2.1.7 |
+| `@solid-primitives/platform` | 0.2.1 |
 | `@solid-primitives/presence` | 0.1.4 |
 | `@solid-primitives/props` | latest |
 | `@solid-primitives/range` | 1.0.0 |
@@ -3743,9 +3830,11 @@
 | `sourcemap` | 0.1.0 |
 | `sourcemap-codec` | latest |
 | `sourcemap-istanbul-instrumenter-loader` | 0.2.0 |
+| `sourcemap-to-ast` | 0.0.2 |
 | `sourcemap-validator` | 2.1.0 |
 | `sourcemapped-stacktrace` | 1.1.11 |
 | `sourcemapped-stacktrace-node` | 2.1.8 |
+| `@south-paw/react-vector-maps` | 3.2.0 |
 | `@southlane/cognito-jwt-verifier` | 0.1.8 |
 | `@sovpro/delimited-stream` | 1.1.0 |
 | `@soywod/pin-field` | 0.2.2 |
@@ -3835,6 +3924,7 @@
 | `spectral-aws-apigateway-ruleset` | 3.0.2 |
 | `spectre.css` | 0.5.9 |
 | `spectrum-colorpicker` | latest |
+| `spectrum-colorpicker2` | 2.0.10 |
 | `@spectrum-css/actionbutton` | 7.2.0 |
 | `@spectrum-css/button` | 14.2.0 |
 | `@spectrum-css/card` | 11.2.0 |
@@ -3854,6 +3944,7 @@
 | `@spectrum-icons/workflow` | latest |
 | `@spectrum-web-components/action-button` | 1.12.2 |
 | `@spectrum-web-components/action-group` | 1.12.5 |
+| `@spectrum-web-components/asset` | 1.12.6 |
 | `@spectrum-web-components/avatar` | 1.12.6 |
 | `@spectrum-web-components/button-group` | 1.12.5 |
 | `@spectrum-web-components/clear-button` | 1.12.2 |
@@ -3892,8 +3983,10 @@
 | `speedline-core` | 1.4.3 |
 | `speedometer` | latest |
 | `@speedy/commit-msg-hook` | 1.9.0 |
+| `@speedy/json-extends` | 1.2.0 |
 | `@speedy/node-core` | 1.5.0 |
 | `spel2js` | 0.2.9 |
+| `spellcheck-technical-word` | 2.0.0 |
 | `spellchecker-cli` | 7.0.4 |
 | `@spence1115/eslint-plugin-modules-newlines` | 1.0.1 |
 | `spex` | 4.1.0 |
@@ -3916,6 +4009,7 @@
 | `@sphereon/ssi-sdk-ext.jwt-service` | 0.40.1 |
 | `@sphereon/ssi-sdk-ext.key-utils` | 0.40.1 |
 | `@sphereon/ssi-sdk.anomaly-detection` | 0.40.1 |
+| `@sphereon/ssi-sdk.core` | 0.40.1 |
 | `@sphereon/ssi-sdk.data-store` | 0.40.1 |
 | `@sphereon/ssi-sdk.geolocation-store` | 0.40.1 |
 | `@sphereon/ssi-sdk.kv-store-temp` | 0.40.1 |
@@ -3927,10 +4021,12 @@
 | `spherical-geometry-js` | 3.0.2 |
 | `sphericalmercator` | 1.0.5 |
 | `@sphinxxxx/color-conversion` | latest |
+| `spica` | 0.0.811 |
 | `spicey` | 0.0.14 |
 | `@spider-cloud/spider-client` | 0.2.5 |
 | `spider-detector` | 2.1.0 |
 | `@spiffcommerce/core` | 44.15.2 |
+| `@spike.land/blog-artifacts` | 0.4.105 |
 | `spin-delay` | 2.0.1 |
 | `spin-wheel` | 5.0.2 |
 | `spin.js` | 4.1.2 |
@@ -3965,9 +4061,11 @@
 | `split-on-first` | latest |
 | `split-pane-react` | 0.1.3 |
 | `split-polygon` | latest |
+| `split-retain` | 1.0.1 |
 | `split-skip` | latest |
 | `split-sms` | 0.1.7 |
 | `split-string` | latest |
+| `@split-tests/core` | 0.1.0 |
 | `@split-tests/jest` | 0.1.0 |
 | `split-text-to-chunks` | 1.0.0 |
 | `split-transform-stream` | 1.0.0 |
@@ -4003,6 +4101,7 @@
 | `@spotify-confidence/react` | 0.2.24 |
 | `@spotify-confidence/sdk` | 0.3.25 |
 | `spotify-uri` | 4.1.0 |
+| `spotify-url-info` | 3.3.3 |
 | `spotify-web-api-node` | 5.0.2 |
 | `@spotify/backstage-plugin-analytics-module-insights` | 0.10.14 |
 | `@spotify/backstage-plugin-core` | 0.8.23 |
@@ -4036,6 +4135,7 @@
 | `@spotlightjs/overlay` | 4.5.0 |
 | `@spotlightjs/sidecar` | latest |
 | `@spotlightjs/spotlight` | 4.11.8 |
+| `spots` | 0.5.0 |
 | `spown` | 0.1.2 |
 | `spraypaint` | 0.11.1 |
 | `spreadsheet-to-json` | 2.0.0 |
@@ -4121,6 +4221,7 @@
 | `@spryker/oryx-for-zed` | 3.6.1 |
 | `@spryker/select` | 4.0.0 |
 | `@spryker/spinner` | 4.0.0 |
+| `@spryker/sql-parser-mistic` | 1.2.3 |
 | `@spryker/styles` | 4.0.0 |
 | `@spryker/utils` | 4.0.0 |
 | `@spryrocks/capacitor-ionic-core-plugin` | 5.9.1-alpha.0 |
@@ -4192,6 +4293,7 @@
 | `squarify` | 1.1.0 |
 | `squeak` | 1.3.0 |
 | `squel` | 6.3.1 |
+| `@squidcloud/cli` | 1.0.516 |
 | `@squidcloud/client` | 1.0.505 |
 | `@squircle-js/react` | 1.3.0 |
 | `@squirrel-labs/peanut-sdk` | 0.6.2 |
@@ -4262,6 +4364,7 @@
 | `ssim.js` | 3.5.0 |
 | `ssl-checker` | 3.0.1 |
 | `ssl-express-www` | 3.2.1 |
+| `ssl-validator` | 5.0.0 |
 | `ssm-session` | 1.0.6 |
 | `ssml-check` | 0.4.6 |
 | `ssml-check-core` | 0.3.9 |
@@ -4435,13 +4538,16 @@
 | `starkcore` | 0.5.0 |
 | `starknet` | 10.0.2 |
 | `@starknet-io/get-starknet-core` | 4.0.8 |
+| `@starknet-io/get-starknet-wallet-standard` | 5.0.0-beta.0 |
 | `@starknet-io/types-js` | 0.10.3 |
 | `@starknet-react/chains` | 5.0.3 |
 | `@starknet-react/core` | 5.0.3 |
 | `starknet-types` | 0.7.2 |
+| `starknetkit` | 3.4.3 |
 | `starlight-auto-sidebar` | 0.4.1 |
 | `starlight-image-zoom` | 0.16.2 |
 | `starlight-llms-txt` | 0.12.0 |
+| `starlight-openapi` | 0.27.1 |
 | `starlight-package-managers` | 0.13.0 |
 | `starlight-scroll-to-top` | latest |
 | `starlight-showcases` | 0.3.2 |
@@ -4581,6 +4687,7 @@
 | `@stdlib/assert-has-utf16-surrogate-pair-at` | 0.2.3 |
 | `@stdlib/assert-is-string-array` | 0.2.3 |
 | `@stdlib/assert-napi-status-ok` | 0.2.3 |
+| `@stdlib/bench` | 0.5.1 |
 | `@stdlib/blas-ext-base-gsumpw` | 0.3.1 |
 | `@stdlib/boolean` | 0.4.1 |
 | `@stdlib/complex-float32-real` | 0.1.2 |
@@ -4601,7 +4708,9 @@
 | `@stdlib/math-base-special-copysign` | 0.2.3 |
 | `@stdlib/math-base-special-erf` | 0.2.6 |
 | `@stdlib/math-base-special-erfinv` | 0.3.1 |
+| `@stdlib/math-base-special-roundn` | 0.2.3 |
 | `@stdlib/ml` | 0.4.1 |
+| `@stdlib/namespace` | 0.4.1 |
 | `@stdlib/napi-argv` | 0.2.3 |
 | `@stdlib/napi-argv-int32` | 0.2.3 |
 | `@stdlib/napi-create-double` | 0.0.3 |
@@ -4677,10 +4786,14 @@
 | `steamid` | latest |
 | `steed` | 1.1.3 |
 | `steedos-cli` | 3.0.14 |
+| `steedos-server` | 2.7.31 |
 | `@steedos/cachers` | 3.0.14 |
 | `@steedos/formula` | 3.0.14 |
+| `@steedos/i18n` | 3.0.14 |
 | `@steedos/metadata-core` | 3.0.14 |
+| `@steedos/objectql` | 3.0.14 |
 | `@steedos/odata-v4-mongodb` | 3.0.14 |
+| `@steedos/odata-v4-parser` | 3.0.14 |
 | `@steedos/odata-v4-sql` | 3.0.14 |
 | `@steedos/odata-v4-typeorm` | 3.0.14 |
 | `@steedos/router` | 3.0.14 |
@@ -4688,6 +4801,7 @@
 | `@steedos/service-api` | 3.0.14 |
 | `@steedos/service-charts` | 2.7.31 |
 | `@steedos/service-metadata-triggers` | 3.0.14 |
+| `@steedos/service-node-red` | 2.6.38 |
 | `@steedos/service-sentry` | 2.7.31 |
 | `@steedos/unpkg` | 3.0.14 |
 | `@steedos/webapp-accounts` | 2.7.31 |
@@ -4709,6 +4823,7 @@
 | `steiger` | 0.6.0 |
 | `@stellar-design/core` | 1.5.15 |
 | `stellar-sdk` | 13.3.0 |
+| `@stellar/freighter-api` | 6.0.1 |
 | `@stellar/js-xdr` | 4.0.0 |
 | `@stellar/stellar-base` | 15.0.0 |
 | `@stellar/stellar-sdk` | 16.2.0 |
@@ -4726,6 +4841,7 @@
 | `@stencil/postcss` | 2.1.0 |
 | `@stencil/react-output-target` | latest |
 | `@stencil/redux` | 0.2.0 |
+| `@stencil/router` | 1.0.1 |
 | `@stencil/sass` | 3.3.2 |
 | `@stencil/state-tunnel` | 1.0.1 |
 | `@stencil/store` | latest |
@@ -4798,6 +4914,7 @@
 | `stimulus-character-counter` | 4.2.0 |
 | `stimulus-checkbox-select-all` | 5.3.0 |
 | `@stimulus-components/auto-submit` | 6.0.0 |
+| `@stimulus-components/carousel` | 6.0.0 |
 | `@stimulus-components/character-counter` | 5.1.0 |
 | `@stimulus-components/checkbox-select-all` | 6.1.0 |
 | `@stimulus-components/clipboard` | 5.0.0 |
@@ -4813,13 +4930,17 @@
 | `stimulus-content-loader` | 4.2.0 |
 | `stimulus-datepicker` | 1.0.9 |
 | `stimulus-dropdown` | 2.1.0 |
+| `@stimulus-library/controllers` | 1.7.1 |
+| `@stimulus-library/mixins` | 1.7.1 |
 | `stimulus-notification` | 2.2.0 |
 | `stimulus-password-visibility` | latest |
 | `stimulus-rails-autosave` | 5.1.0 |
 | `stimulus-rails-nested-form` | 4.1.0 |
 | `stimulus-reveal-controller` | 4.1.0 |
+| `stimulus-scroll-to` | 4.1.0 |
 | `stimulus-sortable` | 4.1.1 |
 | `stimulus-textarea-autogrow` | latest |
+| `stimulus-timeago` | 4.1.0 |
 | `stimulus-use` | 0.53.0 |
 | `stimulus-vite-helpers` | latest |
 | `@stimulus/core` | latest |
@@ -4831,6 +4952,7 @@
 | `stjs` | 0.0.5 |
 | `stmux` | latest |
 | `stockfish` | 17.1.0 |
+| `@stoddabr/react-tableau-embed-live` | 0.3.34 |
 | `stoker` | 2.0.1 |
 | `stomp-broker-js` | 1.3.0 |
 | `@stomp/ng2-stompjs` | 8.0.0 |
@@ -4907,6 +5029,7 @@
 | `@storefront-ui/tailwind-config` | 3.1.2 |
 | `@storefront-ui/tw-plugin-peer-next` | 3.1.0 |
 | `@storefront-ui/typography` | 3.1.0 |
+| `@storefront-ui/vue` | 3.1.4 |
 | `@storefront/flux-capacitor` | 1.74.1 |
 | `storeon` | 3.1.5 |
 | `storeon-substore` | 1.4.0 |
@@ -4968,11 +5091,13 @@
 | `storybook-addon-root-attribute` | 2.0.0 |
 | `storybook-addon-rtl-direction` | 0.0.19 |
 | `storybook-addon-sass-postcss` | latest |
+| `storybook-addon-state` | 1.0.3 |
 | `storybook-addon-styled-component-theme` | 2.0.0 |
 | `storybook-addon-swc` | 1.2.0 |
 | `storybook-addon-tag-badges` | 3.1.0 |
 | `storybook-addon-tags` | 0.0.1 |
 | `storybook-addon-themes` | 6.1.0 |
+| `storybook-addon-vue-mdx` | 3.0.0 |
 | `storybook-addon-vue-slots` | 0.9.29 |
 | `storybook-addon-whats-new` | 1.0.3 |
 | `storybook-addons-abstract` | 6.2.1 |
@@ -5168,6 +5293,7 @@
 | `strapi-advanced-uuid` | 2.1.1 |
 | `@strapi-community/strapi-provider-upload-google-cloud-storage` | 5.0.5 |
 | `strapi-connector-bookshelf` | 3.6.11 |
+| `strapi-connector-mongoose` | 3.6.11 |
 | `strapi-database` | 3.6.11 |
 | `strapi-generate` | 3.6.11 |
 | `strapi-generate-api` | 3.6.11 |
@@ -5317,6 +5443,7 @@
 | `stream-replace` | 1.0.0 |
 | `stream-search-helper` | 0.7.1 |
 | `stream-serializer` | latest |
+| `stream-series` | 0.1.1 |
 | `stream-shift` | latest |
 | `stream-skip` | latest |
 | `stream-slice` | 0.1.2 |
@@ -5349,6 +5476,7 @@
 | `streamdown-vue` | 2.0.0 |
 | `streamfilter` | 4.0.0 |
 | `@streamflow/common` | 13.4.0 |
+| `@streamflow/stream` | 13.4.0 |
 | `streamifier` | latest |
 | `streamify` | 1.0.0 |
 | `streamify-array` | 2.0.0 |
@@ -5426,6 +5554,7 @@
 | `string-math` | 1.2.2 |
 | `string-multiple-replace` | 1.0.5 |
 | `string-natural-compare` | latest |
+| `string-padding` | 1.0.2 |
 | `string-pixel-width` | latest |
 | `string-punctuation-tokenizer` | 2.2.0 |
 | `string-random` | 1.0.0 |
@@ -5607,6 +5736,7 @@
 | `@stryker-mutator/instrumenter` | 9.6.1 |
 | `@stryker-mutator/javascript-mutator` | 4.0.0 |
 | `@stryker-mutator/jest-runner` | latest |
+| `@stryker-mutator/karma-runner` | 10.1.1 |
 | `@stryker-mutator/mocha-runner` | 9.6.1 |
 | `@stryker-mutator/typescript` | 4.0.0 |
 | `@stryker-mutator/typescript-checker` | 9.6.1 |
@@ -5648,6 +5778,7 @@
 | `style-loader` | 4.0.0 |
 | `style-mod` | latest |
 | `style-object-to-css-string` | latest |
+| `style-parser` | 1.1.1 |
 | `style-resources-loader` | 1.5.0 |
 | `style-search` | latest |
 | `style-to-js` | latest |
@@ -5661,6 +5792,7 @@
 | `styled-components` | latest |
 | `styled-components-breakpoint` | 3.0.0-preview.20 |
 | `styled-components-react-native` | 1.0.0 |
+| `styled-components-rtl` | 5.2.0 |
 | `styled-css-grid` | 1.3.0 |
 | `styled-griddie` | 0.1.3 |
 | `styled-icons` | 10.47.1 |
@@ -5794,6 +5926,7 @@
 | `stylelint-css-modules` | 1.2.2 |
 | `stylelint-css-modules-no-global-scoped-selector` | 1.0.2 |
 | `stylelint-csstree-validator` | 4.0.0 |
+| `stylelint-custom-processor-loader` | 0.6.0 |
 | `stylelint-declaration-block-no-ignored-properties` | 3.0.0 |
 | `stylelint-declaration-strict-value` | 1.11.1 |
 | `stylelint-declaration-use-variable` | latest |
@@ -5836,6 +5969,7 @@
 | `stylelint-react-native` | 2.7.0 |
 | `stylelint-rem-over-px` | 2.0.1 |
 | `stylelint-rscss` | 0.4.0 |
+| `stylelint-rule-creator` | 5.1.0 |
 | `stylelint-scss` | latest |
 | `stylelint-selector-bem-pattern` | 5.0.0 |
 | `stylelint-selector-no-empty` | 1.0.9 |
@@ -5909,6 +6043,7 @@
 | `@subql/utils` | 2.22.1 |
 | `subscribable-things` | 2.1.60 |
 | `subscribe-event` | 1.1.2 |
+| `@subscribe.dev/client` | 0.0.111 |
 | `@subscribe.dev/react` | 0.1.19 |
 | `subscript` | 10.8.1 |
 | `subscription` | 3.0.0 |
@@ -6006,6 +6141,7 @@
 | `sum-product` | 1.0.0 |
 | `sum-up` | 3.0.1 |
 | `@sum.cumo/vue-datepicker` | 5.0.0 |
+| `@sumaris-net/ngx-components` | 21.5.9 |
 | `sumchecker` | latest |
 | `summary` | 2.1.0 |
 | `@sumoc/fracture` | 0.0.338 |
@@ -6076,6 +6212,7 @@
 | `superagent-load-balancer` | 2.0.3 |
 | `superagent-mock` | 5.0.1 |
 | `superagent-mocker` | 0.5.2 |
+| `superagent-no-cache` | 0.1.1 |
 | `superagent-oauth` | 0.2.3 |
 | `superagent-prefix` | 0.0.2 |
 | `superagent-promise` | 1.1.0 |
@@ -6103,6 +6240,7 @@
 | `@supercharge/strings` | 2.0.0 |
 | `supercluster` | latest |
 | `superdesk-code-style` | 1.5.0 |
+| `superdesk-ui-framework` | 6.1.6 |
 | `@superdevhq/client` | 0.1.58 |
 | `@superdevhq/llm-integration` | 0.1.10 |
 | `@superdevhq/web-search` | 0.1.0 |
@@ -6153,6 +6291,7 @@
 | `supra-l1-sdk-core` | 2.0.1 |
 | `@suprsend/js-inbox` | 2.3.1 |
 | `@suprsend/node-sdk` | 1.15.1 |
+| `@supy-io/ngx-intercom` | 14.2.12 |
 | `suretype` | latest |
 | `surface-nets` | latest |
 | `surge` | latest |
@@ -6164,7 +6303,9 @@
 | `@surma/rollup-plugin-off-main-thread` | latest |
 | `surrial` | 2.0.2 |
 | `survey-analytics` | 2.5.35 |
+| `survey-angular-ui` | 3.1.0 |
 | `survey-core` | 2.5.36 |
+| `survey-creator` | 1.12.67 |
 | `survey-creator-angular` | 3.2.2 |
 | `survey-creator-core` | 2.5.0 |
 | `survey-creator-react` | latest |
@@ -6191,6 +6332,7 @@
 | `susy` | 3.0.8 |
 | `@sutech_jp/datatraveler-react-client` | 0.1.38 |
 | `@sutech_jp/raas-react-client` | 0.1.60 |
+| `suttacentral-api` | 2.25.0 |
 | `sv` | 0.16.6 |
 | `sval` | 0.6.12 |
 | `@svar-ui/core-locales` | 2.6.1 |
@@ -6210,6 +6352,7 @@
 | `svelte` | latest |
 | `svelte-adapter-bun` | 1.0.2 |
 | `svelte-ast-print` | 1.1.0 |
+| `svelte-autosize` | 1.1.5 |
 | `svelte-awesome` | 3.3.5 |
 | `svelte-awesome-color-picker` | 4.1.3 |
 | `svelte-awesome-icons` | 3.1.1 |
@@ -6224,6 +6367,7 @@
 | `svelte-clerk` | 1.3.0 |
 | `svelte-codemirror-editor` | 2.1.0 |
 | `svelte-confetti` | latest |
+| `svelte-copy` | 2.0.0 |
 | `svelte-dev-helper` | latest |
 | `svelte-dnd-action` | latest |
 | `svelte-dnd-list` | 0.1.8 |
@@ -6241,6 +6385,7 @@
 | `svelte-forms` | 2.3.1 |
 | `svelte-forms-lib` | 2.0.1 |
 | `svelte-fragment-component` | 1.2.0 |
+| `svelte-french-toast` | 1.2.0 |
 | `svelte-gestures` | 5.2.2 |
 | `svelte-headless-table` | 0.18.3 |
 | `svelte-headlessui` | 0.0.46 |
@@ -6255,6 +6400,7 @@
 | `svelte-infinite-loading` | 2.0.0 |
 | `svelte-intersection-observer` | 2.2.0 |
 | `svelte-intl-precompile` | 0.12.3 |
+| `svelte-inview` | 4.0.5 |
 | `svelte-jester` | latest |
 | `svelte-json-tree` | 2.2.0 |
 | `svelte-jsoneditor` | 3.13.0 |
@@ -6274,6 +6420,7 @@
 | `svelte-modals` | 2.0.1 |
 | `svelte-motion` | 0.12.2 |
 | `svelte-multiselect` | 11.8.0 |
+| `svelte-navigator` | 3.2.2 |
 | `svelte-parse-markup` | latest |
 | `svelte-pathfinder` | 4.9.0 |
 | `svelte-persisted-store` | latest |
@@ -6299,6 +6446,7 @@
 | `svelte-subscribe` | 2.0.1 |
 | `svelte-table` | 0.6.5 |
 | `svelte-tags-input` | 7.1.0 |
+| `svelte-tel-input` | 4.3.3 |
 | `svelte-time` | 2.3.1 |
 | `svelte-tiny-linked-charts` | 2.4.0 |
 | `svelte-tiptap` | 3.0.2 |
@@ -6339,6 +6487,7 @@
 | `@sveltekit-i18n/base` | 1.3.8 |
 | `@sveltekit-i18n/parser-default` | 1.1.1 |
 | `sveltekit-rate-limiter` | 0.8.0 |
+| `sveltekit-search-params` | 4.0.0 |
 | `sveltekit-sse` | 0.15.1 |
 | `sveltekit-superforms` | latest |
 | `sveltestrap` | 5.11.3 |
@@ -6354,8 +6503,10 @@
 | `svg-chunk-webpack-plugin` | 8.1.0 |
 | `svg-country-flags` | latest |
 | `svg-element-attributes` | 2.1.0 |
+| `svg-engine` | 0.3.0 |
 | `svg-gauge` | 1.0.7 |
 | `@svg-icons/simple-icons` | 1.86.0 |
+| `svg-injector` | 1.1.3 |
 | `svg-inline-loader` | 0.8.2 |
 | `svg-inline-react` | 3.2.1 |
 | `svg-intersections` | 0.4.0 |
@@ -6552,6 +6703,7 @@
 | `@swapkit/wallet-keystore` | 6.4.0 |
 | `swapy` | 1.0.5 |
 | `sway` | latest |
+| `@swc-contrib/plugin-graphql-codegen-client-preset` | 0.33.0 |
 | `swc-jest` | 1.0.2 |
 | `swc-loader` | 0.2.7 |
 | `@swc-node/sourcemap-support` | latest |
@@ -6596,9 +6748,12 @@
 | `@swimlane/dragula` | 3.8.0 |
 | `@swimlane/ngx-charts` | 24.0.0 |
 | `@swimlane/ngx-datatable` | latest |
+| `@swimlane/ngx-dnd` | 13.0.0 |
 | `@swimlane/ngx-graph` | latest |
+| `swimmer` | 1.4.0 |
 | `swipe-js-iso` | 2.1.5 |
 | `swipe-listener` | 1.3.0 |
+| `swipejs` | 2.3.1 |
 | `swiper` | latest |
 | `swiper-vue2` | 1.0.10 |
 | `@swisspost/design-system-icons` | 10.10.0 |
@@ -6679,6 +6834,7 @@
 | `sync-i18n` | 0.0.21 |
 | `sync-json` | 1.0.2 |
 | `sync-message-port` | latest |
+| `sync-multihash-sha2` | 1.0.0 |
 | `sync-queue` | 0.0.2 |
 | `sync-request` | 6.1.0 |
 | `sync-request-curl` | 4.0.2 |
@@ -6691,9 +6847,12 @@
 | `@syncfusion/ej2-angular-buttons` | 34.1.30 |
 | `@syncfusion/ej2-angular-calendars` | 34.1.29 |
 | `@syncfusion/ej2-angular-charts` | 34.1.29 |
+| `@syncfusion/ej2-angular-documenteditor` | 34.2.9 |
 | `@syncfusion/ej2-angular-dropdowns` | latest |
 | `@syncfusion/ej2-angular-filemanager` | 35.1.41 |
 | `@syncfusion/ej2-angular-grids` | latest |
+| `@syncfusion/ej2-angular-image-editor` | 35.2.12 |
+| `@syncfusion/ej2-angular-inplace-editor` | 35.2.12 |
 | `@syncfusion/ej2-angular-inputs` | latest |
 | `@syncfusion/ej2-angular-layouts` | 34.1.29 |
 | `@syncfusion/ej2-angular-lists` | 34.1.30 |
@@ -6702,6 +6861,7 @@
 | `@syncfusion/ej2-angular-popups` | latest |
 | `@syncfusion/ej2-angular-schedule` | 34.1.29 |
 | `@syncfusion/ej2-angular-splitbuttons` | 34.1.31 |
+| `@syncfusion/ej2-angular-treegrid` | 34.2.8 |
 | `@syncfusion/ej2-angular-treemap` | 35.2.12 |
 | `@syncfusion/ej2-barcode-generator` | 34.1.29 |
 | `@syncfusion/ej2-base` | 34.1.30 |
@@ -6721,6 +6881,7 @@
 | `@syncfusion/ej2-image-editor` | 34.1.29 |
 | `@syncfusion/ej2-inplace-editor` | 34.1.29 |
 | `@syncfusion/ej2-inputs` | 34.1.30 |
+| `@syncfusion/ej2-interactive-chat` | 35.1.37 |
 | `@syncfusion/ej2-layouts` | 34.1.29 |
 | `@syncfusion/ej2-locale` | 35.1.37 |
 | `@syncfusion/ej2-maps` | 34.1.29 |
@@ -6769,6 +6930,7 @@
 | `@syncfusion/ej2-vue-notifications` | 35.2.17 |
 | `@syncfusion/ej2-vue-popups` | 35.1.42 |
 | `@syncfusion/ej2-vue-querybuilder` | 35.2.12 |
+| `@syncfusion/ej2-vue-splitbuttons` | 35.2.12 |
 | `synchronized-promise` | 0.3.1 |
 | `synchronous-promise` | latest |
 | `synckit` | latest |

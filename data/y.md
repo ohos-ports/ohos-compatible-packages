@@ -1,4 +1,4 @@
-# 字母 Y 开头的兼容包（403 个）
+# 字母 Y 开头的兼容包（407 个）
 
 > [← 返回首页](../README.md)
 
@@ -23,6 +23,7 @@
 | `y-utility` | latest |
 | `y-webrtc` | latest |
 | `y-websocket` | 3.0.0 |
+| `@y/websocket-server` | 0.1.5 |
 | `y18n` | latest |
 | `ya-csv` | 1.0.0 |
 | `yaassertion` | 1.0.2 |
@@ -75,6 +76,7 @@
 | `@yamada-ui/native-select` | 1.0.59 |
 | `@yamada-ui/native-table` | 1.0.52 |
 | `@yamada-ui/nextjs` | 6.1.0 |
+| `@yamada-ui/number-input` | 1.2.8 |
 | `@yamada-ui/pagination` | 1.1.13 |
 | `@yamada-ui/pin-input` | 1.2.8 |
 | `@yamada-ui/popover` | 1.5.4 |
@@ -276,6 +278,7 @@
 | `@yext/eslint-plugin-export-star` | 1.2.0 |
 | `@yext/pages-components` | 2.3.2 |
 | `@yext/search-core` | 2.8.0 |
+| `@yext/search-headless-react` | 2.7.1 |
 | `yggdrasil` | 1.8.0 |
 | `@ygoto3/omap-core` | 0.0.4 |
 | `@ygoto3/omap-dashjs-binder` | 0.0.8 |
@@ -372,6 +375,7 @@
 | `@yozora/tokenizer-thematic-break` | 2.4.1 |
 | `ypkgfiles` | 1.6.0 |
 | `@yr/monotone-cubic-spline` | 1.0.3 |
+| `yt-player` | 3.6.1 |
 | `yt-search` | 2.13.1 |
 | `yt-uikit` | 0.10.42 |
 | `ytdl-core` | latest |

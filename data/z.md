@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（515 个）
+# 字母 Z 开头的兼容包（523 个）
 
 > [← 返回首页](../README.md)
 
@@ -13,6 +13,7 @@
 | `z85` | 0.0.2 |
 | `@z_ai/mcp-server` | 0.1.6 |
 | `@zackad/prettier-plugin-twig` | 0.18.0 |
+| `@zackradisic/hls-dl` | 0.0.1 |
 | `@zadigetvoltaire/nuxt-gtm` | 0.0.13 |
 | `@zag-js/accordion` | latest |
 | `@zag-js/anatomy` | latest |
@@ -50,6 +51,7 @@
 | `@zag-js/hotkeys` | 1.46.0 |
 | `@zag-js/hover-card` | latest |
 | `@zag-js/i18n-utils` | latest |
+| `@zag-js/image-cropper` | 1.44.0 |
 | `@zag-js/interact-outside` | latest |
 | `@zag-js/json-tree-utils` | latest |
 | `@zag-js/listbox` | latest |
@@ -124,6 +126,7 @@
 | `@zarrita/core` | 0.0.3 |
 | `@zarrita/indexing` | 0.0.3 |
 | `@zarrita/storage` | 0.2.0 |
+| `zat-design-pro-component` | 3.3.2-beta.2 |
 | `zaw` | 0.0.5 |
 | `@zazuko/docker-script-trigger` | 0.0.4 |
 | `@zazuko/env` | 3.0.2 |
@@ -278,12 +281,14 @@
 | `@zerollup/ts-helpers` | 1.7.18 |
 | `@zerollup/ts-transform-paths` | 1.7.18 |
 | `zeropad` | 1.1.0 |
+| `@zetapush/client` | 1.0.0 |
 | `@zetapush/cometd` | 1.0.0 |
 | `@zetapush/common` | 1.0.0 |
 | `@zetapush/core` | 1.0.0 |
 | `@zetapush/platform-legacy` | 1.0.0 |
 | `@zetapush/user-management` | 1.0.0 |
 | `@zgfe/z-modules-user` | 1.1.3 |
+| `zh-web-sdk` | 4.0.0 |
 | `zhead` | 2.2.4 |
 | `@zhead/schema` | latest |
 | `@zhead/schema-raw` | 0.8.5 |
@@ -294,6 +299,7 @@
 | `zhyswan-vuedraggable` | 4.1.3 |
 | `zigbee-herdsman` | 10.7.0 |
 | `zigbee-herdsman-converters` | latest |
+| `zigbee-on-host` | 0.3.2 |
 | `zigbee2mqtt-frontend` | 0.9.21 |
 | `zigbee2mqtt-windfront` | 2.15.5 |
 | `ziggy-js` | latest |
@@ -312,6 +318,7 @@
 | `zip-js` | 0.0.3 |
 | `zip-lib` | 1.4.0 |
 | `zip-local` | 0.3.5 |
+| `zip-part-stream` | 2.0.1 |
 | `zip-state` | latest |
 | `zip-stream` | latest |
 | `zip-to-timezone` | 1.2.1 |
@@ -377,6 +384,7 @@
 | `zod-prisma` | 0.5.4 |
 | `zod-prisma-types` | 3.3.11 |
 | `zod-request` | 1.0.2 |
+| `zod-schema-faker` | 3.0.1 |
 | `zod-search-params` | 0.2.1 |
 | `zod-stream` | 4.0.0 |
 | `zod-to-json-schema` | latest |

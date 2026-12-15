@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（1658 个）
+# 字母 O 开头的兼容包（1703 个）
 
 > [← 返回首页](../README.md)
 
@@ -8,6 +8,7 @@
 | `o-stream` | latest |
 | `o11y` | 264.20.0 |
 | `o11y_schema` | 264.95.0 |
+| `o1js` | 3.1.0 |
 | `o3` | 1.0.3 |
 | `@o3r/analytics` | 14.3.5 |
 | `@o3r/apis-manager` | 14.4.4 |
@@ -16,6 +17,7 @@
 | `@o3r/azure-tools` | 15.2.1 |
 | `@o3r/components` | 14.4.3 |
 | `@o3r/configuration` | 14.5.0 |
+| `@o3r/create` | 15.3.3 |
 | `@o3r/design` | 13.5.4 |
 | `@o3r/dev-tools` | 11.6.13 |
 | `@o3r/eslint-config-otter` | 12.4.14 |
@@ -34,6 +36,7 @@
 | `@o3r/styling` | 14.4.4 |
 | `@o3r/telemetry` | 15.2.1 |
 | `@o3r/testing` | 14.5.0 |
+| `@o3r/third-party` | 15.1.1 |
 | `@o3r/workspace` | 14.5.0 |
 | `oad-utils` | 0.3.0 |
 | `oaf-side-effects` | 3.3.0 |
@@ -48,6 +51,7 @@
 | `oas-resolver-browser` | 2.5.6 |
 | `oas-schema-walker` | latest |
 | `oas-tools` | 3.1.0 |
+| `@oas-tools/core` | 3.1.0 |
 | `oas3-chow-chow` | 4.0.0 |
 | `oas3-tools` | 2.2.3 |
 | `oatts` | 1.6.0 |
@@ -178,6 +182,7 @@
 | `observable-membrane` | 2.0.0 |
 | `observable-profiler` | 0.1.1 |
 | `observable-to-promise` | 2.0.0 |
+| `observable-webworkers` | 2.0.1 |
 | `@observablehq/framework` | 1.13.4 |
 | `@observablehq/inputs` | 0.12.0 |
 | `@observablehq/inspector` | 5.0.1 |
@@ -186,6 +191,7 @@
 | `@observablehq/runtime` | 6.0.0 |
 | `@observablehq/stdlib` | 5.8.8 |
 | `observatory` | 1.0.0 |
+| `observe-element-in-viewport` | 0.0.15 |
 | `@observertc/samples-encoder` | 3.0.0 |
 | `obsidian` | 1.13.1 |
 | `@obsidize/tar-browserify` | 6.3.2 |
@@ -284,6 +290,7 @@
 | `oci-dblm` | 2.147.0 |
 | `oci-dbmulticloud` | 2.149.0 |
 | `oci-delegateaccesscontrol` | 2.148.0 |
+| `oci-demandsignal` | 2.146.0 |
 | `oci-desktops` | 2.144.0 |
 | `oci-devops` | 2.144.0 |
 | `oci-disasterrecovery` | 2.144.0 |
@@ -365,6 +372,7 @@
 | `oci-sch` | 2.144.0 |
 | `oci-sdk` | 2.144.0 |
 | `oci-secrets` | 2.137.0 |
+| `oci-securityattribute` | 2.147.0 |
 | `oci-servicecatalog` | 2.143.0 |
 | `oci-servicemanagerproxy` | 2.144.0 |
 | `oci-servicemesh` | 2.115.0 |
@@ -382,6 +390,7 @@
 | `oci-waas` | 2.144.0 |
 | `oci-waf` | 2.144.0 |
 | `oci-wlms` | 2.148.0 |
+| `oci-zpr` | 2.146.0 |
 | `oclif` | 4.23.27 |
 | `oclif-plugin-completion` | 0.6.0 |
 | `@oclif/color` | 1.0.13 |
@@ -536,6 +545,7 @@
 | `offset-polygon` | 0.9.2 |
 | `offset-sourcemap-lines` | 1.0.1 |
 | `ofn` | 1.0.0 |
+| `ofx-convert` | 1.0.3 |
 | `ofx-js` | 1.1.2 |
 | `ogc-schemas` | 2.6.1 |
 | `@ogcio/shared-errors` | 1.2.2 |
@@ -547,6 +557,7 @@
 | `@ogma/styler` | latest |
 | `ogv` | 1.9.0 |
 | `oh-no-i-insist` | 1.1.1 |
+| `oh-vue-icons` | 1.0.0-rc3 |
 | `ohash` | latest |
 | `ohm-js` | 17.5.0 |
 | `ohmyfetch` | 0.4.21 |
@@ -673,6 +684,7 @@
 | `@oneschema/react` | latest |
 | `onesignal-cordova-plugin` | 5.5.1 |
 | `onesignal-expo-plugin` | 2.7.0 |
+| `onesignal-ngx` | 2.4.4 |
 | `onesignal-node` | latest |
 | `@onesignal/node-onesignal` | 5.11.0 |
 | `onetime` | latest |
@@ -719,6 +731,7 @@
 | `@onozaty/prisma-db-comments-generator` | 1.8.0 |
 | `@onrewind/ui` | 7.7.11 |
 | `onscan.js` | latest |
+| `@onsol/tldparser` | 1.2.1 |
 | `ontimize-web-ngx` | 15.9.2 |
 | `onvif` | 0.8.1 |
 | `oo-ascii-tree` | latest |
@@ -765,11 +778,13 @@
 | `open-sans-fonts` | latest |
 | `open-simplex-noise` | 3.0.0 |
 | `@open-stock/stock-auth-server` | 4.2.310 |
+| `@open-stock/stock-notif-client` | 4.2.310 |
 | `@open-stock/stock-notif-server` | 4.2.310 |
 | `@open-stock/stock-universal` | 4.2.310 |
 | `open-swagger-ui` | 1.3.0 |
 | `@open-truss/open-truss` | 1.0.1 |
 | `@open-turo/eslint-config-react` | 26.0.4 |
+| `@open-wa/wa-decrypt` | 4.4.0 |
 | `@open-wc/building-rollup` | 3.0.2 |
 | `@open-wc/building-utils` | 3.0.1 |
 | `@open-wc/chai-dom-equals` | 0.12.36 |
@@ -874,15 +889,19 @@
 | `openapi-validator-middleware` | 3.2.6 |
 | `openapi-zod-client` | 1.18.3 |
 | `openapi2aspida` | 0.24.0 |
+| `openapi2schema` | 0.5.0 |
 | `openapi3-ts` | latest |
+| `openapicmd` | 2.9.2 |
 | `@openapitools/openapi-generator-cli` | 2.39.1 |
 | `@openassistant/core` | 1.0.0-alpha.0 |
 | `@openassistant/utils` | 1.0.0-alpha.0 |
 | `@openauthjs/openauth` | 0.4.3 |
+| `@openblockhq/dappsdk` | 5.0.15 |
 | `@openbook-dex/openbook-v2` | 0.2.10 |
 | `opencage-api-client` | 2.3.0 |
 | `opencc-js` | 1.4.1 |
 | `@opencensus/core` | 0.1.0 |
+| `@opencensus/exporter-stackdriver` | 0.1.0 |
 | `@opencensus/instrumentation-http` | 0.1.0 |
 | `@opencensus/instrumentation-http2` | 0.1.0 |
 | `@opencensus/instrumentation-https` | 0.1.0 |
@@ -921,6 +940,7 @@
 | `@openfeature/flagd-core` | 4.0.0 |
 | `@openfeature/flagd-provider` | 0.16.0 |
 | `@openfeature/flagd-web-provider` | 0.8.0 |
+| `@openfeature/flagsmith-client-provider` | 0.3.0 |
 | `@openfeature/flipt-provider` | latest |
 | `@openfeature/flipt-web-provider` | 0.1.6 |
 | `@openfeature/go-feature-flag-provider` | 2.3.0 |
@@ -982,6 +1002,7 @@
 | `@openmrs/esm-api` | 11.0.0 |
 | `@openmrs/esm-breadcrumbs` | 5.3.2 |
 | `@openmrs/esm-config` | 11.0.0 |
+| `@openmrs/esm-context` | 11.0.0 |
 | `@openmrs/esm-dispensing-app` | 1.11.2 |
 | `@openmrs/esm-dynamic-loading` | 11.0.0 |
 | `@openmrs/esm-emr-api` | 11.0.0 |
@@ -992,19 +1013,26 @@
 | `@openmrs/esm-generic-patient-widgets-app` | 13.0.1 |
 | `@openmrs/esm-help-menu-app` | 11.0.0 |
 | `@openmrs/esm-login-app` | 11.0.0 |
+| `@openmrs/esm-navigation` | 11.0.0 |
 | `@openmrs/esm-patient-allergies-app` | 12.3.4 |
 | `@openmrs/esm-patient-appointments-app` | 7.1.0 |
 | `@openmrs/esm-patient-banner-app` | 13.0.1 |
 | `@openmrs/esm-patient-common-lib` | 13.0.0 |
 | `@openmrs/esm-patient-conditions-app` | 12.3.4 |
+| `@openmrs/esm-patient-flags-app` | 13.0.1 |
+| `@openmrs/esm-patient-list-management-app` | 12.1.1 |
+| `@openmrs/esm-patient-lists-app` | 13.0.1 |
 | `@openmrs/esm-patient-medications-app` | 13.0.1 |
+| `@openmrs/esm-patient-notes-app` | 12.3.4 |
 | `@openmrs/esm-patient-programs-app` | 13.0.1 |
 | `@openmrs/esm-patient-search-app` | 12.0.0 |
 | `@openmrs/esm-routes` | 11.0.0 |
+| `@openmrs/esm-service-queues-app` | 12.1.1 |
 | `@openmrs/esm-state` | 11.0.0 |
 | `@openmrs/esm-styleguide` | 11.0.0 |
 | `@openmrs/esm-translations` | 11.0.0 |
 | `@openmrs/esm-utils` | 11.0.0 |
+| `@openmrs/esm-ward-app` | 12.1.1 |
 | `@openobserve/node-sql-parser` | 0.1.5 |
 | `@openpanel/sdk` | 1.3.1 |
 | `@openpassport/zk-kit-imt` | 0.0.5 |
@@ -1038,7 +1066,9 @@
 | `@openstreetmap/id-tagging-schema` | 7.3.0 |
 | `@opensumi/ide-addons` | 3.9.0 |
 | `@opensumi/ide-collaboration` | 3.9.0 |
+| `@opensumi/ide-comments` | 3.9.0 |
 | `@opensumi/ide-connection` | 3.9.0 |
+| `@opensumi/ide-core-common` | 3.9.0 |
 | `@opensumi/ide-decoration` | 3.9.0 |
 | `@opensumi/ide-extension-storage` | 3.9.0 |
 | `@opensumi/ide-file-scheme` | 3.9.0 |
@@ -1055,6 +1085,7 @@
 | `@opensumi/ide-storage` | 3.9.0 |
 | `@opensumi/ide-task` | 3.9.0 |
 | `@opensumi/ide-theme` | 3.9.0 |
+| `@opensumi/ide-utils` | 3.9.0 |
 | `@opensumi/ide-variable` | 3.9.0 |
 | `@opensumi/ide-webview` | 3.9.0 |
 | `@opensumi/sumi` | 3.9.0 |
@@ -1099,6 +1130,7 @@
 | `@opentelemetry/exporter-metrics-otlp-grpc` | latest |
 | `@opentelemetry/exporter-metrics-otlp-http` | 0.221.0 |
 | `@opentelemetry/exporter-metrics-otlp-proto` | 0.221.0 |
+| `@opentelemetry/exporter-otlp-grpc` | 0.26.0 |
 | `@opentelemetry/exporter-otlp-http` | 0.26.0 |
 | `@opentelemetry/exporter-prometheus` | latest |
 | `@opentelemetry/exporter-trace-otlp-grpc` | latest |
@@ -1165,6 +1197,7 @@
 | `@opentelemetry/otlp-transformer` | latest |
 | `@opentelemetry/plugin-express` | 0.15.0 |
 | `@opentelemetry/plugin-http` | 0.18.2 |
+| `@opentelemetry/plugin-https` | 0.18.2 |
 | `@opentelemetry/plugin-ioredis` | 0.15.0 |
 | `@opentelemetry/plugin-mysql` | 0.15.0 |
 | `@opentelemetry/plugin-pg` | 0.15.0 |
@@ -1217,6 +1250,7 @@
 | `opentok-network-test-js` | 5.1.5 |
 | `opentok-solutions-logging` | 1.1.5 |
 | `opentok-token` | latest |
+| `opentoken` | 1.2.0 |
 | `opentracing` | latest |
 | `@opentripplanner/core-utils` | 17.0.0 |
 | `@openui5/sap.f` | 1.149.1 |
@@ -1229,6 +1263,7 @@
 | `@openui5/sap.ui.support` | 1.154.0 |
 | `@openui5/sap.ui.table` | 1.150.0 |
 | `@openui5/sap.ui.unified` | 1.150.0 |
+| `@openui5/sap.uxap` | 1.153.0 |
 | `@openui5/themelib_sap_belize` | 1.153.0 |
 | `@openui5/themelib_sap_fiori_3` | 1.150.0 |
 | `@openui5/themelib_sap_horizon` | 1.150.0 |
@@ -1259,6 +1294,7 @@
 | `@openzeppelin/defender-sdk-proposal-client` | 2.7.1 |
 | `@openzeppelin/defender-sdk-relay-client` | 2.7.1 |
 | `@openzeppelin/defender-sdk-relay-group-client` | 2.7.1 |
+| `@openzeppelin/defender-sdk-relay-signer-client` | 2.7.1 |
 | `@openzeppelin/hardhat-upgrades` | 4.1.0 |
 | `@openzeppelin/merkle-tree` | latest |
 | `@openzeppelin/platform-deploy-client` | latest |
@@ -1269,6 +1305,7 @@
 | `operation-retrier` | latest |
 | `@operato/popup` | 10.29.121 |
 | `operator-compare` | 1.0.3 |
+| `operator-filter-registry` | 1.4.2 |
 | `operators` | 1.0.0 |
 | `operetta` | 1.0.2 |
 | `opik` | 2.2.124 |
@@ -1351,6 +1388,7 @@
 | `@orama/stemmers` | 3.1.18 |
 | `@orama/switch` | 3.1.18 |
 | `@orama/tokenizers` | 3.1.18 |
+| `@orama/wc-components` | 0.8.1 |
 | `@oramacloud/client` | 2.1.4 |
 | `orange-orm` | 5.4.1 |
 | `orb-billing` | 6.0.2 |
@@ -1412,6 +1450,7 @@
 | `@originjs/vite-plugin-federation` | 1.4.1 |
 | `@originjs/vite-plugin-require-context` | 1.0.9 |
 | `@originlabs/graphql-postgres-subscriptions-retry` | 3.2.0 |
+| `@orionprotocol/sdk` | 0.22.16 |
 | `@oro-dxeco/nestjs-redis` | 10.0.0 |
 | `@oro-dxeco/nestjs-simple-redis-lock` | 10.0.0 |
 | `@oroinc/autobahnjs` | 0.8.0 |
@@ -1434,6 +1473,7 @@
 | `@orpc/shared` | 1.14.8 |
 | `@orpc/standard-server` | latest |
 | `@orpc/standard-server-aws-lambda` | latest |
+| `@orpc/standard-server-fastify` | 1.17.3 |
 | `@orpc/standard-server-fetch` | latest |
 | `@orpc/standard-server-node` | latest |
 | `@orpc/standard-server-peer` | latest |
@@ -1460,6 +1500,7 @@
 | `@ory/client-fetch` | 1.22.63 |
 | `@ory/elements` | 0.9.1 |
 | `@ory/elements-markup` | 0.9.1 |
+| `@ory/elements-react` | 1.4.0 |
 | `@ory/hydra-client` | 26.2.0 |
 | `@ory/integrations` | 1.3.1 |
 | `@ory/kratos-client` | 26.2.0 |
@@ -1525,6 +1566,7 @@
 | `osm-read` | 0.7.0 |
 | `osmojs` | 16.15.0 |
 | `@osmonauts/lcd` | 1.0.3 |
+| `@osmonauts/types` | 1.0.2 |
 | `@osmonauts/utils` | 1.18.0 |
 | `@osmoscraft/osmosfeed` | 1.15.1 |
 | `osmtogeojson` | 3.0.0-beta.5 |
@@ -1613,6 +1655,7 @@
 | `@ovh-ux/manager-common-translations` | 0.28.3 |
 | `@ovh-ux/manager-core-api` | 0.21.3 |
 | `@ovh-ux/url-builder` | 2.4.3 |
+| `@ovhcloud/ods-react` | 20.0.0 |
 | `@ovhcloud/ods-theme-blue-jeans` | 17.2.2 |
 | `@ovhcloud/ods-themes` | 19.7.3 |
 | `@ovhcloud/pulumi-ovh` | latest |
@@ -1634,6 +1677,7 @@
 | `@ovotech/laminar-winston` | 0.12.0 |
 | `@ovotech/potygen` | 0.8.11 |
 | `@ovotech/potygen-pg-stream` | 0.3.11 |
+| `@ovotech/schema-registry-api` | 1.1.1 |
 | `@ovotech/ts-compose` | latest |
 | `@ovotech/typescript-pgsql-plugin` | 0.8.11 |
 | `@ovrsea/graphql-detect-unused-operations` | 1.1.0 |
@@ -1661,4 +1705,5 @@
 | `@oxlint/linux-x64-musl` | latest |
 | `@oxlint/migrate` | 1.95.0 |
 | `oy-vey` | 0.12.1 |
+| `oya-ann` | 0.6.0 |
 | `@oznu/ws-connect` | 2.2.0 |

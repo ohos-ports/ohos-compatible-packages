@@ -1,4 +1,4 @@
-# 字母 A 开头的兼容包（5339 个）
+# 字母 A 开头的兼容包（5453 个）
 
 > [← 返回首页](../README.md)
 
@@ -54,6 +54,7 @@
 | `ably` | 2.24.0 |
 | `@ably-labs/react-hooks` | 2.1.2 |
 | `@ably/chat` | 1.4.0 |
+| `@ably/laravel-echo` | 1.0.6 |
 | `@ably/msgpack-js` | 0.4.1 |
 | `@ably/spaces` | 0.5.2 |
 | `@ably/vcdiff-decoder` | 1.0.6 |
@@ -67,6 +68,7 @@
 | `@abp/aspnetcore.mvc.ui` | 10.7.0 |
 | `@abp/aspnetcore.mvc.ui.theme.leptonxlite` | 6.0.0 |
 | `@abp/aspnetcore.mvc.ui.theme.shared` | 10.7.0 |
+| `@abp/bootstrap` | 10.6.1 |
 | `@abp/bootstrap-datepicker` | 10.7.0 |
 | `@abp/chart.js` | 11.0.1 |
 | `@abp/core` | 10.5.0 |
@@ -75,6 +77,7 @@
 | `@abp/font-awesome` | 10.6.1 |
 | `@abp/jquery` | 10.7.0 |
 | `@abp/jquery-form` | 10.7.0 |
+| `@abp/jquery-validation-unobtrusive` | 10.7.0 |
 | `@abp/jstree` | 11.0.1 |
 | `@abp/lodash` | 10.7.0 |
 | `@abp/luxon` | 10.6.1 |
@@ -86,6 +89,7 @@
 | `@abp/ng.schematics` | 10.7.0 |
 | `@abp/ng.tenant-management` | 11.0.1 |
 | `@abp/ng.theme.basic` | 11.0.1 |
+| `@abp/ng.theme.shared` | 10.7.0 |
 | `@abp/qrcode` | 10.7.0 |
 | `@abp/signalr` | 11.0.1 |
 | `@abp/sweetalert2` | 10.7.0 |
@@ -168,6 +172,7 @@
 | `@accordproject/cicero-cli` | 3.1.0 |
 | `@accordproject/concerto-codegen` | 7.1.0 |
 | `@accordproject/concerto-core` | 5.2.1 |
+| `@accordproject/concerto-cto` | 5.2.1 |
 | `@accordproject/concerto-metamodel` | 3.17.0 |
 | `@accordproject/concerto-util` | 5.2.1 |
 | `@accordproject/markdown-cicero` | 2.0.0 |
@@ -251,6 +256,7 @@
 | `acquit-ignore` | 0.2.2 |
 | `acrcloud` | latest |
 | `@acrodata/code-editor` | 0.6.1 |
+| `@acrodata/color-picker` | 1.5.0 |
 | `@across-protocol/app-sdk` | 0.6.1 |
 | `action-docs` | 2.5.1 |
 | `@action-validator/cli` | 0.6.0 |
@@ -313,6 +319,7 @@
 | `acuityscheduling` | 0.1.9 |
 | `@acuris/aws-es-connection` | 2.3.0 |
 | `@acuris/eventstore-api` | 3.0.0 |
+| `@acuris/eventstore-postgresql` | 3.0.1 |
 | `@acusti/react-code-input` | 3.11.0 |
 | `@ada-support/embed-types` | 1.9.5 |
 | `@ada-support/web-storage` | 1.5.4 |
@@ -405,6 +412,7 @@
 | `admin-lte` | latest |
 | `adminforth` | 4.12.1 |
 | `@adminide-stack/git-api` | 13.1.3-alpha.21 |
+| `@adminide-stack/react-shared-components` | latest |
 | `@adminide-stack/registry-api-core` | 13.1.3-alpha.21 |
 | `adminjs` | latest |
 | `@adminjs/design-system` | latest |
@@ -437,6 +445,8 @@
 | `@adobe/aio-cli-plugin-cloudmanager` | 4.2.4 |
 | `@adobe/aio-cli-plugin-config` | 5.1.0 |
 | `@adobe/aio-cli-plugin-console` | 5.4.4 |
+| `@adobe/aio-cli-plugin-events` | 4.2.1 |
+| `@adobe/aio-cli-plugin-info` | 4.1.0 |
 | `@adobe/aio-cli-plugin-runtime` | 8.5.0 |
 | `@adobe/aio-lib-campaign-standard` | 4.0.3 |
 | `@adobe/aio-lib-cloudmanager` | 3.1.2 |
@@ -526,6 +536,7 @@
 | `@adobe/target-nodejs-sdk` | 2.4.3 |
 | `@adobe/target-tools` | 1.7.2 |
 | `@adocasts.com/dto` | 0.0.10 |
+| `adonis-autoswagger` | 3.73.0 |
 | `adonis-await-outside` | 1.0.0 |
 | `adonis-fcm` | 1.0.1 |
 | `adonis-fold` | 3.0.3 |
@@ -576,6 +587,7 @@
 | `@adonisjs/shield` | 9.0.0 |
 | `@adonisjs/sink` | 5.4.3 |
 | `@adonisjs/static` | 2.0.1 |
+| `@adonisjs/transmit` | 3.0.3 |
 | `@adonisjs/transmit-client` | 1.1.0 |
 | `@adonisjs/tsconfig` | latest |
 | `@adonisjs/validator` | 13.0.2 |
@@ -675,6 +687,7 @@
 | `ag-psd` | latest |
 | `ag-request` | 1.1.0 |
 | `ag-simple-broker` | latest |
+| `ag-stack` | 36.2.0 |
 | `@ag-ui/a2ui-middleware` | 0.0.10 |
 | `@ag-ui/a2ui-toolkit` | 0.0.4 |
 | `@ag-ui/client` | latest |
@@ -686,6 +699,7 @@
 | `@ag-ui/mcp-middleware` | 0.0.2 |
 | `@ag-ui/proto` | latest |
 | `ag-virtual-scroll` | 1.22.1 |
+| `agadoo` | 3.0.0 |
 | `@agave-api/react-agave-link` | 1.0.0 |
 | `age-encryption` | 0.3.1 |
 | `agenda` | 6.2.5 |
@@ -712,6 +726,7 @@
 | `aglio-theme-olio` | 1.6.3 |
 | `aglob` | 3.0.2 |
 | `@agm/core` | latest |
+| `@agnoliaarisian7180/string-argv` | 0.3.1 |
 | `@agnostack/next-shopify` | 4.0.0 |
 | `agora-access-token` | 2.0.4 |
 | `agora-chat` | 1.4.0 |
@@ -720,6 +735,7 @@
 | `@agora-js/report` | 4.24.6 |
 | `@agora-js/shared` | 4.24.6 |
 | `agora-rtc-react` | latest |
+| `agora-rte-extension-ng` | 1.0.3 |
 | `agora-rtm-sdk` | latest |
 | `agora-token` | 2.0.5 |
 | `@agorapulse/ui-symbol` | 22.0.1 |
@@ -732,6 +748,7 @@
 | `@agoric/base-zone` | latest |
 | `@agoric/bundle-source` | 2.0.1 |
 | `@agoric/cache` | 0.4.0 |
+| `@agoric/casting` | 0.5.0 |
 | `@agoric/client-utils` | 0.2.0 |
 | `@agoric/cosmic-proto` | 0.5.0 |
 | `@agoric/deploy-script-support` | 0.11.0 |
@@ -767,6 +784,7 @@
 | `@agoric/wallet` | 0.19.0 |
 | `@agoric/wallet-backend` | 0.15.0 |
 | `@agoric/wallet-ui` | 0.5.2 |
+| `@agoric/web-components` | 0.17.2 |
 | `@agoric/xsnap-lockdown` | 0.14.1 |
 | `@agoric/zoe` | 0.27.0 |
 | `@agoric/zone` | 0.3.0 |
@@ -871,6 +889,7 @@
 | `airbrake-js` | 1.6.8 |
 | `@airbrake/browser` | latest |
 | `@airbrake/node` | 2.1.9 |
+| `aircall-everywhere` | 2.0.6 |
 | `@aircall/exception` | 0.2.0 |
 | `@aircall/exception-gql` | 0.3.0 |
 | `@aircall/exception-zod` | 0.3.0 |
@@ -909,6 +928,7 @@
 | `@ajsf/core` | 22.6.0 |
 | `@ajsf/material` | 22.6.0 |
 | `ajv` | latest |
+| `ajv-async` | 1.0.1 |
 | `ajv-cli` | 5.0.0 |
 | `ajv-cmd` | 0.13.3 |
 | `ajv-dist` | 8.17.1 |
@@ -967,6 +987,7 @@
 | `@alchemy.run/node-utils` | 2.0.0-beta.79 |
 | `@alchemy.run/sigil` | 0.1.0-alpha.1 |
 | `@alchemy/aa-accounts` | 3.19.0 |
+| `@alchemy/aa-core` | 3.19.0 |
 | `@alchemy/common` | 5.3.0 |
 | `@alchemy/wallet-api-types` | 0.2.0-alpha.6 |
 | `@alcyone-labs/zod-to-json-schema` | 4.0.10 |
@@ -990,6 +1011,7 @@
 | `@alexbosworth/blockchain` | 4.8.0 |
 | `@alexgorbatchev/storybook-addon-localstorage` | 10.0.4 |
 | `@alexlafroscia/yaml-merge` | 4.1.0 |
+| `alfaaz` | 1.1.0 |
 | `@alfalab/core-components` | 50.22.0 |
 | `@alfalab/core-components-accordion` | 3.0.11 |
 | `@alfalab/core-components-action-button` | 3.0.7 |
@@ -999,8 +1021,10 @@
 | `@alfalab/core-components-attach` | 8.0.10 |
 | `@alfalab/core-components-backdrop` | 5.0.2 |
 | `@alfalab/core-components-badge` | 7.0.2 |
+| `@alfalab/core-components-bank-card` | 7.0.17 |
 | `@alfalab/core-components-base-modal` | 7.1.8 |
 | `@alfalab/core-components-bottom-sheet` | 8.1.17 |
+| `@alfalab/core-components-button` | 13.2.2 |
 | `@alfalab/core-components-calendar` | 9.1.13 |
 | `@alfalab/core-components-calendar-input` | 12.0.22 |
 | `@alfalab/core-components-calendar-range` | 9.1.6 |
@@ -1027,6 +1051,8 @@
 | `@alfalab/core-components-file-upload-item` | 8.2.1 |
 | `@alfalab/core-components-file-upload-item-v1` | 3.0.13 |
 | `@alfalab/core-components-filter-tag` | 7.1.1 |
+| `@alfalab/core-components-form-control` | 14.0.11 |
+| `@alfalab/core-components-gallery` | 7.4.4 |
 | `@alfalab/core-components-gap` | 3.0.2 |
 | `@alfalab/core-components-generic-wrapper` | 3.0.2 |
 | `@alfalab/core-components-global-store` | 4.0.1 |
@@ -1034,6 +1060,7 @@
 | `@alfalab/core-components-hatching-progress-bar` | 4.0.1 |
 | `@alfalab/core-components-icon-button` | 8.0.10 |
 | `@alfalab/core-components-icon-view` | 5.0.4 |
+| `@alfalab/core-components-indicator` | 4.0.2 |
 | `@alfalab/core-components-input` | 17.2.3 |
 | `@alfalab/core-components-input-autocomplete` | 14.0.27 |
 | `@alfalab/core-components-international-phone-input` | 4.0.29 |
@@ -1044,6 +1071,7 @@
 | `@alfalab/core-components-list-header` | 5.0.11 |
 | `@alfalab/core-components-loader` | 5.0.2 |
 | `@alfalab/core-components-markdown` | 3.0.16 |
+| `@alfalab/core-components-masked-input` | 8.0.17 |
 | `@alfalab/core-components-modal` | 11.0.19 |
 | `@alfalab/core-components-navigation-bar` | 3.0.16 |
 | `@alfalab/core-components-navigation-bar-private` | 2.0.16 |
@@ -1055,7 +1083,10 @@
 | `@alfalab/core-components-pass-code` | 4.0.11 |
 | `@alfalab/core-components-pass-code-v1` | 3.0.12 |
 | `@alfalab/core-components-password-input` | 7.0.16 |
+| `@alfalab/core-components-pattern-lock` | 4.0.12 |
+| `@alfalab/core-components-pattern-lock-v1` | 3.0.10 |
 | `@alfalab/core-components-phone-input` | 9.0.15 |
+| `@alfalab/core-components-picker-button` | 13.1.4 |
 | `@alfalab/core-components-plate` | 9.0.10 |
 | `@alfalab/core-components-popover` | 8.1.5 |
 | `@alfalab/core-components-popup-sheet` | 3.0.17 |
@@ -1066,6 +1097,7 @@
 | `@alfalab/core-components-radio` | 6.1.2 |
 | `@alfalab/core-components-radio-group` | 6.0.8 |
 | `@alfalab/core-components-scrollbar` | 5.0.9 |
+| `@alfalab/core-components-scrollbar-private` | 0.0.1 |
 | `@alfalab/core-components-segmented-control` | 3.2.0 |
 | `@alfalab/core-components-select` | 19.2.12 |
 | `@alfalab/core-components-select-with-tags` | 10.1.24 |
@@ -1084,6 +1116,7 @@
 | `@alfalab/core-components-steps` | 3.0.9 |
 | `@alfalab/core-components-switch` | 6.2.3 |
 | `@alfalab/core-components-system-message` | 4.0.11 |
+| `@alfalab/core-components-tab-bar` | 4.0.14 |
 | `@alfalab/core-components-table` | 4.0.27 |
 | `@alfalab/core-components-tabs` | 10.1.1 |
 | `@alfalab/core-components-tag` | 10.3.2 |
@@ -1091,12 +1124,14 @@
 | `@alfalab/core-components-textarea` | 10.1.5 |
 | `@alfalab/core-components-themes` | 15.2.1 |
 | `@alfalab/core-components-time-input` | 4.0.15 |
+| `@alfalab/core-components-toast` | 8.0.13 |
 | `@alfalab/core-components-toast-plate` | 9.1.6 |
 | `@alfalab/core-components-tooltip` | 9.0.22 |
 | `@alfalab/core-components-types` | 2.1.0 |
 | `@alfalab/core-components-typography` | 6.0.13 |
 | `@alfalab/core-components-underlay` | 3.0.2 |
 | `@alfalab/core-components-universal-date-input` | 4.0.20 |
+| `@alfalab/core-components-universal-modal` | 3.2.9 |
 | `@alfalab/core-components-vars` | 11.4.1 |
 | `@alfalab/core-components-with-suffix` | 6.0.14 |
 | `@alfalab/data` | 1.10.2 |
@@ -1104,6 +1139,8 @@
 | `@alfalab/icons` | 3.483.0 |
 | `@alfalab/icons-glyph` | 2.294.0 |
 | `@alfalab/icons-glyph-26` | 1.26.0 |
+| `@alfalab/icons-logotype` | 2.37.0 |
+| `@alfalab/react-canvas-pattern-lock` | 2.0.8 |
 | `@alfalab/utils` | 1.21.0 |
 | `@alfonso-presa/soft-assert` | 0.6.0 |
 | `@alfresco/aca-shared` | 8.0.0 |
@@ -1175,11 +1212,21 @@
 | `@alicloud/console-base-conf-account` | 1.5.9 |
 | `@alicloud/console-base-conf-env` | 1.6.11 |
 | `@alicloud/console-base-conf-locale` | 1.8.9 |
+| `@alicloud/console-base-conf-parse-account` | 1.3.10 |
 | `@alicloud/console-base-conf-parse-env` | 1.4.12 |
+| `@alicloud/console-base-conf-parse-locale` | 1.4.10 |
 | `@alicloud/console-base-conf-parse-product-id` | 1.3.7 |
 | `@alicloud/console-base-conf-product-id` | 1.4.4 |
+| `@alicloud/console-base-log-sls` | 1.6.21 |
+| `@alicloud/console-base-messenger` | 1.18.16 |
+| `@alicloud/console-base-messenger-base` | 1.4.13 |
+| `@alicloud/console-base-messenger-resource-group` | 1.2.8 |
+| `@alicloud/console-base-messenger-top-nav` | 1.0.1 |
+| `@alicloud/console-base-messenger-tutor` | 1.1.9 |
+| `@alicloud/console-base-rc-messenger-region` | 1.5.12 |
 | `@alicloud/console-base-rc-messenger-resource-group` | 1.6.8 |
 | `@alicloud/console-logger-sls` | 1.5.9 |
+| `@alicloud/console-os-browser-vm` | 1.4.42 |
 | `@alicloud/console-os-events` | 1.4.5 |
 | `@alicloud/console-os-kernal` | 1.4.40 |
 | `@alicloud/cookie` | 1.6.2 |
@@ -1195,15 +1242,19 @@
 | `@alicloud/gateway-spi` | 0.0.8 |
 | `@alicloud/http-core-sdk` | 1.0.0 |
 | `@alicloud/logger-sls` | 1.13.2 |
+| `@alicloud/one-console-utils` | 0.1.6 |
 | `@alicloud/openapi-client` | 0.4.15 |
 | `@alicloud/openapi-core` | 1.0.8 |
 | `@alicloud/openapi-util` | 0.3.3 |
 | `@alicloud/oss-util` | 0.0.3 |
 | `@alicloud/pop-core` | 1.8.0 |
+| `@alicloud/post-message` | 1.6.10 |
 | `@alicloud/rpc-util` | 0.1.0 |
 | `@alicloud/tea-typescript` | 1.8.0 |
 | `@alicloud/tea-util` | 1.4.11 |
 | `@alicloud/tea-xml` | 0.0.3 |
+| `@alicloud/widget-utils-console` | 0.1.6 |
+| `@alicloud/xconsole-context` | 2.7.7 |
 | `@alicloud/xconsole-rc-base-link` | 2.4.7 |
 | `@alicloudfe/components` | 1.4.24 |
 | `@aliemir/dom-to-fiber-utils` | 0.5.1 |
@@ -1310,6 +1361,7 @@
 | `almond` | latest |
 | `almost-equal` | 1.1.0 |
 | `@almothafar/angular-signature-pad` | 10.0.0 |
+| `@alohi/faxplus-api` | 3.0.5 |
 | `alot` | 0.3.14 |
 | `alova` | 3.5.5 |
 | `@alova/shared` | 1.3.4 |
@@ -1322,6 +1374,7 @@
 | `alphanum-sort` | latest |
 | `alphanumeric-encoder` | 1.6.1 |
 | `alphavantage` | 2.5.0 |
+| `alpine-magic-helpers` | 1.2.2 |
 | `alpine-turbo-drive-adapter` | 2.2.0 |
 | `@alpinejs/anchor` | 3.15.12 |
 | `@alpinejs/collapse` | latest |
@@ -1393,12 +1446,17 @@
 | `@amazon-codecatalyst/blueprint-util.projen-blueprint` | 0.3.159 |
 | `@amazon-codecatalyst/blueprints.blueprint` | 0.3.159 |
 | `@amazon-codecatalyst/blueprints.sam-serverless-application` | 0.3.159 |
+| `amazon-cognito-auth-js` | 1.3.3 |
 | `amazon-connect-streams` | 2.27.1 |
 | `amazon-connect-taskjs` | 2.0.0 |
 | `@amazon-connect/activity` | 1.0.14 |
+| `@amazon-connect/contact` | 1.0.14 |
 | `@amazon-connect/core` | latest |
 | `@amazon-connect/site` | 1.0.14 |
+| `@amazon-connect/site-streams` | 1.0.14 |
+| `@amazon-connect/voice` | 1.0.14 |
 | `@amazon-connect/workspace-types` | 1.0.15 |
+| `amazon-dax-client` | 1.2.10 |
 | `amazon-kinesis-video-streams-webrtc` | latest |
 | `amazon-paapi` | 1.1.0 |
 | `amazon-quicksight-embedding-sdk` | 2.11.3 |
@@ -1490,6 +1548,7 @@
 | `amplify-category-predictions` | 4.3.2 |
 | `amplify-category-storage` | 2.13.0 |
 | `amplify-category-xr` | 3.4.4 |
+| `amplify-cli` | 1.0.0 |
 | `amplify-cli-core` | latest |
 | `amplify-cli-logger` | 1.2.3 |
 | `amplify-cli-shared-interfaces` | 1.1.2 |
@@ -1532,6 +1591,7 @@
 | `@amplitude/analytics-node` | latest |
 | `@amplitude/analytics-react-native` | latest |
 | `@amplitude/analytics-types` | latest |
+| `@amplitude/element-selector` | 0.3.2 |
 | `@amplitude/engagement-browser` | 1.0.11 |
 | `@amplitude/eslint-plugin-amplitude` | 1.1.1 |
 | `@amplitude/evaluation-js` | 1.1.1 |
@@ -1548,6 +1608,7 @@
 | `@amplitude/plugin-page-view-tracking-browser` | 2.11.5 |
 | `@amplitude/plugin-session-replay-browser` | 1.33.2 |
 | `@amplitude/plugin-session-replay-react-native` | 0.5.10 |
+| `@amplitude/plugin-user-agent-enrichment-browser` | 1.0.1 |
 | `@amplitude/plugin-web-attribution-browser` | 2.2.17 |
 | `@amplitude/plugin-web-vitals-browser` | latest |
 | `@amplitude/rrdom` | latest |
@@ -1653,6 +1714,7 @@
 | `angular-chart.js` | 2.1.1 |
 | `angular-cli-ghpages` | 3.1.2 |
 | `angular-code-input` | 2.0.0 |
+| `angular-confirmation-popover` | 7.0.0 |
 | `angular-cookie` | 4.1.0 |
 | `angular-cookies` | 1.8.3 |
 | `angular-csv-ext` | 1.0.5 |
@@ -1761,6 +1823,7 @@
 | `angular-simple-logger` | 2.1.8 |
 | `angular-slickgrid` | 10.11.3 |
 | `@angular-slider/ngx-slider` | latest |
+| `angular-socket-io` | 0.7.0 |
 | `angular-socket.io-mock` | 1.2.0 |
 | `angular-spinner` | 1.0.1 |
 | `angular-split` | 20.0.0 |
@@ -1776,6 +1839,7 @@
 | `angular-translate` | 2.19.1 |
 | `angular-translate-handler-log` | 2.19.1 |
 | `angular-translate-interpolation-messageformat` | 2.19.1 |
+| `angular-translate-loader-partial` | 2.19.1 |
 | `angular-translate-loader-pluggable` | 1.3.1 |
 | `angular-translate-loader-static-files` | 2.19.1 |
 | `angular-translate-loader-url` | 2.19.1 |
@@ -1873,6 +1937,7 @@
 | `animation-bus` | latest |
 | `animation-frame` | 0.3.0 |
 | `animation-frame-polyfill` | 1.1.0 |
+| `anime-wallpaper` | 3.2.3 |
 | `animegarden` | latest |
 | `animejs` | latest |
 | `@animo-id/mdoc` | 0.5.2 |
@@ -2023,6 +2088,7 @@
 | `antd-mobile-v5-count` | 1.0.1 |
 | `antd-phone-input` | 0.3.20 |
 | `antd-style` | 4.1.0 |
+| `antd-table-saveas-excel` | 2.2.1 |
 | `antd-theme-generator` | 1.2.11 |
 | `antd-theme-webpack-plugin` | 1.3.9 |
 | `antd-token-previewer` | 3.0.0 |
@@ -2109,6 +2175,7 @@
 | `@antv/l7plot` | 0.5.11 |
 | `@antv/layout` | 2.0.0 |
 | `@antv/matrix-util` | latest |
+| `@antv/mcp-server-chart` | 0.9.10 |
 | `@antv/path-util` | latest |
 | `@antv/scale` | latest |
 | `@antv/util` | 3.3.11 |
@@ -2116,9 +2183,11 @@
 | `@antv/x6` | 3.1.7 |
 | `@antv/x6-geometry` | 2.0.5 |
 | `@antv/x6-plugin-clipboard` | 2.1.6 |
+| `@antv/x6-plugin-export` | 2.1.6 |
 | `@antv/x6-plugin-history` | 2.2.4 |
 | `@antv/x6-plugin-keyboard` | 2.2.3 |
 | `@antv/x6-plugin-minimap` | 2.0.7 |
+| `@antv/x6-plugin-scroller` | 2.0.10 |
 | `@antv/x6-plugin-selection` | 2.2.2 |
 | `@antv/x6-plugin-snapline` | 2.1.7 |
 | `@antv/x6-plugin-transform` | 2.1.8 |
@@ -2194,6 +2263,7 @@
 | `apexcharts` | 5.15.2 |
 | `apexcharts-clevision` | 3.28.5 |
 | `@apexcura/core` | 0.0.17-Beta1690 |
+| `@apexcura/highcharts` | 0.0.0-Beta329 |
 | `@apexdevtools/apex-parser` | 5.3.0 |
 | `apg-conv-api` | 1.0.1 |
 | `apg-js` | 4.4.0 |
@@ -2224,6 +2294,7 @@
 | `@api-ts/response` | 2.1.0 |
 | `@api-ts/superagent-wrapper` | latest |
 | `@api-ts/typed-express-router` | latest |
+| `@api-viewer/tabs` | 1.0.0-pre.10 |
 | `@api.video/nodejs-client` | 2.6.8 |
 | `api2pdf` | 2.1.0 |
 | `apib-include-directive` | latest |
@@ -2233,6 +2304,7 @@
 | `@apideck/better-ajv-errors` | latest |
 | `@apideck/components` | 0.13.3 |
 | `@apideck/mcp-server-crm` | 0.0.5 |
+| `@apideck/node` | 3.8.0 |
 | `@apideck/portman` | 1.35.0 |
 | `@apideck/react-vault` | 0.23.1 |
 | `@apideck/unify` | 0.52.2 |
@@ -2481,6 +2553,8 @@
 | `appcenter-file-upload-client` | latest |
 | `appcenter-file-upload-client-node` | 1.2.12 |
 | `appcenter-link-scripts` | 5.0.3 |
+| `@appcues/capacitor` | 5.0.7 |
+| `@appcues/react-native` | 5.0.10 |
 | `appdata-path` | 1.0.0 |
 | `appdirectory` | 0.1.0 |
 | `appdirsjs` | 1.2.7 |
@@ -2619,6 +2693,7 @@
 | `appstore-connect-sdk` | 2.5.0 |
 | `@appthreat/atom` | latest |
 | `@appthreat/atom-common` | latest |
+| `@appthreat/atom-jar` | 3.1.1 |
 | `@appthreat/atom-parsetools` | latest |
 | `@appthreat/cdx-proto` | latest |
 | `@appthreat/sqlite3` | 8.0.2 |
@@ -2632,6 +2707,7 @@
 | `@aps_sdk/model-derivative` | 1.2.1 |
 | `aptos` | latest |
 | `@aptos-connect/wallet-api` | 0.6.1 |
+| `@aptos-connect/web-transport` | 0.6.2 |
 | `@aptos-labs/aptos-client` | 1.0.0 |
 | `@aptos-labs/aptos-dynamic-transaction-composer` | 0.1.7 |
 | `@aptos-labs/gas-station-client` | latest |
@@ -2678,7 +2754,9 @@
 | `arcgis-js-api` | latest |
 | `arcgis-pbf-parser` | 0.0.4 |
 | `@arcgis/api-extractor` | 5.2.13 |
+| `@arcgis/arcade-languageservice` | 5.2.11 |
 | `@arcgis/common-components` | 5.1.24 |
+| `@arcgis/components-build-utils` | 5.2.11 |
 | `@arcgis/components-controllers` | 4.34.9 |
 | `@arcgis/components-utils` | latest |
 | `@arcgis/core` | 5.0.17 |
@@ -3054,6 +3132,7 @@
 | `@as-pect/json-reporter` | 9.0.0 |
 | `as-table` | 1.0.55 |
 | `as-typed` | 1.3.2 |
+| `asab_webui_components` | 28.2.0 |
 | `@asamuzakjp/css-color` | latest |
 | `@asamuzakjp/dom-selector` | latest |
 | `@asamuzakjp/nwsapi` | latest |
@@ -3080,6 +3159,7 @@
 | `asciidoctor.js` | 1.5.9 |
 | `@asciidoctor/core` | latest |
 | `@asciidoctor/opal-runtime` | latest |
+| `@asciidoctor/reducer` | 1.1.2 |
 | `@asciidoctor/tabs` | 1.0.0-beta.6 |
 | `asciify` | 1.3.5 |
 | `asciify-image` | 0.1.10 |
@@ -3198,6 +3278,7 @@
 | `ast-v8-to-istanbul` | latest |
 | `ast-walker-scope` | 0.10.0 |
 | `@asteasolutions/zod-to-openapi` | 8.5.0 |
+| `asterisk-manager` | 0.2.0 |
 | `astq` | 2.8.2 |
 | `@astraicons/vue` | 1.7.0 |
 | `astral` | 0.1.0 |
@@ -3212,6 +3293,7 @@
 | `astro-breadcrumbs` | 3.4.2 |
 | `@astro-community/astro-embed-baseline-status` | 0.2.2 |
 | `@astro-community/astro-embed-bluesky` | 0.2.3 |
+| `@astro-community/astro-embed-gist` | 0.1.0 |
 | `@astro-community/astro-embed-integration` | 0.12.1 |
 | `@astro-community/astro-embed-link-preview` | 0.3.1 |
 | `@astro-community/astro-embed-mastodon` | 0.1.1 |
@@ -3297,6 +3379,7 @@
 | `async-await-parallel` | 1.0.0 |
 | `async-await-queue` | 2.1.4 |
 | `async-await-retry` | 2.1.0 |
+| `async-batch` | 1.1.2 |
 | `async-cache` | latest |
 | `async-cache-dedupe` | 3.4.0 |
 | `async-call-rpc` | 6.4.2 |
@@ -3439,6 +3522,7 @@
 | `@atcute/uint8array` | 1.1.5 |
 | `@atcute/util-text` | 1.3.4 |
 | `atem-state` | 1.3.0 |
+| `@aternus/csv-to-xlsx` | 3.0.5 |
 | `athena-client` | 2.5.1 |
 | `athena-express` | latest |
 | `athena-express-plus` | 8.1.0 |
@@ -3455,6 +3539,7 @@
 | `@atlaskit/analytics-namespaced-context` | 8.2.0 |
 | `@atlaskit/analytics-next` | 12.6.0 |
 | `@atlaskit/analytics-next-stable-react-context` | 1.0.1 |
+| `@atlaskit/app-provider` | 7.0.0 |
 | `@atlaskit/atlassian-context` | 1.0.0 |
 | `@atlaskit/avatar` | 30.0.5 |
 | `@atlaskit/browser-apis` | 1.1.0 |
@@ -3475,11 +3560,13 @@
 | `@atlaskit/editor-toolbar` | 2.8.43 |
 | `@atlaskit/feature-gate-js-client` | 6.0.0 |
 | `@atlaskit/forge-react-types` | 2.13.0 |
+| `@atlaskit/icon` | 37.7.2 |
 | `@atlaskit/interaction-context` | 4.1.0 |
 | `@atlaskit/json-ld-types` | 2.1.0 |
 | `@atlaskit/layering` | 5.2.0 |
 | `@atlaskit/legacy-custom-icons` | 0.22.20 |
 | `@atlaskit/media-document-viewer` | 2.2.3 |
+| `@atlaskit/media-svg` | 3.4.1 |
 | `@atlaskit/motion` | 9.5.0 |
 | `@atlaskit/node-data-provider` | 39.0.0 |
 | `@atlaskit/people-teams-ui-public` | 5.1.2 |
@@ -3500,6 +3587,7 @@
 | `@atlaskit/primitives` | 22.5.2 |
 | `@atlaskit/prosemirror-history` | 1.4.0 |
 | `@atlaskit/react-compiler-gating` | 0.2.3 |
+| `@atlaskit/react-ufo` | 7.12.0 |
 | `@atlaskit/rovo-agent-components` | 10.2.0 |
 | `@atlaskit/skeleton` | 4.4.2 |
 | `@atlaskit/teams-app-config` | 3.1.1 |
@@ -3513,6 +3601,7 @@
 | `@atlaskit/tmp-editor-statsig` | latest |
 | `@atlaskit/tokens` | 20.5.0 |
 | `@atlaskit/tooltip` | 24.3.4 |
+| `@atlaskit/top-layer` | 6.2.5 |
 | `@atlaskit/visually-hidden` | 4.4.0 |
 | `@atlaspack/build-cache` | 2.13.17 |
 | `@atlaspack/bundler-default` | 3.4.38 |
@@ -3556,6 +3645,7 @@
 | `@atlassian/atlassian-connect-express` | 12.2.3 |
 | `@atlassian/atlassian-jwt` | 2.2.0 |
 | `@atlassian/atlassian-openapi` | 1.0.6 |
+| `@atlassian/tipsy` | 1.3.3 |
 | `atma-io` | 1.3.12 |
 | `atma-server` | 0.6.1 |
 | `atma-utils` | 0.2.66 |
@@ -3635,6 +3725,7 @@
 | `@atproto/lex-client` | 0.4.0 |
 | `@atproto/lex-data` | 0.1.8 |
 | `@atproto/lex-document` | 0.1.11 |
+| `@atproto/lex-installer` | 0.2.3 |
 | `@atproto/lex-json` | 0.1.6 |
 | `@atproto/lex-resolver` | 0.2.13 |
 | `@atproto/lex-schema` | 0.2.9 |
@@ -3671,6 +3762,7 @@
 | `audio-buffer-utils` | 5.1.2 |
 | `audio-decode` | 3.11.4 |
 | `audio-extensions` | 0.0.0 |
+| `audio-feeder` | 0.5.0 |
 | `audio-format` | 2.3.2 |
 | `audio-frequency-to-index` | 2.0.0 |
 | `audio-type` | 2.4.2 |
@@ -3774,6 +3866,7 @@
 | `@auth/drizzle-adapter` | 1.11.3 |
 | `@auth/dynamodb-adapter` | 2.11.3 |
 | `@auth/express` | 0.12.3 |
+| `@auth/firebase-adapter` | 2.11.3 |
 | `@auth/hasura-adapter` | 1.11.3 |
 | `@auth/kysely-adapter` | 1.11.3 |
 | `@auth/mongodb-adapter` | latest |
@@ -3781,6 +3874,7 @@
 | `@auth/prisma-adapter` | 2.11.3 |
 | `@auth/supabase-adapter` | 1.11.2 |
 | `@auth/sveltekit` | 1.11.2 |
+| `@auth/unstorage-adapter` | 2.11.3 |
 | `auth0` | 6.3.0 |
 | `auth0-deploy-cli` | 8.40.0 |
 | `auth0-id-generator` | latest |
@@ -3864,6 +3958,7 @@
 | `autocannon-compare` | 0.4.0 |
 | `autoclean` | 1.0.2 |
 | `autocomplete.js` | 0.38.1 |
+| `autocompleter` | 10.0.0 |
 | `autocreate` | 1.2.0 |
 | `autod` | 3.1.2 |
 | `autod-egg` | 1.1.0 |
@@ -3884,6 +3979,7 @@
 | `automatic-semicolon-insertion` | 3.0.6 |
 | `automation-events` | 8.0.1 |
 | `automation-lib` | 6.6.640 |
+| `@automattic/agenttic-client` | 0.1.90 |
 | `@automattic/calypso-color-schemes` | 4.0.0 |
 | `@automattic/calypso-config` | 1.2.0 |
 | `@automattic/calypso-url` | 1.1.0 |
@@ -4006,8 +4102,10 @@
 | `awesome-bootstrap-checkbox` | 2.0.1 |
 | `awesome-code-frame` | 1.1.0 |
 | `@awesome-code-style/eslint-config` | 6.2.1 |
+| `@awesome-code-style/prettier-config` | 5.0.2 |
 | `@awesome-code-style/stylelint-config` | 6.0.2 |
 | `@awesome-cordova-plugins/adjust` | 9.7.0 |
+| `@awesome-cordova-plugins/camera` | 9.6.0 |
 | `@awesome-cordova-plugins/core` | latest |
 | `@awesome-cordova-plugins/deeplinks` | 9.7.0 |
 | `@awesome-cordova-plugins/file-opener` | 9.2.0 |
@@ -4019,6 +4117,7 @@
 | `awesome-only-resolves-last-promise` | 1.0.3 |
 | `awesome-phonenumber` | latest |
 | `awesome-typescript-loader` | 5.2.1 |
+| `@awesome.me/webawesome` | 3.15.0 |
 | `awesomplete` | latest |
 | `awilix` | 13.0.5 |
 | `awilix-express` | 11.0.1 |
@@ -4027,7 +4126,9 @@
 | `awilix-router-core` | 4.0.0 |
 | `@awlsring/cdk-aws-discord-notifiers` | 0.0.319 |
 | `aws-amplify` | 6.18.0 |
+| `aws-amplify-angular` | 6.0.60 |
 | `aws-amplify-react` | 5.1.43 |
+| `aws-amplify-vue` | 2.1.9 |
 | `@aws-amplify/adapter-nextjs` | 1.7.3 |
 | `@aws-amplify/ai-constructs` | 1.6.2 |
 | `@aws-amplify/amplify-app` | latest |
@@ -4190,6 +4291,7 @@
 | `@aws-cdk/aws-cloud9` | 1.204.0 |
 | `@aws-cdk/aws-cloudformation` | 1.204.0 |
 | `@aws-cdk/aws-cloudfront` | latest |
+| `@aws-cdk/aws-cloudfront-origins` | 1.204.0 |
 | `@aws-cdk/aws-cloudtrail` | 1.204.0 |
 | `@aws-cdk/aws-cloudwatch` | 1.204.0 |
 | `@aws-cdk/aws-cloudwatch-actions` | 1.203.0 |
@@ -4294,6 +4396,7 @@
 | `@aws-cdk/aws-wafv2` | 1.204.0 |
 | `@aws-cdk/cdk-assets-lib` | 1.4.13 |
 | `@aws-cdk/cfnspec` | 2.105.0-alpha.0 |
+| `@aws-cdk/cli-lib-alpha` | 2.1029.4-alpha.0 |
 | `@aws-cdk/cli-plugin-contract` | 2.182.2 |
 | `@aws-cdk/cloud-assembly-api` | 2.4.0 |
 | `@aws-cdk/cloud-assembly-schema` | latest |
@@ -4397,6 +4500,8 @@
 | `aws-policies` | 1.0.1 |
 | `aws-regions` | 2.3.1 |
 | `aws-rum-web` | 3.1.0 |
+| `@aws-rum/web-core` | 3.2.1 |
+| `@aws-rum/web-slim` | 3.2.1 |
 | `aws-s3-form` | 0.3.5 |
 | `aws-sam-webpack-plugin` | 0.16.0 |
 | `aws-sdk` | 2.1693.0 |
@@ -4644,6 +4749,7 @@
 | `@aws-sdk/client-migrationhub-config` | 3.1080.0 |
 | `@aws-sdk/client-migrationhuborchestrator` | 3.1083.0 |
 | `@aws-sdk/client-migrationhubstrategy` | 3.1081.0 |
+| `@aws-sdk/client-mobile` | 3.616.0 |
 | `@aws-sdk/client-mq` | latest |
 | `@aws-sdk/client-mturk` | 3.1081.0 |
 | `@aws-sdk/client-mwaa` | 3.1093.0 |
@@ -4982,6 +5088,7 @@
 | `@awsui/components-react` | latest |
 | `@awsui/test-utils-core` | 1.0.94 |
 | `@awsui/theming-runtime` | 1.0.97 |
+| `ax` | 0.11.0 |
 | `ax-app-common-lib` | 3.5.21-qa-5-97 |
 | `@ax-llm/ax` | 23.0.1 |
 | `@axa-fr/design-system-look-and-feel-css` | 3.2.0 |
@@ -5048,6 +5155,7 @@
 | `axios-https-proxy-fix` | 0.17.1 |
 | `axios-inherit` | 1.0.1 |
 | `axios-jsonp` | 1.0.4 |
+| `axios-jsonp-pro` | 1.1.8 |
 | `axios-logger` | 2.8.1 |
 | `axios-middleware` | 0.4.0 |
 | `axios-minified` | 1.0.7 |
@@ -5066,6 +5174,7 @@
 | `@axis-backstage/plugin-readme-backend` | 0.16.6 |
 | `axo` | 0.0.2 |
 | `axobject-query` | latest |
+| `axon` | 2.0.3 |
 | `@axway/api-builder-uri-utils` | 2.0.0 |
 | `@ayctor/laravel-mix-svg-sprite` | 0.1.0 |
 | `@ayonli/jsext` | 1.9.0 |
@@ -5131,6 +5240,7 @@
 | `azure-asm-subscription` | 0.11.0 |
 | `azure-asm-trafficmanager` | 0.10.4 |
 | `azure-asm-website` | 0.10.7 |
+| `azure-aws-serverless-express` | 0.1.5 |
 | `azure-batch` | 9.0.0 |
 | `azure-devops-extension-api` | 5.275.0 |
 | `azure-devops-extension-sdk` | 5.0.0 |
@@ -5166,7 +5276,9 @@
 | `azure-sb` | 0.11.2 |
 | `azure-scheduler` | 0.10.4 |
 | `azure-servicefabric` | 3.0.0 |
+| `azure-storage-legacy` | 0.11.2 |
 | `@azure-tools/async-io` | 3.0.254 |
+| `@azure-tools/autorest-extension-base` | 3.1.267 |
 | `@azure-tools/azcopy-node` | 3.4.15 |
 | `@azure-tools/azure-http-specs` | 0.1.0-alpha.47 |
 | `@azure-tools/codegen` | 2.10.1 |
@@ -5269,6 +5381,7 @@
 | `@azure/arm-trafficmanager` | 6.2.0 |
 | `@azure/arm-webpubsub` | 1.2.0 |
 | `@azure/avocado` | 0.11.0 |
+| `@azure/batch` | 13.0.0 |
 | `@azure/cognitiveservices-computervision` | 8.2.0 |
 | `@azure/cognitiveservices-contentmoderator` | 5.0.1 |
 | `@azure/communication-call-automation` | 1.6.0 |
@@ -5288,6 +5401,7 @@
 | `@azure/core-http-compat` | latest |
 | `@azure/core-lro` | latest |
 | `@azure/core-paging` | 1.7.0 |
+| `@azure/core-process` | 1.0.0 |
 | `@azure/core-rest-pipeline` | latest |
 | `@azure/core-sse` | 2.4.0 |
 | `@azure/core-tracing` | latest |

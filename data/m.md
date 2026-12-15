@@ -1,4 +1,4 @@
-# 字母 M 开头的兼容包（3811 个）
+# 字母 M 开头的兼容包（3874 个）
 
 > [← 返回首页](../README.md)
 
@@ -13,6 +13,7 @@
 | `@m2d/list` | 0.0.12 |
 | `@m2d/math` | 0.1.2 |
 | `@m2d/mdast` | 0.2.5 |
+| `@m2d/mermaid` | 1.3.3 |
 | `@m2d/table` | 0.2.0 |
 | `@m31coding/fuzzy-search` | 2.0.0 |
 | `m3u8-parser` | 7.2.0 |
@@ -36,6 +37,7 @@
 | `machinepack-fs` | 12.0.1 |
 | `machinepack-http` | 9.0.0 |
 | `machinepack-json` | 2.0.1 |
+| `machinepack-postgresql` | 4.0.2 |
 | `machinepack-process` | 4.0.1 |
 | `machinepack-redis` | 2.0.7 |
 | `machinepack-strings` | 6.1.2 |
@@ -73,6 +75,8 @@
 | `magic-bytes.js` | latest |
 | `magic-comments` | 3.0.0 |
 | `magic-error` | latest |
+| `@magic-ext/connect` | 9.1.0 |
+| `@magic-ext/cosmos` | 28.13.0 |
 | `@magic-ext/ed25519` | 24.8.0 |
 | `@magic-ext/flow` | 28.8.0 |
 | `@magic-ext/near` | 28.8.0 |
@@ -88,6 +92,7 @@
 | `magic-string-ast` | 2.0.0 |
 | `magic-wand-tool` | 1.1.7 |
 | `@magic-works/i18n-codegen` | 0.6.1 |
+| `@magic-xpa/angular-material-core` | 4.1101.3 |
 | `@magic-xpa/cli` | 4.1101.3 |
 | `@magic-xpa/gui` | 4.1202.0 |
 | `magicast` | latest |
@@ -127,11 +132,13 @@
 | `@mailchimp/mailchimp_transactional` | latest |
 | `maildev` | 3.0.0-rc.1 |
 | `@maildev/core` | 3.0.0-rc.2 |
+| `@maildev/mcp` | 3.0.0-rc.2 |
 | `@maildev/smtp` | 3.0.0 |
 | `mailer` | 0.6.7 |
 | `@mailerlite/mailerlite-nodejs` | 1.6.0 |
 | `mailersend` | latest |
 | `mailgen` | 2.0.36 |
+| `mailgun` | 0.5.0 |
 | `mailgun-js` | 0.22.0 |
 | `mailgun.js` | 13.3.0 |
 | `mailhog` | latest |
@@ -187,6 +194,7 @@
 | `@makeswift/runtime` | 0.29.2 |
 | `makethen` | 2.0.0 |
 | `makeup-exit-emitter` | 0.6.0 |
+| `makeup-focusables` | 0.5.0 |
 | `makeup-key-emitter` | 0.5.0 |
 | `makeup-navigation-emitter` | 0.8.0 |
 | `makeup-next-id` | 0.6.0 |
@@ -203,8 +211,10 @@
 | `@malagu/core` | 2.60.3 |
 | `@malagu/express-adapter` | 2.60.3 |
 | `@malagu/faas-adapter` | 2.60.3 |
+| `@malagu/fc-adapter` | 2.60.3 |
 | `@malagu/fc-plugin` | 2.60.3 |
 | `@malagu/frameworks` | 2.60.3 |
+| `@malagu/grommet` | 2.60.3 |
 | `@malagu/lambda-adapter` | 2.60.3 |
 | `@malagu/mvc` | 2.60.3 |
 | `@malagu/oauth2-client` | 2.60.3 |
@@ -212,20 +222,25 @@
 | `@malagu/oauth2-jose` | 2.60.3 |
 | `@malagu/oss` | 2.60.3 |
 | `@malagu/pwa` | 2.60.3 |
+| `@malagu/react` | 2.60.3 |
 | `@malagu/rpc` | 2.60.3 |
 | `@malagu/s3` | 2.60.3 |
 | `@malagu/scf-plugin` | 2.60.3 |
 | `@malagu/schedule` | 2.60.3 |
+| `@malagu/typeorm` | 2.60.3 |
 | `@malagu/vercel-adapter` | 2.60.3 |
 | `@malagu/widget` | 2.60.3 |
 | `@malept/cross-spawn-promise` | 2.0.0 |
 | `@malept/electron-installer-flatpak` | 0.11.4 |
 | `malevic` | 0.20.2 |
 | `mali` | 0.47.1 |
+| `mali-error-mapper` | 2.0.0 |
 | `malihu-custom-scrollbar-plugin` | 3.1.5 |
 | `@malijs/call-types` | 0.4.0 |
 | `@malijs/compose` | 1.3.2 |
 | `@mallardbay/cursor-rules` | 1.1.0 |
+| `@malloydata/db-bigquery` | 0.0.438 |
+| `@malloydata/db-postgres` | 0.0.439 |
 | `@malloydata/db-trino` | 0.0.442 |
 | `@malloydata/malloy` | 0.0.435 |
 | `@malloydata/malloy-filter` | 0.0.435 |
@@ -255,7 +270,9 @@
 | `@mangopay/checkout-sdk-core` | 1.4.2 |
 | `@mangopay/vault-sdk` | 1.5.1 |
 | `mangopay2-nodejs-sdk` | 1.62.2 |
+| `manifesto.js` | 4.3.5 |
 | `manifold-3d` | 4.0.0 |
+| `@manifoldco/swagger-to-ts` | 2.1.0 |
 | `manrope` | latest |
 | `manten` | 2.0.2 |
 | `mantine-contextmenu` | 9.4.0 |
@@ -328,6 +345,8 @@
 | `map-visit` | latest |
 | `map2tree` | 4.0.0 |
 | `@mapbox-controls/helpers` | 6.0.0 |
+| `mapbox-gl-draw-circle` | 2.0.0 |
+| `mapbox-gl-draw-freehand-mode` | 3.0.0 |
 | `mapbox-gl-draw-rectangle-mode` | 1.0.4 |
 | `mapbox-gl-draw-snap-mode` | 0.5.0 |
 | `mapbox-gl-styles` | 2.0.2 |
@@ -402,6 +421,7 @@
 | `maplibregl-mapbox-request-transformer` | 0.0.3 |
 | `mapmoize` | 1.2.1 |
 | `mapnik-reference` | 8.10.0 |
+| `@mappedin/react-sdk` | 6.31.0 |
 | `mappersmith` | latest |
 | `mapshaper` | 0.7.45 |
 | `@maptiler/client` | 3.0.2 |
@@ -691,6 +711,7 @@
 | `@mastra/voice-openai-realtime` | 0.14.11 |
 | `@mat-datetimepicker/core` | latest |
 | `@mat-datetimepicker/moment` | 17.1.0 |
+| `mat-select-filter` | 2.4.1 |
 | `mat-table-exporter` | 15.0.0 |
 | `mat-timepicker` | 5.5.1 |
 | `mat4-decompose` | latest |
@@ -815,6 +836,7 @@
 | `@material/mwc-icon` | 0.27.0 |
 | `@material/mwc-icon-button` | 0.27.0 |
 | `@material/mwc-icon-button-toggle` | 0.27.0 |
+| `@material/mwc-linear-progress` | 0.27.0 |
 | `@material/mwc-menu` | 0.27.0 |
 | `@material/mwc-notched-outline` | 0.27.0 |
 | `@material/mwc-radio` | 0.27.0 |
@@ -888,6 +910,7 @@
 | `@mathigon/fermat` | 1.1.24 |
 | `mathjax` | 4.1.3 |
 | `mathjax-full` | 3.2.2 |
+| `mathjax-node` | 2.1.1 |
 | `@mathjax/mathjax-newcm-font` | 4.1.3 |
 | `@mathjax/src` | 4.1.3 |
 | `mathjs` | 15.2.0 |
@@ -913,6 +936,7 @@
 | `matrix-utilities` | 1.2.4 |
 | `matrix-web-i18n` | 3.6.0 |
 | `matrix-widget-api` | latest |
+| `@matrixoc/snippet` | 1.1.70 |
 | `matroska` | 2.2.5 |
 | `matroska-schema` | 2.1.0 |
 | `matsuri-ui` | 19.0.1 |
@@ -950,6 +974,7 @@
 | `mavenagi` | 1.2.72 |
 | `@maverick-js/signals` | 6.0.0 |
 | `maverick.js` | 0.44.1 |
+| `mavon-editor` | 2.10.4 |
 | `max-array-length` | 1.0.0 |
 | `max-safe-int` | 1.0.0 |
 | `max-safe-integer` | 1.0.1 |
@@ -1167,6 +1192,7 @@
 | `measured-core` | latest |
 | `measured-reporting` | latest |
 | `meddleware` | 3.0.4 |
+| `@meddv/ngx-pinch-zoom` | 20.0.0 |
 | `media-captions` | latest |
 | `media-chrome` | 4.19.2 |
 | `media-encoder-host-worker` | latest |
@@ -1481,6 +1507,7 @@
 | `@mescius/spread-sheets-barcode` | 19.2.3 |
 | `@mescius/spread-sheets-designer-resources-en` | 19.2.4 |
 | `@mescius/spread-sheets-io` | 19.1.4 |
+| `@mescius/spread-sheets-shapes` | 19.2.4 |
 | `@mescius/wijmo.angular2.chart.analytics` | 5.20262.60 |
 | `@mescius/wijmo.angular2.chart.finance.analytics` | 5.20262.60 |
 | `@mescius/wijmo.angular2.chart.interaction` | 5.20262.60 |
@@ -1497,6 +1524,10 @@
 | `@mescius/wijmo.barcode.specialized` | 5.20262.60 |
 | `@mescius/wijmo.chart.analytics` | 5.20262.60 |
 | `@mescius/wijmo.chart.animation` | 5.20262.60 |
+| `@mescius/wijmo.chart.finance` | 5.20262.60 |
+| `@mescius/wijmo.chart.hierarchical` | 5.20262.60 |
+| `@mescius/wijmo.chart.interaction` | 5.20262.60 |
+| `@mescius/wijmo.chart.render` | 5.20262.60 |
 | `@mescius/wijmo.cultures` | 5.20262.60 |
 | `@mescius/wijmo.grid.detail` | 5.20262.60 |
 | `@mescius/wijmo.grid.filter` | 5.20262.60 |
@@ -1504,6 +1535,7 @@
 | `@mescius/wijmo.grid.multirow` | 5.20262.60 |
 | `@mescius/wijmo.grid.pdf` | 5.20262.60 |
 | `@mescius/wijmo.grid.search` | 5.20262.60 |
+| `@mescius/wijmo.grid.selector` | 5.20262.60 |
 | `@mescius/wijmo.grid.sheet` | 5.20262.60 |
 | `@mescius/wijmo.grid.transposed` | 5.20262.60 |
 | `@mescius/wijmo.grid.transposedmultirow` | 5.20262.60 |
@@ -1511,6 +1543,7 @@
 | `@mescius/wijmo.input` | 5.20262.60 |
 | `@mescius/wijmo.interop.grid` | 5.20262.60 |
 | `@mescius/wijmo.meta` | 5.20262.60 |
+| `@mescius/wijmo.olap` | 5.20262.60 |
 | `@mescius/wijmo.pdf.security` | 5.20262.60 |
 | `@mescius/wijmo.react.barcode.common` | 5.20262.60 |
 | `@mescius/wijmo.react.chart` | 5.20262.60 |
@@ -1578,6 +1611,7 @@
 | `metadata-scraper` | 0.2.61 |
 | `metafetch` | 7.0.1 |
 | `@metagptx/vite-plugin-source-locator` | 0.0.19 |
+| `@metaharness/darwin` | 0.12.1 |
 | `@metaharness/flywheel` | 0.1.12 |
 | `@metaharness/redblue` | 0.1.6 |
 | `@metaharness/weight-eft` | 0.1.1 |
@@ -1846,6 +1880,7 @@
 | `@metaplex-foundation/umi-serializers-core` | 1.5.1 |
 | `@metaplex-foundation/umi-serializers-encodings` | 1.5.1 |
 | `@metaplex-foundation/umi-serializers-numbers` | 1.5.1 |
+| `@metaplex-foundation/umi-signer-wallet-adapters` | 1.6.0 |
 | `@metaplex-foundation/umi-storage-mock` | 1.6.0 |
 | `@metaplex-foundation/umi-transaction-factory-web3js` | 1.5.1 |
 | `@metaplex-foundation/umi-web3js-adapters` | 1.5.1 |
@@ -2093,6 +2128,7 @@
 | `@microsoft/applicationinsights-web-snippet` | 1.2.3 |
 | `@microsoft/azure-data-factory-utilities` | latest |
 | `@microsoft/clarity` | 1.0.2 |
+| `@microsoft/compose-language-service` | 1.0.0 |
 | `@microsoft/decorators` | 1.23.2 |
 | `@microsoft/dev-tunnels-connections` | 1.3.50 |
 | `@microsoft/dev-tunnels-contracts` | latest |
@@ -2104,6 +2140,7 @@
 | `@microsoft/dynamicproto-js` | latest |
 | `@microsoft/eslint-config-spfx` | 1.23.2 |
 | `@microsoft/eslint-formatter-sarif` | latest |
+| `@microsoft/eslint-plugin-power-apps` | 0.6.0 |
 | `@microsoft/eslint-plugin-sdl` | latest |
 | `@microsoft/eslint-plugin-spfx` | 1.23.2 |
 | `@microsoft/fast-colors` | 5.3.1 |
@@ -2133,6 +2170,7 @@
 | `@microsoft/m365-spec-parser` | latest |
 | `@microsoft/m365agentstoolkit-cli` | 1.1.12 |
 | `@microsoft/mgt-element` | latest |
+| `@microsoft/mgt-mock-provider` | 4.7.0 |
 | `@microsoft/mgt-sharepoint-provider` | 4.6.1 |
 | `@microsoft/mgt-teamsfx-provider` | 4.7.0 |
 | `@microsoft/microsoft-graph-types` | latest |
@@ -2144,6 +2182,7 @@
 | `@microsoft/node-library-build` | 6.6.3 |
 | `@microsoft/ocsdk` | 0.6.0-main.7b9626a |
 | `@microsoft/office-js` | latest |
+| `@microsoft/office-ui-fabric-react-bundle` | 1.15.2 |
 | `@microsoft/omnichannel-ic3core` | 0.1.6-main.80cd6e2 |
 | `@microsoft/package-deps-hash` | 3.0.1 |
 | `@microsoft/react-native-clarity` | 4.6.3 |
@@ -2159,6 +2198,7 @@
 | `@microsoft/rush-lib` | latest |
 | `@microsoft/rush-stack-compiler-4.5` | 0.5.1 |
 | `@microsoft/rush-stack-compiler-4.7` | 0.1.1 |
+| `@microsoft/sarif-multitool` | 5.8.0 |
 | `@microsoft/signalr` | 10.0.0 |
 | `@microsoft/signalr-protocol-msgpack` | latest |
 | `@microsoft/sp-application-base` | 1.23.2 |
@@ -2177,6 +2217,7 @@
 | `@microsoft/sp-odata-types` | latest |
 | `@microsoft/sp-office-ui-fabric-core` | 1.23.2 |
 | `@microsoft/sp-page-context` | latest |
+| `@microsoft/sp-polyfills` | 1.15.2 |
 | `@microsoft/sp-property-pane` | 1.23.2 |
 | `@microsoft/sp-search-extensibility` | 1.23.2 |
 | `@microsoft/sp-tslint-rules` | 1.24.2 |
@@ -2212,6 +2253,7 @@
 | `middlifier` | 1.0.187 |
 | `middy` | 0.36.0 |
 | `middy-invocation` | 1.0.0 |
+| `middy-mcp` | 0.1.6 |
 | `middy-middleware-json-error-handler` | 4.0.0 |
 | `@middy/do-not-wait-for-empty-event-loop` | latest |
 | `@middy/error-logger` | latest |
@@ -2269,6 +2311,8 @@
 | `@mikro-orm/knex` | latest |
 | `@mikro-orm/migrations` | 7.1.6 |
 | `@mikro-orm/mongodb` | latest |
+| `@mikro-orm/mssql` | 7.2.11 |
+| `@mikro-orm/mysql-base` | 4.5.10 |
 | `@mikro-orm/nestjs` | 7.0.2 |
 | `@mikro-orm/postgresql` | 7.1.6 |
 | `@mikro-orm/reflection` | 7.1.6 |
@@ -2507,6 +2551,7 @@
 | `mitm` | latest |
 | `@mitmaro/errors` | 2.0.0 |
 | `@mitmaro/http-authorization-header` | 1.0.0 |
+| `@mitre/emass_client` | 3.22.0 |
 | `@mitre/hdf-converters` | 2.14.0 |
 | `@mitre/heimdall-lite` | 2.14.0 |
 | `@mitre/inspec-objects` | 2.3.1 |
@@ -2598,6 +2643,7 @@
 | `mjolnir.js` | latest |
 | `mjpeg-consumer` | 2.0.0 |
 | `mjpeg-proxy` | 0.3.0 |
+| `mjpeg-server` | 0.3.1 |
 | `mkcert` | 3.2.0 |
 | `mkdir` | latest |
 | `mkdir-p` | 0.0.7 |
@@ -2707,6 +2753,7 @@
 | `mobx-react-form` | 6.18.0 |
 | `mobx-react-lite` | latest |
 | `mobx-react-router` | 6.1.0 |
+| `mobx-router` | 1.0.0 |
 | `mobx-state-tree` | 7.3.1 |
 | `mobx-store-provider` | 2.1.2 |
 | `mobx-utils` | 6.1.1 |
@@ -2766,6 +2813,7 @@
 | `mocha-teamcity-reporter` | 4.2.0 |
 | `mocha-test-container-support` | 0.2.0 |
 | `mocha-testdata` | 1.2.0 |
+| `mocha-typescript` | 1.1.17 |
 | `mocha-webpack` | 1.1.0 |
 | `mocha-xunit-reporter` | 2.3.0 |
 | `mocha-yaml-loader` | 1.0.3 |
@@ -2836,6 +2884,7 @@
 | `mockttp` | 4.5.0 |
 | `mod-arch-core` | 1.23.1 |
 | `modal` | latest |
+| `modal-enhanced-react-native-web` | 0.2.0 |
 | `modal-react-native-web` | 0.2.0 |
 | `modapp-eventbus` | 1.8.2 |
 | `modapp-utils` | 1.8.0 |
@@ -2917,6 +2966,7 @@
 | `@modern-js/doc-generator` | 3.1.37 |
 | `@modern-js/doc-plugin-auto-sidebar` | 2.58.1 |
 | `@modern-js/doc-plugin-preview` | 2.32.1 |
+| `@modern-js/doc-tools-doc` | 2.32.1 |
 | `@modern-js/electron-generator` | 2.4.12 |
 | `@modern-js/electron-independence-generator` | 2.4.12 |
 | `@modern-js/entry-generator` | 3.7.70 |
@@ -2935,6 +2985,7 @@
 | `@modern-js/main-doc` | 3.7.0 |
 | `@modern-js/module-generator` | latest |
 | `@modern-js/module-tools` | 2.70.4 |
+| `@modern-js/module-tools-docs` | 2.70.4 |
 | `@modern-js/monorepo-generator` | latest |
 | `@modern-js/monorepo-tools` | 2.70.4 |
 | `@modern-js/mwa-generator` | 3.7.70 |
@@ -3116,6 +3167,7 @@
 | `moment-from-now` | latest |
 | `moment-guess` | 1.2.4 |
 | `moment-hijri` | 3.0.0 |
+| `moment-holiday` | 1.5.1 |
 | `moment-jalaali` | latest |
 | `moment-jdateformatparser` | 1.2.1 |
 | `moment-locales-webpack-plugin` | 1.2.0 |
@@ -3149,7 +3201,9 @@
 | `@momentum-ui/utils` | 6.2.15 |
 | `@mona-health/react-input-mask` | 3.0.3 |
 | `monaco-editor-textmate` | 4.0.0 |
+| `monaco-editor-vue3` | 1.0.6 |
 | `monaco-editor-webpack-plugin` | latest |
+| `monaco-editor-wrapper` | 6.12.0 |
 | `monaco-languageclient` | 10.7.0 |
 | `monaco-languages` | 2.11.1 |
 | `monaco-languageserver-types` | 0.4.1 |
@@ -3159,9 +3213,11 @@
 | `monaco-textmate` | 3.0.1 |
 | `monaco-themes` | 0.4.8 |
 | `monaco-types` | 0.1.2 |
+| `monaco-vim` | 0.4.4 |
 | `monaco-vscode-textmate-theme-converter` | 0.1.7 |
 | `monaco-worker-manager` | 2.0.1 |
 | `monaco-yaml` | 5.5.1 |
+| `monacopilot` | 1.2.12 |
 | `@monacopilot/core` | 1.2.12 |
 | `monapt` | 2.1.0 |
 | `monday-sdk-js` | latest |
@@ -3237,6 +3293,7 @@
 | `mongodb-ns` | 3.2.0 |
 | `mongodb-query-parser` | 4.7.14 |
 | `mongodb-redact` | 1.4.11 |
+| `mongodb-restore-dump` | 1.0.1 |
 | `mongodb-resumetoken-decoder` | 1.1.2 |
 | `mongodb-runner` | latest |
 | `mongodb-schema` | 12.7.0 |
@@ -3246,6 +3303,7 @@
 | `mongoid-js` | 1.3.0 |
 | `mongoose-aggregate-paginate-v2` | latest |
 | `mongoose-data-seed` | 2.1.6 |
+| `mongoose-deep-populate` | 3.2.0 |
 | `mongoose-delete` | latest |
 | `mongoose-double` | 0.0.1 |
 | `mongoose-execution-time` | 1.1.1 |
@@ -3442,6 +3500,7 @@
 | `moxios` | 0.4.0 |
 | `moxygen` | 2.1.19 |
 | `@mozaic-ds/css-dev-tools` | 1.75.0 |
+| `@mozaic-ds/icons` | 2.8.1 |
 | `@mozaic-ds/tokens` | 2.33.0 |
 | `@mozaic-ds/vue-3` | 0.84.2 |
 | `mozilla-toolkit-versioning` | 1.0.0 |
@@ -3500,6 +3559,7 @@
 | `@ms-cloudpack/package-utilities` | 14.0.1 |
 | `@ms-cloudpack/path-utilities` | 3.2.19 |
 | `@ms-cloudpack/task-reporter` | 0.21.7 |
+| `@ms-fabric/workload-client` | 3.1.1 |
 | `ms-rest` | 2.5.6 |
 | `ms-rest-azure` | 3.0.2 |
 | `ms-teams-webhook` | latest |
@@ -3622,6 +3682,7 @@
 | `@mul-pay/mptoken-js` | 1.0.3 |
 | `multer` | 2.2.0 |
 | `multer-cloud-storage` | 5.0.0 |
+| `multer-gridfs-storage` | 6.2.1 |
 | `multer-s3` | 3.0.1 |
 | `multer-s3-transform` | 2.10.3 |
 | `multer-storage-cloudinary` | latest |
@@ -3763,6 +3824,7 @@
 | `mwp-api-state` | 27.0.28 |
 | `mwp-auth-plugin` | 27.0.28 |
 | `mwp-config` | 27.0.28 |
+| `mwp-i18n` | 27.0.28 |
 | `mwp-router` | 27.0.28 |
 | `mwp-store` | 27.0.28 |
 | `mwp-sw-plugin` | 27.0.28 |
@@ -3798,6 +3860,7 @@
 | `@mysten/dapp-kit` | 1.1.12 |
 | `@mysten/enoki` | 2.0.1 |
 | `@mysten/kiosk` | 1.4.22 |
+| `@mysten/ledgerjs-hw-app-sui` | 0.9.1 |
 | `@mysten/prettier-plugin-move` | 0.5.0 |
 | `@mysten/signers` | 1.1.8 |
 | `@mysten/slush-wallet` | 1.1.7 |

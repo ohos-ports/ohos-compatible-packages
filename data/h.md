@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（1617 个）
+# 字母 H 开头的兼容包（1647 个）
 
 > [← 返回首页](../README.md)
 
@@ -64,6 +64,7 @@
 | `handle-cli-error` | 6.2.0 |
 | `handlebars` | 4.7.9 |
 | `handlebars-array` | 0.2.1 |
+| `handlebars-comparison` | 2.0.1 |
 | `handlebars-dateformat` | 1.1.3 |
 | `handlebars-group-by` | latest |
 | `handlebars-helper-create-frame` | 0.1.0 |
@@ -278,6 +279,7 @@
 | `harfbuzzjs` | latest |
 | `@harmoniclabs/bigint-utils` | 1.0.0 |
 | `@harmoniclabs/biguint` | 1.0.0 |
+| `@harmoniclabs/bitstream` | 1.0.0 |
 | `@harmoniclabs/bytestring` | 1.0.0 |
 | `@harmoniclabs/cbor` | 2.0.2 |
 | `@harmoniclabs/pair` | 1.0.0 |
@@ -455,6 +457,7 @@
 | `@hattip/core` | 0.0.49 |
 | `@hattip/headers` | 0.0.49 |
 | `@hattip/walk` | 0.0.49 |
+| `haunted` | 6.1.0 |
 | `haute` | 4.0.0 |
 | `haversine` | latest |
 | `haversine-distance` | latest |
@@ -504,6 +507,7 @@
 | `@headless-tree/core` | latest |
 | `@headless-tree/react` | latest |
 | `headless-web3-provider` | 0.3.2 |
+| `headlessui` | 0.0.0 |
 | `@headlessui-float/react` | latest |
 | `@headlessui-float/vue` | latest |
 | `@headlessui/react` | latest |
@@ -578,6 +582,7 @@
 | `helper-markdown` | 1.0.0 |
 | `helper-md` | 0.2.2 |
 | `helper-moment` | 0.2.0 |
+| `helper-slugify` | 0.2.0 |
 | `helper-yaml` | 0.1.0 |
 | `helpertypes` | 0.0.19 |
 | `helpful-decorators` | 2.1.0 |
@@ -609,6 +614,7 @@
 | `hermes-estree` | latest |
 | `hermes-profile-transformer` | 0.0.9 |
 | `hermes-transform` | 0.37.0 |
+| `hermitpurple` | 0.2.0 |
 | `heroicons` | latest |
 | `heroicons-react` | 1.4.1 |
 | `@heroicons/react` | latest |
@@ -619,10 +625,13 @@
 | `@heroku-cli/heroku-exec-util` | 0.9.4 |
 | `@heroku-cli/notifications` | 1.2.7 |
 | `@heroku-cli/plugin-addons` | 1.2.31 |
+| `@heroku-cli/plugin-addons-v5` | 8.11.2 |
 | `@heroku-cli/plugin-apps-v5` | 8.11.2 |
+| `@heroku-cli/plugin-certs-v5` | 8.11.3 |
 | `@heroku-cli/plugin-ci-v5` | 8.11.5 |
 | `@heroku-cli/plugin-orgs-v5` | 8.11.2 |
 | `@heroku-cli/plugin-pg-v5` | 8.11.2 |
+| `@heroku-cli/plugin-ps` | 8.1.7 |
 | `@heroku-cli/plugin-redis-v5` | 8.11.1 |
 | `@heroku-cli/plugin-run` | 8.1.4 |
 | `@heroku-cli/plugin-run-v5` | 8.11.5 |
@@ -788,6 +797,7 @@
 | `hexo-theme-landscape` | 1.1.0 |
 | `hexo-theme-next` | 8.29.1 |
 | `hexo-util` | latest |
+| `hexo-wordcount` | 6.0.1 |
 | `hexoid` | latest |
 | `hexy` | 0.4.0 |
 | `@hey-api/client-axios` | 0.9.1 |
@@ -821,6 +831,7 @@
 | `highcharts-border-radius` | 0.0.4 |
 | `highcharts-custom-events` | 4.0.2 |
 | `highcharts-export-server` | 5.1.0 |
+| `highcharts-exporting` | 0.1.7 |
 | `highcharts-grouped-categories` | 1.3.4 |
 | `highcharts-more` | 0.1.7 |
 | `highcharts-multicolor-series` | 3.1.1 |
@@ -829,6 +840,7 @@
 | `highcharts-rounded-corners` | latest |
 | `highcharts-solid-gauge` | 0.1.7 |
 | `@highcharts/map-collection` | latest |
+| `@highcharts/react` | 5.4.0 |
 | `highland` | 2.13.5 |
 | `highlight` | 0.2.4 |
 | `highlight-codemirror` | 4.6.1 |
@@ -970,6 +982,7 @@
 | `@hitachivantara/uikit-react-utils` | 6.2.7 |
 | `@hitachivantara/uikit-styles` | 6.2.2 |
 | `@hitc/netsuite-types` | 2026.2.4 |
+| `hive-driver` | 1.0.1 |
 | `hjson` | latest |
 | `@hjvedvik/tasks` | 0.0.8 |
 | `hkdf` | 0.0.2 |
@@ -1033,13 +1046,17 @@
 | `homebridge-camera-ffmpeg` | 3.1.4 |
 | `homebridge-config-ui-x` | 5.29.0 |
 | `homebridge-enphase-envoy` | latest |
+| `homebridge-govee` | 10.15.0 |
 | `homebridge-honeywell-home` | 11.4.4 |
+| `homebridge-lgwebos-tv` | 4.11.1 |
 | `homebridge-lib` | 8.1.5 |
 | `homebridge-melcloud-control` | 4.10.17 |
 | `homebridge-meross` | 10.8.1 |
+| `homebridge-openwebif-tv` | 5.6.2 |
 | `homebridge-syntex` | 5.4.1 |
 | `homebridge-syntex-webhooks` | 2.3.8 |
 | `homebridge-xbox-tv` | 4.1.21 |
+| `@homebridge/camera-utils` | 3.0.0 |
 | `@homebridge/ciao` | 1.3.10 |
 | `@homebridge/dbus-native` | 0.7.7 |
 | `@homebridge/hap-client` | 5.5.0 |
@@ -1165,7 +1182,10 @@
 | `hpack.js` | latest |
 | `hpagent` | latest |
 | `hpal` | 2.6.0 |
+| `hparser` | 0.5.0 |
+| `@hpcc-js/codemirror` | 3.10.6 |
 | `@hpcc-js/comms` | 3.23.2 |
+| `@hpcc-js/util` | 3.8.0 |
 | `@hpcc-js/wasm` | latest |
 | `@hpcc-js/wasm-graphviz` | latest |
 | `hpke-js` | 1.8.0 |
@@ -1185,6 +1205,7 @@
 | `hreftypes` | 1.0.1 |
 | `hsl-matcher` | 1.2.4 |
 | `hsl-regex` | latest |
+| `hsl-rgb` | 1.0.0 |
 | `hsl-to-hex` | 1.0.0 |
 | `hsl-to-rgb-for-reals` | 1.1.1 |
 | `hsl-triad` | 1.0.0 |
@@ -1216,6 +1237,7 @@
 | `html-encoder-decoder` | latest |
 | `html-encoding-sniffer` | 6.0.0 |
 | `html-entities` | 2.6.0 |
+| `html-entities-decode` | 1.0.2 |
 | `html-entities-decoder` | 1.0.5 |
 | `html-entity-codec` | 1.1.0 |
 | `html-enumerated-attributes` | 1.1.1 |
@@ -1336,6 +1358,7 @@
 | `htmlrewriter` | 0.0.13 |
 | `htmlsave` | 3.0.0 |
 | `htmlspecialchars` | 1.0.5 |
+| `htmltojsx` | 0.3.0 |
 | `htmr` | latest |
 | `htmx.org` | latest |
 | `htpasswd` | 2.4.6 |
@@ -1355,6 +1378,7 @@
 | `http-cas-client` | latest |
 | `http-client` | latest |
 | `http-close` | 1.0.0 |
+| `http-codes` | 2.1.0 |
 | `http-compression` | 1.1.3 |
 | `http-constants-ts` | 1.0.8 |
 | `http-context` | 1.1.1 |
@@ -1375,6 +1399,7 @@
 | `http-method-enum` | 1.0.0 |
 | `http-methods` | 1.1.0 |
 | `http-methods-enum` | 0.1.1 |
+| `http-mitm-proxy` | 1.1.0 |
 | `http-parser-js` | latest |
 | `http-post-message` | 0.3.0 |
 | `http-problem-details` | 0.1.7 |
@@ -1383,6 +1408,7 @@
 | `http-proxy-3` | 1.23.3 |
 | `http-proxy-agent` | latest |
 | `http-proxy-middleware` | 4.2.0 |
+| `http-proxy-node16` | 1.0.6 |
 | `http-proxy-response-rewrite` | 0.0.1 |
 | `http-proxy-rules` | 1.1.3 |
 | `http-querystring-stringify` | 2.1.0 |
@@ -1471,6 +1497,7 @@
 | `@hugeicons/react` | 1.1.9 |
 | `@hugeicons/react-native` | 1.0.18 |
 | `hugerte` | 1.0.12 |
+| `@hugerte/framework-integration-shared` | 1.2.0 |
 | `@huggingface/gguf` | 0.4.6 |
 | `@huggingface/inference` | 4.13.23 |
 | `@huggingface/jinja` | 0.5.9 |
@@ -1504,6 +1531,7 @@
 | `humanize-plus` | 1.8.2 |
 | `humanize-string` | latest |
 | `humanize-url` | 3.0.0 |
+| `humanloop` | 0.8.20 |
 | `humanname` | 0.2.2 |
 | `humannames` | 1.0.5 |
 | `humanparser` | 2.7.0 |
@@ -1520,6 +1548,7 @@
 | `humps` | 2.0.1 |
 | `@huner2/react-tooltip` | 4.2.22 |
 | `@hungknguyen/docx-math-converter` | 1.1.4 |
+| `@hungknguyen/mathml2omml` | 0.4.6 |
 | `hunspell-asm` | 4.0.2 |
 | `hunspell-reader` | 10.7.0 |
 | `hunspell-spellchecker` | 1.0.2 |
@@ -1571,6 +1600,7 @@
 | `hyperhtml-style` | 0.1.3 |
 | `hyperhtml-wire` | 2.1.1 |
 | `hyperid` | latest |
+| `hyperjson` | 0.0.5 |
 | `@hyperjump/browser` | 1.4.0 |
 | `@hyperjump/json` | latest |
 | `@hyperjump/json-pointer` | 1.1.2 |

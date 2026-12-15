@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（2516 个）
+# 字母 D 开头的兼容包（2573 个）
 
 > [← 返回首页](../README.md)
 
@@ -238,6 +238,7 @@
 | `@data-ui/histogram` | 0.0.84 |
 | `@data-ui/radial-chart` | 0.0.84 |
 | `@data-ui/shared` | 0.0.84 |
+| `@data-ui/sparkline` | 0.0.84 |
 | `@data-ui/theme` | 0.0.84 |
 | `@data-ui/xy-chart` | 0.0.84 |
 | `data-uri-regex` | 0.1.4 |
@@ -393,6 +394,7 @@
 | `datatables.net-rowgroup` | 1.6.0 |
 | `datatables.net-rowgroup-bs` | 2.1.1 |
 | `datatables.net-rowgroup-bs4` | latest |
+| `datatables.net-rowgroup-bs5` | 2.0.0 |
 | `datatables.net-rowgroup-dt` | 1.6.0 |
 | `datatables.net-rowreorder` | latest |
 | `datatables.net-rowreorder-bs4` | latest |
@@ -514,12 +516,14 @@
 | `dayjs-precise-range` | 1.0.1 |
 | `dayjs-timezone-iana-plugin` | 0.2.0 |
 | `dayjs-with-plugins` | 1.0.4 |
+| `@daypicker/react` | 10.0.1 |
 | `days` | 1.1.1 |
 | `days-in-a-row` | 3.0.0 |
 | `days360` | 2.0.0 |
 | `daytona-drizzle-proxy` | 1.3.1 |
 | `@daytona/analytics-api-client` | 0.226.1 |
 | `@daytona/api-client` | 0.226.1 |
+| `@daytona/sdk` | 0.214.0 |
 | `@daytona/toolbox-api-client` | 0.224.1 |
 | `@daytonaio/api-client` | 0.198.0 |
 | `@daytonaio/sdk` | 0.198.0 |
@@ -569,6 +573,7 @@
 | `@dcl/crypto` | 3.9.0 |
 | `@dcl/dcl-rollup` | 7.1.3 |
 | `@dcl/hashing` | 1.2.0 |
+| `@dcl/inspector` | 7.71.1 |
 | `@dcl/js-runtime` | 7.35.2 |
 | `@dcl/protocol` | 1.0.0-2569677750.commit-6ce832a |
 | `@dcl/schemas` | 26.5.0 |
@@ -591,6 +596,7 @@
 | `@dcloudio/uni-mp-harmony` | 2.0.2-5030920261208001 |
 | `@dcloudio/uni-mp-qq` | 2.0.2-5030320261023001 |
 | `@dcloudio/uni-mp-vite` | 3.0.0-5030420261029002 |
+| `@dcloudio/uni-mp-weixin` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-nvue-styler` | 3.0.0-alpha-4060120250422001 |
 | `@dcloudio/uni-quickapp-native` | 2.0.2-5030320261023001 |
 | `@dcloudio/uni-shared` | 3.0.0-alpha-3000020210521001 |
@@ -680,6 +686,7 @@
 | `decap-cms-widget-text` | 3.2.0 |
 | `decap-server` | 3.11.6 |
 | `decay` | 1.0.12 |
+| `decentraland-dapps` | 29.9.3 |
 | `decentraland-ecs` | 6.12.4 |
 | `decentraland-renderer` | 1.0.75030 |
 | `decimal` | 0.0.2 |
@@ -781,6 +788,7 @@
 | `deep-equal-json` | 1.0.1 |
 | `deep-equality-data-structures` | 2.0.0 |
 | `deep-extend` | latest |
+| `deep-filter` | 1.0.2 |
 | `deep-for-each` | 3.0.0 |
 | `deep-freeze-es6` | 5.0.0 |
 | `deep-freeze-strict` | 1.1.1 |
@@ -934,6 +942,7 @@
 | `dep-graph` | latest |
 | `deparam` | 1.0.5 |
 | `@department-of-veterans-affairs/eslint-plugin` | 1.20.0 |
+| `@department-of-veterans-affairs/formation` | 12.0.0 |
 | `@department-of-veterans-affairs/generator-vets-website` | 4.0.2 |
 | `@department-of-veterans-affairs/react-jsonschema-form` | 1.2.8 |
 | `@department-of-veterans-affairs/va-forms-system-core` | 1.6.2 |
@@ -1022,15 +1031,20 @@
 | `design-react-kit` | 5.11.0 |
 | `@design-systems/babel-plugin-include-styles` | 4.15.4 |
 | `@design-systems/babel-plugin-replace-styles` | 4.15.4 |
+| `@design-systems/build` | 4.15.4 |
+| `@design-systems/bundle` | 4.15.4 |
 | `@design-systems/clean` | 4.15.4 |
 | `@design-systems/cli` | 4.15.4 |
 | `@design-systems/cli-utils` | 4.15.4 |
+| `@design-systems/core` | 4.15.4 |
 | `@design-systems/create-command` | 4.15.4 |
 | `@design-systems/dev` | 4.15.4 |
 | `@design-systems/eslint-config` | 4.15.4 |
 | `@design-systems/load-config` | 4.15.4 |
 | `@design-systems/next-esm-css` | 4.15.4 |
+| `@design-systems/playroom` | 4.15.4 |
 | `@design-systems/plugin` | 4.15.4 |
+| `@design-systems/proof` | 4.15.4 |
 | `@design-systems/size` | 4.15.4 |
 | `@design-systems/storybook` | 4.15.4 |
 | `@design-systems/stylelint-config` | 4.15.4 |
@@ -1093,7 +1107,9 @@
 | `detective-stylus` | latest |
 | `detective-typescript` | latest |
 | `detective-vue2` | latest |
+| `detectlanguage` | 3.0.0 |
 | `detectrtc` | 1.4.1 |
+| `deterministic-json` | 1.0.5 |
 | `deterministic-object-hash` | 2.0.2 |
 | `deterministic-zip-ng` | 2.1.2 |
 | `dethroy` | 1.0.2 |
@@ -1110,6 +1126,7 @@
 | `devalue` | 5.8.2 |
 | `devalue-dual-bundle` | 5.1.1-exp.1 |
 | `@devbookhq/splitter` | 1.4.2 |
+| `devbridge-autocomplete` | 2.0.7 |
 | `@devcontainers/cli` | 0.87.0 |
 | `@devcycle/bucketing` | 1.39.1 |
 | `@devcycle/bucketing-assembly-script` | latest |
@@ -1163,6 +1180,7 @@
 | `devextreme-showdown` | latest |
 | `devextreme-vue` | 26.1.3 |
 | `@devextreme/runtime` | 3.0.13 |
+| `@devextreme/vdom` | 2.3.4 |
 | `@devframes/agentic` | 1.0.0 |
 | `@devframes/hub` | 1.2.6 |
 | `@devframes/vite` | 1.2.6 |
@@ -1188,6 +1206,7 @@
 | `@devmehq/email-validator-js` | 2.10.4 |
 | `devmoji` | 2.3.0 |
 | `@devneko/react-treebeard` | 3.2.4 |
+| `@devnomic/marquee` | 1.0.3 |
 | `devour-client` | 3.2.0 |
 | `@devoxa/eslint-config` | 4.0.2 |
 | `@devoxa/flocky` | 3.1.1 |
@@ -1217,6 +1236,7 @@
 | `@devvit/linkers` | 0.15.1 |
 | `@devvit/media` | 0.15.4 |
 | `@devvit/metrics` | 0.15.0 |
+| `@devvit/payments` | 0.14.8 |
 | `@devvit/permissions` | 0.10.22 |
 | `@devvit/previews` | latest |
 | `@devvit/protos` | latest |
@@ -1249,6 +1269,7 @@
 | `@dfds-ui/experiences` | 3.0.2 |
 | `@dfds-ui/file-upload` | 3.0.2 |
 | `@dfds-ui/fonts` | 3.0.0 |
+| `@dfds-ui/google-places` | 3.0.2 |
 | `@dfds-ui/grid` | 3.0.3 |
 | `@dfds-ui/hooks` | 3.0.2 |
 | `@dfds-ui/icons` | 3.0.2 |
@@ -1266,6 +1287,7 @@
 | `@dfinity/ckbtc` | 8.0.0 |
 | `@dfinity/cketh` | 8.0.0 |
 | `@dfinity/cmc` | 10.0.0 |
+| `@dfinity/eslint-config-oisy-wallet` | 0.5.1 |
 | `@dfinity/gix-components` | 10.0.5 |
 | `@dfinity/ic-management` | 11.0.0 |
 | `@dfinity/identity` | 3.4.3 |
@@ -1528,6 +1550,7 @@
 | `@diplodoc/directive` | 1.0.0 |
 | `@diplodoc/file-extension` | 1.0.0 |
 | `@diplodoc/tabs-extension` | 4.0.0 |
+| `@diplodoc/transform` | 4.78.14 |
 | `dir` | 0.1.2 |
 | `dir-compare` | 5.0.0 |
 | `dir-fs-utils` | 1.1.2 |
@@ -1594,12 +1617,14 @@
 | `@discord-player/equalizer` | 7.2.0 |
 | `@discord-player/ffmpeg` | 7.2.0 |
 | `@discord-player/utils` | 7.2.0 |
+| `discord-rpc` | 4.0.1 |
 | `discord-verify` | 1.2.0 |
 | `discord-webhook-node` | 1.1.8 |
 | `discord.js` | 14.27.0 |
 | `discord.js-selfbot-v13` | 3.7.1 |
 | `@discord/intl` | 0.33.3 |
 | `@discord/intl-ast` | 0.33.3 |
+| `@discord/markdown-react` | 0.12.0 |
 | `@discord/markdown-types` | 0.12.0 |
 | `@discord/markdown-wasm` | 0.2.1 |
 | `@discordapp/twemoji` | 16.0.1 |
@@ -1641,6 +1666,7 @@
 | `dissolve` | 0.3.3 |
 | `dist` | 0.1.2 |
 | `distance-to-polygon` | 2.0.2 |
+| `@distilled.cloud/core` | 1.0.0-rc.12 |
 | `distinct-colors` | 3.0.0 |
 | `@distinction-dev/serverless-lambda-recursiveloop` | 1.0.0 |
 | `@distributed-systems/callsite` | 4.0.0 |
@@ -1666,6 +1692,7 @@
 | `dlv` | latest |
 | `dlx` | 0.2.1 |
 | `dmd` | 7.1.1 |
+| `dmdb` | 1.0.52452 |
 | `dmn-js` | 17.9.0 |
 | `dmn-js-boxed-expression` | 17.10.0 |
 | `dmn-js-drd` | 17.9.0 |
@@ -1701,6 +1728,7 @@
 | `dns-cache` | 2.0.0 |
 | `dns-caching` | 0.2.9 |
 | `dns-equal` | 1.0.0 |
+| `dns-lookup-all` | 1.0.2 |
 | `dns-lookup-cache` | 1.0.4 |
 | `dns-over-http-resolver` | latest |
 | `dns-packet` | 5.6.1 |
@@ -1709,6 +1737,7 @@
 | `dns-socket` | 4.2.2 |
 | `dns-txt` | 2.0.2 |
 | `dns-zonefile` | 0.3.2 |
+| `dns.js` | 1.0.1 |
 | `dns2` | latest |
 | `dnsbl` | 6.0.1 |
 | `dnscache` | 1.0.2 |
@@ -1729,9 +1758,11 @@
 | `docker` | 1.0.0 |
 | `docker-file-parser` | 1.0.7 |
 | `docker-host` | 3.1.0 |
+| `docker-lambda` | 0.15.3 |
 | `docker-machine` | 3.0.1 |
 | `docker-names` | 1.2.1 |
 | `docker-parse-image` | 3.0.1 |
+| `docker-progress` | 5.4.19 |
 | `docker-raw-stream` | 1.3.1 |
 | `docker-remote-api` | 5.0.0 |
 | `dockerfile-ast` | 0.7.1 |
@@ -1791,6 +1822,7 @@
 | `docusaurus-plugin-less` | 2.0.2 |
 | `docusaurus-plugin-llms` | 0.6.2 |
 | `docusaurus-plugin-matomo` | 0.0.8 |
+| `docusaurus-plugin-openapi` | 0.8.0 |
 | `docusaurus-plugin-openapi-docs` | latest |
 | `docusaurus-plugin-proxy` | 0.8.0 |
 | `docusaurus-plugin-redoc` | 2.5.0 |
@@ -1881,6 +1913,7 @@
 | `dom-accessibility-api` | latest |
 | `dom-align` | 1.12.4 |
 | `dom-autoscroller` | 2.3.4 |
+| `dom-classlist` | 1.0.1 |
 | `dom-closest` | latest |
 | `dom-compare` | 0.6.0 |
 | `dom-confetti` | 0.2.2 |
@@ -1910,8 +1943,10 @@
 | `dom-value` | 1.0.1 |
 | `dom-walk` | 0.1.2 |
 | `dom-zindex` | 1.0.7 |
+| `dom101` | 2.2.1 |
 | `dom5` | latest |
 | `dom7` | 4.0.6 |
+| `domain` | 0.0.1 |
 | `domain-browser` | latest |
 | `domain-context` | 0.5.1 |
 | `domain-functions` | 3.3.0 |
@@ -1976,6 +2011,7 @@
 | `@dotcom-tool-kit/logger` | 5.0.0 |
 | `dotdir-regex` | 1.0.1 |
 | `dotenv` | latest |
+| `dotenv-checker` | 1.1.7 |
 | `dotenv-cli` | 11.0.0 |
 | `dotenv-cra` | 3.0.3 |
 | `dotenv-defaults` | 6.0.0 |
@@ -2036,6 +2072,7 @@
 | `download` | latest |
 | `download-cli` | 1.1.1 |
 | `download-file-sync` | 1.0.4 |
+| `download-git-repo` | 3.0.2 |
 | `download-status` | 2.2.1 |
 | `download-tarball` | 2.0.0 |
 | `download-to-file` | 2.1.0 |
@@ -2115,6 +2152,7 @@
 | `@draft-js-plugins/buttons` | 4.3.3 |
 | `@draft-js-plugins/drag-n-drop` | 4.2.3 |
 | `@draft-js-plugins/editor` | 4.1.4 |
+| `@draft-js-plugins/emoji` | 4.6.7 |
 | `@draft-js-plugins/focus` | 4.1.5 |
 | `@draft-js-plugins/image` | 4.1.4 |
 | `@draft-js-plugins/inline-toolbar` | 4.2.1 |
@@ -2148,6 +2186,7 @@
 | `draggable-helper` | 6.0.5 |
 | `draggable-resizable-vue3` | 1.0.94-beta |
 | `draggable-vue-directive` | 2.1.0 |
+| `dragselect` | 3.1.2 |
 | `dragula` | 3.7.3 |
 | `draht` | latest |
 | `drange` | 2.0.1 |
@@ -2169,6 +2208,7 @@
 | `driftless` | 2.0.3 |
 | `drip` | latest |
 | `drip-nodejs` | 3.1.4 |
+| `dripsy` | 4.3.8 |
 | `@drivy/cobalt` | 4.4.11 |
 | `@drivy/dom-query` | 1.0.6 |
 | `drizzle-dbml-generator` | 0.10.0 |
@@ -2185,6 +2225,7 @@
 | `drizzle-zod` | 0.8.3 |
 | `drmonty-datatables-colvis` | 1.1.2 |
 | `@drodil/backstage-plugin-qeta` | 4.1.5 |
+| `@drodil/backstage-plugin-qeta-backend` | 4.1.6 |
 | `@drodil/backstage-plugin-qeta-common` | 4.1.0 |
 | `@drodil/backstage-plugin-qeta-node` | 4.1.8 |
 | `@drodil/backstage-plugin-search-backend-module-qeta` | 4.1.8 |
@@ -2198,6 +2239,8 @@
 | `@dropbox/ttvc` | 3.0.1 |
 | `dropcss` | 1.0.16 |
 | `@dropins/build-tools` | 1.2.1 |
+| `@dropins/storefront-auth` | 4.1.1 |
+| `@dropins/storefront-pdp` | 3.4.0 |
 | `@droppedcode/index-generator` | 1.0.4 |
 | `dropzone` | 6.0.0-beta.2 |
 | `@dropzone-ui/react` | 7.0.4 |
@@ -2206,6 +2249,7 @@
 | `druid-query-toolkit` | 1.7.0 |
 | `drupal-attribute` | 1.2.1 |
 | `drupal-jsonapi-params` | 3.0.1 |
+| `drupal-twig-extensions` | 1.0.0-beta.5 |
 | `@drupal/once` | 1.0.1 |
 | `dry-uninstall` | 0.3.0 |
 | `dryice` | 0.4.11 |
@@ -2229,6 +2273,7 @@
 | `dts-critic` | 3.3.11 |
 | `dts-css-modules-loader` | 2.0.2 |
 | `dts-dom` | 3.7.0 |
+| `dts-for-context-bridge` | 0.7.1 |
 | `dts-gen` | 0.10.11 |
 | `dts-generator` | 3.0.0 |
 | `dts-jest` | 26.0.2 |
@@ -2328,6 +2373,7 @@
 | `@dxfeed/dxlink-feed` | 0.10.0 |
 | `@dxfeed/dxlink-websocket-client` | 0.10.0 |
 | `@dxfom/mtext` | 0.4.0 |
+| `@dxos/app-framework` | 0.17.0 |
 | `@dxos/app-graph` | 0.17.0 |
 | `@dxos/async` | 0.10.0 |
 | `@dxos/aurora-theme` | 0.3.2 |
@@ -2339,6 +2385,7 @@
 | `@dxos/client-services` | 0.10.0 |
 | `@dxos/codec-protobuf` | 0.11.1 |
 | `@dxos/compute` | 0.16.0 |
+| `@dxos/compute-runtime` | 0.11.1 |
 | `@dxos/config` | 0.10.0 |
 | `@dxos/context` | 0.11.1 |
 | `@dxos/create` | 0.6.13 |
@@ -2379,6 +2426,7 @@
 | `@dxos/model-factory` | 0.4.8 |
 | `@dxos/network-manager` | 0.10.0 |
 | `@dxos/node-std` | 0.10.0 |
+| `@dxos/observability` | 0.11.1 |
 | `@dxos/operation` | 0.14.0 |
 | `@dxos/phoenix` | 0.17.0 |
 | `@dxos/plate` | 0.8.1 |
@@ -2397,9 +2445,15 @@
 | `@dxos/react-ui-components` | 0.16.0 |
 | `@dxos/react-ui-dnd` | 0.16.0 |
 | `@dxos/react-ui-editor` | 0.14.0 |
+| `@dxos/react-ui-list` | 0.11.1 |
+| `@dxos/react-ui-menu` | 0.11.1 |
+| `@dxos/react-ui-mosaic` | 0.16.0 |
 | `@dxos/react-ui-navtree` | 0.6.13 |
+| `@dxos/react-ui-search` | 0.14.0 |
 | `@dxos/react-ui-searchlist` | 0.8.3 |
+| `@dxos/react-ui-stack` | 0.9.0 |
 | `@dxos/react-ui-syntax-highlighter` | 0.11.1 |
+| `@dxos/react-ui-table` | 0.14.0 |
 | `@dxos/react-ui-theme` | 0.8.3 |
 | `@dxos/react-ui-types` | 0.8.3 |
 | `@dxos/rpc` | 0.10.0 |
@@ -2491,6 +2545,7 @@
 | `dynamic-typing` | 2.0.0 |
 | `dynamics-web-api` | 2.5.0 |
 | `dynamics.js` | 1.1.5 |
+| `@dynamicss/dynamicss` | 2.2.8 |
 | `dynamodb` | 1.3.0 |
 | `dynamodb-admin` | latest |
 | `dynamodb-data-types` | 4.0.1 |
@@ -2504,6 +2559,8 @@
 | `dynamoose-utils` | 4.2.0 |
 | `dynamsoft-camera-enhancer` | 4.1.1 |
 | `dynamsoft-core` | 3.4.31 |
+| `@dynatrace-oss/dynatrace-mcp-server` | 2.1.2 |
+| `@dynatrace-sdk/client-automation` | 8.10.0 |
 | `@dynatrace-sdk/client-davis-copilot` | 2.0.0 |
 | `@dynatrace-sdk/client-platform-management-service` | 1.9.1 |
 | `@dynatrace-sdk/client-query` | 1.27.0 |

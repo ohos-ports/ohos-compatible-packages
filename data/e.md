@@ -1,4 +1,4 @@
-# 字母 E 开头的兼容包（3866 个）
+# 字母 E 开头的兼容包（3926 个）
 
 > [← 返回首页](../README.md)
 
@@ -39,6 +39,7 @@
 | `easing-coordinates` | 2.0.2 |
 | `easing-lib` | 0.2.0 |
 | `easings-css` | latest |
+| `east-mongo` | 1.0.0 |
 | `eastasianwidth` | latest |
 | `easy-bem` | 1.1.1 |
 | `easy-crc` | 1.1.0 |
@@ -47,6 +48,7 @@
 | `easy-email-core` | 4.17.1 |
 | `easy-extender` | 2.3.4 |
 | `easy-magnify` | 1.2.0 |
+| `easy-ocsp` | 1.3.2 |
 | `easy-pdf-merge` | 0.2.6 |
 | `easy-peasy` | latest |
 | `easy-pie-chart` | 2.1.7 |
@@ -62,6 +64,7 @@
 | `@easyai/cli` | 3.2.0 |
 | `easydl` | 1.2.0 |
 | `easydrawer` | 0.0.18 |
+| `easygettext` | 2.17.0 |
 | `easygraphql-mock` | 0.1.17 |
 | `easygraphql-parser` | 0.0.15 |
 | `easygraphql-tester` | 6.0.1 |
@@ -91,10 +94,12 @@
 | `@ebury/chameleon-components` | 2.8.26 |
 | `ec-compression` | 2.0.0 |
 | `ec-key` | latest |
+| `ecard-pages` | 1.0.0-lite.102 |
 | `ecashaddrjs` | 2.0.3 |
 | `ecb-euro-exchange-rates` | 6.0.0 |
 | `ecc-jsbn` | latest |
 | `ecdsa-sig-formatter` | 1.0.11 |
+| `ecef-projector` | 1.0.1 |
 | `echarts` | latest |
 | `echarts-for-react` | latest |
 | `echarts-gl` | latest |
@@ -158,6 +163,7 @@
 | `ed2curve` | 0.3.0 |
 | `@eddeee888/gcg-server-config` | 0.5.0 |
 | `@eddeee888/gcg-typescript-resolver-files` | latest |
+| `edge-csrf` | 2.0.0-rc7 |
 | `@edge-csrf/core` | 2.5.3-cloudflare-rc1 |
 | `@edge-csrf/nextjs` | latest |
 | `edge-error` | latest |
@@ -267,6 +273,7 @@
 | `@edx/paragon` | 21.5.6 |
 | `@edx/react-unit-test-utils` | 4.0.0 |
 | `@edx/studio-frontend` | 2.4.0 |
+| `@edx/stylelint-config-edx` | 2.3.3 |
 | `@edx/typescript-config` | 1.1.0 |
 | `ee-argv` | 1.0.2 |
 | `ee-class` | 1.4.0 |
@@ -317,8 +324,10 @@
 | `@effect/rpc` | 0.76.0 |
 | `@effect/schema` | 0.75.5 |
 | `@effect/sql` | 0.52.0 |
+| `@effect/sql-d1` | 4.1.0 |
 | `@effect/sql-drizzle` | 0.51.0 |
 | `@effect/sql-pg` | 0.52.1 |
+| `@effect/sql-sqlite-do` | 0.30.0 |
 | `@effect/typeclass` | 0.41.0 |
 | `@effect/vitest` | 0.30.0 |
 | `@effect/workflow` | 0.19.0 |
@@ -327,6 +336,7 @@
 | `@effection/channel` | 2.0.6 |
 | `@effection/core` | 2.2.3 |
 | `@effection/events` | 2.0.6 |
+| `@effection/fetch` | 2.0.7 |
 | `@effection/main` | 2.1.2 |
 | `@effection/mocha` | 2.0.8 |
 | `@effection/node` | 2.0.0-beta.14 |
@@ -424,6 +434,7 @@
 | `@egjs/imready` | latest |
 | `@egjs/list-differ` | 1.0.1 |
 | `@egjs/react-flicking` | 4.16.3 |
+| `@egjs/react-infinitegrid` | 4.13.1 |
 | `@egjs/vue-flicking` | 4.15.0 |
 | `@egjs/vue3-flicking` | 4.17.0 |
 | `egm96-universal` | 1.1.1 |
@@ -440,6 +451,7 @@
 | `@eivifj/dot` | 1.0.3 |
 | `eivindfjeldstad-dot` | 0.0.1 |
 | `ejs` | latest |
+| `ejs-browser` | 3.2.2 |
 | `ejs-cli` | 3.0.0 |
 | `ejs-compiled-loader` | 3.1.0 |
 | `ejs-easy-loader` | 0.1.4 |
@@ -568,6 +580,7 @@
 | `electron-mock-ipc` | 0.3.14 |
 | `electron-packager-plugin-non-proprietary-codecs-ffmpeg` | 1.0.2 |
 | `electron-playwright-helpers` | 2.1.0 |
+| `electron-prebuilt` | 1.4.13 |
 | `electron-publish` | 26.15.3 |
 | `electron-publisher-s3` | 20.17.2 |
 | `electron-remote-control` | 1.4.4346 |
@@ -627,6 +640,7 @@
 | `@elementor/env` | 4.4.2 |
 | `@elementor/extract-i18n-wordpress-expressions-webpack-plugin` | 4.4.3 |
 | `@elementor/http-client` | 4.4.2 |
+| `@elementor/icons` | 1.78.2 |
 | `@elementor/locations` | 4.4.2 |
 | `@elementor/query` | 4.4.2 |
 | `@elementor/schema` | 4.4.2 |
@@ -694,6 +708,7 @@
 | `@elliemae/ds-imagelibrarymodal` | 3.70.2 |
 | `@elliemae/ds-indeterminate-progress-indicator` | 3.70.3 |
 | `@elliemae/ds-knobs` | 1.37.1 |
+| `@elliemae/ds-label-value` | 3.57.15 |
 | `@elliemae/ds-left-navigation` | 3.70.3 |
 | `@elliemae/ds-legacy-button` | 1.2.0 |
 | `@elliemae/ds-legacy-button-v1` | 1.2.0 |
@@ -709,6 +724,7 @@
 | `@elliemae/ds-legacy-popper` | 1.2.0 |
 | `@elliemae/ds-legacy-portal` | 1.0.16 |
 | `@elliemae/ds-legacy-props-helpers` | 1.0.17 |
+| `@elliemae/ds-legacy-shared` | 1.2.3 |
 | `@elliemae/ds-legacy-system` | 1.0.25 |
 | `@elliemae/ds-legacy-text-wrapper` | 1.2.3 |
 | `@elliemae/ds-legacy-tooltip` | 1.2.3 |
@@ -742,7 +758,9 @@
 | `@elliemae/ds-tooltip-v3` | 3.70.2 |
 | `@elliemae/ds-transition` | 3.70.2 |
 | `@elliemae/ds-tree-model` | 3.70.2 |
+| `@elliemae/ds-treeview` | 3.70.2 |
 | `@elliemae/ds-truncated-expandable-text` | 3.70.2 |
+| `@elliemae/ds-truncated-tooltip-text` | 3.61.11 |
 | `@elliemae/ds-typescript-helpers` | 3.70.2 |
 | `@elliemae/ds-uploader` | 3.57.15 |
 | `@elliemae/ds-utilities` | 3.70.2 |
@@ -756,6 +774,7 @@
 | `elm-hot-webpack-loader` | 1.1.8 |
 | `elm-taskport` | 2.0.1 |
 | `elm-test` | 0.19.2-0 |
+| `elm-watch` | 1.2.9 |
 | `elo-rank` | 1.0.4 |
 | `@eloqnt/config` | 0.1.0 |
 | `elt-react-credit-cards` | 0.0.1 |
@@ -795,6 +814,8 @@
 | `emailjs-addressparser` | latest |
 | `emailjs-base64` | latest |
 | `emailjs-com` | latest |
+| `emailjs-imap-client` | 3.1.0 |
+| `emailjs-imap-handler` | 3.0.6 |
 | `emailjs-mime-builder` | 2.0.5 |
 | `emailjs-mime-codec` | latest |
 | `emailjs-mime-parser` | 2.0.7 |
@@ -840,6 +861,7 @@
 | `ember-asset-loader` | 1.0.0 |
 | `ember-assign-helper` | 0.5.0 |
 | `ember-assign-polyfill` | 2.7.3 |
+| `ember-ast-helpers` | 0.4.0 |
 | `ember-async-data` | 2.0.1 |
 | `ember-auto-import` | 2.13.1 |
 | `ember-basic-dropdown` | 9.0.0 |
@@ -852,6 +874,7 @@
 | `ember-cached-decorator-polyfill` | 1.0.2 |
 | `ember-can` | 8.0.0 |
 | `ember-changeset` | latest |
+| `ember-class-based-modifier` | 0.10.0 |
 | `ember-classic-decorator` | 4.0.0 |
 | `ember-classic-import-meta-glob` | 0.1.1 |
 | `ember-cli` | 7.1.0 |
@@ -860,6 +883,7 @@
 | `ember-cli-autoprefixer` | latest |
 | `ember-cli-babel` | 8.3.1 |
 | `ember-cli-babel-plugin-helpers` | 1.1.1 |
+| `ember-cli-blueprint-test-helpers` | 0.19.2 |
 | `ember-cli-broccoli` | 0.17.2 |
 | `ember-cli-broccoli-sane-watcher` | 3.0.0 |
 | `ember-cli-build-config-editor` | 0.5.1 |
@@ -883,6 +907,7 @@
 | `ember-cli-deploy-manifest` | 3.0.0 |
 | `ember-cli-deploy-plugin` | latest |
 | `ember-cli-deploy-progress` | latest |
+| `ember-cli-deploy-redis` | 4.0.0 |
 | `ember-cli-deploy-revision-data` | 3.0.0 |
 | `ember-cli-deploy-s3` | 5.0.1 |
 | `ember-cli-deploy-s3-index` | 4.0.3 |
@@ -1039,12 +1064,14 @@
 | `ember-invoke-action` | 1.5.1 |
 | `ember-jquery-legacy` | 1.0.0 |
 | `ember-keyboard` | latest |
+| `ember-launch-darkly` | 6.0.1 |
 | `ember-let-polyfill` | 0.1.0 |
 | `ember-lifeline` | latest |
 | `ember-light-table` | 3.0.0-beta.0 |
 | `ember-link` | 3.5.0 |
 | `ember-link-action` | 2.0.4 |
 | `ember-load` | 0.0.17 |
+| `ember-local-storage` | 2.0.7 |
 | `ember-lodash` | 4.19.5 |
 | `ember-macro-helpers` | 4.2.2 |
 | `ember-math-helpers` | latest |
@@ -1069,6 +1096,7 @@
 | `ember-power-calendar-moment` | 1.0.2 |
 | `ember-power-select` | 9.0.1 |
 | `ember-promise-helpers` | 2.0.0 |
+| `ember-prop-types` | 9.0.2 |
 | `ember-provide-consume-context` | 0.10.0 |
 | `ember-qunit` | 9.1.0 |
 | `ember-qunit-assert-helpers` | 0.2.2 |
@@ -1104,6 +1132,7 @@
 | `ember-string-ishtmlsafe-polyfill` | 2.0.2 |
 | `ember-style-modifier` | 4.6.0 |
 | `ember-svg-jar` | latest |
+| `ember-tag-input` | 3.1.0 |
 | `ember-template-compiler` | latest |
 | `ember-template-imports` | 4.4.0 |
 | `ember-template-lint` | 7.9.3 |
@@ -1146,6 +1175,7 @@
 | `@ember/test-waiters` | 4.1.2 |
 | `emberplus-connection` | 0.3.2-0 |
 | `embla-carousel` | latest |
+| `embla-carousel-angular` | 22.0.0 |
 | `embla-carousel-auto-height` | 8.6.0 |
 | `embla-carousel-auto-scroll` | 8.6.0 |
 | `embla-carousel-autoplay` | 8.6.0 |
@@ -1398,10 +1428,13 @@
 | `@energyweb/device-registry` | 8.0.2 |
 | `@energyweb/exchange-core` | 3.2.7 |
 | `@energyweb/localization` | 0.15.0 |
+| `@energyweb/migrations` | 3.2.8 |
+| `@energyweb/origin-backend-client` | 10.0.10 |
 | `@energyweb/origin-backend-client-mocks` | 7.0.0 |
 | `@energyweb/origin-backend-core` | 8.2.3 |
 | `@energyweb/origin-backend-utils` | 1.8.3 |
 | `@energyweb/origin-ui-core` | 4.0.3 |
+| `@energyweb/solar-simulator` | 1.2.12 |
 | `@energyweb/utils-general` | 11.2.3 |
 | `@eneris/push-receiver` | 4.4.0 |
 | `enforce-branch-name` | 1.1.2 |
@@ -1595,11 +1628,13 @@
 | `@epegzz/sass-vars-loader` | 6.1.0 |
 | `@epegzz/winston-dev-console` | 1.3.4 |
 | `epg-parser` | 0.5.0 |
+| `@ephox/agar` | 10.0.0 |
 | `@ephox/bedrock-client` | 17.0.0 |
 | `@ephox/bedrock-common` | 17.0.0 |
 | `@ephox/boss` | 8.0.0 |
 | `@ephox/boulder` | 9.0.0 |
 | `@ephox/dragster` | 9.0.0 |
+| `@ephox/jax` | 9.0.0 |
 | `@ephox/katamari` | 11.0.0 |
 | `@ephox/polaris` | 8.0.0 |
 | `@ephox/snooker` | 13.0.0 |
@@ -1657,7 +1692,12 @@
 | `eraro` | 3.1.1 |
 | `@erase2d/fabric` | 1.2.2 |
 | `erb` | 1.3.3 |
+| `@erboladaiorg/illum-tempora-harum` | 0.0.1-security.0 |
+| `@erboladaiorg/laudantium-voluptate` | 0.0.1-security.0 |
+| `@erboladaiorg/libero-illo-temporibus` | 0.0.1-security.0 |
+| `@erboladaiorg/reprehenderit-impedit-deleniti` | 0.0.1-security.0 |
 | `erc721a` | 4.3.0 |
+| `erc721a-upgradeable` | 4.3.0 |
 | `erela.js` | 2.4.0 |
 | `ergo-lib-wasm-nodejs` | 0.28.0 |
 | `@ericcornelissen/bash-parser` | latest |
@@ -1695,6 +1735,7 @@
 | `errx` | 0.1.0 |
 | `ert` | 1.0.1 |
 | `eruda` | latest |
+| `ervy` | 1.0.7 |
 | `es-abstract` | latest |
 | `es-aggregate-error` | latest |
 | `es-array-method-boxes-properly` | latest |
@@ -1750,6 +1791,7 @@
 | `es6-map` | latest |
 | `es6-mapify` | 1.2.0 |
 | `es6-module-jstransform` | 0.1.4 |
+| `es6-module-loader` | 0.17.11 |
 | `es6-object-assign` | latest |
 | `es6-promise` | latest |
 | `es6-promise-debounce` | 1.0.1 |
@@ -1946,6 +1988,7 @@
 | `eslint-barrel-file-utils-linux-arm64-musl` | 0.0.15 |
 | `eslint-cdk-plugin` | 3.4.9 |
 | `eslint-cli` | 1.1.1 |
+| `eslint-codemod-utils` | 2.0.0 |
 | `@eslint-community/eslint-plugin-eslint-comments` | 4.7.2 |
 | `@eslint-community/eslint-utils` | 4.10.1 |
 | `@eslint-community/regexpp` | 4.12.2 |
@@ -2087,6 +2130,7 @@
 | `eslint-config-stylelint` | 27.0.0 |
 | `eslint-config-tamia` | 9.9.2 |
 | `eslint-config-taro` | 4.3.0 |
+| `eslint-config-tc` | 28.0.3 |
 | `eslint-config-themis` | 0.1.2 |
 | `eslint-config-ts-important-stuff` | 1.1.0 |
 | `eslint-config-ts-react-important-stuff` | latest |
@@ -2204,6 +2248,7 @@
 | `eslint-plugin-adonis` | 2.1.1 |
 | `eslint-plugin-airtight` | 2.0.0 |
 | `eslint-plugin-align-assignments` | 1.1.2 |
+| `eslint-plugin-align-import` | 1.0.0 |
 | `eslint-plugin-angular` | latest |
 | `eslint-plugin-angular-file-naming` | 1.0.6 |
 | `eslint-plugin-antfu` | 3.2.3 |
@@ -2270,6 +2315,7 @@
 | `eslint-plugin-de-morgan` | 2.1.3 |
 | `eslint-plugin-decorator-position` | 6.1.1 |
 | `eslint-plugin-depend` | 1.5.0 |
+| `eslint-plugin-dependencies` | 2.5.0 |
 | `eslint-plugin-deprecate` | latest |
 | `eslint-plugin-deprecate-classnames` | 1.1.1 |
 | `eslint-plugin-deprecation` | 3.0.0 |
@@ -2572,6 +2618,7 @@
 | `eslint-plugin-react-hooks-extra` | 2.13.0 |
 | `eslint-plugin-react-hooks-ssr` | 0.1.5 |
 | `eslint-plugin-react-hooks-static-deps` | 1.0.7 |
+| `eslint-plugin-react-intl` | 1.1.2 |
 | `eslint-plugin-react-jss` | 0.0.1 |
 | `eslint-plugin-react-memo` | 0.0.3 |
 | `eslint-plugin-react-namespace-import` | 1.0.5 |
@@ -2625,6 +2672,7 @@
 | `eslint-plugin-sentry` | 2.10.0 |
 | `eslint-plugin-sf-plugin` | 1.20.33 |
 | `eslint-plugin-shelf-no-need-lodash-methods` | 2.0.8 |
+| `eslint-plugin-shopify` | 35.1.0 |
 | `eslint-plugin-should-promised` | 2.0.0 |
 | `eslint-plugin-signavio-i18n` | 2.1.0 |
 | `eslint-plugin-simple-header` | 1.2.2 |
@@ -3022,6 +3070,7 @@
 | `@ethereumjs/common` | 10.1.2 |
 | `@ethereumjs/ethash` | latest |
 | `@ethereumjs/evm` | 10.1.2 |
+| `@ethereumjs/mpt` | 10.1.3 |
 | `@ethereumjs/rlp` | latest |
 | `@ethereumjs/statemanager` | 10.1.2 |
 | `@ethereumjs/trie` | latest |
@@ -3115,11 +3164,13 @@
 | `evalmd` | latest |
 | `evaluate-value` | 2.0.0 |
 | `evaluatex` | 2.2.0 |
+| `@evanhahn/lottie-web-light` | 5.13.0 |
 | `evaporate` | latest |
 | `eve` | 0.24.4 |
 | `eve-raphael` | 0.5.0 |
 | `even-chunks` | 1.1.0 |
 | `event-as-promise` | 2.0.1 |
+| `@event-calendar/core` | 5.14.1 |
 | `@event-calendar/resource-time-grid` | 3.12.0 |
 | `event-component` | 0.1.0 |
 | `event-dispatch` | 0.4.1 |
@@ -3249,6 +3300,7 @@
 | `excel-formula-tokenizer` | 3.0.0 |
 | `excel4node` | 1.8.2 |
 | `exceljs` | 4.4.0 |
+| `excellentexport` | 3.9.16 |
 | `except` | 0.1.3 |
 | `exception-formatter` | 2.1.2 |
 | `exchange-rates-api` | 1.1.0 |
@@ -3376,6 +3428,7 @@
 | `@exodus/patch-broken-hermes-typed-arrays` | 1.0.0-alpha.1 |
 | `@exodus/prettier` | 1.0.1 |
 | `@exodus/proxy-freeze` | 3.0.2 |
+| `@exodus/react-native-screenshot-detector` | 1.2.8 |
 | `@exodus/redux-dependency-injection` | 5.0.0 |
 | `@exodus/remote-config-atoms` | 1.1.3 |
 | `@exodus/replay` | 1.0.0-rc.11 |
@@ -3385,6 +3438,7 @@
 | `@exodus/serialization` | 2.3.3 |
 | `@exodus/simple-retry` | 1.0.3 |
 | `@exodus/slip10` | 2.3.1 |
+| `@exodus/solana-api` | 3.44.0 |
 | `@exodus/solana-lib` | 3.27.3 |
 | `@exodus/solana-wallet-standard-features` | 1.3.0-exodus.1 |
 | `@exodus/solana-web3.js` | 1.63.1-exodus.9-rc7 |
@@ -3484,8 +3538,10 @@
 | `@expo-google-fonts/open-sans-condensed` | 0.2.2 |
 | `@expo-google-fonts/playfair-display` | 0.4.2 |
 | `@expo-google-fonts/roboto` | 0.4.3 |
+| `@expo-google-fonts/roboto-condensed` | 0.4.2 |
 | `@expo-google-fonts/space-grotesk` | 0.4.1 |
 | `expo-gradle-ext-vars` | 0.1.3 |
+| `expo-health-connect` | 0.1.1 |
 | `expo-image-loader-interface` | 3.0.0 |
 | `expo-insights` | 57.0.4 |
 | `expo-intent-launcher` | latest |
@@ -3537,6 +3593,7 @@
 | `@expo/html-elements` | latest |
 | `@expo/image-utils` | latest |
 | `@expo/json-file` | latest |
+| `@expo/log-box` | 57.0.4 |
 | `@expo/logger` | latest |
 | `@expo/match-media` | 0.4.0 |
 | `@expo/mcp-tunnel` | 0.2.4 |
@@ -3638,6 +3695,7 @@
 | `express-http-context2` | 2.0.0 |
 | `express-http-proxy` | 2.1.2 |
 | `express-http-to-https` | 1.1.4 |
+| `express-https-redirect` | 1.0.0 |
 | `express-idempotency` | 2.1.0 |
 | `express-init` | 1.1.2 |
 | `express-intercept` | 1.3.2 |
@@ -3682,6 +3740,7 @@
 | `express-paginate` | 1.0.2 |
 | `express-partial-response` | latest |
 | `express-partials` | latest |
+| `express-ping` | 1.4.0 |
 | `express-pino-logger` | latest |
 | `express-pouchdb` | 4.2.0 |
 | `express-prettify` | 0.1.2 |
@@ -3832,6 +3891,7 @@
 | `extra-watch-webpack-plugin` | latest |
 | `@extra/proxy-router` | 3.1.6 |
 | `extract-banner` | 0.1.2 |
+| `extract-base-iterator` | 3.4.9 |
 | `extract-changelog-release` | 1.0.2 |
 | `extract-colors` | 4.2.1 |
 | `extract-comments` | 1.1.0 |

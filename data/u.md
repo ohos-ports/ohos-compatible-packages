@@ -1,12 +1,14 @@
-# 字母 U 开头的兼容包（1622 个）
+# 字母 U 开头的兼容包（1641 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 |
 |------|------|
+| `@u-elements/u-datalist` | 2.0.3 |
 | `@u-elements/u-details` | 1.0.0 |
 | `@u-elements/u-progress` | 1.1.1 |
 | `@u-wave/react-vimeo` | 0.9.12 |
+| `@u-wave/react-youtube` | 1.0.0 |
 | `u2f` | 0.1.3 |
 | `u2f-api` | 1.2.1 |
 | `u2f-api-polyfill` | 0.4.4 |
@@ -14,8 +16,10 @@
 | `@u4/opencv-build` | 1.1.1 |
 | `ua-device-detector` | 1.1.8 |
 | `ua-is-frozen` | 0.1.2 |
+| `ua-parser` | 0.3.5 |
 | `ua-parser-js` | latest |
 | `@ua-parser-js/pro-business` | latest |
+| `@ua-parser-js/pro-enterprise` | 2.0.10 |
 | `ua-regexes-lite` | 1.2.1 |
 | `ua-string` | 4.2.0 |
 | `ua_parser` | 1.2.9 |
@@ -173,6 +177,7 @@
 | `@ui5/project` | 4.0.17 |
 | `@ui5/server` | 4.0.15 |
 | `@ui5/theming-ngx` | 0.5.11 |
+| `@ui5/tooling-webc` | 0.3.1 |
 | `@ui5/ts-interface-generator` | 0.12.0 |
 | `@ui5/webcomponents` | 2.24.0 |
 | `@ui5/webcomponents-compat` | 2.24.0 |
@@ -305,6 +310,7 @@
 | `@uiw/react-json-view` | 2.0.0-alpha.43 |
 | `@uiw/react-markdown-preview` | 5.2.1 |
 | `@uiw/react-md-editor` | 4.1.1 |
+| `@uiw/react-signature` | 1.3.5 |
 | `@uiw/react-split` | 5.9.4 |
 | `@uiw/react-textarea-code-editor` | 3.1.1 |
 | `@uiw/utils` | 4.22.6 |
@@ -406,6 +412,8 @@
 | `@umijs/plugin-crossorigin` | 1.2.1 |
 | `@umijs/plugin-dva` | 0.13.2 |
 | `@umijs/plugin-helmet` | 1.1.4 |
+| `@umijs/plugin-initial-state` | 2.4.0 |
+| `@umijs/plugin-layout` | 0.18.4 |
 | `@umijs/plugin-locale` | 0.16.0 |
 | `@umijs/plugin-model` | 2.6.2 |
 | `@umijs/plugin-request` | 2.9.0 |
@@ -548,6 +556,7 @@
 | `uni-flatten` | 1.7.1 |
 | `uni-global` | 1.0.0 |
 | `@uni-helper/uni-env` | 0.3.3 |
+| `uni-string` | 2.0.10 |
 | `@uni/env` | 1.1.1 |
 | `unicode` | latest |
 | `unicode-12.0.0` | 0.8.0 |
@@ -764,6 +773,7 @@
 | `@univerjs-pro/engine-chart` | 0.25.1 |
 | `@univerjs-pro/engine-formula` | latest |
 | `@univerjs-pro/engine-pivot` | 0.25.1 |
+| `@univerjs-pro/engine-shape` | 1.0.4 |
 | `@univerjs-pro/exchange-client` | 0.25.1 |
 | `@univerjs-pro/license` | 0.25.1 |
 | `@univerjs-pro/print` | 0.25.1 |
@@ -772,6 +782,7 @@
 | `@univerjs-pro/sheets-outline` | 0.25.2 |
 | `@univerjs-pro/sheets-pivot` | 0.25.1 |
 | `@univerjs-pro/sheets-print` | 0.25.1 |
+| `@univerjs-pro/sheets-shape` | 0.25.2 |
 | `@univerjs-pro/sheets-sparkline` | 0.25.1 |
 | `@univerjs-pro/thread-comment-datasource` | 0.25.1 |
 | `@univerjs/core` | 0.25.1 |
@@ -837,6 +848,7 @@
 | `@universal-deploy/store` | 0.2.2 |
 | `@universal-deploy/vite` | 0.2.2 |
 | `universal-dotenv` | 4.1.0 |
+| `universal-env` | 3.3.3 |
 | `universal-fetch` | 1.0.0 |
 | `universal-github-app-jwt` | latest |
 | `@universal-middleware/compress` | 0.4.0 |
@@ -984,6 +996,7 @@
 | `unplugin-vue-macros` | 2.14.5 |
 | `unplugin-vue-markdown` | latest |
 | `unplugin-vue-router` | 0.19.2 |
+| `unplugin-vue-setup-extend-plus` | 1.0.1 |
 | `unplugin-vue2-script-setup` | 0.11.4 |
 | `unplugin-yaml` | 4.3.1 |
 | `unquote` | 1.1.1 |
@@ -1005,6 +1018,7 @@
 | `@uns/ark-crypto` | 5.7.2 |
 | `@uns/core-nft-crypto` | 5.7.2 |
 | `@uns/crypto` | 5.7.2 |
+| `@unscsprt/package-json-editor` | 1.0.2 |
 | `unset-value` | latest |
 | `unslab` | 1.3.1 |
 | `unsplash-js` | latest |
@@ -1148,6 +1162,7 @@
 | `@upstash/semantic-cache` | 1.0.5 |
 | `@upstash/vector` | latest |
 | `@uptrace/core` | 2.4.0 |
+| `@upword_ai/uikit` | 0.0.416-beta.74 |
 | `@uqee/black-scholes` | 1.0.7 |
 | `uqr` | 0.1.3 |
 | `urdf-loader` | 0.13.1 |
@@ -1174,6 +1189,7 @@
 | `url-exist` | 3.0.1 |
 | `url-exists` | 1.0.3 |
 | `url-extras` | 0.1.0 |
+| `url-file-size` | 1.0.5-1 |
 | `url-file-url` | 1.0.5 |
 | `url-http` | 1.3.19 |
 | `url-join` | latest |
@@ -1248,6 +1264,7 @@
 | `@urql/exchange-retry` | latest |
 | `@urql/introspection` | latest |
 | `@urql/next` | latest |
+| `@urql/storage-rn` | 1.1.2 |
 | `@urql/storybook-addon` | 2.0.1 |
 | `@urql/svelte` | 5.0.0 |
 | `@urql/vue` | 2.1.1 |
@@ -1273,6 +1290,7 @@
 | `use-broadcast-ts` | 2.0.2 |
 | `use-bus` | 2.5.2 |
 | `use-callback-ref` | latest |
+| `use-chrome-storage` | 1.3.2 |
 | `use-clamp-text` | 1.1.1 |
 | `use-click-outside` | 2.0.0 |
 | `use-clipboard-copy` | latest |
@@ -1492,6 +1510,7 @@
 | `@useweb/starter-website-code-gen-templates` | 9.16.8 |
 | `usfm-js` | 3.5.0 |
 | `uslug` | latest |
+| `usng.js` | 0.4.5 |
 | `usps-webtools-promise` | 6.1.0 |
 | `ussd-builder` | 1.3.2 |
 | `@usulpro/color-picker` | 1.1.4 |

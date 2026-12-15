@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（2675 个）
+# 字母 F 开头的兼容包（2707 个）
 
 > [← 返回首页](../README.md)
 
@@ -47,6 +47,7 @@
 | `failure` | 1.1.1 |
 | `@faire/mjml-react` | 4.0.1 |
 | `@fairfx/fuji` | 5.10.0 |
+| `fairmont` | 2.0.1 |
 | `fairmont-core` | 2.1.2 |
 | `fairmont-filesystem` | 2.0.0 |
 | `fairmont-helpers` | 3.3.2 |
@@ -124,6 +125,7 @@
 | `@farcaster/core` | 0.21.0 |
 | `@farcaster/frame-core` | 0.5.0 |
 | `@farcaster/frame-sdk` | 0.2.0 |
+| `@farcaster/hub-nodejs` | 0.18.0 |
 | `@farcaster/miniapp-core` | latest |
 | `@farcaster/miniapp-sdk` | latest |
 | `@farcaster/miniapp-wagmi-connector` | 2.0.0 |
@@ -395,6 +397,7 @@
 | `fastlint` | 1.1.0 |
 | `fastly` | latest |
 | `@fastly/performance-observer-polyfill` | 2.0.0 |
+| `fastmatter` | 2.1.1 |
 | `fastmcp` | 4.4.0 |
 | `fastparallel` | 2.4.1 |
 | `fastparse` | latest |
@@ -418,6 +421,7 @@
 | `@fatso83/retry-dynamic-import` | 2.2.0 |
 | `faucet` | 0.0.4 |
 | `fault` | latest |
+| `@faulty/ts-docs-loader` | 0.3.2 |
 | `@faulty/ts-docs-node-types` | 0.3.2 |
 | `fauna` | 2.5.0 |
 | `@faustwp/cli` | 3.4.1 |
@@ -434,6 +438,7 @@
 | `faye-websocket` | latest |
 | `fb` | 2.0.0 |
 | `fb-babel-plugin-utils` | 0.13.1 |
+| `fb-tools` | 0.0.1-security |
 | `fb-watchman` | latest |
 | `@fbartho/danger-plugin-eslint` | 1.1.0-beta.1 |
 | `fbemitter` | latest |
@@ -464,6 +469,7 @@
 | `feathers-errors` | 2.9.2 |
 | `feathers-hooks` | 2.1.2 |
 | `feathers-hooks-common` | latest |
+| `feathers-knex` | 8.0.1 |
 | `feathers-logger` | 0.3.2 |
 | `feathers-mailer` | 5.0.0 |
 | `feathers-memory` | 4.1.0 |
@@ -626,6 +632,7 @@
 | `fetchql` | 3.0.0 |
 | `fetchres` | 1.7.2 |
 | `fets` | 0.8.7 |
+| `@fewcha/web3` | 0.1.38 |
 | `fez` | 1.0.8 |
 | `ff-test-bidi-har-export` | 0.0.22 |
 | `ff3` | 1.0.1 |
@@ -775,18 +782,22 @@
 | `filepond-plugin-image-validate-size` | 1.2.7 |
 | `filereader` | 0.10.3 |
 | `FileReader` | 0.10.2 |
+| `@filerobot/companion-client` | 3.114.5 |
 | `@filerobot/provider-views` | 3.114.5 |
 | `@filerobot/store-default` | 2.4.13 |
+| `@filerobot/url` | 3.114.5 |
 | `files` | 3.0.5 |
 | `files-exist` | 1.1.0 |
 | `files-from-path` | 1.1.4 |
 | `@files-stack/microservice-nats` | 4.3.3 |
 | `@files-ui/core` | 2.2.0 |
+| `@files-ui/react` | 2.1.0 |
 | `files.com` | 1.2.695 |
 | `filesaver` | 0.0.13 |
 | `fileset` | 2.0.3 |
 | `filesize` | 11.0.22 |
 | `filesize-parser` | latest |
+| `filesize.js` | 2.0.0 |
 | `filesmith` | 0.4.0 |
 | `filesniffer` | 1.0.3 |
 | `filestack-js` | latest |
@@ -961,6 +972,7 @@
 | `firebase-auth` | 0.1.2 |
 | `firebase-auth-cloudflare-workers` | 2.0.6 |
 | `firebase-auto-ids` | 1.1.0 |
+| `firebase-dynamic-links` | 1.2.0 |
 | `firebase-frameworks` | 0.11.8 |
 | `firebase-functions` | 7.3.2 |
 | `firebase-functions-rate-limiter` | 3.9.1 |
@@ -1044,6 +1056,7 @@
 | `fireorm` | 0.23.3 |
 | `@firestone-hs/simulate-bgs-battle` | 1.1.786 |
 | `firestore` | 1.1.6 |
+| `firestore-export-import` | 1.7.0 |
 | `firestore-jest-mock` | 0.26.0 |
 | `firestore-parser` | 0.9.0 |
 | `firestore-size` | 2.0.7 |
@@ -1098,6 +1111,7 @@
 | `flagright` | 1.8.81 |
 | `flags` | latest |
 | `@flags-sdk/edge-config` | 0.2.0 |
+| `@flags-sdk/hypertune` | 0.3.5 |
 | `@flags-sdk/launchdarkly` | 1.1.1 |
 | `@flags-sdk/openfeature` | 0.1.3 |
 | `@flags-sdk/posthog` | 1.1.0 |
@@ -1153,6 +1167,7 @@
 | `@flatfile/util-common` | 1.8.0 |
 | `@flatfile/util-extractor` | 2.8.0 |
 | `@flatfile/util-file-buffer` | 0.6.0 |
+| `@flatfile/utils-debugger` | 0.0.6 |
 | `@flatfile/v2-shims` | 1.2.0 |
 | `@flaticon/flaticon-uicons` | 3.3.1 |
 | `flatiron` | 0.4.3 |
@@ -1181,6 +1196,7 @@
 | `flavored-path` | 0.0.8 |
 | `fleau` | 16.2.0 |
 | `fleetmap-reports` | 2.0.388 |
+| `flesch` | 2.0.1 |
 | `flex-gap-polyfill` | 5.0.0 |
 | `flex-plugins-api-client` | 4.3.4 |
 | `flex-plugins-utils-env` | 4.3.4 |
@@ -1254,6 +1270,7 @@
 | `flow-eslint` | 0.332.0 |
 | `flow-estree` | 0.332.0 |
 | `flow-nexus` | 0.1.128 |
+| `flow-node` | 2.342.0 |
 | `flow-parser` | latest |
 | `flow-remove-types` | 2.322.0 |
 | `flow-static-land` | latest |
@@ -1315,6 +1332,7 @@
 | `fluent-siren-client` | 1.4.0 |
 | `fluent-syntax` | 0.14.0 |
 | `fluent-transpiler` | 0.6.0 |
+| `fluent-ui` | 0.1.0 |
 | `fluent-vue` | 3.8.3 |
 | `fluent-vue-cli` | 3.0.4 |
 | `@fluent/bundle` | 0.19.1 |
@@ -1375,6 +1393,7 @@
 | `@fluentui/react-cards` | 0.207.11 |
 | `@fluentui/react-carousel` | 9.9.10 |
 | `@fluentui/react-charting` | 5.25.14 |
+| `@fluentui/react-charts` | 9.3.29 |
 | `@fluentui/react-checkbox` | 9.6.3 |
 | `@fluentui/react-color-picker` | 9.2.18 |
 | `@fluentui/react-combobox` | 9.17.3 |
@@ -1422,6 +1441,7 @@
 | `@fluentui/react-persona` | 9.7.5 |
 | `@fluentui/react-popover` | 9.14.4 |
 | `@fluentui/react-portal` | 9.8.14 |
+| `@fluentui/react-portal-compat` | 9.2.53 |
 | `@fluentui/react-portal-compat-context` | 9.0.15 |
 | `@fluentui/react-positioning` | 9.22.3 |
 | `@fluentui/react-progress` | 9.5.3 |
@@ -1482,6 +1502,7 @@
 | `@fluid-tailwind/tailwind-merge` | 0.0.3 |
 | `@fluid-tools/fluidapp-odsp-urlresolver` | 1.4.0 |
 | `@fluid-tools/webpack-fluid-loader` | 1.4.0 |
+| `@fluid-topics/ft-wc-utils` | 2.2.64 |
 | `@fluid-topics/public-api` | 1.0.154 |
 | `@fluidframework/agent-scheduler` | 3.15.0 |
 | `@fluidframework/aqueduct` | 3.7.0 |
@@ -1523,6 +1544,7 @@
 | `@fluidframework/register-collection` | 3.7.0 |
 | `@fluidframework/replay-driver` | 3.16.0 |
 | `@fluidframework/request-handler` | 3.6.0 |
+| `@fluidframework/routerlicious-driver` | 3.1.0 |
 | `@fluidframework/runtime-definitions` | 2.111.0 |
 | `@fluidframework/runtime-utils` | 2.111.0 |
 | `@fluidframework/sequence` | 3.7.0 |
@@ -1674,6 +1696,7 @@
 | `@fonticonpicker/fonticonpicker` | 3.1.1 |
 | `fontkit` | latest |
 | `fontkitten` | 1.0.3 |
+| `fontmetrics` | 1.0.0 |
 | `fontname` | 1.0.1 |
 | `fontoxpath` | 3.34.0 |
 | `fontsource-fira-code` | 4.0.0 |
@@ -1715,6 +1738,7 @@
 | `@fontsource-variable/public-sans` | latest |
 | `@fontsource-variable/quicksand` | 5.3.1 |
 | `@fontsource-variable/raleway` | 5.3.0 |
+| `@fontsource-variable/readex-pro` | 5.3.0 |
 | `@fontsource-variable/roboto` | 5.2.10 |
 | `@fontsource-variable/roboto-flex` | 5.2.8 |
 | `@fontsource-variable/roboto-mono` | 5.2.9 |
@@ -1927,6 +1951,7 @@
 | `@forge/cli-shared` | 9.2.0 |
 | `@forge/csp` | 6.1.0 |
 | `@forge/egress` | latest |
+| `@forge/events` | 3.0.11 |
 | `@forge/i18n` | latest |
 | `@forge/lint` | 6.0.1 |
 | `@forge/manifest` | latest |
@@ -1977,6 +2002,7 @@
 | `@form-validation/plugin-excluded` | 2.4.0 |
 | `@form-validation/plugin-field-status` | 2.4.0 |
 | `@form-validation/plugin-framework` | 2.4.0 |
+| `@form-validation/plugin-icon` | 2.4.0 |
 | `@form-validation/plugin-message` | 2.4.0 |
 | `@form-validation/plugin-sequence` | 2.4.0 |
 | `@form-validation/plugin-submit-button` | 2.4.0 |
@@ -2077,6 +2103,7 @@
 | `format-util` | latest |
 | `formatcoords` | 1.1.3 |
 | `formatio` | 1.2.0 |
+| `formatjs` | 0.1.1 |
 | `@formatjs/bigdecimal` | 0.2.7 |
 | `@formatjs/ecma402-abstract` | latest |
 | `@formatjs/fast-memoize` | latest |
@@ -2249,6 +2276,7 @@
 | `@foxglove/xmlrpc` | 1.4.0 |
 | `@foxt/js-srp` | 0.0.3-patch2 |
 | `foxy` | 11.1.5 |
+| `@foxy.io/elements` | 1.61.0 |
 | `fp-and-or` | 1.0.2 |
 | `fp-future` | 1.0.1 |
 | `fp-ts` | latest |
@@ -2285,6 +2313,7 @@
 | `framer-motion` | latest |
 | `framer-motion-3d` | 12.4.13 |
 | `frames-react` | 1.2.4 |
+| `frames-react-native` | 1.2.6 |
 | `frames.js` | 0.22.0 |
 | `framesync` | 6.1.2 |
 | `framework-utils` | 1.1.0 |
@@ -2496,6 +2525,7 @@
 | `fstream-npm` | 1.2.1 |
 | `ft-poller` | 11.0.3 |
 | `@ftlab/chinese-generator` | 0.1.6 |
+| `@fto-consult/expo-ui` | 9.10.3 |
 | `ftp` | latest |
 | `ftp-deploy` | 2.4.7 |
 | `ftp-response-parser` | latest |
@@ -2569,6 +2599,7 @@
 | `@fullerstack/nax-ipware` | 0.10.0 |
 | `@fullhuman/postcss-purgecss` | latest |
 | `fullname` | latest |
+| `fullpage.js` | 4.0.41 |
 | `@fullpage/react-fullpage` | 0.1.49 |
 | `fullscreen-polyfill` | 1.0.4 |
 | `@fullscript/fullscript-js` | 3.2.0 |
@@ -2642,6 +2673,7 @@
 | `fusion-test-utils` | 2.6.2 |
 | `fusion-tokens` | 3.0.2 |
 | `fusionauth-cli` | 1.2.4 |
+| `@fusionauth/react-sdk` | 2.7.0 |
 | `@fusionauth/typescript-client` | latest |
 | `fusioncharts` | 4.2.2 |
 | `@fusioncharts/charts` | 4.2.2 |

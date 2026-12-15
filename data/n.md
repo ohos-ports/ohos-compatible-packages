@@ -1,4 +1,4 @@
-# 字母 N 开头的兼容包（3261 个）
+# 字母 N 开头的兼容包（3304 个）
 
 > [← 返回首页](../README.md)
 
@@ -75,6 +75,7 @@
 | `n8n-nodes-zalo-hub` | 0.0.78 |
 | `n8n-nodes-zapi` | 0.1.0 |
 | `n8n-workflow` | latest |
+| `@n8n/agents` | 0.24.6 |
 | `@n8n/ai-utilities` | 0.32.4 |
 | `@n8n/ai-workflow-builder` | 1.30.3 |
 | `@n8n/api-types` | 1.30.3 |
@@ -95,6 +96,7 @@
 | `@n8n/expression-runtime` | 0.35.0 |
 | `@n8n/frontend-utils` | 0.4.0 |
 | `@n8n/imap` | latest |
+| `@n8n/integration-test-utils` | 0.2.0 |
 | `@n8n/json-schema-to-zod` | latest |
 | `@n8n/localtunnel` | latest |
 | `@n8n/p-retry` | latest |
@@ -122,6 +124,7 @@
 | `name-all-modules-plugin` | 1.0.1 |
 | `name-fixer` | 1.0.1 |
 | `name-initials` | latest |
+| `namecase` | 1.1.2 |
 | `@namecheap/easy-tunnel` | 4.0.0 |
 | `@namecheap/express-inversify` | 1.0.6 |
 | `@namecheap/tsoa-cli` | 6.6.2 |
@@ -144,6 +147,7 @@
 | `@nangohq/nango-yaml` | 0.71.14 |
 | `@nangohq/node` | latest |
 | `@nangohq/providers` | 0.71.13 |
+| `@nangohq/runner-sdk` | 0.72.6 |
 | `@nangohq/shared` | 0.49.0 |
 | `@nangohq/types` | latest |
 | `nani` | 3.2.3 |
@@ -419,6 +423,7 @@
 | `near-seed-phrase` | latest |
 | `near-typescript-json-schema` | 0.55.0 |
 | `@near-wallet-selector/core` | 10.1.4 |
+| `@near-wallet-selector/wallet-utils` | 10.1.4 |
 | `nearby-sort` | 1.1.1 |
 | `nearest-color` | 0.4.4 |
 | `nearest-periodic-value` | latest |
@@ -441,6 +446,7 @@
 | `@nebula.js/cli-create` | 7.10.0 |
 | `@nebula.js/sn-bar-chart` | 2.15.0 |
 | `@nebula.js/sn-kpi` | 2.6.0 |
+| `@nebula.js/sn-pie-chart` | 2.17.0 |
 | `@nebula.js/stardust` | 7.1.1 |
 | `nebular-icons` | 1.1.0 |
 | `@nebular/auth` | 17.0.0 |
@@ -475,6 +481,7 @@
 | `neo4j-driver` | 6.2.0 |
 | `neo4j-driver-bolt-connection` | 6.2.0 |
 | `neo4j-driver-core` | 6.2.0 |
+| `@neo4j-labs/experimental-query-api-wrapper` | 0.0.1-alpha19 |
 | `@neo4j-ndl/base` | 4.15.0 |
 | `@neo4j-ndl/react` | latest |
 | `@neo4j-ndl/react-charts` | 2.1.1 |
@@ -601,6 +608,7 @@
 | `@nestjs-plus/discovery` | 2.0.2 |
 | `nestjs-prisma` | latest |
 | `nestjs-proto-gen-ts` | 1.0.21 |
+| `nestjs-puppeteer` | 3.1.0 |
 | `@nestjs-query/core` | 0.30.0 |
 | `@nestjs-query/query-graphql` | 0.30.0 |
 | `@nestjs-query/query-typeorm` | 0.30.0 |
@@ -840,6 +848,7 @@
 | `@newrelic/koa` | latest |
 | `@newrelic/native-metrics` | 13.1.0 |
 | `@newrelic/newrelic-oss-cli` | 0.1.2 |
+| `@newrelic/newrelic-plugin-oss-third-party` | 0.1.2 |
 | `@newrelic/next` | latest |
 | `@newrelic/pino-enricher` | 1.1.1 |
 | `@newrelic/publish-sourcemap` | 5.1.4 |
@@ -880,6 +889,7 @@
 | `next-auth` | 4.24.15 |
 | `@next-auth/dynamodb-adapter` | 3.0.2 |
 | `@next-auth/firebase-adapter` | 2.0.1 |
+| `@next-auth/mongodb-adapter` | 1.1.3 |
 | `@next-auth/prisma-adapter` | 1.0.7 |
 | `@next-auth/prisma-legacy-adapter` | 0.1.2 |
 | `@next-auth/typeorm-legacy-adapter` | 2.0.2 |
@@ -918,6 +928,7 @@
 | `next-images` | 1.8.5 |
 | `next-international` | latest |
 | `next-intlayer` | 8.12.4 |
+| `next-iron-session` | 4.2.0 |
 | `next-known-route` | 2.2.1 |
 | `next-language-detector` | 1.1.1 |
 | `next-line` | latest |
@@ -1160,6 +1171,7 @@
 | `@nexus/schema` | 0.20.1 |
 | `@neynar/nodejs-sdk` | 3.177.0 |
 | `@neynar/react` | 1.2.22 |
+| `nf3` | 0.4.2 |
 | `nforce` | 1.13.0 |
 | `nft.storage` | 7.2.0 |
 | `ng` | 0.0.0 |
@@ -1171,6 +1183,7 @@
 | `ng-apexcharts` | 2.4.0 |
 | `@ng-apimock/base-client` | 3.3.1 |
 | `@ng-apimock/core` | 3.12.0 |
+| `@ng-apimock/cypress-plugin` | 3.0.0 |
 | `@ng-apimock/dev-interface` | 3.5.1 |
 | `ng-as` | latest |
 | `ng-block-ui` | latest |
@@ -1261,6 +1274,7 @@
 | `ng-toggle-button` | 1.9.0 |
 | `@ng-toolkit/_utils` | 8.0.4 |
 | `@ng-web-apis/common` | 5.3.0 |
+| `@ng-web-apis/geolocation` | 5.4.1 |
 | `@ng-web-apis/intersection-observer` | 5.3.0 |
 | `@ng-web-apis/mutation-observer` | 5.3.0 |
 | `@ng-web-apis/platform` | 5.4.1 |
@@ -1285,6 +1299,7 @@
 | `ng2-pdf-viewer` | 10.4.0 |
 | `ng2-pdfjs-viewer` | latest |
 | `ng2-search-filter` | 0.5.1 |
+| `ng2-select` | 2.0.0 |
 | `ng2-smart-table` | 1.7.2 |
 | `ng2-smartworks` | 1.0.81 |
 | `ng2-tel-input` | 2.3.0 |
@@ -1319,6 +1334,7 @@
 | `@ngneat/elf-state-history` | 1.4.0 |
 | `@ngneat/error-tailor` | 5.0.1 |
 | `@ngneat/falso` | latest |
+| `@ngneat/forms-manager` | 2.5.1 |
 | `@ngneat/hot-toast` | 7.0.0 |
 | `@ngneat/input-mask` | latest |
 | `@ngneat/query` | 3.4.0 |
@@ -1385,10 +1401,12 @@
 | `ngx-angular-query-builder` | 18.0.0 |
 | `ngx-auth` | 7.1.0 |
 | `ngx-autosize` | latest |
+| `ngx-autosize-input` | 20.0.5 |
 | `ngx-avatar` | 4.1.0 |
 | `ngx-avatars` | 1.10.2 |
 | `ngx-awesome-uploader` | 19.0.1 |
 | `ngx-bar-rating` | 8.0.1 |
+| `ngx-barcode` | 0.3.0 |
 | `ngx-barcode6` | latest |
 | `ngx-bootstrap` | latest |
 | `ngx-bootstrap-icons` | 1.9.3 |
@@ -1466,9 +1484,12 @@
 | `ngx-localstorage` | 6.0.0 |
 | `ngx-logger` | latest |
 | `ngx-lottie` | 22.0.0 |
+| `ngx-markdown-editor` | 5.3.4 |
 | `ngx-mask` | latest |
 | `ngx-masonry` | 14.0.1 |
+| `ngx-mat-intl-tel-input` | 5.0.0 |
 | `ngx-mat-multi-sort` | 22.0.2 |
+| `ngx-material-intl-tel-input` | 22.1.0 |
 | `ngx-material-timepicker` | 13.1.1 |
 | `ngx-matomo` | 2.0.0 |
 | `@ngx-matomo/router` | 4.1.2 |
@@ -1516,6 +1537,7 @@
 | `ngx-slick-carousel` | 20.0.0 |
 | `ngx-slider-v2` | 17.0.0 |
 | `ngx-smart-modal` | 14.1.0 |
+| `ngx-smz-ui` | 17.3.10 |
 | `ngx-socket-io` | 4.11.0 |
 | `ngx-sonner` | 3.1.0 |
 | `ngx-sortable` | 2.1.0 |
@@ -1556,6 +1578,7 @@
 | `ngx-valdemort` | 16.0.1 |
 | `@ngx-validate/core` | 0.2.0 |
 | `ngx-validators` | 6.0.1 |
+| `ngx-virtual-scroller` | 4.0.3 |
 | `ngx-webcam` | 0.4.1 |
 | `ngx-webstorage` | latest |
 | `ngx-webstorage-service` | 5.0.0 |
@@ -1637,6 +1660,7 @@
 | `nimnjs` | 2.2.1 |
 | `@ninetailed/experience.js` | 7.24.3 |
 | `@ninetailed/experience.js-plugin-analytics` | 7.24.3 |
+| `@ninetailed/experience.js-plugin-google-tagmanager` | 7.27.1 |
 | `@ninetailed/experience.js-plugin-insights` | 7.26.0 |
 | `@ninetailed/experience.js-react` | 7.26.0 |
 | `@ninetailed/experience.js-shared` | 7.24.3 |
@@ -1926,6 +1950,7 @@
 | `node-exceptions` | latest |
 | `node-fetch` | latest |
 | `node-fetch-cache` | 5.1.0 |
+| `node-fetch-cjs` | 3.3.2 |
 | `node-fetch-commonjs` | 3.3.2 |
 | `node-fetch-cookies` | 2.1.1 |
 | `node-fetch-har` | 1.0.1 |
@@ -2026,6 +2051,7 @@
 | `node-localcache` | 0.1.4 |
 | `node-localstorage` | 3.0.5 |
 | `node-loggly-bulk` | 4.0.2 |
+| `node-lyrics` | 2.1.3 |
 | `node-lzw` | 0.3.1 |
 | `node-mailer` | 0.1.1 |
 | `node-mailjet` | 6.0.11 |
@@ -2049,6 +2075,7 @@
 | `node-modules-path` | 1.0.2 |
 | `node-modules-regexp` | latest |
 | `node-modules-tools` | 2.7.0 |
+| `node-mongodb-fixtures` | 3.2.9 |
 | `node-monologue` | 2.0.0 |
 | `node-nailgun-client` | 0.1.2 |
 | `node-native-zip` | 1.1.0 |
@@ -2157,6 +2184,7 @@
 | `node-promise` | 0.5.14 |
 | `node-prune` | 1.0.2 |
 | `node-pushnotifications` | 6.0.0 |
+| `node-qpdf2` | 6.0.0 |
 | `node-quickbooks` | latest |
 | `node-quill-converter` | 0.3.3 |
 | `node-qunit` | 2.0.2 |
@@ -2270,6 +2298,7 @@
 | `node-sass-package-importer` | 5.3.3 |
 | `node-sass-tilde-importer` | 1.0.2 |
 | `node-schedule` | 2.1.1 |
+| `node-schedule-tz` | 1.2.1-4 |
 | `node-scp` | latest |
 | `node-scr` | 0.3.0 |
 | `node-scrapy` | 0.5.0 |
@@ -2351,6 +2380,7 @@
 | `node-webpmux` | 3.2.1 |
 | `node-webtokens` | 1.0.4 |
 | `node-webvtt` | 1.9.4 |
+| `node-wit` | 6.6.0 |
 | `node-worker-threads-pool` | latest |
 | `node-x12` | 1.7.1 |
 | `node-xlsx` | latest |
@@ -2431,6 +2461,7 @@
 | `nodes7` | 0.3.18 |
 | `@nodesecure/estree-ast-utils` | 4.3.0 |
 | `@nodesecure/i18n` | 4.1.1 |
+| `@nodesecure/js-x-ray` | 16.2.0 |
 | `@nodesecure/sec-literal` | 1.4.0 |
 | `@nodesecure/tracer` | 4.0.0 |
 | `nodesecurity-npm-utils` | latest |
@@ -2526,6 +2557,7 @@
 | `@nomicfoundation/hardhat-chai-matchers` | latest |
 | `@nomicfoundation/hardhat-errors` | latest |
 | `@nomicfoundation/hardhat-ethers` | latest |
+| `@nomicfoundation/hardhat-ethers-chai-matchers` | 3.0.13 |
 | `@nomicfoundation/hardhat-foundry` | 3.0.4 |
 | `@nomicfoundation/hardhat-ignition` | latest |
 | `@nomicfoundation/hardhat-ignition-ethers` | latest |
@@ -2587,6 +2619,7 @@
 | `nopt-usage` | 0.1.0 |
 | `nopter` | 0.3.0 |
 | `noptify` | latest |
+| `@nordhealth/components` | 5.7.0 |
 | `@nordhealth/css` | 5.4.0 |
 | `@nordhealth/icons` | 3.22.1 |
 | `@nordicsemiconductor/asset-tracker-cloud-code-style` | 13.1.16 |
@@ -2699,6 +2732,7 @@
 | `@novel-segment/loader-stopword` | 1.0.36 |
 | `@novel-segment/loaders` | 1.0.59 |
 | `@novel-segment/postag` | 1.0.33 |
+| `@novel-segment/stream-loader-core` | 1.0.31 |
 | `@novel-segment/table-blacklist` | 1.0.26 |
 | `@novel-segment/table-dict` | 1.0.30 |
 | `@novel-segment/table-line` | 1.0.29 |
@@ -2757,6 +2791,7 @@
 | `npm-dts` | 1.3.13 |
 | `npm-email` | 5.1.0 |
 | `npm-failsafe` | 1.4.0 |
+| `npm-font-open-sans` | 1.1.0 |
 | `npm-force-resolutions` | 0.0.10 |
 | `npm-git-info` | latest |
 | `npm-groovy-lint` | 18.0.0 |
@@ -2813,6 +2848,7 @@
 | `npm-to-yarn` | 3.0.1 |
 | `@npm-torg/public-scoped-free-org-test-package-2` | 0.0.2-2022-02-05T02-05-07 |
 | `@npm-torg/public-test-package-2` | 0.0.3-1774486553 |
+| `npm-update` | 3.0.1 |
 | `npm-upgrade` | 3.3.0 |
 | `npm-user-validate` | 5.0.0 |
 | `npm-utils` | 2.0.3 |
@@ -2823,6 +2859,7 @@
 | `npm2url` | 0.2.4 |
 | `@npm_leadtech/legal-lib-components` | 7.82.0 |
 | `npm_login_test` | 1.0.126 |
+| `npm_scripts_test_metrics` | 1.74.0 |
 | `@npmcli/agent` | latest |
 | `@npmcli/arborist` | latest |
 | `@npmcli/ci-detect` | latest |
@@ -2870,7 +2907,9 @@
 | `@nrwl/node` | 19.8.4 |
 | `@nrwl/nx` | 7.8.7 |
 | `@nrwl/nx-cloud` | 19.1.3 |
+| `@nrwl/remix` | 19.8.4 |
 | `@nrwl/rspack` | 19.8.0 |
+| `@nrwl/schematics` | 8.12.11 |
 | `@nrwl/storybook` | 19.8.4 |
 | `@nrwl/web` | 19.8.4 |
 | `ns-require` | 1.1.4 |
@@ -2906,6 +2945,7 @@
 | `nth-check` | latest |
 | `nth-log` | 3.0.1 |
 | `ntk-cms-api` | 20.26.12 |
+| `ntl` | 5.1.0 |
 | `@ntnyq/utils` | 0.27.1 |
 | `@ntohq/buefy-next` | 0.2.0 |
 | `ntypescript` | 1.201706190042.1 |
@@ -2982,6 +3022,7 @@
 | `nuntius` | 0.2.1 |
 | `nuqs` | 2.9.0 |
 | `@nuskin/ns-common-lib` | 1.4.8 |
+| `@nuskin/ns-profile` | 3.34.67 |
 | `@nuskin/nuskinjquery` | 2.3.1 |
 | `@nut-tree-fork/provider-interfaces` | 4.2.6 |
 | `@nut-tree-fork/shared` | 4.2.6 |
@@ -2997,6 +3038,7 @@
 | `nuxt-auth-utils` | 0.5.29 |
 | `nuxt-authorization` | 0.3.5 |
 | `nuxt-basic-auth-module` | 1.4.1 |
+| `nuxt-booster` | 3.3.2 |
 | `nuxt-buefy` | 0.4.29 |
 | `nuxt-build-cache` | 0.1.1 |
 | `nuxt-clarity-analytics` | 0.0.9 |
@@ -3035,6 +3077,7 @@
 | `nuxt-lucide-icons` | 2.1.0 |
 | `nuxt-marquee` | 2.0.1 |
 | `nuxt-module-hotjar` | 1.3.4 |
+| `nuxt-monaco-editor` | 1.5.0 |
 | `nuxt-mq` | 3.0.0 |
 | `nuxt-multi-cache` | 4.0.3 |
 | `nuxt-nodemailer` | 1.1.4 |
