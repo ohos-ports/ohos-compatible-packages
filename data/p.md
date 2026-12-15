@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（4589 个）
+# 字母 P 开头的兼容包（4683 个）
 
 > [← 返回首页](../README.md)
 
@@ -102,6 +102,7 @@
 | `package-name-conflict` | 1.0.3 |
 | `package-name-regex` | 5.0.0 |
 | `package-options` | 0.2.0 |
+| `package-repo` | 1.0.0 |
 | `package-up` | latest |
 | `package.json` | latest |
 | `packages` | 0.0.8 |
@@ -210,6 +211,7 @@
 | `pandemonium` | latest |
 | `pandoc-filter` | 2.2.0 |
 | `paneforge` | latest |
+| `pangea-lib` | 4.0.580 |
 | `@pangolindex/components` | 7.3.12 |
 | `@pangolindex/exchange-contracts` | 2.1.9 |
 | `@pangolindex/sdk` | 5.9.8 |
@@ -241,11 +243,13 @@
 | `@paperxyz/embedded-wallet-service-sdk` | 1.2.5 |
 | `@paperxyz/sdk-common-utilities` | 0.1.1 |
 | `papi` | 1.1.2 |
+| `papr` | 17.1.1 |
 | `@paprika/avatar` | 2.3.0 |
 | `@paprika/button` | 1.1.21 |
 | `@paprika/calendar` | 6.0.0 |
 | `@paprika/checkbox` | 1.1.0 |
 | `@paprika/collapsible` | 5.0.0 |
+| `@paprika/confirmation` | 5.0.0 |
 | `@paprika/constants` | 1.1.0 |
 | `@paprika/counter` | 1.2.0 |
 | `@paprika/date-input` | 5.0.0 |
@@ -273,6 +277,7 @@
 | `@paprika/tabs` | 2.4.0 |
 | `@paprika/tag` | 4.0.0 |
 | `@paprika/textarea` | 3.1.0 |
+| `@paprika/toast` | 5.0.0 |
 | `@paprika/tokens` | 3.1.1 |
 | `@parafin/core` | 3.5.0 |
 | `@parafin/react` | 7.4.1 |
@@ -658,6 +663,7 @@
 | `@passwordless-id/webauthn` | latest |
 | `pastable` | 2.2.1 |
 | `pastebin-api` | 7.0.0 |
+| `pastebin-js` | 1.0.6 |
 | `pastel` | 4.0.1 |
 | `patch` | 0.0.1 |
 | `patch-console` | latest |
@@ -671,6 +677,7 @@
 | `path-case` | latest |
 | `path-complete-extname` | latest |
 | `path-data-parser` | 0.1.0 |
+| `path-data-polyfill` | 1.0.10 |
 | `path-depth` | 1.0.0 |
 | `path-dirname` | latest |
 | `path-ends-with` | 2.0.0 |
@@ -726,11 +733,15 @@
 | `pathval` | latest |
 | `patreon` | 0.4.1 |
 | `patronum` | latest |
+| `@patrtorg/id-at` | 0.0.1-security.1 |
 | `@patrtorg/illum-facilis-sint` | 0.0.1-security.1 |
 | `@patrtorg/in-occaecati` | 0.0.1-security.1 |
+| `@patrtorg/neque-est` | 2.6.114 |
+| `@patrtorg/nobis-est` | 0.0.1-security.1 |
 | `@patrtorg/pariatur-aliquam` | 0.0.1-security.1 |
 | `@patrtorg/pariatur-deleniti-quaerat` | 0.0.1-security.1 |
 | `@patrtorg/unde-saepe-maiores` | 0.0.1-security.1 |
+| `@patrtorg/voluptatibus-repellat` | 3.8.97 |
 | `patrun` | 7.3.0 |
 | `pattern-key-compare` | 2.0.0 |
 | `@pattern-lab/cli` | 6.1.0 |
@@ -738,9 +749,11 @@
 | `@pattern-lab/engine-handlebars` | 6.1.0 |
 | `@pattern-lab/engine-mustache` | 6.1.0 |
 | `patternfly` | 3.59.5 |
+| `patternfly-bootstrap-treeview` | 2.1.10 |
 | `patternfly-react` | 2.40.0 |
 | `@patternfly/ast-helpers` | 1.4.0-alpha.434 |
 | `@patternfly/chatbot` | 6.9.0 |
+| `@patternfly/icons` | 1.0.3 |
 | `@patternfly/patternfly` | 6.6.0 |
 | `@patternfly/pfe-styles` | 1.12.3 |
 | `@patternfly/quickstarts` | 6.6.0 |
@@ -811,6 +824,7 @@
 | `@payloadcms/sdk` | 3.92.1 |
 | `@payloadcms/storage-azure` | 3.92.1 |
 | `@payloadcms/storage-gcs` | 3.86.0 |
+| `@payloadcms/storage-r2` | 3.92.1 |
 | `@payloadcms/storage-s3` | latest |
 | `@payloadcms/storage-uploadthing` | 3.94.2 |
 | `@payloadcms/storage-vercel-blob` | latest |
@@ -846,6 +860,7 @@
 | `pbkdf2` | 3.1.6 |
 | `pbkdf2-password` | 1.2.1 |
 | `pbxproj-dom` | latest |
+| `pc-bootstrap4-datetimepicker` | 4.17.51 |
 | `pca-js` | 2.0.6 |
 | `pcap-parser` | 0.2.1 |
 | `@pcarreira/ui-components` | 0.0.464 |
@@ -903,6 +918,8 @@
 | `pdfobject-vue` | 0.0.5 |
 | `pdfreader` | latest |
 | `@pdfslick/core` | 4.0.0 |
+| `@pdfslick/react` | 4.0.3 |
+| `pdfvuer` | 1.10.0 |
 | `pe-library` | 2.0.1 |
 | `pe7-icon` | 1.0.4 |
 | `@peacechen/google-maps-react` | 2.0.10 |
@@ -953,6 +970,7 @@
 | `pegjs-otf` | 2.1.0 |
 | `pegjs-require-import` | 0.0.6 |
 | `pegjs-util` | 2.0.2 |
+| `peity` | 3.3.0 |
 | `pelias-config` | 6.2.0 |
 | `pelias-logger` | 2.0.0 |
 | `pelias-model` | 11.1.0 |
@@ -1010,8 +1028,10 @@
 | `@percy/core` | latest |
 | `@percy/cypress` | 3.1.9 |
 | `@percy/dom` | latest |
+| `@percy/ember` | 5.0.2 |
 | `@percy/env` | 1.32.4 |
 | `@percy/logger` | 1.32.4 |
+| `@percy/nightwatch` | 2.2.1 |
 | `@percy/playwright` | latest |
 | `@percy/react-percy-api-client` | 0.4.6 |
 | `@percy/sdk-utils` | 1.32.3 |
@@ -1128,9 +1148,11 @@
 | `pg-structure` | 7.15.3 |
 | `pg-template-tag` | 0.1.2 |
 | `pg-test` | 1.0.7 |
+| `pg-transactional-tests` | 1.2.2 |
 | `pg-tsquery` | 8.4.2 |
 | `pg-types` | 4.1.0 |
 | `@pgkit/client` | 0.6.1 |
+| `@pgkit/migra` | 0.6.1 |
 | `@pgkit/schemainspect` | 0.6.1 |
 | `pglite-prisma-adapter` | 0.7.2 |
 | `pgp-utils` | 0.0.35 |
@@ -1156,11 +1178,13 @@
 | `@phantom-labs/blocklist` | 0.13.0 |
 | `@phantom/api-key-stamper` | 2.0.4 |
 | `@phantom/base64url` | 2.0.4 |
+| `@phantom/browser-sdk` | 2.0.4 |
 | `@phantom/chains` | 1.17.32 |
 | `@phantom/client` | 2.0.4 |
 | `@phantom/constants` | 2.0.4 |
 | `@phantom/crypto` | 2.0.4 |
 | `@phantom/embedded-provider-core` | 2.0.4 |
+| `@phantom/indexed-db-stamper` | 2.0.2 |
 | `@phantom/openapi-wallet-service` | 0.1.15 |
 | `@phantom/parsers` | 2.0.4 |
 | `@phantom/sdk-types` | 2.0.4 |
@@ -1231,8 +1255,10 @@
 | `@phosphor/widgets` | latest |
 | `@photo-sphere-viewer/core` | latest |
 | `@photo-sphere-viewer/equirectangular-video-adapter` | 5.14.3 |
+| `@photo-sphere-viewer/markers-plugin` | 5.15.1 |
 | `@photo-sphere-viewer/resolution-plugin` | 5.14.3 |
 | `@photo-sphere-viewer/settings-plugin` | 5.14.3 |
+| `photoeditorsdk` | 5.20.0 |
 | `photon` | 4.1.1 |
 | `photon-colors` | 3.3.2 |
 | `@photonhealth/elements` | 0.24.1 |
@@ -1243,6 +1269,7 @@
 | `php-date-formatter` | 1.3.7 |
 | `php-parser` | 3.7.0 |
 | `php-serialize` | 5.1.3 |
+| `php-unserialize` | 0.0.1 |
 | `@php-wasm/cli-util` | 3.1.55 |
 | `@php-wasm/fs-journal` | 3.1.62 |
 | `@php-wasm/logger` | 3.1.60 |
@@ -1306,16 +1333,20 @@
 | `@pie-element/graphing-solution-set` | 7.0.11 |
 | `@pie-element/hotspot` | 12.1.1 |
 | `@pie-element/image-cloze-association` | 11.0.6 |
+| `@pie-element/inline-dropdown` | 10.2.5 |
 | `@pie-element/likert` | 5.0.10 |
 | `@pie-element/match` | 13.0.7 |
 | `@pie-element/match-list` | 8.1.0 |
 | `@pie-element/math-inline` | 13.0.6 |
 | `@pie-element/matrix` | 5.0.10 |
 | `@pie-element/multi-trait-rubric` | 9.0.11 |
+| `@pie-element/multiple-choice` | 13.4.3 |
 | `@pie-element/number-line` | 14.0.7 |
 | `@pie-element/placement-ordering` | 15.0.7 |
 | `@pie-element/protractor` | 8.1.5 |
+| `@pie-element/rubric` | 9.0.7 |
 | `@pie-element/ruler` | 10.2.4 |
+| `@pie-element/select-text` | 14.0.5 |
 | `@pie-element/text-entry` | 5.0.7 |
 | `@pie-framework/mathml-to-latex` | 1.4.4 |
 | `@pie-framework/pie-player-events` | 0.1.0 |
@@ -1402,6 +1433,7 @@
 | `pino-sentry` | 0.15.0 |
 | `pino-sentry-transport` | 1.6.0 |
 | `pino-seq` | 4.0.0 |
+| `pino-socket` | 8.0.0 |
 | `pino-stackdriver` | 3.0.0 |
 | `pino-std-serializers` | latest |
 | `pino-syslog` | 4.0.0 |
@@ -1411,6 +1443,7 @@
 | `@pinojs/json-colorizer` | 4.0.0 |
 | `@pinojs/redact` | 0.4.0 |
 | `pinpoint` | 1.1.0 |
+| `@pinpt/datamodel` | latest |
 | `pinst` | latest |
 | `@pinwheel/react-modal` | 4.0.2 |
 | `pinyin` | 4.0.0 |
@@ -1421,11 +1454,13 @@
 | `@pioneer-platform/pioneer-coins` | 11.0.0 |
 | `pioppo` | latest |
 | `pip-requirements-js` | 1.0.3 |
+| `pipe` | 1.1.0 |
 | `pipe-functions` | latest |
 | `pipe-io` | latest |
 | `pipe-ts` | 0.0.9 |
 | `@pipecat-ai/client-js` | 1.13.0 |
 | `@pipecat-ai/client-react` | 1.9.0 |
+| `@pipecat-ai/daily-transport` | 1.6.9 |
 | `@pipedream/connect-react` | 3.0.1 |
 | `@pipedream/google_drive` | latest |
 | `@pipedream/platform` | 3.4.0 |
@@ -1450,11 +1485,14 @@
 | `piral-containers` | 1.12.5 |
 | `piral-core` | 1.11.2 |
 | `piral-dashboard` | 1.11.2 |
+| `piral-debug-utils` | 1.12.4 |
 | `piral-hooks-utils` | 1.13.0 |
 | `piral-jest-utils` | 1.3.3 |
 | `piral-menu` | 1.11.2 |
 | `piral-modals` | 1.11.2 |
+| `piral-ng` | 1.12.4 |
 | `piral-translate` | 1.12.5 |
+| `piral-vue` | 1.12.4 |
 | `pirates` | latest |
 | `piscina` | latest |
 | `@pisell/date-picker` | 1.0.146 |
@@ -1465,6 +1503,7 @@
 | `@pitcher/canvas-ui` | 2026.6.4-143741 |
 | `pitchfinder` | 2.3.4 |
 | `@pivanov/utils` | latest |
+| `pivottable` | 2.23.0 |
 | `piwik-react-router` | 0.12.1 |
 | `@piwikpro/next-piwik-pro` | 3.5.0 |
 | `@piwikpro/react-piwik-pro` | 2.6.0 |
@@ -1480,6 +1519,7 @@
 | `@pixi-essentials/cull` | 2.0.0 |
 | `pixi-filters` | latest |
 | `pixi-gl-core` | 1.1.4 |
+| `pixi-particles` | 4.3.1 |
 | `pixi-spine` | 4.0.6 |
 | `@pixi-spine/all-4.1` | 4.0.6 |
 | `@pixi-spine/base` | 4.0.6 |
@@ -1490,6 +1530,7 @@
 | `@pixi-spine/runtime-3.8` | 4.0.6 |
 | `@pixi-spine/runtime-4.0` | 4.0.6 |
 | `@pixi-spine/runtime-4.1` | 4.0.6 |
+| `pixi-stats` | 5.1.7 |
 | `pixi.js-legacy` | latest |
 | `@pixi/assets` | latest |
 | `@pixi/basis` | 7.4.3 |
@@ -1724,6 +1765,7 @@
 | `@platejs/mention` | 53.0.0 |
 | `@platejs/resizable` | 53.0.0 |
 | `@platejs/selection` | 53.1.6 |
+| `@platejs/slash-command` | 53.0.0 |
 | `@platejs/slate` | latest |
 | `@platejs/suggestion` | 53.2.3 |
 | `@platejs/table` | 53.0.9 |
@@ -1765,6 +1807,7 @@
 | `player.js` | 0.1.0 |
 | `player.style` | 0.3.4 |
 | `@playform/pipe` | 0.1.5 |
+| `playht` | 0.21.0 |
 | `@playkit-js/playkit-js-ui` | 0.83.27 |
 | `@playkit-js/webpack-common` | 1.0.6 |
 | `playright` | 0.0.22 |
@@ -1772,6 +1815,7 @@
 | `playwright-bdd` | 9.2.0 |
 | `playwright-ctrf-json-reporter` | 0.0.29 |
 | `playwright-extra-plugin-stealth` | 0.0.1 |
+| `playwright-i18next-fixture` | 1.0.0 |
 | `playwright-json-summary-reporter` | latest |
 | `playwright-mail-reporter` | 0.0.10 |
 | `playwright-merge-html-reports` | latest |
@@ -1813,9 +1857,11 @@
 | `@plone/scripts` | 4.0.4 |
 | `plop` | 4.0.5 |
 | `plop-pack-remove` | 1.1.0 |
+| `plotly` | 1.0.6 |
 | `plotly.js` | latest |
 | `plotly.js-basic-dist` | 3.7.0 |
 | `plotly.js-basic-dist-min` | 3.7.0 |
+| `plotly.js-cartesian-dist-min` | 4.1.2 |
 | `plotly.js-locales` | 4.1.2 |
 | `@plotly/d3` | 3.8.2 |
 | `@plotly/d3-sankey` | 0.12.3 |
@@ -1840,6 +1886,7 @@
 | `@plumier/swagger` | 1.1.3 |
 | `@plumier/typeorm` | 1.1.3 |
 | `@plunk/node` | 3.0.3 |
+| `plupload` | 2.3.9 |
 | `plur` | latest |
 | `plural-forms` | 0.5.5 |
 | `plural-ru` | 2.0.2 |
@@ -1871,6 +1918,7 @@
 | `@pmndrs/handle` | 6.6.32 |
 | `@pmndrs/msdfonts` | 1.0.77 |
 | `@pmndrs/pointer-events` | 6.6.30 |
+| `@pmndrs/xr` | 6.6.30 |
 | `pmtiles` | 4.4.1 |
 | `pn` | latest |
 | `png-async` | 0.9.4 |
@@ -2175,6 +2223,7 @@
 | `@polka/send-type` | 0.5.2 |
 | `@polka/url` | latest |
 | `polkadot-api` | 3.1.0 |
+| `@polkadot-api/cli` | 0.22.5 |
 | `@polkadot-api/client` | 0.1.0 |
 | `@polkadot-api/codegen` | 0.23.1 |
 | `@polkadot-api/ink-contracts` | 0.7.2 |
@@ -2187,6 +2236,7 @@
 | `@polkadot-api/metadata-builders` | 0.14.3 |
 | `@polkadot-api/metadata-compatibility` | 0.7.2 |
 | `@polkadot-api/observable-client` | 0.18.7 |
+| `@polkadot-api/pjs-signer` | 0.8.1 |
 | `@polkadot-api/polkadot-sdk-compat` | 2.4.1 |
 | `@polkadot-api/polkadot-signer` | 0.1.6 |
 | `@polkadot-api/raw-client` | 0.3.0 |
@@ -2252,11 +2302,13 @@
 | `@polkadot/x-ws` | 14.0.3 |
 | `poll` | 3.2.2 |
 | `poll-until-promise` | 4.2.0 |
+| `pollock` | 0.2.1 |
 | `polly-js` | latest |
 | `@pollyjs/adapter` | 6.0.6 |
 | `@pollyjs/adapter-fetch` | 6.0.7 |
 | `@pollyjs/adapter-node-http` | 6.0.6 |
 | `@pollyjs/adapter-puppeteer` | 6.0.6 |
+| `@pollyjs/adapter-xhr` | 6.0.6 |
 | `@pollyjs/core` | latest |
 | `@pollyjs/ember` | 6.0.6 |
 | `@pollyjs/node-server` | latest |
@@ -2311,16 +2363,19 @@
 | `@polymer/iron-collapse` | 3.0.1 |
 | `@polymer/iron-fit-behavior` | latest |
 | `@polymer/iron-flex-layout` | latest |
+| `@polymer/iron-form` | 3.0.1 |
 | `@polymer/iron-form-element-behavior` | 3.0.1 |
 | `@polymer/iron-icon` | latest |
 | `@polymer/iron-icons` | 3.0.1 |
 | `@polymer/iron-iconset-svg` | latest |
+| `@polymer/iron-image` | 3.0.2 |
 | `@polymer/iron-input` | 3.0.1 |
 | `@polymer/iron-list` | 3.1.0 |
 | `@polymer/iron-location` | 3.0.2 |
 | `@polymer/iron-menu-behavior` | 3.0.2 |
 | `@polymer/iron-meta` | 3.0.1 |
 | `@polymer/iron-overlay-behavior` | 3.0.3 |
+| `@polymer/iron-pages` | 3.0.1 |
 | `@polymer/iron-range-behavior` | 3.0.1 |
 | `@polymer/iron-resizable-behavior` | latest |
 | `@polymer/iron-scroll-target-behavior` | 3.0.1 |
@@ -2330,15 +2385,22 @@
 | `@polymer/neon-animation` | 3.0.1 |
 | `@polymer/paper-behaviors` | 3.0.1 |
 | `@polymer/paper-button` | 3.0.1 |
+| `@polymer/paper-dialog-behavior` | 3.0.1 |
+| `@polymer/paper-dialog-scrollable` | 3.0.1 |
 | `@polymer/paper-dropdown-menu` | 3.2.0 |
 | `@polymer/paper-icon-button` | 3.0.2 |
 | `@polymer/paper-listbox` | 3.0.1 |
 | `@polymer/paper-menu-button` | 3.1.0 |
 | `@polymer/paper-ripple` | 3.0.2 |
+| `@polymer/paper-slider` | 3.0.1 |
 | `@polymer/paper-styles` | latest |
+| `@polymer/paper-tabs` | 3.1.0 |
 | `@polymer/paper-toast` | 3.0.1 |
+| `@polymer/paper-toggle-button` | 3.0.1 |
+| `@polymer/paper-tooltip` | 3.0.1 |
 | `@polymer/prism-element` | 3.0.1 |
 | `@polymer/sinonjs` | 1.17.1 |
+| `@polymer/test-fixture` | 4.0.2 |
 | `@polymeshassociation/polymesh-types` | latest |
 | `@polymeshassociation/signing-manager-types` | 3.8.0 |
 | `polymorph-js` | 1.0.2 |
@@ -2440,6 +2502,7 @@
 | `porter-stemmer` | 0.9.1 |
 | `portfinder` | latest |
 | `portfinder-sync` | 0.0.2 |
+| `@portis/web3` | 4.0.7 |
 | `@portive/api-types` | 9.0.0 |
 | `portkey-ai` | latest |
 | `@portkey-ai/vercel-provider` | 2.1.0 |
@@ -2554,6 +2617,7 @@
 | `postcss-focus-visible` | latest |
 | `postcss-focus-within` | latest |
 | `postcss-font-display` | 0.3.0 |
+| `postcss-font-family` | 2.0.0 |
 | `postcss-font-family-system-ui` | 5.0.0 |
 | `postcss-font-magician` | 4.0.0 |
 | `postcss-font-variant` | latest |
@@ -2639,6 +2703,7 @@
 | `postcss-nested-ancestors` | 3.0.0 |
 | `postcss-nested-import` | 1.3.0 |
 | `postcss-nesting` | latest |
+| `postcss-node` | 2.0.2 |
 | `postcss-normalize` | latest |
 | `postcss-normalize-charset` | latest |
 | `postcss-normalize-display-values` | latest |
@@ -2793,8 +2858,10 @@
 | `@posthog/react` | 1.11.3 |
 | `@posthog/rrdom` | 0.0.60 |
 | `@posthog/rrweb` | 0.0.60 |
+| `@posthog/rrweb-plugin-console-record` | 0.0.60 |
 | `@posthog/rrweb-snapshot` | 0.0.60 |
 | `@posthog/rrweb-types` | 0.0.60 |
+| `@posthog/rrweb-utils` | 0.0.60 |
 | `@posthog/siphash` | 1.1.3 |
 | `@posthog/types` | 1.412.1 |
 | `@posthog/wizard` | 3.4.0 |
@@ -2881,6 +2948,7 @@
 | `@pothos/tracing-sentry` | 1.1.5 |
 | `potpack` | latest |
 | `potrace` | 2.1.8 |
+| `potree-core` | 2.0.15 |
 | `pouchdb-adapter-http` | 9.0.0 |
 | `pouchdb-adapter-leveldb-core` | 9.0.0 |
 | `pouchdb-adapter-memory` | latest |
@@ -2961,6 +3029,8 @@
 | `pptxgenjs` | latest |
 | `pptxgenjs-pro` | 3.14.4 |
 | `@pqina/angular-pintura` | 9.0.4 |
+| `@pqina/filepond-plugin-image-editor` | 9.2.4 |
+| `@pqina/pintura` | 8.100.4 |
 | `@pqina/react-pintura` | 9.0.4 |
 | `@practical-fp/union-types` | 1.5.1 |
 | `@pragmatic-divops/cli` | 1.13.62 |
@@ -2997,6 +3067,7 @@
 | `preact-rheostat` | 2.1.1 |
 | `preact-router` | 4.1.2 |
 | `preact-ssr-prepass` | 1.2.2 |
+| `preact-transitioning` | 1.5.3 |
 | `@preact/async-loader` | 3.0.2 |
 | `@preact/compat` | latest |
 | `@preact/preset-vite` | 2.10.5 |
@@ -3017,6 +3088,7 @@
 | `precision` | latest |
 | `preciso` | 0.12.2 |
 | `precommit` | 1.2.2 |
+| `precommit-hook` | 3.0.0 |
 | `precompress` | 13.1.1 |
 | `precond` | 0.2.3 |
 | `preconditions` | 4.0.4 |
@@ -3028,6 +3100,7 @@
 | `predefine` | 0.1.3 |
 | `predicate` | 2.0.0 |
 | `predicates` | 2.0.3 |
+| `@prediktor/frontend-communication-library` | 2.25.119 |
 | `@predy-js/render-interface` | 0.3.3 |
 | `@predy-js/specification` | 0.3.3 |
 | `@prefab-cloud/prefab-cloud-js` | 0.4.7 |
@@ -3038,6 +3111,7 @@
 | `prefix-matches` | 1.0.1 |
 | `prefix-style` | latest |
 | `prefixed-list` | 1.0.1 |
+| `@preflower/barcode-detector-polyfill` | 0.9.21 |
 | `@prefresh/babel-plugin` | 0.5.3 |
 | `@prefresh/core` | 1.5.10 |
 | `@prefresh/next` | 1.7.0 |
@@ -3307,6 +3381,7 @@
 | `priority-queue-typescript` | 2.0.3 |
 | `prism` | 4.1.2 |
 | `prism-code-editor` | 5.4.0 |
+| `prism-code-editor-lightweight` | 0.0.3 |
 | `prism-es6` | 1.2.0 |
 | `prism-react` | 1.0.2 |
 | `prism-react-renderer` | latest |
@@ -3397,6 +3472,7 @@
 | `@prisma/studio-transports` | 0.426.0 |
 | `@prisma/ts-builders` | 7.10.1 |
 | `@prisma/type-benchmark-tests` | 6.19.0 |
+| `prisma1` | 1.34.12 |
 | `prisma2` | 2.0.0-preview025 |
 | `prismabox` | 1.1.26 |
 | `prismarine-biome` | 1.4.0 |
@@ -3574,9 +3650,11 @@
 | `@progress/kendo-angular-notification` | latest |
 | `@progress/kendo-angular-pager` | 24.2.2 |
 | `@progress/kendo-angular-pdf-export` | latest |
+| `@progress/kendo-angular-pdfviewer` | 25.1.0 |
 | `@progress/kendo-angular-pivotgrid` | 26.1.0 |
 | `@progress/kendo-angular-popup` | latest |
 | `@progress/kendo-angular-progressbar` | latest |
+| `@progress/kendo-angular-ripple` | 25.3.0 |
 | `@progress/kendo-angular-scheduler` | 24.2.2 |
 | `@progress/kendo-angular-schematics` | 24.2.2 |
 | `@progress/kendo-angular-scrollview` | 24.2.2 |
@@ -3619,6 +3697,7 @@
 | `@progress/kendo-react-editor` | latest |
 | `@progress/kendo-react-excel-export` | latest |
 | `@progress/kendo-react-form` | 15.1.0 |
+| `@progress/kendo-react-gantt` | 16.2.0 |
 | `@progress/kendo-react-gauges` | 15.1.0 |
 | `@progress/kendo-react-grid` | latest |
 | `@progress/kendo-react-indicators` | latest |
@@ -3632,9 +3711,11 @@
 | `@progress/kendo-react-notification` | latest |
 | `@progress/kendo-react-orgchart` | 18.0.0 |
 | `@progress/kendo-react-pdf` | latest |
+| `@progress/kendo-react-pdf-viewer` | 16.2.0 |
 | `@progress/kendo-react-pivotgrid` | 16.2.0 |
 | `@progress/kendo-react-popup` | 15.1.0 |
 | `@progress/kendo-react-progressbars` | 15.1.0 |
+| `@progress/kendo-react-ripple` | 16.2.0 |
 | `@progress/kendo-react-scheduler` | 15.1.0 |
 | `@progress/kendo-react-scrollview` | 16.2.0 |
 | `@progress/kendo-react-sortable` | 15.1.0 |
@@ -3783,6 +3864,7 @@
 | `promise-to-callback` | 1.0.0 |
 | `promise-toolbox` | 0.21.0 |
 | `promise-waterfall` | 0.1.0 |
+| `promise-window` | 1.2.1 |
 | `promise-worker` | 2.0.1 |
 | `promise-worker-transferable` | 1.0.4 |
 | `promise-writable` | latest |
@@ -3905,10 +3987,12 @@
 | `@prosekit/pm` | 0.1.21 |
 | `@prosekit/preact` | 0.8.4 |
 | `@prosekit/react` | 0.8.4 |
+| `@prosekit/solid` | 0.9.0 |
 | `@prosekit/vue` | 0.9.0 |
 | `@prosemirror-adapter/core` | latest |
 | `@prosemirror-adapter/react` | latest |
 | `@prosemirror-adapter/solid` | 0.5.5 |
+| `@prosemirror-adapter/svelte` | 0.5.5 |
 | `@prosemirror-adapter/vue` | 0.5.5 |
 | `prosemirror-async-query` | 0.0.4 |
 | `prosemirror-changeset` | latest |
@@ -4006,6 +4090,7 @@
 | `@protomaps/basemaps` | 5.7.2 |
 | `protomux` | 3.12.0 |
 | `protomux-rpc` | 1.10.1 |
+| `@protonapp/stablematch` | 0.0.4 |
 | `protons` | 9.0.2 |
 | `protons-runtime` | latest |
 | `@protontech/authenticator-rust-core` | 2.3.2 |
@@ -4015,6 +4100,7 @@
 | `@protontech/interval-tree` | 1.0.0 |
 | `@protontech/jsmimeparser` | 3.0.2 |
 | `@protontech/mimemessage` | 1.1.4 |
+| `@protontech/mutex-browser` | 1.0.5 |
 | `@protontech/openpgp` | 6.3.1 |
 | `@protontech/pass-rust-core` | 2.3.2 |
 | `@protontech/pmcrypto` | 8.9.0 |
@@ -4035,6 +4121,7 @@
 | `protractor-jasmine2-html-reporter` | 0.0.7 |
 | `protractor-jasmine2-screenshot-reporter` | 0.5.1 |
 | `protractor-multiple-cucumber-html-reporter-plugin` | 1.8.1 |
+| `protractor-retry` | 2.0.1 |
 | `protractor-screenshot-reporter` | 0.0.5 |
 | `@prove-identity/mobile-auth` | 3.3.2 |
 | `provinces` | latest |
@@ -4103,6 +4190,7 @@
 | `public-google-sheets-parser` | 1.5.4 |
 | `public-ip` | 8.0.0 |
 | `public-test-package-new` | 0.0.3-1740702807 |
+| `@public-ui/components` | 4.5.0 |
 | `@public-ui/schema` | 2.0.15 |
 | `public-unscoped-test-package` | latest |
 | `publint` | 0.3.21 |
@@ -4171,8 +4259,10 @@
 | `pullstream` | latest |
 | `pulltorefreshjs` | 0.1.22 |
 | `pulsar` | 0.2.0 |
+| `@pulsecron/pulse` | 1.6.8 |
 | `pulseflow` | 1.5.22 |
 | `@pulumi/aiven` | 6.62.2 |
+| `@pulumi/alicloud` | 3.108.0 |
 | `@pulumi/auth0` | 3.48.0 |
 | `@pulumi/aws` | 7.39.0 |
 | `@pulumi/aws-compliance-policies` | 0.0.23 |
@@ -4266,6 +4356,7 @@
 | `puppeteer-page-proxy` | 1.3.0 |
 | `puppeteer-screen-recorder` | 3.0.6 |
 | `puppeteer-to-istanbul` | 1.4.0 |
+| `@puppeteer/replay` | 4.0.2 |
 | `purdy` | 3.6.0 |
 | `pure-color` | 1.3.0 |
 | `pure-conditions` | 1.2.3 |
@@ -4338,6 +4429,7 @@
 | `pusher-js-auth` | 4.0.1 |
 | `pusher-js-mock` | 0.3.9 |
 | `@pusher/push-notifications-server` | 1.2.7 |
+| `@pusher/push-notifications-web` | 1.1.0 |
 | `@pusher/pusher-websocket-react-native` | 1.3.5 |
 | `pushfeedback-react` | 0.1.76 |
 | `pushover-notifications` | 1.2.3 |
@@ -4580,6 +4672,7 @@
 | `@pyramation/postgraphile-plugin-fulltext-filter` | 2.0.0 |
 | `pyre-to-regexp` | 0.0.6 |
 | `pyright` | 1.1.411 |
+| `@pyroscope/flamegraph` | 0.35.6 |
 | `@pyroscope/models` | 0.4.7 |
 | `@pythnetwork/client` | 2.22.1 |
 | `@pythnetwork/hermes-client` | 3.1.0 |
@@ -4587,6 +4680,7 @@
 | `@pythnetwork/price-service-sdk` | 1.9.0 |
 | `@pythnetwork/pyth-evm-js` | 2.0.0 |
 | `@pythnetwork/pyth-sdk-solidity` | 4.3.1 |
+| `@pythnetwork/pyth-sui-js` | 4.0.0 |
 | `@pythnetwork/pyth-ton-js` | 0.4.0 |
 | `@pythnetwork/solana-utils` | 0.6.0 |
 | `@python-italia/pycon-styleguide` | 0.1.210 |

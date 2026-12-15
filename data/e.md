@@ -1,4 +1,4 @@
-# 字母 E 开头的兼容包（3926 个）
+# 字母 E 开头的兼容包（3988 个）
 
 > [← 返回首页](../README.md)
 
@@ -81,6 +81,8 @@
 | `easytimer.js` | 4.6.0 |
 | `@eatsjobs/media-mock` | 2.3.1 |
 | `eazy-logger` | 4.1.0 |
+| `ebanx` | 1.5.0 |
+| `ebay-api` | 10.0.3 |
 | `ebay-oauth-nodejs-client` | 1.2.2 |
 | `@ebay/ebayui-core` | 16.11.0 |
 | `@ebay/nice-modal-react` | 1.2.13 |
@@ -163,6 +165,7 @@
 | `ed2curve` | 0.3.0 |
 | `@eddeee888/gcg-server-config` | 0.5.0 |
 | `@eddeee888/gcg-typescript-resolver-files` | latest |
+| `edge-cs` | 1.2.1 |
 | `edge-csrf` | 2.0.0-rc7 |
 | `@edge-csrf/core` | 2.5.3-cloudflare-rc1 |
 | `@edge-csrf/nextjs` | latest |
@@ -211,6 +214,7 @@
 | `@edgio/react` | 7.13.13 |
 | `@edgio/react-cra` | 7.13.13 |
 | `@edgio/redwood` | 7.5.0 |
+| `@edgio/sanity-studio` | 7.5.0 |
 | `@edgio/sapper` | 7.5.0 |
 | `@edgio/shopify-hydrogen` | 7.5.0 |
 | `@edgio/spartacus` | 7.5.0 |
@@ -235,6 +239,7 @@
 | `editorjs-latex` | 1.0.5 |
 | `editorjs-parser` | 3.2.2 |
 | `editorjs-undo` | latest |
+| `@editorjs/attaches` | 1.3.2 |
 | `@editorjs/caret` | latest |
 | `@editorjs/checklist` | latest |
 | `@editorjs/code` | latest |
@@ -251,6 +256,7 @@
 | `@editorjs/raw` | 2.5.1 |
 | `@editorjs/underline` | 1.2.1 |
 | `@editorjs/warning` | 1.4.1 |
+| `@edlink/typescript` | 2.0.5 |
 | `edmonds-blossom-fixed` | 1.0.1 |
 | `edn-data` | latest |
 | `@edsdk/n1ed-react` | latest |
@@ -305,6 +311,7 @@
 | `@effect-ts/system` | latest |
 | `@effect/ai` | latest |
 | `@effect/ai-anthropic` | 4.1.7 |
+| `@effect/ai-openai` | 4.1.2 |
 | `@effect/build-utils` | 0.8.9 |
 | `@effect/cli` | latest |
 | `@effect/cluster` | 0.60.0 |
@@ -431,10 +438,12 @@
 | `@egjs/component` | 3.0.5 |
 | `@egjs/flicking` | latest |
 | `@egjs/flicking-plugins` | 4.8.1 |
+| `@egjs/grid` | 1.18.0 |
 | `@egjs/imready` | latest |
 | `@egjs/list-differ` | 1.0.1 |
 | `@egjs/react-flicking` | 4.16.3 |
 | `@egjs/react-infinitegrid` | 4.13.1 |
+| `@egjs/view360` | 3.6.4 |
 | `@egjs/vue-flicking` | 4.15.0 |
 | `@egjs/vue3-flicking` | 4.17.0 |
 | `egm96-universal` | 1.1.1 |
@@ -532,6 +541,7 @@
 | `@electric-sql/pglite-tools` | latest |
 | `@electric-sql/react` | 1.0.57 |
 | `electrodb` | latest |
+| `electron-app-universal-protocol-client` | 2.1.1 |
 | `electron-apps` | 1.9312.0 |
 | `electron-builder` | 26.15.3 |
 | `electron-builder-http` | 19.27.5 |
@@ -552,6 +562,7 @@
 | `@electron-forge/maker-zip` | 7.11.2 |
 | `@electron-forge/plugin-auto-unpack-natives` | latest |
 | `@electron-forge/plugin-base` | 7.11.2 |
+| `@electron-forge/plugin-electronegativity` | 7.10.2 |
 | `@electron-forge/plugin-fuses` | 7.11.2 |
 | `@electron-forge/plugin-vite` | 7.11.2 |
 | `@electron-forge/plugin-webpack` | latest |
@@ -680,6 +691,7 @@
 | `@elliemae/ds-card-navigation` | 3.70.2 |
 | `@elliemae/ds-chat-message-delimeter` | 3.70.3 |
 | `@elliemae/ds-circular-progress-indicator` | 3.70.3 |
+| `@elliemae/ds-classnames` | 3.70.2 |
 | `@elliemae/ds-codeeditor` | 3.70.2 |
 | `@elliemae/ds-codemods` | 3.70.3 |
 | `@elliemae/ds-comments` | 3.70.2 |
@@ -687,8 +699,10 @@
 | `@elliemae/ds-data-table` | 3.70.2 |
 | `@elliemae/ds-date-range-picker` | 3.57.15 |
 | `@elliemae/ds-date-range-selector` | 3.57.15 |
+| `@elliemae/ds-date-time-recurrence-picker` | 3.57.15 |
 | `@elliemae/ds-drag-and-drop` | 3.70.3 |
 | `@elliemae/ds-dropdownmenu` | 3.57.15 |
+| `@elliemae/ds-examples` | 1.37.1 |
 | `@elliemae/ds-filterbar` | 3.57.15 |
 | `@elliemae/ds-floating-context` | 3.70.3 |
 | `@elliemae/ds-form` | 3.57.15 |
@@ -710,6 +724,7 @@
 | `@elliemae/ds-knobs` | 1.37.1 |
 | `@elliemae/ds-label-value` | 3.57.15 |
 | `@elliemae/ds-left-navigation` | 3.70.3 |
+| `@elliemae/ds-legacy-backdrop` | latest |
 | `@elliemae/ds-legacy-button` | 1.2.0 |
 | `@elliemae/ds-legacy-button-v1` | 1.2.0 |
 | `@elliemae/ds-legacy-button-v2` | 1.2.0 |
@@ -720,6 +735,7 @@
 | `@elliemae/ds-legacy-hidden` | 1.2.0 |
 | `@elliemae/ds-legacy-icon` | 1.2.0 |
 | `@elliemae/ds-legacy-icons` | 1.2.0 |
+| `@elliemae/ds-legacy-overlay` | 1.2.0 |
 | `@elliemae/ds-legacy-popover` | 1.1.0 |
 | `@elliemae/ds-legacy-popper` | 1.2.0 |
 | `@elliemae/ds-legacy-portal` | 1.0.16 |
@@ -733,6 +749,7 @@
 | `@elliemae/ds-list-section-header` | 3.57.15 |
 | `@elliemae/ds-loading-indicator` | 3.70.3 |
 | `@elliemae/ds-mobile` | 3.70.2 |
+| `@elliemae/ds-modal` | latest |
 | `@elliemae/ds-modal-slide` | 3.70.2 |
 | `@elliemae/ds-notification-badge` | 3.70.2 |
 | `@elliemae/ds-page-layout` | 3.70.2 |
@@ -746,6 +763,7 @@
 | `@elliemae/ds-search-field` | 3.57.15 |
 | `@elliemae/ds-separator` | 3.70.2 |
 | `@elliemae/ds-shared` | 3.61.8 |
+| `@elliemae/ds-shuttle` | 3.57.15 |
 | `@elliemae/ds-side-panel` | 3.70.2 |
 | `@elliemae/ds-skeleton` | 3.70.4 |
 | `@elliemae/ds-spinner` | 3.57.15 |
@@ -766,6 +784,7 @@
 | `@elliemae/ds-utilities` | 3.70.2 |
 | `@elliemae/ds-wizard` | 3.70.2 |
 | `@elliemae/pui-theme` | 2.13.0 |
+| `@elliemae/react-popper` | 1.0.2 |
 | `ellipsize` | 0.7.0 |
 | `elliptic` | 6.6.1 |
 | `elm-debug-transformer` | 1.2.1 |
@@ -854,6 +873,7 @@
 | `ember-angle-bracket-invocation-polyfill` | 3.0.2 |
 | `ember-animated` | 2.3.0 |
 | `ember-api-actions` | 0.2.9 |
+| `ember-app-scheduler` | 7.0.1 |
 | `ember-apply` | 2.18.1 |
 | `ember-arg-types` | 1.1.0 |
 | `ember-array-contains-helper` | 3.0.0 |
@@ -980,8 +1000,10 @@
 | `ember-cli-yuidoc` | 0.9.1 |
 | `ember-click-outside` | 6.1.1 |
 | `ember-code-snippet` | 3.0.0 |
+| `ember-collapsible-panel` | 7.0.0 |
 | `ember-compatibility-helpers` | 1.2.7 |
 | `ember-component-css` | 0.8.1 |
+| `ember-component-inbound-actions` | 1.3.1 |
 | `ember-concurrency` | 5.2.0 |
 | `ember-concurrency-async` | 1.0.0 |
 | `ember-concurrency-decorators` | 2.0.3 |
@@ -996,6 +1018,7 @@
 | `ember-curry-component` | 0.5.0 |
 | `ember-d3` | 0.5.1 |
 | `ember-data` | 5.8.2 |
+| `ember-data-copyable` | 1.3.1 |
 | `ember-data-model-fragments` | 8.0.2 |
 | `ember-data-relationship-tracker` | 1.0.1 |
 | `@ember-data-types/adapter` | 5.9.1 |
@@ -1022,6 +1045,7 @@
 | `@ember-data/rfc395-data` | 0.0.4 |
 | `@ember-data/store` | latest |
 | `@ember-data/tracking` | latest |
+| `ember-date-fns` | 0.5.0 |
 | `ember-debug-handlers-polyfill` | 1.1.1 |
 | `ember-decorators` | 7.0.0 |
 | `ember-decorators-polyfill` | 1.1.5 |
@@ -1033,6 +1057,7 @@
 | `ember-disable-proxy-controllers` | 1.0.2 |
 | `ember-drag-drop` | 1.0.1 |
 | `ember-element-helper` | 0.8.8 |
+| `ember-element-resize-detector` | 0.4.0 |
 | `ember-engines` | 0.13.1 |
 | `ember-engines-router-service` | 0.7.0 |
 | `ember-event-helpers` | 0.1.1 |
@@ -1042,12 +1067,15 @@
 | `ember-faker` | 2.0.1 |
 | `ember-feature-flags` | 8.0.0 |
 | `ember-fetch` | 8.1.2 |
+| `ember-flatpickr` | 9.0.2 |
 | `ember-focus-trap` | latest |
 | `ember-font-awesome` | 4.0.0-rc.4 |
 | `ember-functions-as-helper-polyfill` | latest |
 | `ember-get-config` | 2.1.1 |
 | `ember-getowner-polyfill` | latest |
+| `ember-hash-helper-polyfill` | 0.2.1 |
 | `ember-hbs-minifier` | 1.3.0 |
+| `ember-highcharts` | 7.0.0 |
 | `ember-href-to` | 5.1.1 |
 | `ember-i18n` | 5.3.1 |
 | `ember-ignore-children-helper` | 1.0.1 |
@@ -1057,6 +1085,7 @@
 | `ember-inject-scripts` | 0.0.7 |
 | `ember-inline-svg` | 1.0.1 |
 | `@ember-intl/broccoli-cldr-data` | 3.1.1 |
+| `@ember-intl/cp-validations` | 7.0.2 |
 | `@ember-intl/formatjs-extract-cldr-data` | 6.1.0 |
 | `@ember-intl/intl-messageformat` | 2.5.0 |
 | `@ember-intl/intl-messageformat-parser` | 1.5.0 |
@@ -1095,12 +1124,14 @@
 | `ember-power-calendar-luxon` | 2.0.0 |
 | `ember-power-calendar-moment` | 1.0.2 |
 | `ember-power-select` | 9.0.1 |
+| `ember-prism` | 1.0.0 |
 | `ember-promise-helpers` | 2.0.0 |
 | `ember-prop-types` | 9.0.2 |
 | `ember-provide-consume-context` | 0.10.0 |
 | `ember-qunit` | 9.1.0 |
 | `ember-qunit-assert-helpers` | 0.2.2 |
 | `ember-qunit-nice-errors` | 3.0.0 |
+| `ember-qunit-source-map` | 1.2.0 |
 | `ember-radio-button` | 2.0.1 |
 | `ember-raf-scheduler` | 0.5.2 |
 | `ember-ref-bucket` | 5.0.8 |
@@ -1144,6 +1175,7 @@
 | `ember-tether` | 3.1.1 |
 | `ember-text-measurer` | 0.6.0 |
 | `ember-this-fallback` | 0.4.0 |
+| `ember-toggle` | 9.0.3 |
 | `@ember-tooling/blueprint-blueprint` | latest |
 | `@ember-tooling/classic-build-addon-blueprint` | latest |
 | `@ember-tooling/classic-build-app-blueprint` | 7.1.0 |
@@ -1316,6 +1348,7 @@
 | `@emotion/utils` | latest |
 | `@emotion/weak-memoize` | latest |
 | `empathic` | latest |
+| `@empathyco/x-components` | 10.3.0 |
 | `@empathyco/x-deep-merge` | 2.0.3-alpha.14 |
 | `@empathyco/x-storage-service` | 2.0.3-alpha.11 |
 | `emphasize` | 7.0.0 |
@@ -1332,6 +1365,7 @@
 | `empty-npm-package` | 1.0.0 |
 | `empty-string-loader` | 0.1.1 |
 | `emscripten-wasm-loader` | 3.0.3 |
+| `emulate-tab` | 1.2.1 |
 | `@emurgo/cardano-message-signing-browser` | 1.1.0 |
 | `@emurgo/cardano-message-signing-nodejs` | 1.1.0 |
 | `@emurgo/cardano-serialization-lib-browser` | 15.0.3 |
@@ -1344,6 +1378,7 @@
 | `en-stemmer` | 1.0.3 |
 | `enable` | latest |
 | `enabled` | latest |
+| `@enact/analytics` | 1.0.1 |
 | `@enact/core` | latest |
 | `@enact/dev-utils` | 7.0.6 |
 | `@enact/i18n` | 5.5.2 |
@@ -1612,7 +1647,9 @@
 | `eosjs-ecc` | 4.0.7 |
 | `eosjs-keygen` | 1.3.2 |
 | `ep_adminpads2` | 2.1.110 |
+| `ep_adminpads3` | 3.0.22 |
 | `ep_align` | 11.0.54 |
+| `ep_allmende` | 0.0.5 |
 | `ep_author_hover` | 11.0.45 |
 | `ep_author_neat2` | 2.0.56 |
 | `ep_cursortrace` | 3.1.82 |
@@ -1637,6 +1674,7 @@
 | `@ephox/jax` | 9.0.0 |
 | `@ephox/katamari` | 11.0.0 |
 | `@ephox/polaris` | 8.0.0 |
+| `@ephox/sand` | 8.0.0 |
 | `@ephox/snooker` | 13.0.0 |
 | `@ephox/swag` | 4.6.0 |
 | `@ephox/wrap-promise-polyfill` | 2.2.1 |
@@ -1798,6 +1836,7 @@
 | `es6-promise-plugin` | latest |
 | `es6-promise-polyfill` | latest |
 | `es6-promise-pool` | 2.5.0 |
+| `es6-promise-promise` | 1.0.0 |
 | `es6-promisify` | latest |
 | `es6-set` | latest |
 | `es6-shim` | latest |
@@ -1849,6 +1888,7 @@
 | `esbuild-plugin-ifdef` | 1.0.1 |
 | `esbuild-plugin-import-glob` | latest |
 | `esbuild-plugin-import-pattern` | 0.1.0 |
+| `esbuild-plugin-inline-image` | 0.0.9 |
 | `esbuild-plugin-inline-import` | 1.1.0 |
 | `esbuild-plugin-inline-worker` | 0.1.1 |
 | `esbuild-plugin-less` | latest |
@@ -1856,6 +1896,7 @@
 | `esbuild-plugin-lodash` | 1.2.0 |
 | `esbuild-plugin-manifest` | 1.0.5 |
 | `esbuild-plugin-noexternal` | 0.1.6 |
+| `esbuild-plugin-path-alias` | 1.0.7 |
 | `esbuild-plugin-pino` | 2.3.3 |
 | `esbuild-plugin-polyfill-node` | latest |
 | `esbuild-plugin-raw` | 0.4.2 |
@@ -1892,6 +1933,7 @@
 | `esbuild-ts-paths` | 1.1.3 |
 | `esbuild-vanilla-image-loader` | 0.1.3 |
 | `esbuild-visualizer` | 0.7.0 |
+| `esbuild-vue` | 1.2.2 |
 | `esbuild-wasm` | 0.28.1 |
 | `esc-exit` | 3.0.1 |
 | `esc-pos-encoder` | 3.0.0 |
@@ -2115,6 +2157,7 @@
 | `eslint-config-serverless-stack` | 0.69.7 |
 | `eslint-config-shakacode` | 19.0.0 |
 | `eslint-config-sheriff` | 31.4.0 |
+| `eslint-config-signavio` | 3.2.0 |
 | `eslint-config-signavio-test` | 2.0.0 |
 | `eslint-config-simplesense` | 6.0.46 |
 | `eslint-config-skyux` | 15.7.1 |
@@ -2126,6 +2169,7 @@
 | `eslint-config-standard-jsx` | 11.0.0 |
 | `eslint-config-standard-react` | 13.0.0 |
 | `eslint-config-standard-with-typescript` | 43.0.1 |
+| `eslint-config-strict` | 14.0.1 |
 | `eslint-config-strongloop` | latest |
 | `eslint-config-stylelint` | 27.0.0 |
 | `eslint-config-tamia` | 9.9.2 |
@@ -2159,6 +2203,7 @@
 | `eslint-config-vue` | 2.0.2 |
 | `eslint-config-vuetify` | 4.7.2 |
 | `eslint-config-wantedly-typescript` | 4.1.0 |
+| `eslint-config-webpack` | 4.14.0 |
 | `eslint-config-wesbos` | latest |
 | `eslint-config-wikimedia` | 0.32.4 |
 | `eslint-config-xo` | 0.57.0 |
@@ -2502,6 +2547,7 @@
 | `eslint-plugin-naming-convention` | 0.1.3 |
 | `eslint-plugin-nestjs` | 1.2.3 |
 | `eslint-plugin-neverthrow` | latest |
+| `eslint-plugin-new-with-error` | 6.0.0 |
 | `eslint-plugin-newline-destructuring` | 1.2.2 |
 | `eslint-plugin-next-intl` | 1.3.1 |
 | `eslint-plugin-next-on-pages` | 1.13.16 |
@@ -2540,6 +2586,7 @@
 | `eslint-plugin-no-skip-tests` | 1.1.0 |
 | `eslint-plugin-no-smart-quotes` | 2.0.1 |
 | `eslint-plugin-no-snapshot-testing` | latest |
+| `eslint-plugin-no-storage` | 1.0.2 |
 | `eslint-plugin-no-template-curly-in-string-fix` | 1.0.4 |
 | `eslint-plugin-no-type-assertion` | latest |
 | `eslint-plugin-no-typeof-window-undefined` | 0.0.2 |
@@ -2618,6 +2665,7 @@
 | `eslint-plugin-react-hooks-extra` | 2.13.0 |
 | `eslint-plugin-react-hooks-ssr` | 0.1.5 |
 | `eslint-plugin-react-hooks-static-deps` | 1.0.7 |
+| `eslint-plugin-react-i18n` | 1.0.3 |
 | `eslint-plugin-react-intl` | 1.1.2 |
 | `eslint-plugin-react-jss` | 0.0.1 |
 | `eslint-plugin-react-memo` | 0.0.3 |
@@ -2723,6 +2771,7 @@
 | `eslint-plugin-ternaries` | 1.1.0 |
 | `eslint-plugin-test-selectors` | 2.2.1 |
 | `eslint-plugin-testcafe` | 0.2.1 |
+| `eslint-plugin-testcafe-community` | 2.0.0 |
 | `eslint-plugin-testcafe-extended` | 0.2.0 |
 | `eslint-plugin-testing-library` | latest |
 | `eslint-plugin-todo-comment` | 1.4.1 |
@@ -2762,6 +2811,7 @@
 | `eslint-plugin-valtio` | 0.8.0 |
 | `eslint-plugin-vitest` | 0.5.4 |
 | `eslint-plugin-vitest-globals` | 1.6.1 |
+| `eslint-plugin-vtex` | 2.3.0 |
 | `eslint-plugin-vue` | latest |
 | `eslint-plugin-vue-a11y` | 0.0.31 |
 | `eslint-plugin-vue-composable` | 1.0.0 |
@@ -2916,6 +2966,7 @@
 | `espower-loader` | 1.2.2 |
 | `espower-location-detector` | latest |
 | `espower-source` | 2.3.0 |
+| `espower-typescript` | 10.0.1 |
 | `espree` | latest |
 | `esprima` | latest |
 | `esprima-extract-comments` | 1.1.0 |
@@ -3140,6 +3191,7 @@
 | `ethjs-util` | 0.1.6 |
 | `ethr-did` | 3.0.38 |
 | `ethr-did-registry` | 2.0.0 |
+| `ethr-did-resolver` | 14.1.4 |
 | `etl` | 0.8.0 |
 | `etsy-ts` | 8.0.1 |
 | `@eturino/claims` | 0.4.7 |
@@ -3152,6 +3204,7 @@
 | `@eui/styles-base` | 17.3.5 |
 | `@eui/tools` | 6.21.135 |
 | `@eulerstream/euler-api-sdk` | 0.3.1 |
+| `@eusoumarlon/wa-version` | 1.4.3208 |
 | `ev-emitter` | latest |
 | `ev-store` | 7.0.0 |
 | `@eva-design/dss` | 2.2.0 |
@@ -3194,6 +3247,7 @@
 | `event-source-polyfill` | latest |
 | `event-storm` | 5.1.9 |
 | `event-stream` | 4.0.1 |
+| `event-target` | 1.2.3 |
 | `event-target-polyfill` | latest |
 | `event-target-shim` | latest |
 | `event-to-promise` | 0.8.0 |
@@ -3221,6 +3275,7 @@
 | `events-to-async` | 2.0.2 |
 | `events-universal` | latest |
 | `events.on` | 1.0.1 |
+| `events.once` | 2.0.2 |
 | `eventsource` | latest |
 | `eventsource-client` | latest |
 | `eventsource-encoder` | 1.0.2 |
@@ -3239,6 +3294,7 @@
 | `everpolate` | 0.0.3 |
 | `@everstake/wallet-sdk-solana` | 2.1.6 |
 | `@evervault/card-validator` | 1.8.0 |
+| `@evervault/react` | latest |
 | `@evervault/sdk` | 6.4.0 |
 | `@evervault/wasm-attestation-bindings` | 0.3.1 |
 | `@everymatrix/casino-footer-thumbnail` | 1.99.94 |
@@ -3276,6 +3332,7 @@
 | `ewma` | 2.0.1 |
 | `@ewoudenberg/difflib` | latest |
 | `ews-javascript-api` | 0.15.3 |
+| `@ewsjs/xhr` | 3.1.3 |
 | `@exa-ai/cache-manager` | 5.5.1-clone |
 | `exa-js` | 2.16.0 |
 | `@exa-labs/prom-client` | 15.1.3 |
@@ -3305,6 +3362,7 @@
 | `exception-formatter` | 2.1.2 |
 | `exchange-rates-api` | 1.1.0 |
 | `exclude-arr` | 1.0.13 |
+| `exec` | 0.2.1 |
 | `exec-async` | latest |
 | `exec-bin` | 1.0.0 |
 | `exec-buffer` | 3.2.0 |
@@ -3527,6 +3585,7 @@
 | `expo-file-system-interface` | 3.0.0 |
 | `expo-font-interface` | 3.0.0 |
 | `expo-glass-effect` | 57.0.1 |
+| `@expo-google-fonts/antonio` | 0.4.2 |
 | `@expo-google-fonts/dev` | 0.4.95 |
 | `@expo-google-fonts/inter` | 0.4.2 |
 | `@expo-google-fonts/lato` | 0.4.1 |
@@ -3534,6 +3593,7 @@
 | `@expo-google-fonts/material-symbols` | 0.4.52 |
 | `@expo-google-fonts/merriweather` | 0.4.2 |
 | `@expo-google-fonts/montserrat` | 0.4.2 |
+| `@expo-google-fonts/noto-sans` | 0.4.2 |
 | `@expo-google-fonts/open-sans` | 0.4.2 |
 | `@expo-google-fonts/open-sans-condensed` | 0.2.2 |
 | `@expo-google-fonts/playfair-display` | 0.4.2 |
@@ -3766,6 +3826,7 @@
 | `express-ruid` | 1.1.5 |
 | `express-sanitizer` | 1.0.6 |
 | `express-security-txt` | 4.1.3 |
+| `express-security.txt` | latest |
 | `express-serve-static-core` | latest |
 | `express-session` | 1.19.0 |
 | `express-sessions` | 1.0.6 |
@@ -3925,6 +3986,7 @@
 | `extricate-loader` | 3.0.0 |
 | `extrude-polyline` | latest |
 | `extsprintf` | latest |
+| `eyedropper-polyfill` | 1.1.5 |
 | `eyes` | latest |
 | `@eyhn/msgpack-stream` | 2.8.4 |
 | `eyo-kernel` | 4.1.3 |

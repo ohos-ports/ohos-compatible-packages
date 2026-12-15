@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（2573 个）
+# 字母 D 开头的兼容包（2623 个）
 
 > [← 返回首页](../README.md)
 
@@ -15,9 +15,11 @@
 | `@d-fischer/shared-utils` | 3.6.4 |
 | `@d-fischer/typed-event-emitter` | 3.3.3 |
 | `d2-ui` | 29.0.35 |
+| `d2l-fetch` | 2.7.2 |
 | `d2l-hypermedia-constants` | 6.164.0 |
 | `d2l-license-checker` | 9.0.1 |
 | `d2l-polymer-siren-behaviors` | 2.1.0 |
+| `d2l-telemetry-browser-client` | 1.4.0 |
 | `@d2t/vitest-ctrf-json-reporter` | 1.3.0 |
 | `d3` | 7.9.0 |
 | `d3-3d` | 2.5.0 |
@@ -50,6 +52,7 @@
 | `d3-force-boundary` | 0.0.3 |
 | `d3-force-cluster` | 0.1.2 |
 | `d3-format` | latest |
+| `d3-funnel` | 2.3.0 |
 | `d3-geo` | latest |
 | `d3-geo-projection` | 4.0.0 |
 | `d3-geo-voronoi` | latest |
@@ -94,12 +97,14 @@
 | `d3-voronoi-treemap` | 1.1.2 |
 | `d3-weighted-voronoi` | 1.1.3 |
 | `d3-zoom` | latest |
+| `d3-zoomable` | 1.4.1 |
 | `d3.chart` | 0.3.0 |
 | `d3fc-rebind` | 4.1.1 |
 | `@d3fc/d3fc-annotation` | 3.0.16 |
 | `@d3fc/d3fc-brush` | 3.0.3 |
 | `@d3fc/d3fc-data-join` | 6.0.3 |
 | `@d3fc/d3fc-discontinuous-scale` | 4.1.1 |
+| `@d3fc/d3fc-element` | 6.2.0 |
 | `@d3fc/d3fc-extent` | 4.0.2 |
 | `@d3fc/d3fc-group` | 3.0.1 |
 | `@d3fc/d3fc-label-layout` | 7.0.4 |
@@ -176,6 +181,7 @@
 | `dank-map` | 0.1.0 |
 | `@danmarshall/deckgl-typings` | latest |
 | `@danmarshall/jscad-typings` | 1.0.0 |
+| `danmu.js` | 1.2.1 |
 | `@dao-xyz/borsh` | 6.0.1 |
 | `dapjs` | 2.3.0 |
 | `@dapplets/unicode-escape-webpack-plugin` | 0.1.1 |
@@ -258,6 +264,7 @@
 | `@databases/escape-identifier` | 1.0.3 |
 | `@databases/lock` | 2.1.0 |
 | `@databases/migrations-base` | 3.0.1 |
+| `@databases/mysql` | 7.1.0 |
 | `@databases/mysql-config` | 4.0.0 |
 | `@databases/mysql-schema-print-types` | 1.1.1 |
 | `@databases/pg-bulk` | 2.0.0 |
@@ -381,11 +388,14 @@
 | `datatables.net-fixedcolumns-dt` | 5.0.5 |
 | `datatables.net-fixedcolumns-zf` | 6.1.2 |
 | `datatables.net-fixedheader` | 4.0.6 |
+| `datatables.net-fixedheader-bs` | 5.1.2 |
 | `datatables.net-fixedheader-bs4` | latest |
 | `datatables.net-fixedheader-bs5` | 4.0.6 |
 | `datatables.net-fixedheader-dt` | latest |
+| `datatables.net-jqui` | latest |
 | `datatables.net-keytable` | latest |
 | `datatables.net-keytable-bs4` | latest |
+| `datatables.net-keytable-dt` | 3.1.1 |
 | `datatables.net-plugins` | 2.3.6 |
 | `datatables.net-responsive-bs` | 3.0.8 |
 | `datatables.net-responsive-bs4` | latest |
@@ -441,6 +451,7 @@
 | `date-fp` | 5.0.3 |
 | `date-holidays` | 3.33.0 |
 | `date-holidays-parser` | 3.4.7 |
+| `date-input-polyfill` | 2.14.0 |
 | `@date-io/core` | latest |
 | `@date-io/date-fns` | 3.2.1 |
 | `@date-io/date-fns-jalali` | 3.2.0 |
@@ -465,6 +476,7 @@
 | `dateformat` | latest |
 | `datejs` | latest |
 | `datemath-parser` | 1.0.6 |
+| `datepair.js` | 0.4.17 |
 | `@datepicker-react/hooks` | 2.8.4 |
 | `@datepicker-react/styled` | 2.8.4 |
 | `daterangepicker` | 3.1.0 |
@@ -475,6 +487,7 @@
 | `datocms-contentful-to-structured-text` | 6.0.0 |
 | `datocms-html-to-structured-text` | 6.0.0 |
 | `datocms-listen` | latest |
+| `datocms-plugin-sdk` | 2.5.0 |
 | `datocms-react-ui` | 2.5.1 |
 | `datocms-structured-text-generic-html-renderer` | latest |
 | `datocms-structured-text-to-html-string` | 6.0.0 |
@@ -592,13 +605,17 @@
 | `@dcloudio/uni-i18n` | 2.0.2-5010520260709001 |
 | `@dcloudio/uni-migration` | 2.0.2-5030820261130001 |
 | `@dcloudio/uni-mp-alipay` | 2.0.2-5020420260813001 |
+| `@dcloudio/uni-mp-baidu` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-mp-compiler` | 3.0.0-5020620260917001 |
 | `@dcloudio/uni-mp-harmony` | 2.0.2-5030920261208001 |
 | `@dcloudio/uni-mp-qq` | 2.0.2-5030320261023001 |
+| `@dcloudio/uni-mp-toutiao` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-mp-vite` | 3.0.0-5030420261029002 |
+| `@dcloudio/uni-mp-vue` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-mp-weixin` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-nvue-styler` | 3.0.0-alpha-4060120250422001 |
 | `@dcloudio/uni-quickapp-native` | 2.0.2-5030320261023001 |
+| `@dcloudio/uni-quickapp-webview` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-shared` | 3.0.0-alpha-3000020210521001 |
 | `@dcloudio/uni-stacktracey` | 2.0.2-5020620260917001 |
 | `@dcloudio/uni-stat` | 2.0.2-5010520260709001 |
@@ -669,6 +686,7 @@
 | `decap-cms-lib-auth` | 3.2.1 |
 | `decap-cms-lib-util` | 3.7.1 |
 | `decap-cms-lib-widgets` | 3.4.0 |
+| `decap-cms-ui-auth` | 3.3.4 |
 | `decap-cms-ui-default` | 3.8.0 |
 | `decap-cms-widget-boolean` | 3.2.0 |
 | `decap-cms-widget-code` | 3.6.0 |
@@ -688,6 +706,7 @@
 | `decay` | 1.0.12 |
 | `decentraland-dapps` | 29.9.3 |
 | `decentraland-ecs` | 6.12.4 |
+| `decentraland-kernel` | 6.6.5 |
 | `decentraland-renderer` | 1.0.75030 |
 | `decimal` | 0.0.2 |
 | `decimal-format` | 4.1.1 |
@@ -768,6 +787,7 @@
 | `deep-assign` | 3.0.0 |
 | `deep-bind` | latest |
 | `deep-chat` | 2.4.2 |
+| `deep-chat-react` | 2.5.1 |
 | `deep-cleaner` | 2.0.0-alpha.3 |
 | `deep-clone` | 4.0.0 |
 | `deep-clone-merge` | 1.5.5 |
@@ -906,6 +926,7 @@
 | `delegate` | latest |
 | `delegate-events` | 1.1.1 |
 | `delegate-it` | latest |
+| `delegated-events` | 1.1.2 |
 | `delegates` | latest |
 | `@delement/ui` | 0.9.9-156 |
 | `delete` | 1.1.0 |
@@ -941,12 +962,14 @@
 | `deobfuscator` | 2.4.6 |
 | `dep-graph` | latest |
 | `deparam` | 1.0.5 |
+| `@department-of-veterans-affairs/component-library` | 56.25.1 |
 | `@department-of-veterans-affairs/eslint-plugin` | 1.20.0 |
 | `@department-of-veterans-affairs/formation` | 12.0.0 |
 | `@department-of-veterans-affairs/generator-vets-website` | 4.0.2 |
 | `@department-of-veterans-affairs/react-jsonschema-form` | 1.2.8 |
 | `@department-of-veterans-affairs/va-forms-system-core` | 1.6.2 |
 | `@department-of-veterans-affairs/vagov-platform` | 0.0.1 |
+| `@department-of-veterans-affairs/web-components` | 24.20.0 |
 | `@depay/solana-web3.js` | 1.98.3 |
 | `@depay/web3-blockchains` | 9.8.13 |
 | `@depay/web3-client` | 11.1.10 |
@@ -993,6 +1016,8 @@
 | `dereference-json-schema` | 0.2.2 |
 | `derequire` | latest |
 | `@derhuerst/http-basic` | 8.2.4 |
+| `@deriv-com/auth-client` | 1.5.8 |
+| `@deriv-com/quill-tokens` | 2.0.31 |
 | `@deriv-com/quill-ui` | 1.24.15 |
 | `@deriv-com/translations` | 1.4.6 |
 | `@deriv-com/ui` | 1.37.2 |
@@ -1603,6 +1628,8 @@
 | `dirty` | 1.1.3 |
 | `dirty-chai` | latest |
 | `dirty-json` | latest |
+| `disable-devtool` | 0.3.9 |
+| `disable-scroll` | 0.6.0 |
 | `disc` | 1.3.3 |
 | `discbot-easy` | 5.5.5 |
 | `discontinuous-range` | latest |
@@ -1622,16 +1649,19 @@
 | `discord-webhook-node` | 1.1.8 |
 | `discord.js` | 14.27.0 |
 | `discord.js-selfbot-v13` | 3.7.1 |
+| `@discord/embedded-app-sdk` | 2.5.0 |
 | `@discord/intl` | 0.33.3 |
 | `@discord/intl-ast` | 0.33.3 |
 | `@discord/markdown-react` | 0.12.0 |
 | `@discord/markdown-types` | 0.12.0 |
 | `@discord/markdown-wasm` | 0.2.1 |
+| `@discord/swc-intl-message-transformer` | 0.33.1 |
 | `@discordapp/twemoji` | 16.0.1 |
 | `@discordeno/bot` | 21.0.0 |
 | `@discordeno/types` | 21.0.0 |
 | `@discordjs/builders` | latest |
 | `@discordjs/collection` | 2.1.1 |
+| `@discordjs/core` | 2.7.0 |
 | `@discordjs/form-data` | 3.0.1 |
 | `@discordjs/formatters` | 0.6.2 |
 | `@discordjs/next` | 0.1.1-dev.1673526225-a580768.0 |
@@ -1689,6 +1719,7 @@
 | `dkim-signer` | 0.2.2 |
 | `dldr` | 0.0.10 |
 | `@dlghq/dialog-components` | 0.311.0 |
+| `@dlghq/dialog-ui` | 0.0.369 |
 | `dlv` | latest |
 | `dlx` | 0.2.1 |
 | `dmd` | 7.1.1 |
@@ -1756,6 +1787,7 @@
 | `@docflow/react-activestorage-provider` | 1.0.1 |
 | `@docfy/core` | 0.11.0 |
 | `docker` | 1.0.0 |
+| `docker-cli-js` | 2.10.0 |
 | `docker-file-parser` | 1.0.7 |
 | `docker-host` | 3.1.0 |
 | `docker-lambda` | 0.15.3 |
@@ -1765,12 +1797,14 @@
 | `docker-progress` | 5.4.19 |
 | `docker-raw-stream` | 1.3.1 |
 | `docker-remote-api` | 5.0.0 |
+| `@docker/extension-api-client-types` | 0.4.2 |
 | `dockerfile-ast` | 0.7.1 |
 | `dockerfile-language-server-nodejs` | 0.15.0 |
 | `dockerfile-language-service` | 0.16.1 |
 | `dockerfile-utils` | 0.16.3 |
 | `dockerfilelint` | 1.8.0 |
 | `dockerlint` | 0.3.9 |
+| `dockermachine-cli-js` | 3.0.5 |
 | `dockerode-utils` | 0.0.7 |
 | `@docknetwork/node-types` | latest |
 | `dockview` | 7.0.2 |
@@ -1786,7 +1820,9 @@
 | `@docsearch/js` | latest |
 | `docsify` | 4.13.1 |
 | `docsify-cli` | 4.4.4 |
+| `docsify-mermaid` | 2.0.1 |
 | `docsify-server-renderer` | 4.13.1 |
+| `docsify-sidebar-collapse` | 1.3.5 |
 | `doctest` | 0.21.0 |
 | `doctoc` | 2.5.0 |
 | `@doctormckay/stats-reporter` | 1.0.5 |
@@ -1882,6 +1918,7 @@
 | `docx` | latest |
 | `docx-merger` | 1.2.2 |
 | `docx-parser` | 0.2.1 |
+| `docx-preview-cjs` | 0.3.7 |
 | `docx-templates` | latest |
 | `docx-wasm` | 0.4.23-rc1 |
 | `docx4js` | 3.3.0 |
@@ -2023,6 +2060,7 @@
 | `dotenv-flow-cli` | 1.1.1 |
 | `dotenv-flow-webpack` | 2.0.0 |
 | `dotenv-json` | latest |
+| `dotenv-load` | 3.0.0 |
 | `dotenv-mono` | 1.5.1 |
 | `dotenv-override-cli` | 4.0.1 |
 | `dotenv-parse-variables` | 2.0.0 |
@@ -2032,6 +2070,7 @@
 | `@dotenv-run/esbuild` | 1.5.3 |
 | `@dotenv-run/webpack` | latest |
 | `dotenv-safe` | 9.1.0 |
+| `dotenv-stringify` | 3.0.1 |
 | `dotenv-tool` | 0.1.1 |
 | `dotenv-vault` | latest |
 | `dotenv-webpack` | 9.0.0 |
@@ -2056,6 +2095,7 @@
 | `double-bits` | latest |
 | `double-double` | 3.0.4 |
 | `double-ended-queue` | latest |
+| `@double-great/stylelint-a11y` | 3.5.4 |
 | `double-metaphone` | 2.0.1 |
 | `doublearray` | 0.0.2 |
 | `douhub-ui-web` | 1.5.198 |
@@ -2109,6 +2149,7 @@
 | `dprop` | 1.0.0 |
 | `dprx-types` | 1.2.1051 |
 | `@dr.pogodin/babel-plugin-react-css-modules` | 8.0.0 |
+| `@dr.pogodin/babel-preset-svgr` | latest |
 | `@dr.pogodin/css-modules-require-hook` | 4.7.3 |
 | `@dr.pogodin/csurf` | 1.18.2 |
 | `@dr.pogodin/js-utils` | 0.2.1 |
@@ -2180,8 +2221,11 @@
 | `draftjs-utils` | 0.10.2 |
 | `draftlog` | 1.0.13 |
 | `drag-drop` | latest |
+| `drag-drop-touch` | 1.3.1 |
 | `drag-event-service` | 2.0.0 |
 | `drag-helper` | 1.3.6 |
+| `drag-on-drop` | 3.6.1 |
+| `drag-tracker` | 1.0.0 |
 | `@dragdroptouch/drag-drop-touch` | 2.0.3 |
 | `draggable-helper` | 6.0.5 |
 | `draggable-resizable-vue3` | 1.0.94-beta |
@@ -2231,6 +2275,7 @@
 | `@drodil/backstage-plugin-search-backend-module-qeta` | 4.1.8 |
 | `@drodil/backstage-plugin-toolbox` | 2.2.1 |
 | `@drodil/backstage-plugin-toolbox-react` | 2.1.1 |
+| `@droidsolutions-oss/amqp-ts` | 3.0.4 |
 | `@droidsolutions-oss/semantic-release-update-file` | 2.0.2 |
 | `droll` | 0.2.1 |
 | `dropbox` | latest |
@@ -2255,6 +2300,7 @@
 | `dryice` | 0.4.11 |
 | `ds` | 2.0.2 |
 | `@dsanders11/vscode-markdown-languageservice` | 0.3.0 |
+| `@dsb-norge/vue-keycloak-js` | 3.0.8 |
 | `dsbridge` | 3.1.4 |
 | `@dscout/particle` | 1.0.0-alpha.59 |
 | `dset` | latest |
@@ -2311,9 +2357,11 @@
 | `dumper.js` | 1.3.1 |
 | `dumpmeta-webpack-plugin` | 0.2.0 |
 | `dunder-proto` | latest |
+| `@duneanalytics/client-sdk` | 0.5.2 |
 | `@duosecurity/duo_api` | 1.6.0 |
 | `dup` | latest |
 | `duplex` | 1.0.0 |
+| `duplex-child-process` | 1.0.1 |
 | `duplex-maker` | latest |
 | `duplexer` | 0.1.2 |
 | `duplexer2` | 0.1.4 |
@@ -2435,9 +2483,11 @@
 | `@dxos/protocols` | 0.10.0 |
 | `@dxos/random` | 0.16.0 |
 | `@dxos/random-access-storage` | 0.10.0 |
+| `@dxos/react-appkit` | 0.3.10 |
 | `@dxos/react-async` | 0.6.10 |
 | `@dxos/react-error-boundary` | 0.14.0 |
 | `@dxos/react-hooks` | 0.14.0 |
+| `@dxos/react-input` | 0.11.1 |
 | `@dxos/react-list` | 0.10.0 |
 | `@dxos/react-ui` | 0.14.0 |
 | `@dxos/react-ui-attention` | 0.17.0 |

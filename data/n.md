@@ -1,4 +1,4 @@
-# 字母 N 开头的兼容包（3304 个）
+# 字母 N 开头的兼容包（3385 个）
 
 > [← 返回首页](../README.md)
 
@@ -57,6 +57,7 @@
 | `n8n-nodes-pdforge` | 2.3.3 |
 | `n8n-nodes-pipefy` | 0.1.3 |
 | `n8n-nodes-powerbi` | 2.3.13 |
+| `n8n-nodes-puppeteer` | 1.5.0 |
 | `n8n-nodes-qdrant` | 0.2.1 |
 | `n8n-nodes-qrcode` | 0.1.0 |
 | `n8n-nodes-quepasa` | 0.1.85 |
@@ -216,10 +217,16 @@
 | `napi-postinstall` | latest |
 | `@napi-rs/cli` | 3.7.3 |
 | `@napi-rs/cross-toolchain` | 1.0.3 |
+| `@napi-rs/lzma-android-arm64` | 1.5.1 |
+| `@napi-rs/lzma-linux-ppc64-gnu` | 1.5.1 |
+| `@napi-rs/lzma-linux-riscv64-gnu` | 1.5.1 |
 | `@napi-rs/nice-win32-ia32-msvc` | latest |
 | `@napi-rs/pinyin` | 1.8.0 |
 | `@napi-rs/snappy-openharmony-arm64` | 7.4.3 |
 | `@napi-rs/snappy-win32-ia32-msvc` | latest |
+| `@napi-rs/tar-freebsd-x64` | 1.1.1 |
+| `@napi-rs/tar-linux-arm-gnueabihf` | 1.1.1 |
+| `@napi-rs/tar-linux-ppc64-gnu` | 1.1.1 |
 | `@napi-rs/tar-linux-s390x-gnu` | 1.1.1 |
 | `@napi-rs/triples` | 2.1.13 |
 | `@napi-rs/wasm-runtime` | latest |
@@ -227,6 +234,8 @@
 | `@napi-rs/wasm-tools-win32-ia32-msvc` | 1.1.0 |
 | `napi-wasm` | latest |
 | `@napkin-ide/lcu-data-apps-common` | 1.42.377 |
+| `@napkin-ide/lcu-napkin-ide-demo` | 1.42.1062 |
+| `@napkin-ide/lcu-napkin-ide-ide` | 1.42.1062 |
 | `@narando/nest-axios-interceptor` | 3.0.0 |
 | `@narik/custom-validators` | 14.0.0 |
 | `@narmi/design_system` | 6.38.0 |
@@ -248,10 +257,12 @@
 | `native-ext-loader` | 2.3.0 |
 | `native-file-system-adapter` | 3.0.1 |
 | `@native-html/css-processor` | latest |
+| `@native-html/iframe-plugin` | 2.6.1 |
 | `@native-html/plugins-core` | 1.3.0 |
 | `@native-html/table-plugin` | 5.3.1 |
 | `@native-html/transient-render-engine` | latest |
 | `native-is-elevated` | 0.9.0 |
+| `native-or-another` | 5.0.1 |
 | `native-or-bluebird` | latest |
 | `native-or-lie` | 1.0.2 |
 | `native-promise-only` | latest |
@@ -328,6 +339,7 @@
 | `nav-frontend-spinner-style` | 1.0.2 |
 | `nav-frontend-tabs` | 2.0.3 |
 | `nav-frontend-tabs-style` | 2.0.2 |
+| `nav-frontend-typografi` | 4.0.2 |
 | `nav-frontend-typografi-style` | 2.0.2 |
 | `nav-frontend-veileder-style` | 3.0.2 |
 | `nav-frontend-veilederpanel-style` | 2.0.2 |
@@ -343,6 +355,7 @@
 | `@navikt/aksel-icons` | latest |
 | `@navikt/ds-css` | 8.23.2 |
 | `@navikt/ds-icons` | 3.4.3 |
+| `@navikt/ds-react` | 8.19.2 |
 | `@navikt/ds-tokens` | 8.23.0 |
 | `@navikt/fnrvalidator` | 2.2.1 |
 | `@navinc/marketplace-web` | 39.0.0 |
@@ -446,6 +459,7 @@
 | `@nebula.js/cli-create` | 7.10.0 |
 | `@nebula.js/sn-bar-chart` | 2.15.0 |
 | `@nebula.js/sn-kpi` | 2.6.0 |
+| `@nebula.js/sn-line-chart` | 2.15.0 |
 | `@nebula.js/sn-pie-chart` | 2.17.0 |
 | `@nebula.js/stardust` | 7.1.1 |
 | `nebular-icons` | 1.1.0 |
@@ -453,6 +467,7 @@
 | `@nebular/date-fns` | 17.0.0 |
 | `@nebular/moment` | 17.0.0 |
 | `@nebular/theme` | 17.0.0 |
+| `@nebulars/supre` | 1.0.4-localization |
 | `necord` | 7.1.1 |
 | `nedb-promises` | 6.2.4 |
 | `@nedb/binary-search-tree` | 2.1.5 |
@@ -491,6 +506,7 @@
 | `@neo4j/graph-schema-utils` | 1.0.0-next.24 |
 | `@neo4j/graphql` | latest |
 | `@neo4j/graphql-ogm` | 5.11.4 |
+| `@neo4j/introspector` | 5.0.1 |
 | `@neoconfetti/react` | 1.0.0 |
 | `@neoconfetti/svelte` | 2.2.2 |
 | `neocron` | 0.4.8 |
@@ -510,6 +526,7 @@
 | `neotraverse` | latest |
 | `neptune-namespaces-runtime` | 3.2.15 |
 | `nerdamer` | 2.0.1 |
+| `nerdbank-gitversioning` | latest |
 | `@nerdwallet/apollo-cache-policies` | 3.3.3 |
 | `@nerdwallet/epic-state-subscriptions` | 0.0.1 |
 | `nerf-dart` | latest |
@@ -592,6 +609,7 @@
 | `nestjs-hot-shots` | 5.0.0 |
 | `nestjs-http-promise` | latest |
 | `nestjs-i18n` | 10.8.5 |
+| `nestjs-joi` | 1.12.0 |
 | `nestjs-knex` | 3.0.0 |
 | `nestjs-kysely` | 3.1.2 |
 | `nestjs-minio` | 2.8.2 |
@@ -604,6 +622,7 @@
 | `@nestjs-packages/sqs` | 1.0.2 |
 | `nestjs-paginate` | latest |
 | `nestjs-pino` | 4.6.1 |
+| `@nestjs-plugins/nestjs-nats-jetstream-transport` | 2.2.6 |
 | `@nestjs-plugins/nestjs-nats-streaming-transport` | 1.3.0 |
 | `@nestjs-plus/discovery` | 2.0.2 |
 | `nestjs-prisma` | latest |
@@ -694,21 +713,29 @@
 | `@netless/xml-js` | 1.6.16 |
 | `netlify` | 26.2.0 |
 | `netlify-cli` | 27.0.1 |
+| `netlify-cms-backend-azure` | 1.3.1 |
 | `netlify-cms-backend-git-gateway` | 2.13.1 |
 | `netlify-cms-backend-github` | 2.14.1 |
 | `netlify-cms-backend-gitlab` | 2.13.0 |
 | `netlify-cms-backend-proxy` | 1.2.3 |
 | `netlify-cms-backend-test` | 2.11.3 |
 | `netlify-cms-lib-auth` | 2.4.2 |
+| `netlify-cms-lib-util` | 2.15.1 |
 | `netlify-cms-lib-widgets` | 1.8.1 |
 | `netlify-cms-proxy-server` | 1.3.24 |
 | `netlify-cms-ui-default` | 2.15.5 |
 | `netlify-cms-widget-boolean` | 2.4.1 |
+| `netlify-cms-widget-code` | 1.3.4 |
 | `netlify-cms-widget-date` | 2.6.3 |
+| `netlify-cms-widget-datetime` | 2.7.4 |
+| `netlify-cms-widget-file` | 2.12.1 |
 | `netlify-cms-widget-image` | 2.8.1 |
 | `netlify-cms-widget-map` | 1.5.1 |
 | `netlify-cms-widget-markdown` | 2.15.1 |
 | `netlify-cms-widget-number` | 2.5.0 |
+| `netlify-cms-widget-object` | 2.7.2 |
+| `netlify-cms-widget-relation` | 2.11.1 |
+| `netlify-cms-widget-select` | 2.8.2 |
 | `netlify-cms-widget-string` | 2.3.0 |
 | `netlify-cms-widget-text` | 2.4.1 |
 | `netlify-headers-parser` | 7.1.4 |
@@ -743,9 +770,14 @@
 | `@netlify/edge-functions` | 3.0.8 |
 | `@netlify/edge-functions-bootstrap` | 3.2.0 |
 | `@netlify/esbuild-android-arm64` | 0.14.39-1 |
+| `@netlify/esbuild-freebsd-arm64` | 0.14.39-1 |
+| `@netlify/esbuild-linux-arm64` | latest |
 | `@netlify/esbuild-linux-mips64le` | 0.14.39-1 |
+| `@netlify/esbuild-netbsd-64` | 0.14.39-1 |
 | `@netlify/esbuild-openbsd-64` | 0.14.39-1 |
+| `@netlify/esbuild-windows-64` | 0.14.39-1 |
 | `@netlify/functions` | 5.3.0 |
+| `@netlify/functions-dev` | 2.0.13 |
 | `@netlify/functions-utils` | 7.0.3 |
 | `@netlify/git-utils` | 7.0.0 |
 | `@netlify/headers` | latest |
@@ -760,6 +792,7 @@
 | `@netlify/opentelemetry-utils` | 3.0.0 |
 | `@netlify/otel` | latest |
 | `@netlify/plugin-csp-nonce` | 1.6.3 |
+| `@netlify/plugin-edge-handlers` | 3.0.8 |
 | `@netlify/plugin-emails` | 2.0.1 |
 | `@netlify/plugin-gatsby` | 3.8.4 |
 | `@netlify/plugin-lighthouse` | latest |
@@ -786,6 +819,7 @@
 | `netmask` | latest |
 | `netrc` | 0.1.4 |
 | `netrc-parser` | 3.1.6 |
+| `nets` | 3.2.0 |
 | `netstorage` | 3.1.2 |
 | `netstorageapi` | 1.1.5 |
 | `netsuite-rest` | 1.1.0 |
@@ -807,6 +841,7 @@
 | `new-from` | 0.0.3 |
 | `new-github-issue-url` | latest |
 | `new-github-release-url` | 2.0.0 |
+| `new-github-repository` | 0.2.5 |
 | `new-object` | 4.0.0 |
 | `new-url-loader` | latest |
 | `@newageerp/v3.app.list.list-toolbar` | 0.2.181 |
@@ -853,6 +888,8 @@
 | `@newrelic/pino-enricher` | 1.1.1 |
 | `@newrelic/publish-sourcemap` | 5.1.4 |
 | `@newrelic/ritm` | 7.2.0 |
+| `@newrelic/rrdom` | 1.1.2 |
+| `@newrelic/rrweb` | 1.1.2 |
 | `@newrelic/rrweb-snapshot` | 1.1.2 |
 | `@newrelic/rrweb-types` | 1.1.2 |
 | `@newrelic/rrweb-utils` | 1.1.2 |
@@ -989,6 +1026,7 @@
 | `next-secure-headers` | latest |
 | `next-seo` | latest |
 | `next-server` | 9.0.5 |
+| `next-session` | 4.0.5 |
 | `next-share` | latest |
 | `next-sitemap` | latest |
 | `next-slicezone` | 0.2.6 |
@@ -1026,6 +1064,7 @@
 | `@next/eslint-plugin-next` | latest |
 | `@next/mdx` | latest |
 | `@next/plugin-google-analytics` | 10.1.3 |
+| `@next/plugin-storybook` | latest |
 | `@next/polyfill-module` | 16.2.10 |
 | `@next/polyfill-nomodule` | 16.2.10 |
 | `@next/react-dev-overlay` | 14.1.4 |
@@ -1167,6 +1206,7 @@
 | `@nexucis/fuzzy` | 0.5.1 |
 | `@nexucis/kvsearch` | 0.9.1 |
 | `nexus` | 1.3.0 |
+| `nexus-prisma` | 2.0.8 |
 | `nexus-rpc` | 0.0.2 |
 | `@nexus/schema` | 0.20.1 |
 | `@neynar/nodejs-sdk` | 3.177.0 |
@@ -1195,6 +1235,7 @@
 | `ng-chartist` | 10.0.0 |
 | `ng-click-outside` | 9.0.1 |
 | `ng-connection-service` | 13.0.2 |
+| `ng-csv` | 0.3.6 |
 | `ng-dependencies` | 0.8.1 |
 | `ng-device-detector` | 5.1.4 |
 | `ng-dialog` | 1.4.0 |
@@ -1219,6 +1260,7 @@
 | `@ng-icons/heroicons` | 34.0.0 |
 | `@ng-icons/ionicons` | 36.1.0 |
 | `@ng-icons/lucide` | 34.0.0 |
+| `@ng-icons/material-icons` | 36.1.0 |
 | `@ng-icons/phosphor-icons` | 36.1.0 |
 | `@ng-icons/tabler-icons` | 36.1.0 |
 | `ng-idle` | latest |
@@ -1229,6 +1271,7 @@
 | `ng-infinite-scroll` | latest |
 | `ng-inline-svg` | 13.1.2 |
 | `ng-inline-svg-2` | 20.0.2 |
+| `ng-intercom` | 8.0.2 |
 | `ng-jhipster` | 0.16.0 |
 | `ng-lazyload-image` | latest |
 | `ng-let` | 22.0.0 |
@@ -1266,6 +1309,7 @@
 | `ng-sidebar` | 9.4.3 |
 | `ng-simple-slideshow` | 1.2.9 |
 | `ng-solides-tangerino-lib-ds` | 1.0.671 |
+| `ng-sortable` | 1.3.8 |
 | `ng-svg-icon-sprite` | 1.14.0 |
 | `ng-swagger-gen` | 2.3.1 |
 | `ng-table-virtual-scroll` | 1.6.1 |
@@ -1278,6 +1322,7 @@
 | `@ng-web-apis/intersection-observer` | 5.3.0 |
 | `@ng-web-apis/mutation-observer` | 5.3.0 |
 | `@ng-web-apis/platform` | 5.4.1 |
+| `@ng-web-apis/screen-orientation` | 5.4.0 |
 | `@ng-web-apis/universal` | 5.5.0 |
 | `ng-zorro-antd` | latest |
 | `ng2-activiti-tasklist` | 1.9.0 |
@@ -1293,6 +1338,8 @@
 | `ng2-dragula` | 6.0.0 |
 | `ng2-file-upload` | latest |
 | `ng2-fittext` | 2.0.0 |
+| `ng2-google-charts` | 7.0.0 |
+| `ng2-img-max` | 2.2.9 |
 | `ng2-material-dropdown` | latest |
 | `ng2-mock-component` | 0.2.0 |
 | `ng2-nouislider` | latest |
@@ -1305,6 +1352,7 @@
 | `ng2-tel-input` | 2.3.0 |
 | `ng2-tooltip-directive` | 2.10.3 |
 | `ng2-validation` | 4.2.0 |
+| `ng5-slider` | 1.2.6 |
 | `@ngageoint/geopackage` | 4.2.10 |
 | `@ngageoint/grid-js` | 2.1.0 |
 | `@ngageoint/mgrs-js` | 1.0.0 |
@@ -1313,6 +1361,7 @@
 | `@ngbracket/ngx-layout` | latest |
 | `ngclipboard` | 2.0.0 |
 | `ngcomponent` | 4.1.0 |
+| `ngdraggable` | 0.1.10 |
 | `@nginfra/angular-linking` | 1.0.11 |
 | `nginx-conf` | 2.1.0 |
 | `nginx-config-formatter` | 1.4.5 |
@@ -1336,6 +1385,7 @@
 | `@ngneat/falso` | latest |
 | `@ngneat/forms-manager` | 2.5.1 |
 | `@ngneat/hot-toast` | 7.0.0 |
+| `@ngneat/hotkeys` | 4.1.0 |
 | `@ngneat/input-mask` | latest |
 | `@ngneat/query` | 3.4.0 |
 | `@ngneat/reactive-forms` | 5.0.2 |
@@ -1365,6 +1415,7 @@
 | `@ngraveio/bc-ur` | 1.1.13 |
 | `ngreact` | 0.5.2 |
 | `@ngrok/ngrok-darwin-x64` | 1.7.0 |
+| `@ngrok/ngrok-win32-ia32-msvc` | 1.7.0 |
 | `ngrx-forms` | 8.0.0 |
 | `ngrx-immer` | 4.1.1 |
 | `ngrx-signalr-core` | 19.0.0 |
@@ -1414,6 +1465,7 @@
 | `@ngx-builders/analyze` | 4.0.0 |
 | `ngx-cacheable` | 1.4.3 |
 | `ngx-captcha` | latest |
+| `ngx-capture` | 0.14.0 |
 | `ngx-clipboard` | 16.0.0 |
 | `ngx-color` | latest |
 | `ngx-color-picker` | 20.1.1 |
@@ -1477,6 +1529,7 @@
 | `ngx-infinite-scroll` | 22.0.0 |
 | `ngx-intl-tel-input-gg` | 3.0.0 |
 | `ngx-joyride` | 2.5.0 |
+| `ngx-linky` | latest |
 | `ngx-loading` | 17.0.0 |
 | `@ngx-loading-bar/core` | latest |
 | `@ngx-loading-bar/http-client` | latest |
@@ -1493,6 +1546,7 @@
 | `ngx-material-timepicker` | 13.1.1 |
 | `ngx-matomo` | 2.0.0 |
 | `@ngx-matomo/router` | 4.1.2 |
+| `@ngx-matomo/tracker` | 4.1.2 |
 | `@ngx-meta/core` | 9.0.0 |
 | `ngx-moment` | 6.0.2 |
 | `ngx-monaco-editor` | 12.0.0 |
@@ -1511,6 +1565,7 @@
 | `ngx-perfect-scrollbar` | 10.1.1 |
 | `ngx-permissions` | 19.0.0 |
 | `ngx-pipes` | latest |
+| `ngx-plaid-link` | 14.0.0 |
 | `ngx-popperjs` | 17.0.1 |
 | `ngx-pretty-checkbox` | 18.0.0 |
 | `ngx-print` | latest |
@@ -1531,6 +1586,7 @@
 | `ngx-scrollbar` | latest |
 | `ngx-segment-analytics` | 19.0.1 |
 | `ngx-select-dropdown` | 3.3.2 |
+| `ngx-select-ex` | 19.0.7 |
 | `ngx-sharebuttons` | 17.0.0 |
 | `ngx-showdown` | 6.0.0 |
 | `ngx-skeleton-loader` | 13.0.0 |
@@ -1566,6 +1622,7 @@
 | `ngx-translate-multi-http-loader` | 20.0.0 |
 | `@ngx-translate/core` | 18.0.0 |
 | `@ngx-translate/http-loader` | 18.0.0 |
+| `ngx-treeview` | 10.0.2 |
 | `ngx-trend` | 8.0.0 |
 | `ngx-trim-directive` | 3.0.1 |
 | `ngx-tw` | 0.1.18 |
@@ -1573,6 +1630,7 @@
 | `ngx-ui-scroll` | 4.2.0 |
 | `ngx-ui-switch` | latest |
 | `ngx-ui-tour-core` | 17.0.0 |
+| `ngx-ui-tour-md-menu` | 17.0.0 |
 | `ngx-ui-tour-ng-bootstrap` | 19.0.0 |
 | `ngx-uploader` | 17.0.1 |
 | `ngx-valdemort` | 16.0.1 |
@@ -1591,6 +1649,7 @@
 | `ngxs-reset-plugin` | 4.0.0 |
 | `@ngxs/devtools-plugin` | 22.0.0 |
 | `@ngxs/form-plugin` | latest |
+| `@ngxs/hmr-plugin` | 22.0.0 |
 | `@ngxs/logger-plugin` | 22.0.0 |
 | `@ngxs/router-plugin` | latest |
 | `@ngxs/storage-plugin` | 22.0.0 |
@@ -1662,6 +1721,8 @@
 | `@ninetailed/experience.js-plugin-analytics` | 7.24.3 |
 | `@ninetailed/experience.js-plugin-google-tagmanager` | 7.27.1 |
 | `@ninetailed/experience.js-plugin-insights` | 7.26.0 |
+| `@ninetailed/experience.js-plugin-preview` | 7.26.0 |
+| `@ninetailed/experience.js-plugin-ssr` | 7.26.0 |
 | `@ninetailed/experience.js-react` | 7.26.0 |
 | `@ninetailed/experience.js-shared` | 7.24.3 |
 | `@ninetailed/experience.js-utils` | 7.25.0 |
@@ -1901,8 +1962,11 @@
 | `node-buffer-encoding` | 1.0.3 |
 | `node-cache` | 5.1.2 |
 | `node-cache-redis` | 6.4.2 |
+| `node-catbox` | 6.0.0 |
+| `node-chartist` | 1.0.5 |
 | `node-cidr` | 1.0.0 |
 | `node-cleanup` | 2.1.2 |
+| `node-cloudflared-tunnel` | 1.0.10 |
 | `node-cls` | 1.0.7 |
 | `node-cmd` | latest |
 | `node-color-log` | latest |
@@ -1976,6 +2040,7 @@
 | `node-gettext` | latest |
 | `node-git-hooks` | latest |
 | `node-glob` | 1.2.0 |
+| `node-gmail-api` | 1.0.1 |
 | `node-graceful` | 3.1.0 |
 | `node-graceful-shutdown` | 1.1.6 |
 | `node-graphviz` | 0.1.1 |
@@ -2045,6 +2110,7 @@
 | `node-libs-react-native` | latest |
 | `node-license-validator` | 1.3.2 |
 | `node-line-reader` | 0.0.3 |
+| `@node-llama-cpp/linux-x64-vulkan` | 3.22.2 |
 | `node-loader` | latest |
 | `@node-loaders/core` | 1.0.2 |
 | `@node-loaders/resolve` | 2.0.0 |
@@ -2160,6 +2226,7 @@
 | `node-options-to-argv` | 1.0.0 |
 | `node-ovh-ts` | 0.0.5 |
 | `node-pac` | 0.5.1 |
+| `node-pandoc` | 0.3.0 |
 | `node-parse-api` | latest |
 | `node-pdftk` | 2.1.3 |
 | `node-persist` | 4.0.4 |
@@ -2283,10 +2350,13 @@
 | `node-restify-validation` | 1.3.0 |
 | `node-retrieve-globals` | latest |
 | `node-riveter` | 2.0.0 |
+| `@node-rs/argon2-linux-arm-gnueabihf` | latest |
 | `@node-rs/crc32-linux-arm-gnueabihf` | 1.10.8 |
+| `@node-rs/crc32-win32-arm64-msvc` | 1.10.8 |
 | `@node-rs/helper` | 1.6.0 |
 | `node-rsa` | latest |
 | `node-rules` | 9.2.0 |
+| `node-run-cmd` | 1.0.1 |
 | `node-s3-url-encode` | 0.0.4 |
 | `@node-saml/node-saml` | 5.1.0 |
 | `@node-saml/passport-saml` | 5.1.0 |
@@ -2581,6 +2651,7 @@
 | `@nomiclabs/hardhat-ethers` | 2.2.3 |
 | `@nomiclabs/hardhat-etherscan` | latest |
 | `@nomiclabs/hardhat-solhint` | 5.0.0 |
+| `@nomiclabs/hardhat-truffle5` | 2.1.2 |
 | `@nomiclabs/hardhat-waffle` | 2.0.6 |
 | `@nomiclabs/hardhat-web3` | 3.0.0 |
 | `@nomiclabs/hardhat-web3-legacy` | 3.0.0 |
@@ -2602,6 +2673,7 @@
 | `@nooks-ai/nooks-zoominfo-api-auth-client` | 1.2.1 |
 | `nools` | 0.4.4 |
 | `noop` | 1.0.1 |
+| `noop-console` | 0.9.0 |
 | `noop-fn` | latest |
 | `noop-logger` | 0.1.1 |
 | `noop-package` | 1.0.0 |
@@ -2631,6 +2703,7 @@
 | `normal-distribution` | 1.1.1 |
 | `normalice` | 1.0.1 |
 | `normalize` | 0.3.1 |
+| `normalize-css` | 2.3.1 |
 | `normalize-css-color` | 1.0.2 |
 | `normalize-diacritics` | 5.0.0 |
 | `normalize-email` | 1.1.1 |
@@ -2699,6 +2772,7 @@
 | `notifications-node-client` | latest |
 | `notifier` | latest |
 | `notifme-sdk` | 1.16.25 |
+| `notifyjs` | 3.0.0 |
 | `notion-client` | 7.10.0 |
 | `notion-compat` | 8.0.8 |
 | `notion-md-crawler` | 1.0.2 |
@@ -2795,6 +2869,7 @@
 | `npm-force-resolutions` | 0.0.10 |
 | `npm-git-info` | latest |
 | `npm-groovy-lint` | 18.0.0 |
+| `npm-increaser-downloads` | 1.0.0 |
 | `npm-install-checks` | latest |
 | `npm-install-if-needed` | 1.0.17 |
 | `npm-install-package` | latest |
@@ -2921,6 +2996,7 @@
 | `nssocket` | 0.6.0 |
 | `ntcjs` | 1.1.3 |
 | `ntee` | 2.0.0 |
+| `@ntegral/nestjs-sendgrid` | 1.0.0 |
 | `@ntegral/nestjs-sentry` | latest |
 | `@nteract/actions` | 7.1.0 |
 | `@nteract/commutable` | latest |
@@ -2979,6 +3055,7 @@
 | `num-to-words` | 0.2.1 |
 | `num-words` | 1.2.3 |
 | `num2fraction` | latest |
+| `number-abbreviate` | 2.0.0 |
 | `number-allocator` | 1.0.14 |
 | `number-currency-format` | 1.0.10 |
 | `number-flow` | 0.6.1 |
@@ -3022,11 +3099,13 @@
 | `nuntius` | 0.2.1 |
 | `nuqs` | 2.9.0 |
 | `@nuskin/ns-common-lib` | 1.4.8 |
+| `@nuskin/ns-dev-portal` | 3.35.36 |
 | `@nuskin/ns-profile` | 3.34.67 |
 | `@nuskin/nuskinjquery` | 2.3.1 |
 | `@nut-tree-fork/provider-interfaces` | 4.2.6 |
 | `@nut-tree-fork/shared` | 4.2.6 |
 | `@nutrient-sdk/viewer` | latest |
+| `@nutui/nutui-react-taro` | 3.0.23-cpp |
 | `nuvo-exceljs` | 4.6.0 |
 | `nuxi` | 3.36.1 |
 | `nuxi-edge` | 3.9.1-1697113884.a6acb6a |
@@ -3051,6 +3130,7 @@
 | `nuxt-delay-hydration` | 1.3.8 |
 | `nuxt-directus` | 5.7.0 |
 | `nuxt-easy-lightbox` | 1.1.0 |
+| `nuxt-echarts` | 1.1.0 |
 | `nuxt-env` | 0.1.0 |
 | `nuxt-facebook-pixel-module` | 1.6.0 |
 | `nuxt-font-loader` | 2.3.5 |
@@ -3218,6 +3298,7 @@
 | `@nuxtjs/html-validator` | 2.1.0 |
 | `@nuxtjs/i18n-edge` | 10.8.0-29941497.d7ba75d |
 | `@nuxtjs/icon` | 3.0.0-beta.16 |
+| `@nuxtjs/leaflet` | latest |
 | `@nuxtjs/markdownit` | 2.0.0 |
 | `@nuxtjs/markdownit-loader` | 1.2.0 |
 | `@nuxtjs/mdc` | latest |

@@ -1,4 +1,4 @@
-# 字母 W 开头的兼容包（1714 个）
+# 字母 W 开头的兼容包（1745 个）
 
 > [← 返回首页](../README.md)
 
@@ -31,6 +31,7 @@
 | `wait-for-expect` | 4.0.0 |
 | `wait-for-localhost-cli` | 4.0.0 |
 | `wait-for-observables` | 1.0.3 |
+| `wait-for-the-element` | 4.0.2 |
 | `wait-on` | latest |
 | `wait-port` | latest |
 | `wait-promise` | 0.4.1 |
@@ -115,6 +116,7 @@
 | `@walletconnect/web3wallet` | 1.16.1 |
 | `@walletconnect/window-getters` | 1.0.1 |
 | `@walletconnect/window-metadata` | 1.0.1 |
+| `walletlink` | 2.5.0 |
 | `@walletpass/pass-js` | 7.2.0 |
 | `wanakana` | latest |
 | `@wandelbots/nova-api` | 26.9.1 |
@@ -164,10 +166,12 @@
 | `wasm-feature-detect` | 1.8.0 |
 | `@wasm-fmt/ruff_fmt` | 0.15.20 |
 | `wasm-imagemagick` | 1.2.8 |
+| `wasm-loader` | 1.3.0 |
 | `wasm-media-encoders` | 0.7.0 |
 | `wasm-pack` | latest |
 | `wasm-polyfill.js` | 0.2.0 |
 | `wasm-sjlj` | latest |
+| `@wasm-tool/wasm-pack-plugin` | 1.7.0 |
 | `wasm-vips` | 0.0.19 |
 | `wasmagic` | 1.0.12 |
 | `wasmbuilder` | 0.0.16 |
@@ -205,6 +209,7 @@
 | `waterline-sql-builder` | 3.0.1 |
 | `waterline-utils` | 1.4.8 |
 | `watermark-js-plus` | 1.6.6 |
+| `watermarkjs` | 2.1.1 |
 | `watlas` | 1.0.1 |
 | `watskeburt` | 6.0.0 |
 | `watson-developer-cloud` | 4.0.1 |
@@ -353,6 +358,7 @@
 | `weaverjs` | 1.2.0 |
 | `weaviate-client` | 3.14.0 |
 | `@web-alchemy/fonttools` | 1.4.0 |
+| `web-animation-club` | 1.0.0 |
 | `web-app-manifest-validator` | 1.1.0 |
 | `web-atoms-core` | 1.1.117 |
 | `web-audio-api` | 1.6.0 |
@@ -459,6 +465,7 @@
 | `@web3-react/url` | 8.2.3 |
 | `@web3-react/walletconnect` | 8.2.3 |
 | `@web3-react/walletconnect-connector` | 6.2.13 |
+| `@web3-react/walletlink-connector` | 6.2.14 |
 | `web3-rpc-methods` | 1.3.0 |
 | `web3-shh` | 1.10.3 |
 | `@web3-storage/access` | 20.3.0 |
@@ -491,6 +498,7 @@
 | `@web3modal/base` | 5.1.11 |
 | `@web3modal/common` | latest |
 | `@web3modal/core` | 5.1.11 |
+| `@web3modal/ethereum` | 2.7.1 |
 | `@web3modal/ethers` | 5.1.11 |
 | `@web3modal/polyfills` | latest |
 | `@web3modal/scaffold` | 5.1.1 |
@@ -537,6 +545,7 @@
 | `@webbuf/webbuf` | 4.0.1 |
 | `@webcarrot/xirr` | 3.1.0 |
 | `webcola` | latest |
+| `webcomponents.js` | 0.7.24 |
 | `@webcomponents/custom-elements` | 1.6.0 |
 | `@webcomponents/scoped-custom-element-registry` | latest |
 | `@webcomponents/shadydom` | 1.11.0 |
@@ -578,11 +587,13 @@
 | `@webex/internal-plugin-encryption` | 3.12.0 |
 | `@webex/internal-plugin-feature` | 3.12.0 |
 | `@webex/internal-plugin-flag` | 3.13.1 |
+| `@webex/internal-plugin-locus` | 3.12.0 |
 | `@webex/internal-plugin-mercury` | 3.12.0 |
 | `@webex/internal-plugin-metrics` | 3.12.0 |
 | `@webex/internal-plugin-team` | 3.13.1 |
 | `@webex/internal-plugin-user` | 3.12.0 |
 | `@webex/internal-plugin-voicea` | 3.13.0 |
+| `@webex/internal-plugin-wdm` | 3.12.0 |
 | `@webex/plugin-attachment-actions` | 3.13.1 |
 | `@webex/plugin-authorization` | 3.13.0 |
 | `@webex/plugin-device-manager` | 3.13.0 |
@@ -631,6 +642,7 @@
 | `webfonts-loader` | 8.1.1 |
 | `webgl-constants` | 1.1.1 |
 | `webgl-context` | latest |
+| `webgl-debug` | 2.0.1 |
 | `webgl-mock` | 0.1.7 |
 | `@webgpu/glslang` | 0.0.15 |
 | `@webgpu/types` | latest |
@@ -738,6 +750,7 @@
 | `webpack-permissions-plugin` | latest |
 | `webpack-plugin-hash-output` | 3.2.1 |
 | `webpack-plugin-istanbul` | 1.0.3 |
+| `webpack-plugin-replace` | 1.2.0 |
 | `webpack-plugin-serve` | 1.6.0 |
 | `webpack-plugin-vuetify` | 3.1.3 |
 | `webpack-preprocessor-loader` | 1.3.0 |
@@ -809,11 +822,13 @@
 | `webstorm-disable-index` | 1.2.0 |
 | `@webtoon/psd` | 0.4.0 |
 | `@webtorrent/http-node` | 1.3.0 |
+| `webui-popover` | 1.2.18 |
 | `@webundsoehne/nest-fastify-file-upload` | 2.3.1 |
 | `@webview-bridge/react` | 1.9.0 |
 | `@webview-bridge/react-native` | 1.8.0 |
 | `@webview-bridge/types` | 1.8.0 |
 | `@webview-bridge/utils` | 1.8.0 |
+| `@webview-bridge/web` | 1.8.0 |
 | `webvr-polyfill-dpdb` | 1.0.18 |
 | `webvtt-parser` | 2.2.0 |
 | `webworker-promise` | latest |
@@ -829,6 +844,7 @@
 | `weighted-mean` | 1.0.2 |
 | `weighted-random` | 0.1.0 |
 | `weinre2` | 1.3.6 |
+| `weixin-js-sdk` | 1.6.5 |
 | `@well-known-components/env-config-provider` | 1.2.0 |
 | `@well-known-components/fetch-component` | 3.0.0 |
 | `@well-known-components/http-server` | 2.1.0 |
@@ -903,6 +919,7 @@
 | `whence` | 2.1.0 |
 | `wherearewe` | 2.0.1 |
 | `@whereby.com/browser-sdk` | 3.36.1 |
+| `@whereby.com/core` | 1.23.4 |
 | `whet.extend` | 0.9.9 |
 | `which` | latest |
 | `which-boxed-primitive` | latest |
@@ -942,6 +959,7 @@
 | `why-is-node-running` | latest |
 | `whybundled` | 2.0.0 |
 | `whynot` | latest |
+| `wicg-focus-ring` | 3.0.2 |
 | `wicg-inert` | 3.1.3 |
 | `wicked-good-xpath` | 1.3.0 |
 | `wicket` | 1.3.8 |
@@ -951,6 +969,7 @@
 | `wif` | 5.0.0 |
 | `wikibase-sdk` | 11.6.8 |
 | `wikidata-sdk` | 8.1.1 |
+| `wikijs` | 6.4.1 |
 | `@wikimedia/codex` | 2.7.0 |
 | `@wikimedia/codex-design-tokens` | 2.8.0 |
 | `@wikimedia/codex-icons` | 2.7.0 |
@@ -976,6 +995,7 @@
 | `win-release` | latest |
 | `win-spawn` | 2.0.0 |
 | `@winarg/ngx-text-diff` | 21.0.0 |
+| `winbox` | 0.2.82 |
 | `winchan` | 0.2.2 |
 | `@winches/prompts` | 0.0.7 |
 | `windicss` | latest |
@@ -991,17 +1011,20 @@
 | `window-getters` | 1.0.1 |
 | `window-handle` | 1.0.1 |
 | `window-load` | 1.0.0 |
+| `window-location-origin` | 0.1.0 |
 | `window-or-global` | 1.0.1 |
 | `window-post-message-proxy` | 0.3.0 |
 | `window-scroll-manager` | 1.1.4 |
 | `window-size` | latest |
 | `window.name` | 0.0.4 |
+| `windowed-observable` | 1.0.0 |
 | `windows-1250` | 3.0.4 |
 | `windows-1251` | 3.0.4 |
 | `windows-1252` | 3.0.4 |
 | `windows-1253` | 3.0.4 |
 | `windows-1254` | 3.0.4 |
 | `windows-1255` | 3.0.4 |
+| `windows-1256` | 3.0.4 |
 | `windows-1257` | 3.0.4 |
 | `windows-1258` | 3.0.4 |
 | `windows-874` | 3.0.4 |
@@ -1077,6 +1100,7 @@
 | `@wireapp/api-client` | 27.96.0 |
 | `@wireapp/cli-client` | 12.0.115 |
 | `@wireapp/commons` | 5.4.13 |
+| `@wireapp/core` | 46.47.5 |
 | `@wireapp/priority-queue` | 2.1.19 |
 | `@wireapp/react-ui-kit` | 9.79.0 |
 | `wiredep` | latest |
@@ -1234,6 +1258,7 @@
 | `@wix/crm` | 1.0.1666 |
 | `@wix/design-system` | 1.305.1 |
 | `@wix/design-system-tokens` | 1.247.1 |
+| `@wix/ecom` | 1.0.2623 |
 | `@wix/ecom_app-extensions` | 1.0.115 |
 | `@wix/error-handler` | 1.68.0 |
 | `@wix/error-handler-types` | 1.20.0 |
@@ -1251,6 +1276,7 @@
 | `@wix/identity_verification` | 1.0.27 |
 | `@wix/image-kit` | 1.128.0 |
 | `@wix/media` | 1.0.432 |
+| `@wix/members` | 1.0.535 |
 | `@wix/metro-common-builders` | 1.0.1781 |
 | `@wix/metro-public-utils` | 1.0.55 |
 | `@wix/metro-runtime` | 1.2128.0 |
@@ -1315,7 +1341,12 @@
 | `@wollybeard/kit` | 0.108.0 |
 | `@woltapp/browserbug-core` | 0.1.0 |
 | `@woltapp/eslint-plugin-browserbug` | 0.1.0 |
+| `@womorg/mollitia-quaerat-repellat` | 0.0.1-security |
+| `@womorg/neque-eum-quia` | 0.0.1-security |
 | `@womorg/occaecati-a-iusto` | 0.0.1-security |
+| `@womorg/quasi-eius-optio` | 0.0.1-security |
+| `@womorg/temporibus-corporis-omnis` | 0.0.1-security |
+| `@womorg/totam-eum-ipsum` | 0.0.1-security |
 | `wonderful-fetch` | 2.0.5 |
 | `@wonderwhy-er/desktop-commander` | 0.2.46 |
 | `wonka` | latest |

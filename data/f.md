@@ -1,10 +1,11 @@
-# 字母 F 开头的兼容包（2707 个）
+# 字母 F 开头的兼容包（2754 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 |
 |------|------|
 | `f` | 1.4.0 |
+| `@f/animate` | 1.0.1 |
 | `@f/elapsed-time` | 1.0.0 |
 | `@f/map-obj` | 1.2.2 |
 | `@f/raf` | 1.0.3 |
@@ -15,10 +16,14 @@
 | `@f5devcentral/eslint-config-f5-atg` | 0.1.8 |
 | `@f5devcentral/f5-teem` | 1.6.1 |
 | `fable` | 3.1.86 |
+| `fabric-ca-client` | 2.2.20 |
+| `fabric-common` | latest |
 | `fabric-contract-api` | 2.5.8 |
+| `fabric-network` | 2.2.20 |
 | `fabric-protos` | 2.2.20 |
 | `fabric-shim` | latest |
 | `fabric-shim-api` | 2.5.8 |
+| `fabric8-ui` | 5.2.6 |
 | `fabricjs-extension` | 0.2.30 |
 | `fabricjs-react` | 2.2.0 |
 | `face-api.js` | latest |
@@ -333,6 +338,7 @@
 | `fastify-type-provider-zod` | 7.0.0 |
 | `fastify-url-data` | 3.1.0 |
 | `fastify-warning` | 0.2.0 |
+| `fastify-websocket` | 4.3.0 |
 | `fastify-xml-body-parser` | 3.0.0 |
 | `fastify-zod` | 1.4.0 |
 | `fastify-zod-openapi` | latest |
@@ -368,6 +374,7 @@
 | `@fastify/merge-json-schemas` | latest |
 | `@fastify/middie` | 9.3.3 |
 | `@fastify/multipart` | latest |
+| `@fastify/mysql` | 5.0.5 |
 | `@fastify/nextjs` | 11.0.0 |
 | `@fastify/oauth2` | latest |
 | `@fastify/one-line-logger` | 2.2.1 |
@@ -411,6 +418,7 @@
 | `@faststore/core` | 4.10.0 |
 | `@faststore/graphql-utils` | 3.99.0 |
 | `@faststore/lighthouse` | 4.11.0 |
+| `@faststore/sdk` | 4.10.0 |
 | `@faststore/ui` | 4.10.1 |
 | `fasttext.wasm` | 1.0.1 |
 | `fasttext.wasm.js` | 1.0.0 |
@@ -461,6 +469,7 @@
 | `feather-icons` | 4.29.2 |
 | `feather-icons-react` | 1.0.0 |
 | `feather-route-matcher` | 4.0.0 |
+| `featherlight` | latest |
 | `feathers` | 2.2.4 |
 | `feathers-authentication-hooks` | 1.0.2 |
 | `feathers-authentication-management` | 5.1.0 |
@@ -474,6 +483,7 @@
 | `feathers-mailer` | 5.0.0 |
 | `feathers-memory` | 4.1.0 |
 | `feathers-mongodb` | 6.4.1 |
+| `feathers-mongoose` | latest |
 | `feathers-permissions` | 2.1.4 |
 | `feathers-query-filters` | 2.1.2 |
 | `feathers-reactive` | 0.11.0 |
@@ -600,6 +610,7 @@
 | `@festo-ui/web-essentials` | 11.1.0 |
 | `fetch` | 1.1.0 |
 | `fetch-addons` | 1.3.0 |
+| `fetch-base64` | 2.1.2 |
 | `fetch-blob` | 4.0.0 |
 | `fetch-cookie` | latest |
 | `fetch-dedupe` | 3.0.0 |
@@ -618,6 +629,7 @@
 | `fetch-multipart-graphql` | 3.3.0 |
 | `fetch-mw-oauth2` | 1.0.2 |
 | `fetch-node-website` | latest |
+| `fetch-polyfill` | 0.8.2 |
 | `fetch-ponyfill` | 7.1.0 |
 | `fetch-readablestream` | 0.2.0 |
 | `fetch-retry` | latest |
@@ -642,6 +654,7 @@
 | `ffmetadata` | 1.7.0 |
 | `ffmpeg-extract-frames` | 2.0.2 |
 | `ffmpeg-static` | 5.3.0 |
+| `ffmpeg-stream` | 1.0.1 |
 | `ffmpeg.js` | 4.2.9003 |
 | `@ffmpeg/types` | 0.12.4 |
 | `ffn` | 2.1.0 |
@@ -652,6 +665,7 @@
 | `fftjs` | 0.0.4 |
 | `fg-emoji-picker` | 1.0.1 |
 | `fg-loadcss` | 3.1.0 |
+| `fg-lodash` | 1.0.0 |
 | `@fgv/ts-utils` | 5.1.0 |
 | `@fhevm/solidity` | 0.13.4 |
 | `fhir` | 4.12.0 |
@@ -673,6 +687,7 @@
 | `figgy-pudding` | latest |
 | `figlet` | 1.11.4 |
 | `figlet-cli` | 0.3.0 |
+| `figma-api-exporter` | 1.0.0 |
 | `figma-developer-mcp` | latest |
 | `@figma-export/cli` | 6.4.1 |
 | `@figma-export/core` | 6.4.1 |
@@ -695,6 +710,7 @@
 | `@figma/plugin-typings` | 1.130.0 |
 | `@figma/rest-api-spec` | 0.41.0 |
 | `@figma/widget-typings` | 1.12.1 |
+| `figmagic` | 4.6.0 |
 | `@figmayo/figmayo-ui` | 2.0.80 |
 | `figures` | latest |
 | `@figuro/chatwoot-sdk` | 1.1.17 |
@@ -780,9 +796,11 @@
 | `filepond-plugin-image-resize` | 2.0.10 |
 | `filepond-plugin-image-transform` | 3.8.8 |
 | `filepond-plugin-image-validate-size` | 1.2.7 |
+| `filepond-polyfill` | 1.0.5 |
 | `filereader` | 0.10.3 |
 | `FileReader` | 0.10.2 |
 | `@filerobot/companion-client` | 3.114.5 |
+| `@filerobot/explorer` | 3.114.5 |
 | `@filerobot/provider-views` | 3.114.5 |
 | `@filerobot/store-default` | 2.4.13 |
 | `@filerobot/url` | 3.114.5 |
@@ -825,6 +843,7 @@
 | `filter-values` | 0.4.1 |
 | `filter-where` | 2.0.0 |
 | `filtered-vector` | latest |
+| `filterxml` | 2.0.0 |
 | `filtrex` | latest |
 | `@fimbul/bifrost` | 0.24.0 |
 | `final-form` | latest |
@@ -1044,6 +1063,7 @@
 | `@fireblocks/ncw-js-sdk` | 12.5.6 |
 | `@fireblocks/ts-sdk` | 23.0.0 |
 | `@firebolt-js/sdk` | 1.7.0 |
+| `firebolt-sdk` | 1.14.5 |
 | `@firecms/cli` | 3.5.3 |
 | `@firecms/ui` | 3.5.1 |
 | `firecrawl` | 4.51.0 |
@@ -1077,6 +1097,7 @@
 | `fitvids` | 2.1.1 |
 | `@fivebinaries/coin-selection` | 3.0.0 |
 | `@fiverr/afterbuild-webpack-plugin` | 1.0.0 |
+| `fix` | 0.0.6 |
 | `fix-bad-declaration-output` | 1.1.5 |
 | `fix-esm` | latest |
 | `fix-esm-import-path` | 1.10.3 |
@@ -1128,9 +1149,12 @@
 | `flame-gradient` | latest |
 | `flamebearer` | 2.2.0 |
 | `@flareapp/js` | 2.13.0 |
+| `@flarehr/apollo-benefits` | 1.4.23851 |
 | `@flarehr/apollo-benefits-onboarding` | 0.1.3744 |
 | `@flarehr/apollo-super-selection` | 1.5.6 |
+| `@flarehr/bank-details-app` | 0.1.2507 |
 | `@flarehr/superhero-promoted-fund-join` | 0.1.1856 |
+| `@flarehr/superhero-super-selection` | 0.1.55104 |
 | `@flarenetwork/flarejs` | 4.1.1 |
 | `flaschenpost` | latest |
 | `flash-sdk` | 15.17.2 |
@@ -1159,6 +1183,7 @@
 | `@flatfile/listener` | 1.1.2 |
 | `@flatfile/listener-driver-pubsub` | 2.1.0 |
 | `@flatfile/plugin-constraints` | 8.0.2 |
+| `@flatfile/plugin-job-handler` | 0.8.1 |
 | `@flatfile/plugin-record-hook` | 2.0.3 |
 | `@flatfile/plugin-xlsx-extractor` | 4.1.1 |
 | `@flatfile/react` | latest |
@@ -1169,6 +1194,7 @@
 | `@flatfile/util-file-buffer` | 0.6.0 |
 | `@flatfile/utils-debugger` | 0.0.6 |
 | `@flatfile/v2-shims` | 1.2.0 |
+| `flatgeobuf` | 4.6.1 |
 | `@flaticon/flaticon-uicons` | 3.3.1 |
 | `flatiron` | 0.4.3 |
 | `flatley` | 5.2.0 |
@@ -1212,6 +1238,7 @@
 | `flexlayout-react` | 0.9.2 |
 | `flexsearch` | 0.8.212 |
 | `flickity-as-nav-for` | 3.0.0 |
+| `flickity-fullscreen` | 2.0.0 |
 | `flickity-imagesloaded` | 2.0.0 |
 | `flickr-sdk` | 7.1.0 |
 | `flightradar-mcp-server` | 0.1.2 |
@@ -1233,6 +1260,7 @@
 | `@float-capital/float-subgraph-uncrashable` | latest |
 | `float-tooltip` | 1.7.5 |
 | `floating-label-react` | 1.0.3 |
+| `floating-ui-devtools` | 0.1.2 |
 | `@floating-ui/core` | latest |
 | `@floating-ui/dom` | latest |
 | `@floating-ui/react` | latest |
@@ -1249,6 +1277,7 @@
 | `@flopflip/cache` | 15.1.14 |
 | `@flopflip/combine-adapters` | 15.1.14 |
 | `@flopflip/http-adapter` | 15.1.14 |
+| `@flopflip/launchdarkly-adapter` | 15.1.14 |
 | `@flopflip/localstorage-adapter` | 15.1.15 |
 | `@flopflip/localstorage-cache` | 15.1.14 |
 | `@flopflip/memory-adapter` | 15.1.14 |
@@ -1310,6 +1339,7 @@
 | `@flowgram.ai/variable-core` | 1.0.16 |
 | `@flowgram.ai/variable-layout` | 1.0.16 |
 | `@flowgram.ai/variable-plugin` | 1.0.16 |
+| `flowise-embed-react` | 3.1.6 |
 | `flowise-react-json-view` | 1.21.7 |
 | `@flowiseai/nodevm` | 3.9.25 |
 | `@flowjs/flow.js` | 2.14.1 |
@@ -1550,6 +1580,7 @@
 | `@fluidframework/sequence` | 3.7.0 |
 | `@fluidframework/server-lambdas` | 7.0.1 |
 | `@fluidframework/server-lambdas-driver` | 7.0.1 |
+| `@fluidframework/server-local-server` | 7.0.1 |
 | `@fluidframework/server-memory-orderer` | 7.0.1 |
 | `@fluidframework/server-services-client` | 7.0.1 |
 | `@fluidframework/server-services-core` | 7.0.1 |
@@ -1597,6 +1628,7 @@
 | `@flystorage/chaos` | 1.1.0 |
 | `@flystorage/dynamic-import` | 1.0.0 |
 | `@flystorage/file-storage` | 1.2.2 |
+| `@flystorage/local-fs` | 1.2.0 |
 | `@flystorage/stream-mime-type` | 1.1.0 |
 | `fmerge` | latest |
 | `@fmfe/genesis-lint` | 2.7.21 |
@@ -1679,12 +1711,14 @@
 | `font-awesome-sass` | 4.7.0 |
 | `font-awesome-webpack` | 0.0.5-beta.2 |
 | `font-color-contrast` | 11.1.0 |
+| `font-face-observer` | 1.0.0 |
 | `font-family` | 0.3.0 |
 | `font-family-papandreou` | latest |
 | `font-ligatures` | latest |
 | `font-list` | 2.1.0 |
 | `font-logos` | 1.4.0 |
 | `font-mfizz` | 2.4.1 |
+| `font-snapper` | 1.2.0 |
 | `font-tracer` | 3.7.1 |
 | `fontace` | 0.4.1 |
 | `fontaine` | 0.8.0 |
@@ -1906,6 +1940,7 @@
 | `@fontsource/varela-round` | 5.3.0 |
 | `@fontsource/work-sans` | 5.2.8 |
 | `fontverter` | 2.0.0 |
+| `foo-foo-mq` | 10.0.0 |
 | `foodoc` | 0.0.9 |
 | `footinch` | 1.0.2 |
 | `for-each` | latest |
@@ -1931,6 +1966,7 @@
 | `forest-express` | 10.9.0 |
 | `forest-express-sequelize` | 9.6.6 |
 | `forest-ip-utils` | 1.0.1 |
+| `@forestadmin/agent` | 1.110.2 |
 | `@forestadmin/context` | 1.42.12 |
 | `@forestadmin/datasource-customizer` | 1.73.2 |
 | `@forestadmin/datasource-sequelize` | 1.13.15 |
@@ -1943,6 +1979,7 @@
 | `@forevolve/bootstrap-dark` | 4.0.2 |
 | `forge-apis` | 0.9.12 |
 | `forge-server-utils` | 9.0.5 |
+| `forge-std` | 1.1.2 |
 | `@forge/api` | latest |
 | `@forge/auth` | 1.0.0 |
 | `@forge/bridge` | 6.1.0 |
@@ -1955,6 +1992,7 @@
 | `@forge/i18n` | latest |
 | `@forge/lint` | 6.0.1 |
 | `@forge/manifest` | latest |
+| `@forge/react` | 12.2.0 |
 | `@forge/resolver` | 2.0.0 |
 | `@forge/runtime` | 7.0.0 |
 | `@forge/tunnel` | latest |
@@ -2132,6 +2170,7 @@
 | `@formbricks/api` | 3.0.0 |
 | `@formbricks/js` | 5.0.0 |
 | `@formbricks/n8n-nodes-formbricks` | 1.0.2 |
+| `formBuilder` | 3.23.1 |
 | `formdata` | 0.10.4 |
 | `formdata-node` | 6.0.3 |
 | `formdata-polyfill` | 4.0.10 |
@@ -2194,6 +2233,7 @@
 | `forms` | 1.3.2 |
 | `formsnap` | 2.0.1 |
 | `@formsort/embed-messaging-manager` | 0.3.0 |
+| `@formsort/web-embed-api` | 2.11.1 |
 | `@formspark/use-formspark` | 1.0.2 |
 | `@formspree/core` | 4.0.0 |
 | `@formspree/react` | 3.0.0 |
@@ -2236,6 +2276,7 @@
 | `@fortawesome/vue-fontawesome` | 3.3.3 |
 | `@fortedigital/nextjs-cache-handler` | latest |
 | `fortmatic` | 2.4.0 |
+| `fortnite` | 4.3.2 |
 | `fortune` | 5.5.19 |
 | `fortune-json-api` | 2.3.1 |
 | `@fortune-sheet/core` | 1.0.4 |
@@ -2256,6 +2297,7 @@
 | `@founderpath/kysely-clickhouse` | 1.7.0 |
 | `four-flap-meme-sdk` | 4.5.7 |
 | `fourier-transform` | 2.8.0 |
+| `@foursquare/map-sdk` | 3.1.0 |
 | `foxact` | latest |
 | `@foxglove/cdr` | 3.5.1 |
 | `@foxglove/crc` | 1.0.1 |
@@ -2302,6 +2344,7 @@
 | `@fragaria/address-formatter` | 7.0.0 |
 | `fragment-cache` | latest |
 | `@fragment-dev/cli` | 2026.12.8-3 |
+| `@fragment-dev/node-client` | 2.4.3 |
 | `frail-map` | 1.0.10 |
 | `frame-ticker` | 1.0.3 |
 | `@framebridge/basscss` | 8.0.1-6 |
@@ -2327,6 +2370,7 @@
 | `frappe-gantt` | 1.2.2 |
 | `frappe-react-sdk` | 1.17.1 |
 | `frappe-ui` | 0.1.278 |
+| `frau-framed` | 1.2.0 |
 | `frau-jwt` | 3.2.0 |
 | `frau-xsrf-token` | 3.1.1 |
 | `@frctl/core` | 0.3.5 |
@@ -2384,6 +2428,7 @@
 | `friendly-pow` | 0.2.2 |
 | `friendly-username-generator` | 2.0.4 |
 | `friendly-words` | 1.3.1 |
+| `@friendlycaptcha/sdk` | 1.1.1 |
 | `@friendsofreactjs/react-css-themr` | 4.3.3 |
 | `@frigade/js` | 0.9.8 |
 | `@frigade/react` | latest |
@@ -2491,6 +2536,7 @@
 | `fs.promises.exists` | 1.1.4 |
 | `fs.realpath` | latest |
 | `fs2` | 0.3.16 |
+| `fsa-chunk-store` | 1.3.0 |
 | `fscreen` | 1.2.0 |
 | `fse` | 4.0.1 |
 | `@fseehawer/react-circular-slider` | 3.3.7 |
@@ -2524,6 +2570,7 @@
 | `fstream-ignore` | latest |
 | `fstream-npm` | 1.2.1 |
 | `ft-poller` | 11.0.3 |
+| `ftdomdelegate` | 5.0.0 |
 | `@ftlab/chinese-generator` | 0.1.6 |
 | `@fto-consult/expo-ui` | 9.10.3 |
 | `ftp` | latest |

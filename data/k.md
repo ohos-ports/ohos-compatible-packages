@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（924 个）
+# 字母 K 开头的兼容包（946 个）
 
 > [← 返回首页](../README.md)
 
@@ -9,6 +9,7 @@
 | `k-rpc-socket` | 1.11.1 |
 | `k6-html-reporter` | 1.0.5 |
 | `k6-junit` | 1.2.0 |
+| `@k88/cra-webpack-hot-dev-client` | 1.1.0 |
 | `@k88/format-webpack-messages` | 2.0.0 |
 | `@k88/interpolate-html-plugin` | 1.0.5 |
 | `@k88/module-scope-plugin` | 1.1.0 |
@@ -25,15 +26,19 @@
 | `@kadira/storybook-addon-links` | 1.0.1 |
 | `@kadira/storybook-addons` | 1.6.1 |
 | `@kadira/storybook-channel` | 1.1.0 |
+| `@kadira/storybook-channel-postmsg` | 2.0.1 |
 | `@kadira/storybook-ui` | 3.11.0 |
 | `kafka-console` | 3.1.75 |
 | `kafka-node` | 5.0.0 |
 | `kafkajs` | latest |
 | `kafkajs-snappy` | 1.1.0 |
+| `kafkajs-snappy-typescript` | 1.0.3 |
 | `@kafkajs/confluent-schema-registry` | latest |
 | `kagekiri` | 2.0.0 |
 | `kaiser` | latest |
 | `kaitai-struct` | 0.11.0 |
+| `@kaizen/a11y` | 1.7.13 |
+| `@kaizen/brand` | 1.5.9 |
 | `@kaizen/brand-moment` | 1.13.9 |
 | `@kaizen/button` | 3.0.6 |
 | `@kaizen/component-base` | 1.1.7 |
@@ -125,6 +130,7 @@
 | `karma-failed-reporter` | 0.0.3 |
 | `karma-fixture` | 0.2.6 |
 | `karma-generic-preprocessor` | 1.1.1 |
+| `karma-growl-reporter` | 1.0.0 |
 | `karma-helpful-reporter` | 0.3.4 |
 | `karma-html-detailed-reporter` | 2.1.0 |
 | `karma-html-reporter` | 0.2.7 |
@@ -253,6 +259,7 @@
 | `@keg-hub/cli-utils` | 0.9.0 |
 | `@keg-hub/jsutils` | 10.0.0 |
 | `@kejistan/enum` | latest |
+| `@ken-all/kenall` | 2.6.0 |
 | `kendo-ui-license` | 1.0.1 |
 | `@kengic/core` | 0.0.15-beta.0 |
 | `@kenjiuno/decompressrtf` | 0.1.4 |
@@ -266,12 +273,15 @@
 | `@kepler.gl/types` | 3.3.0-alpha.30 |
 | `@kepler.gl/utils` | 3.3.0-alpha.32 |
 | `@keplr-wallet/analytics` | 0.13.41 |
+| `@keplr-wallet/background` | 0.13.41 |
 | `@keplr-wallet/chain-validator` | 0.13.41 |
 | `@keplr-wallet/common` | latest |
 | `@keplr-wallet/cosmos` | 0.13.39 |
 | `@keplr-wallet/crypto` | 0.13.39 |
+| `@keplr-wallet/popup` | 0.13.41 |
 | `@keplr-wallet/proto-types` | latest |
 | `@keplr-wallet/provider` | 0.13.41 |
+| `@keplr-wallet/provider-extension` | 0.13.41 |
 | `@keplr-wallet/provider-mock` | 0.13.41 |
 | `@keplr-wallet/router` | 0.13.40 |
 | `@keplr-wallet/router-mock` | 0.13.41 |
@@ -281,6 +291,7 @@
 | `@keplr-wallet/types` | 0.13.40 |
 | `@keplr-wallet/unit` | latest |
 | `keq` | 5.2.2 |
+| `keq-cli` | latest |
 | `keq-exception` | 3.2.0 |
 | `keq-headers` | 2.0.4 |
 | `keq-url` | 2.0.4 |
@@ -382,9 +393,11 @@
 | `keyv` | latest |
 | `keyv-cached-with` | 0.0.20 |
 | `keyv-file` | latest |
+| `keyv-memcache` | 1.3.3 |
 | `@keyv/bigmap` | 1.3.1 |
 | `@keyv/compress-brotli` | 6.1.0 |
 | `@keyv/memcache` | 2.0.2 |
+| `@keyv/mongo` | 6.1.0 |
 | `@keyv/postgres` | 2.2.3 |
 | `@keyv/redis` | 5.1.6 |
 | `@keyv/serialize` | latest |
@@ -443,6 +456,8 @@
 | `@khanacademy/wonder-blocks-theming` | 4.1.0 |
 | `@khanacademy/wonder-blocks-timing` | 7.1.0 |
 | `@khanacademy/wonder-blocks-tokens` | 18.1.0 |
+| `@khanacademy/wonder-blocks-toolbar` | 5.1.64 |
+| `@khanacademy/wonder-blocks-tooltip` | 4.2.14 |
 | `@khanacademy/wonder-blocks-typography` | 5.0.5 |
 | `@khanacademy/wonder-stuff-core` | 3.0.0 |
 | `@khanacademy/wonder-stuff-i18n` | 3.0.2 |
@@ -519,7 +534,9 @@
 | `@kldx/core` | 4.16.3 |
 | `@kldzj/proxy-protocol` | 1.0.1 |
 | `kleur` | 4.1.5 |
+| `@klevu/core` | 5.8.1 |
 | `kliedz` | latest |
+| `klinecharts` | 10.1.0 |
 | `klingsten-snippets` | 1.0.51 |
 | `klona` | latest |
 | `@kmkf-fe-packages/kmkf-work-order-service-component` | 2.13.3 |
@@ -592,6 +609,7 @@
 | `@knocklabs/node` | 1.34.0 |
 | `@knocklabs/react` | 0.12.0 |
 | `@knocklabs/react-core` | 0.14.0 |
+| `@knocklabs/react-notification-feed` | 0.8.15 |
 | `@knocklabs/types` | 0.1.5-rc-5.0 |
 | `knockout` | 3.5.3 |
 | `knockout-mapping` | 2.6.0 |
@@ -677,6 +695,7 @@
 | `koa-respond` | 2.1.0 |
 | `koa-response-time` | 2.1.0 |
 | `koa-rewrite` | 3.0.1 |
+| `koa-rewrite-75lb` | latest |
 | `koa-route` | 4.0.1 |
 | `koa-router` | latest |
 | `koa-send` | 5.0.1 |
@@ -859,6 +878,7 @@
 | `kue` | 0.11.6 |
 | `@kui-shell/plugin-apache-composer` | 5.2.35 |
 | `@kui-shell/plugin-carbon-themes` | 13.1.4 |
+| `@kui-shell/plugin-core-support` | 13.1.4 |
 | `@kui-shell/webpack` | 13.1.4 |
 | `@kukejs/business-web` | 0.6.1 |
 | `kuler` | latest |
@@ -920,6 +940,7 @@
 | `kysely-generic-sqlite` | 2.0.1 |
 | `kysely-migration-cli` | 0.4.2 |
 | `kysely-neon` | 3.0.0 |
+| `kysely-pglite` | latest |
 | `kysely-pglite-dialect` | 1.4.0 |
 | `kysely-planetscale` | 1.7.1 |
 | `kysely-plugin-serialize` | 0.8.2 |
@@ -927,4 +948,5 @@
 | `kysely-supabase` | 0.2.1 |
 | `kysely-typeorm` | 0.3.0 |
 | `kyt-runtime` | 1.2.51 |
+| `kyt-utils` | 1.3.34 |
 | `@kyvg/vue3-notification` | 3.4.2 |

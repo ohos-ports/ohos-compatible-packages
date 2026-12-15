@@ -1,4 +1,4 @@
-# 字母 M 开头的兼容包（3874 个）
+# 字母 M 开头的兼容包（3956 个）
 
 > [← 返回首页](../README.md)
 
@@ -37,6 +37,7 @@
 | `machinepack-fs` | 12.0.1 |
 | `machinepack-http` | 9.0.0 |
 | `machinepack-json` | 2.0.1 |
+| `machinepack-mysql` | 5.0.0 |
 | `machinepack-postgresql` | 4.0.2 |
 | `machinepack-process` | 4.0.1 |
 | `machinepack-redis` | 2.0.7 |
@@ -90,6 +91,7 @@
 | `@magic-sdk/types` | latest |
 | `magic-string` | latest |
 | `magic-string-ast` | 2.0.0 |
+| `magic-string-stack` | 2.0.0 |
 | `magic-wand-tool` | 1.1.7 |
 | `@magic-works/i18n-codegen` | 0.6.1 |
 | `@magic-xpa/angular-material-core` | 4.1101.3 |
@@ -104,6 +106,7 @@
 | `@magiceden-oss/runestone-lib` | 1.0.2 |
 | `magicli` | 0.2.1 |
 | `magicpen` | latest |
+| `magicpen-media` | 3.0.2 |
 | `magicpen-prism` | 5.0.1 |
 | `@magidoc/cli` | 7.0.0 |
 | `@magidoc/plugin-fuse-graphql` | 9.0.1 |
@@ -150,6 +153,7 @@
 | `mailparser-mit` | 1.0.0 |
 | `mailpit-api` | 2.2.0 |
 | `@mailsac/api` | 1.0.8 |
+| `mailslurp-swagger-sdk-ts` | 15.2.0 |
 | `mailsplit` | 5.4.6 |
 | `mailto-link` | 2.0.0 |
 | `mailtrap` | latest |
@@ -187,7 +191,9 @@
 | `make-vfs` | 1.0.16 |
 | `makeerror` | latest |
 | `makepromise` | 4.0.0 |
+| `makerjs` | 0.19.2 |
 | `@makerkit/data-loader-supabase-core` | 0.0.10 |
+| `@makerkit/data-loader-supabase-nextjs` | 1.2.5 |
 | `@makeswift/controls` | 0.1.23 |
 | `@makeswift/next-plugin` | 0.6.1 |
 | `@makeswift/prop-controllers` | 0.4.17 |
@@ -270,6 +276,7 @@
 | `@mangopay/checkout-sdk-core` | 1.4.2 |
 | `@mangopay/vault-sdk` | 1.5.1 |
 | `mangopay2-nodejs-sdk` | 1.62.2 |
+| `@mangos/debug` | 0.0.9-rc5 |
 | `manifesto.js` | 4.3.5 |
 | `manifold-3d` | 4.0.0 |
 | `@manifoldco/swagger-to-ts` | 2.1.0 |
@@ -349,6 +356,7 @@
 | `mapbox-gl-draw-freehand-mode` | 3.0.0 |
 | `mapbox-gl-draw-rectangle-mode` | 1.0.4 |
 | `mapbox-gl-draw-snap-mode` | 0.5.0 |
+| `mapbox-gl-leaflet` | 0.0.16 |
 | `mapbox-gl-styles` | 2.0.2 |
 | `mapbox-to-css-font` | 3.2.0 |
 | `@mapbox/cloudfriend` | 9.4.3 |
@@ -409,6 +417,7 @@
 | `@mapbox/whoots-js` | latest |
 | `mapcap` | latest |
 | `@maphubs/tokml` | 0.6.1 |
+| `mapillary-js` | 4.1.2 |
 | `mapis` | 2.0.0 |
 | `maplibre-gl` | 5.24.0 |
 | `maplibre-gl-draw` | 1.6.9 |
@@ -417,10 +426,12 @@
 | `@maplibre/maplibre-gl-geocoder` | latest |
 | `@maplibre/maplibre-gl-inspect` | 1.8.2 |
 | `@maplibre/maplibre-gl-style-spec` | 26.1.0 |
+| `@maplibre/ngx-maplibre-gl` | 22.3.0 |
 | `@maplibre/vt-pbf` | 4.3.2 |
 | `maplibregl-mapbox-request-transformer` | 0.0.3 |
 | `mapmoize` | 1.2.1 |
 | `mapnik-reference` | 8.10.0 |
+| `@mappedin/mappedin-js` | 6.30.0 |
 | `@mappedin/react-sdk` | 6.31.0 |
 | `mappersmith` | latest |
 | `mapshaper` | 0.7.45 |
@@ -435,6 +446,7 @@
 | `marchingsquares` | 1.3.3 |
 | `@marcj/ts-clone-node` | 2.2.0 |
 | `marcosc-async` | 4.0.3 |
+| `@marcreichel/alpine-autosize` | 1.3.3 |
 | `marge` | 1.0.1 |
 | `@margelo/hermes-profile-transformer` | latest |
 | `mariadb` | 3.5.3 |
@@ -442,6 +454,7 @@
 | `@marijn/find-cluster-break` | latest |
 | `@marijn/testtool` | 0.1.3 |
 | `@marimo-team/codemirror-languageserver` | 2.0.2 |
+| `@marimo-team/islands` | 0.25.2 |
 | `mario` | 1.8.0 |
 | `@marionebl/is` | 0.5.1-0 |
 | `@marionebl/sander` | 0.6.1 |
@@ -654,6 +667,7 @@
 | `@markuplint/vue-spec` | 5.3.0 |
 | `marky` | latest |
 | `@marm007/ef-utils` | 10.0.12 |
+| `@marp-team/marp-cli` | 4.5.1 |
 | `@marp-team/marp-core` | 4.4.0 |
 | `@marp-team/marpit` | 3.2.2 |
 | `@marp-team/marpit-svg-polyfill` | 2.1.0 |
@@ -665,6 +679,7 @@
 | `@marvelapp/react-ab-test` | 3.1.0 |
 | `@marvr/storyblok-rich-text-types` | 2.0.1 |
 | `@marvr/storyblok-rich-text-vue-renderer` | 2.0.1 |
+| `@masa-finance/masa-react` | 4.6.3 |
 | `@masa-finance/masa-sdk` | 4.7.4 |
 | `@maselious/bottleneck` | 2.19.8 |
 | `mask-deep` | 3.0.7 |
@@ -701,6 +716,7 @@
 | `@mastra/mcp` | 1.14.0 |
 | `@mastra/mcp-docs-server` | 1.2.7 |
 | `@mastra/memory` | 1.23.0 |
+| `@mastra/mongodb` | 1.18.9 |
 | `@mastra/pg` | latest |
 | `@mastra/rag` | latest |
 | `@mastra/react` | 1.18.1 |
@@ -742,6 +758,7 @@
 | `@mate-academy/scripts` | 2.1.3 |
 | `@mate-academy/stylelint-config` | 0.0.16 |
 | `@matejmazur/react-katex` | latest |
+| `@materia-ui/ngx-monaco-editor` | 6.0.0 |
 | `material-color-hash` | 0.1.6 |
 | `material-colors` | latest |
 | `material-components-web` | latest |
@@ -771,6 +788,7 @@
 | `@material-symbols/svg-700` | 0.48.0 |
 | `material-table` | 2.3.0 |
 | `@material-table/core` | latest |
+| `@material-table/exporters` | 1.2.21 |
 | `@material-tailwind/react` | 2.1.10 |
 | `material-ui` | 0.20.0 |
 | `material-ui-chip-input` | latest |
@@ -840,6 +858,11 @@
 | `@material/mwc-menu` | 0.27.0 |
 | `@material/mwc-notched-outline` | 0.27.0 |
 | `@material/mwc-radio` | 0.27.0 |
+| `@material/mwc-snackbar` | 0.27.0 |
+| `@material/mwc-switch` | 0.27.0 |
+| `@material/mwc-tab-scroller` | 0.27.0 |
+| `@material/mwc-textarea` | 0.27.0 |
+| `@material/mwc-top-app-bar` | 0.27.0 |
 | `@material/mwc-top-app-bar-fixed` | 0.27.0 |
 | `@material/notched-outline` | 14.0.0 |
 | `@material/progress-indicator` | latest |
@@ -863,6 +886,7 @@
 | `@material/rtl` | 14.0.0 |
 | `@material/segmented-button` | latest |
 | `@material/select` | latest |
+| `@material/selection-control` | 0.44.1 |
 | `@material/shape` | 14.0.0 |
 | `@material/slider` | latest |
 | `@material/snackbar` | latest |
@@ -924,6 +948,7 @@
 | `matomo-tracker` | 2.2.4 |
 | `matrix-appservice` | 4.1.0 |
 | `matrix-camera-controller` | latest |
+| `matrix-encrypt-attachment` | 1.0.3 |
 | `matrix-events-sdk` | latest |
 | `matrix-inverse` | 2.0.0 |
 | `matrix-js-sdk` | latest |
@@ -1000,6 +1025,7 @@
 | `@maxim_mazurok/gapi.client.youtube-v3` | 0.4.20261119 |
 | `maximatch` | 0.1.0 |
 | `maximize-iterator` | 5.0.9 |
+| `@maxio-com/advanced-billing-sdk` | 10.0.0 |
 | `maxmin` | 4.1.0 |
 | `maxmind` | latest |
 | `maxmind-db-reader` | 0.2.1 |
@@ -1019,10 +1045,13 @@
 | `@maz-ui/utils` | 4.7.6 |
 | `@mazui/cli` | 3.50.1 |
 | `mbox-parser` | 1.0.1 |
+| `mbr` | 1.1.3 |
 | `mc-server-management` | 3.3.0 |
 | `@mcansh/remix-fastify` | 5.0.0 |
 | `@mcap/core` | 2.4.0 |
+| `@mcaptcha/core-glue` | 0.1.0-alpha-5 |
 | `mcc-mnc-list` | 1.1.11 |
+| `mcdis-app-ui` | 3.5.1697 |
 | `@mchp-mcc/melody` | 2.10.2 |
 | `mcl-wasm` | 2.2.0 |
 | `@mcler/webpack-concat-plugin` | 4.1.6 |
@@ -1097,6 +1126,7 @@
 | `mdast-zone` | 6.1.0 |
 | `mdb-react-ui-kit` | 10.0.0 |
 | `mdb-reader` | 3.2.2 |
+| `mdb-ui-kit` | 9.3.0 |
 | `mdbox` | 0.1.1 |
 | `mdbreact` | 5.2.0 |
 | `@mdhnpm/rgb-hex-converter` | 1.2.0 |
@@ -1209,8 +1239,11 @@
 | `median-quickselect` | latest |
 | `mediana` | latest |
 | `mediapipe-pose-smooth` | 2.0.0 |
+| `@mediapipe/drawing_utils` | 0.3.1675466124 |
 | `@mediapipe/face_detection` | latest |
 | `@mediapipe/face_mesh` | latest |
+| `@mediapipe/hands` | 0.4.1675469240 |
+| `@mediapipe/holistic` | 0.5.1675471629 |
 | `@mediapipe/tasks-text` | 1.2.0 |
 | `@mediapipe/tasks-vision` | 0.10.35 |
 | `mediaquery` | latest |
@@ -1295,6 +1328,7 @@
 | `@medusajs/icons` | 2.17.2 |
 | `@medusajs/index` | 2.17.2 |
 | `@medusajs/inventory` | 2.17.2 |
+| `@medusajs/inventory-next` | 0.0.4 |
 | `@medusajs/js-sdk` | 2.17.2 |
 | `@medusajs/link-modules` | latest |
 | `@medusajs/locking` | 2.17.2 |
@@ -1318,6 +1352,7 @@
 | `@medusajs/region` | 2.17.2 |
 | `@medusajs/sales-channel` | 2.17.2 |
 | `@medusajs/settings` | latest |
+| `@medusajs/stock-location-next` | 0.0.4 |
 | `@medusajs/store` | 2.17.2 |
 | `@medusajs/tax` | 2.17.2 |
 | `@medusajs/telemetry` | latest |
@@ -1432,6 +1467,7 @@
 | `mercurius` | latest |
 | `mercurius-auth` | 6.0.0 |
 | `mercurius-cache` | 8.0.0 |
+| `mercurius-codegen` | 6.0.1 |
 | `mercurius-integration-testing` | 9.0.1 |
 | `mercurius-logging` | 3.0.0 |
 | `mercurius-upload` | 8.0.0 |
@@ -1504,10 +1540,18 @@
 | `mersenne-twister` | latest |
 | `mersennetwister` | 0.2.3 |
 | `@mertasan/tailwindcss-variables` | latest |
+| `@mescius/activereportsjs` | 6.2.2 |
 | `@mescius/spread-sheets-barcode` | 19.2.3 |
+| `@mescius/spread-sheets-charts` | 19.2.3 |
+| `@mescius/spread-sheets-designer` | 19.2.3 |
 | `@mescius/spread-sheets-designer-resources-en` | 19.2.4 |
 | `@mescius/spread-sheets-io` | 19.1.4 |
+| `@mescius/spread-sheets-languagepackages` | 19.2.5 |
+| `@mescius/spread-sheets-pivot-addon` | 19.2.3 |
+| `@mescius/spread-sheets-react` | 19.2.3 |
 | `@mescius/spread-sheets-shapes` | 19.2.4 |
+| `@mescius/spread-sheets-tablesheet` | 19.2.5 |
+| `@mescius/wijmo` | 5.20262.60 |
 | `@mescius/wijmo.angular2.chart.analytics` | 5.20262.60 |
 | `@mescius/wijmo.angular2.chart.finance.analytics` | 5.20262.60 |
 | `@mescius/wijmo.angular2.chart.interaction` | 5.20262.60 |
@@ -1529,6 +1573,7 @@
 | `@mescius/wijmo.chart.interaction` | 5.20262.60 |
 | `@mescius/wijmo.chart.render` | 5.20262.60 |
 | `@mescius/wijmo.cultures` | 5.20262.60 |
+| `@mescius/wijmo.grid` | 5.20262.60 |
 | `@mescius/wijmo.grid.detail` | 5.20262.60 |
 | `@mescius/wijmo.grid.filter` | 5.20262.60 |
 | `@mescius/wijmo.grid.grouppanel` | 5.20262.60 |
@@ -1968,6 +2013,7 @@
 | `metro-transform-worker` | latest |
 | `@metronome/sdk` | 3.9.0 |
 | `meyda` | 5.6.3 |
+| `@meza/adr-tools` | 2.0.4 |
 | `mf-parser` | 3.9.4 |
 | `mf-timekeeper` | 1.0.17 |
 | `mfm-js` | 0.28.0 |
@@ -2143,6 +2189,7 @@
 | `@microsoft/eslint-plugin-power-apps` | 0.6.0 |
 | `@microsoft/eslint-plugin-sdl` | latest |
 | `@microsoft/eslint-plugin-spfx` | 1.23.2 |
+| `@microsoft/extra-shot-mocha` | 0.0.1 |
 | `@microsoft/fast-colors` | 5.3.1 |
 | `@microsoft/fast-components` | 2.30.6 |
 | `@microsoft/fast-foundation` | 2.50.0 |
@@ -2169,8 +2216,10 @@
 | `@microsoft/loader-load-themed-styles` | 2.2.20 |
 | `@microsoft/m365-spec-parser` | latest |
 | `@microsoft/m365agentstoolkit-cli` | 1.1.12 |
+| `@microsoft/mgt` | 4.7.0 |
 | `@microsoft/mgt-element` | latest |
 | `@microsoft/mgt-mock-provider` | 4.7.0 |
+| `@microsoft/mgt-proxy-provider` | 4.7.0 |
 | `@microsoft/mgt-sharepoint-provider` | 4.6.1 |
 | `@microsoft/mgt-teamsfx-provider` | 4.7.0 |
 | `@microsoft/microsoft-graph-types` | latest |
@@ -2182,7 +2231,9 @@
 | `@microsoft/node-library-build` | 6.6.3 |
 | `@microsoft/ocsdk` | 0.6.0-main.7b9626a |
 | `@microsoft/office-js` | latest |
+| `@microsoft/office-js-helpers` | 1.0.2 |
 | `@microsoft/office-ui-fabric-react-bundle` | 1.15.2 |
+| `@microsoft/omnichannel-chat-sdk` | 2.0.1 |
 | `@microsoft/omnichannel-ic3core` | 0.1.6-main.80cd6e2 |
 | `@microsoft/package-deps-hash` | 3.0.1 |
 | `@microsoft/react-native-clarity` | 4.6.3 |
@@ -2208,6 +2259,7 @@
 | `@microsoft/sp-core-library` | 1.23.2 |
 | `@microsoft/sp-css-loader` | 1.23.2 |
 | `@microsoft/sp-diagnostics` | latest |
+| `@microsoft/sp-dialog` | 1.23.2 |
 | `@microsoft/sp-dynamic-data` | latest |
 | `@microsoft/sp-http` | latest |
 | `@microsoft/sp-http-msgraph` | 1.23.2 |
@@ -2241,6 +2293,7 @@
 | `@microsoft/vscode-azext-azureutils` | 5.1.0 |
 | `@microsoft/vscode-azureresources-api` | 3.1.1 |
 | `@microsoft/web-library-build` | 8.0.3 |
+| `microtime-nodejs` | latest |
 | `microtip` | 0.2.2 |
 | `midday` | 21.7.6 |
 | `middie` | 7.1.0 |
@@ -2283,9 +2336,11 @@
 | `midgard-yarn` | 1.23.34 |
 | `midi-file` | 1.2.4 |
 | `midjourney` | 4.3.18 |
+| `@midscene/core` | 1.16.0 |
 | `@midscene/playground` | 1.18.2 |
 | `@midscene/recorder` | 1.10.0 |
 | `@midscene/shared` | 1.17.1 |
+| `midtrans-client` | 1.4.3 |
 | `@midudev/tailwind-animations` | 1.0.2 |
 | `@midwayjs/bootstrap` | 4.2.7 |
 | `@midwayjs/cli-plugin-faas` | 2.1.2 |
@@ -2298,6 +2353,7 @@
 | `@midwayjs/version` | 4.2.7 |
 | `migrate` | 2.1.0 |
 | `migrate-mongo` | 14.0.7 |
+| `migrate-mongoose` | 4.0.0 |
 | `@miherlosev/esm` | 3.2.26 |
 | `@mihkeleidast/storybook-addon-source` | latest |
 | `mikanjs` | 1.0.14 |
@@ -2309,7 +2365,9 @@
 | `@mikro-orm/core` | 7.1.7 |
 | `@mikro-orm/entity-generator` | latest |
 | `@mikro-orm/knex` | latest |
+| `@mikro-orm/mariadb` | 7.2.5 |
 | `@mikro-orm/migrations` | 7.1.6 |
+| `@mikro-orm/migrations-mongodb` | 7.2.1 |
 | `@mikro-orm/mongodb` | latest |
 | `@mikro-orm/mssql` | 7.2.11 |
 | `@mikro-orm/mysql-base` | 4.5.10 |
@@ -2463,6 +2521,7 @@
 | `minimark` | 1.0.0 |
 | `minimatch` | latest |
 | `minimatch-all` | 1.1.0 |
+| `minimatch-capture` | 1.1.0 |
 | `minimist` | latest |
 | `minimist-lite` | 2.3.0 |
 | `minimist-options` | latest |
@@ -2599,6 +2658,7 @@
 | `@mjackson/file-storage` | 0.7.0 |
 | `@mjackson/form-data-parser` | 0.9.1 |
 | `@mjackson/headers` | 0.11.1 |
+| `@mjackson/lazy-file` | 3.4.0 |
 | `@mjackson/multipart-parser` | 0.10.1 |
 | `@mjackson/node-fetch-server` | 0.7.0 |
 | `mjml` | 5.4.0 |
@@ -2719,6 +2779,7 @@
 | `mmd-parser` | latest |
 | `mmdb-lib` | 3.0.2 |
 | `mmdb-reader` | 1.2.0 |
+| `mmenu-light` | latest |
 | `@mmisty/cypress-allure-adapter` | latest |
 | `@mmisty/cypress-tags` | latest |
 | `mml-react` | latest |
@@ -2738,6 +2799,7 @@
 | `@mobily/ts-belt` | 3.13.1 |
 | `@mobiscroll/cli` | 2.0.1 |
 | `mobius1-selectr` | 2.4.13 |
+| `mobula-utils` | 1.1.26 |
 | `mobx` | latest |
 | `mobx-angular` | 4.8.0 |
 | `mobx-angularjs` | 1.6.1 |
@@ -2763,6 +2825,7 @@
 | `mocha-allure-reporter` | 1.4.0 |
 | `mocha-appveyor-reporter` | 0.4.2 |
 | `mocha-bamboo-reporter` | 1.1.2 |
+| `mocha-bamboo-spec-reporter` | 1.3.0 |
 | `mocha-banner` | 1.1.2 |
 | `mocha-cakes-2` | 3.3.0 |
 | `mocha-chai-jest-snapshot` | 1.1.7 |
@@ -2867,6 +2930,7 @@
 | `@mockoon/cli` | latest |
 | `@mockoon/commons` | latest |
 | `@mockoon/commons-server` | latest |
+| `mocks` | 0.0.15 |
 | `@mocks-server/admin-api-client` | 7.0.1 |
 | `@mocks-server/admin-api-paths` | 5.0.0 |
 | `@mocks-server/config` | 1.4.1 |
@@ -2884,6 +2948,7 @@
 | `mockttp` | 4.5.0 |
 | `mod-arch-core` | 1.23.1 |
 | `modal` | latest |
+| `modal-box` | 3.0.1 |
 | `modal-enhanced-react-native-web` | 0.2.0 |
 | `modal-react-native-web` | 0.2.0 |
 | `modapp-eventbus` | 1.8.2 |
@@ -2983,6 +3048,7 @@
 | `@modern-js/libuild-plugin-node-polyfill` | 2.35.1 |
 | `@modern-js/libuild-plugin-svgr` | 2.35.1 |
 | `@modern-js/main-doc` | 3.7.0 |
+| `@modern-js/module-doc-generator` | 3.7.2 |
 | `@modern-js/module-generator` | latest |
 | `@modern-js/module-tools` | 2.70.4 |
 | `@modern-js/module-tools-docs` | 2.70.4 |
@@ -3056,6 +3122,7 @@
 | `modern-treasury` | 4.23.0 |
 | `moderndash` | latest |
 | `modernizr` | 3.13.1 |
+| `modernizr-loader` | 1.0.1 |
 | `@modernpoacher/cogs` | 1.0.312 |
 | `modify-babel-preset` | 3.2.1 |
 | `modify-code` | 2.1.4 |
@@ -3131,6 +3198,7 @@
 | `mojangson` | 2.0.4 |
 | `moji` | 0.5.1 |
 | `@mojotech/json-type-validation` | 3.1.0 |
+| `@mojs/core` | 1.7.1 |
 | `mol_data_all` | 1.1.1906 |
 | `mol_mutable` | 0.0.1339 |
 | `mol_regexp` | 0.0.1953 |
@@ -3199,6 +3267,7 @@
 | `@momentum-ui/react-collaboration` | 26.214.0 |
 | `@momentum-ui/tokens` | 1.7.1 |
 | `@momentum-ui/utils` | 6.2.15 |
+| `@momo-kits/foundation` | 0.167.1 |
 | `@mona-health/react-input-mask` | 3.0.3 |
 | `monaco-editor-textmate` | 4.0.0 |
 | `monaco-editor-vue3` | 1.0.6 |
@@ -3310,6 +3379,7 @@
 | `mongoose-field-encryption` | 7.0.1 |
 | `mongoose-float` | 1.0.4 |
 | `mongoose-geojson-schema` | 3.1.1 |
+| `mongoose-id-validator` | latest |
 | `mongoose-int32` | 0.6.0 |
 | `mongoose-intl` | 3.3.0 |
 | `mongoose-lean-defaults` | latest |
@@ -3388,6 +3458,7 @@
 | `moonbeam-types-bundle` | latest |
 | `@moondreamsdev/dreamer-ui` | 1.7.26 |
 | `moonlink.js` | 5.2.0 |
+| `@moonpay/moonpay-js` | 0.7.6 |
 | `@moonpay/moonpay-node` | 0.2.13 |
 | `@moonpay/moonpay-react` | 1.10.6 |
 | `@moonpay/react-native-moonpay-sdk` | 1.1.8 |
@@ -3418,6 +3489,7 @@
 | `@morev/vue-transitions` | 4.0.0 |
 | `morgan` | 1.11.0 |
 | `morgan-body` | 2.6.9 |
+| `morgan-json` | latest |
 | `@morgan-stanley/ts-mocking-bird` | 2.0.0 |
 | `mori` | 0.3.2 |
 | `@morph-llm/morph-fast-apply` | 0.8.2 |
@@ -3451,6 +3523,7 @@
 | `@most/multicast` | latest |
 | `@most/prelude` | latest |
 | `@most/types` | 1.1.0 |
+| `@motherduck/wasm-client` | 1.5.5-r.1 |
 | `mothership` | latest |
 | `@motiadev/stream-client-browser` | 0.17.14-beta.196 |
 | `@motiadev/stream-client-node` | 0.17.14-beta.196 |
@@ -3551,6 +3624,7 @@
 | `@mrmgomes/boleto-utils` | 1.3.3 |
 | `mrmime` | latest |
 | `@mrmlnc/readdir-enhanced` | latest |
+| `@mrnima/facebook-downloader` | 1.0.0 |
 | `mround` | 1.0.0 |
 | `mrs-developer` | 2.3.2 |
 | `mrz` | 5.0.2 |
@@ -3608,6 +3682,7 @@
 | `@mtcute/tl` | 223.0.0 |
 | `mu-lambda` | 0.0.3 |
 | `mu2` | 0.5.21 |
+| `mudder` | 2.1.1 |
 | `muggle-string` | latest |
 | `@muhlba91/pulumi-proxmoxve` | 8.7.0 |
 | `mui` | 0.0.1 |
@@ -3745,6 +3820,7 @@
 | `multipipe` | latest |
 | `multiple-quick-koa` | 7.7.1 |
 | `multiple-select` | 2.4.0 |
+| `multiple-select-vanilla` | 5.2.3 |
 | `multiprocess-pool` | 1.4.5 |
 | `multireducer` | 3.1.2 |
 | `multiselect-react-dropdown` | 2.0.25 |
@@ -3755,6 +3831,7 @@
 | `multistream` | latest |
 | `multistream-select` | 3.0.2 |
 | `@multiversx/sdk-core` | latest |
+| `@multiversx/sdk-dapp` | 5.7.3 |
 | `@multiversx/sdk-network-providers` | 2.9.3 |
 | `@multiversx/sdk-transaction-decoder` | latest |
 | `@multiversx/sdk-wallet` | latest |
@@ -3781,6 +3858,7 @@
 | `musepm` | 2.6.0 |
 | `mushimas` | 6.6.0 |
 | `music-metadata` | 11.14.0 |
+| `music-metadata-browser` | 2.5.11 |
 | `musickit-typescript` | 1.2.4 |
 | `musicmetadata` | 2.0.5 |
 | `musicn` | 1.5.3-beta.0 |
@@ -3788,6 +3866,7 @@
 | `must` | 0.13.4 |
 | `mustache` | latest |
 | `mustache-express` | latest |
+| `mustache-loader` | 1.4.3 |
 | `mustache-validator` | 0.2.0 |
 | `mutable-buffer` | 4.0.2 |
 | `mutable-promise` | 1.1.15 |
@@ -3809,6 +3888,7 @@
 | `mux-embed` | 5.18.1 |
 | `mux.js` | 6.3.0 |
 | `@mux/blurup` | 1.0.2 |
+| `@mux/mux-audio-react` | 0.16.5 |
 | `@mux/mux-data-google-ima` | latest |
 | `@mux/mux-player-react` | 3.13.0 |
 | `@mux/mux-uploader-react` | 1.5.0 |
@@ -3829,6 +3909,7 @@
 | `mwp-store` | 27.0.28 |
 | `mwp-sw-plugin` | 27.0.28 |
 | `mwp-toaster` | 27.0.28 |
+| `@mx-cartographer/experiences` | 9.7.60 |
 | `@mxenabled/design-tokens` | 1.0.3 |
 | `@mxenabled/mxui` | 2.19.0 |
 | `mxgraph` | 4.2.2 |
@@ -3841,6 +3922,7 @@
 | `my-ua-parser` | 2.0.4 |
 | `@myadbox/nebula-template-utils` | 0.4.65 |
 | `@myadbox/typedoc-config-exoplanet` | 1.0.2 |
+| `mydatepicker` | 2.6.11 |
 | `myers-diff` | 2.1.0 |
 | `mylas` | 2.1.14 |
 | `@mynaui/icons-react` | 0.4.11 |

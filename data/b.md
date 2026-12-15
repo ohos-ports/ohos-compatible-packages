@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3229 个）
+# 字母 B 开头的兼容包（3278 个）
 
 > [← 返回首页](../README.md)
 
@@ -84,6 +84,7 @@
 | `babel-messages` | latest |
 | `babel-minify` | latest |
 | `babel-minify-webpack-plugin` | 0.3.1 |
+| `babel-node` | latest |
 | `babel-normalize-comments` | 1.0.2 |
 | `babel-plugin-add-filehash` | 7.6.0 |
 | `babel-plugin-add-header-comment` | 1.0.3 |
@@ -241,9 +242,11 @@
 | `babel-plugin-react-html-attrs` | 3.0.5 |
 | `babel-plugin-react-inline-svg-unique-id` | 1.5.0 |
 | `babel-plugin-react-intl` | 8.2.25 |
+| `babel-plugin-react-intl-auto` | 3.3.0 |
 | `babel-plugin-react-native-classname-to-style` | 1.2.2 |
 | `babel-plugin-react-native-platform-specific-extensions` | 1.1.1 |
 | `babel-plugin-react-native-web` | latest |
+| `babel-plugin-react-pure-components` | 2.2.2 |
 | `babel-plugin-react-remove-properties` | latest |
 | `babel-plugin-react-require` | 4.0.3 |
 | `babel-plugin-react-scoped-css` | 1.1.1 |
@@ -751,6 +754,7 @@
 | `babylonjs-gltf2interface` | latest |
 | `babylonjs-materials` | 9.38.1 |
 | `babylonjs-serializers` | 9.38.1 |
+| `@babylonjs/addons` | 9.32.0 |
 | `@babylonjs/core` | latest |
 | `@babylonjs/havok` | 1.3.14 |
 | `@babylonjs/inspector` | 9.16.2 |
@@ -821,6 +825,7 @@
 | `@backstage-community/plugin-entity-feedback-backend` | 0.26.0 |
 | `@backstage-community/plugin-entity-feedback-common` | 0.22.0 |
 | `@backstage-community/plugin-entity-validation` | 0.25.0 |
+| `@backstage-community/plugin-explore` | 1.0.1 |
 | `@backstage-community/plugin-explore-backend` | 0.16.0 |
 | `@backstage-community/plugin-explore-common` | 0.13.0 |
 | `@backstage-community/plugin-explore-node` | 0.15.0 |
@@ -934,6 +939,7 @@
 | `@backstage/plugin-bitbucket-cloud-common` | 0.3.11 |
 | `@backstage/plugin-catalog` | latest |
 | `@backstage/plugin-catalog-backend` | latest |
+| `@backstage/plugin-catalog-backend-module-aws` | 0.4.28 |
 | `@backstage/plugin-catalog-backend-module-azure` | 0.3.22 |
 | `@backstage/plugin-catalog-backend-module-bitbucket` | 0.2.24 |
 | `@backstage/plugin-catalog-backend-module-bitbucket-cloud` | 0.5.17 |
@@ -1040,8 +1046,10 @@
 | `@backstage/plugin-sonarqube-react` | 0.1.16 |
 | `@backstage/plugin-stack-overflow-backend` | 0.2.22 |
 | `@backstage/plugin-tech-insights` | 0.3.27 |
+| `@backstage/plugin-tech-insights-backend` | 0.5.32 |
 | `@backstage/plugin-tech-insights-backend-module-jsonfc` | 0.1.50 |
 | `@backstage/plugin-tech-insights-node` | 0.6.1 |
+| `@backstage/plugin-tech-radar` | 0.7.4 |
 | `@backstage/plugin-techdocs` | latest |
 | `@backstage/plugin-techdocs-addons-test-utils` | 2.1.0 |
 | `@backstage/plugin-techdocs-backend` | 2.2.2 |
@@ -1067,12 +1075,14 @@
 | `baconjs` | 3.0.23 |
 | `@bacons/apple-targets` | 5.0.0 |
 | `@bacons/css-to-expo-linear-gradient` | 1.3.0 |
+| `@bacons/react-views` | 1.1.3 |
 | `@bacons/text-decoder` | 0.0.0 |
 | `@bacons/xcode` | 1.0.0-alpha.33 |
 | `bad-behavior` | 1.0.1 |
 | `bad-words` | 4.0.0 |
 | `bad-words-next` | 3.2.0 |
 | `@badeball/cypress-cucumber-preprocessor` | latest |
+| `@badeball/cypress-parallel` | 2.0.0 |
 | `@badgateway/oauth2-client` | latest |
 | `badge-maker` | 6.0.0 |
 | `badge-up` | 3.0.0 |
@@ -1087,6 +1097,7 @@
 | `badwords-list` | 2.0.1-4 |
 | `@baemingo/tscpaths-async` | 0.0.15 |
 | `bagpipe` | 0.3.5 |
+| `@bahmutov/add-typescript-to-cypress` | 2.1.2 |
 | `@bahmutov/all-paths` | latest |
 | `@bahmutov/cy-grep` | latest |
 | `@bahmutov/cypress-esbuild-preprocessor` | latest |
@@ -1189,6 +1200,7 @@
 | `@bany/curl-to-json` | 1.2.10 |
 | `baobab` | 2.6.1 |
 | `bar-horizontal` | 0.5.1 |
+| `@barba/core` | 2.10.3 |
 | `@barbapapazes/plausible-tracker` | 0.5.6 |
 | `barbarian-basic` | 0.59.10 |
 | `barbe` | 3.0.17 |
@@ -1345,6 +1357,7 @@
 | `@basis-theory/basis-theory-react` | 1.32.5 |
 | `@basis-theory/basis-theory-reactor-formulas-sdk-js` | 1.5.3 |
 | `@basis-theory/node-sdk` | 6.4.0 |
+| `@basis-theory/web-elements` | 3.3.1 |
 | `@basketry/ast` | 0.2.0 |
 | `@basketry/express` | 0.4.6 |
 | `@basketry/openapi-3` | 0.2.4 |
@@ -1384,6 +1397,7 @@
 | `@bazel/esbuild` | 5.8.1 |
 | `@bazel/hide-bazel-files` | 1.7.0 |
 | `@bazel/jasmine` | 5.8.1 |
+| `@bazel/rollup` | 5.8.1 |
 | `@bazel/runfiles` | 6.5.0 |
 | `@bazel/terser` | 5.8.1 |
 | `@bazel/typescript` | latest |
@@ -1674,6 +1688,7 @@
 | `@bgd-labs/toolbox` | 0.2.26 |
 | `@bgotink/playwright-coverage` | 0.3.2 |
 | `@bgschiller/bisect` | 0.1.0 |
+| `bgutils-js` | 4.0.3 |
 | `@bhplugin/vue3-datatable` | 3.0.0 |
 | `bhttp` | 1.2.8 |
 | `biased-opener` | 0.2.8 |
@@ -1707,6 +1722,7 @@
 | `bigbuffer` | 0.0.5 |
 | `@bigcommerce/big-design-icons` | 3.0.0 |
 | `@bigcommerce/bigpay-client` | 5.31.0 |
+| `@bigcommerce/checkout-sdk` | 1.995.3 |
 | `@bigcommerce/citadel` | 2.16.1 |
 | `@bigcommerce/data-store` | 1.0.3 |
 | `@bigcommerce/eslint-plugin` | 1.4.1 |
@@ -1732,6 +1748,7 @@
 | `@biglup/is-cid` | 1.0.3 |
 | `@bigmi/client` | 0.10.0 |
 | `@bigmi/core` | latest |
+| `@bigmi/react` | 0.9.5 |
 | `bigmoney.js` | 0.0.4 |
 | `bignumber` | 1.1.0 |
 | `bignumber.js` | latest |
@@ -1747,8 +1764,10 @@
 | `biings-ds` | 6.15.3 |
 | `bili` | 5.0.5 |
 | `bimap-app-layout` | 1.6.0 |
+| `@bimdev/react-component` | 1.1.1136 |
 | `@bimeister/pupakit.calendar` | 1.0.1-dev.sha.0adb7bd4 |
 | `@bimeister/pupakit.dnd` | 1.0.1-dev.sha.dd873748 |
+| `@bimeister/pupakit.forms` | 1.0.1 |
 | `@bimeister/pupakit.icons` | 1.0.1 |
 | `@bimeister/pupakit.kit` | 1.0.1 |
 | `@bimeister/pupakit.tree` | 1.0.1 |
@@ -1769,7 +1788,9 @@
 | `@binance/common` | 2.5.8 |
 | `@binance/connector` | 3.6.1 |
 | `@binance/w3w-core` | 1.1.10 |
+| `@binance/w3w-ethereum-provider` | 1.1.13 |
 | `@binance/w3w-http-client` | 1.1.4 |
+| `@binance/w3w-qrcode-modal` | 1.1.7 |
 | `@binance/w3w-socket-transport` | 1.1.4 |
 | `@binance/w3w-types` | 1.1.4 |
 | `binary-base64-loader` | latest |
@@ -1863,6 +1884,7 @@
 | `bitbucket` | 2.12.0 |
 | `bitbucket-url-to-object` | 0.3.0 |
 | `bitcoin-address-validation` | 3.0.0 |
+| `bitcoin-core` | 5.0.0 |
 | `@bitcoin-js/tiny-secp256k1-asmjs` | 2.2.4 |
 | `bitcoin-ops` | 1.4.1 |
 | `bitcoincom-link` | 0.4.0 |
@@ -2074,7 +2096,9 @@
 | `@bitpatty/imgproxy-url-builder` | 2.2.2 |
 | `@bitrise/bitkit` | 13.365.0 |
 | `@bitrise/react2angular` | 5.0.0 |
+| `bits-to-bytes` | 1.3.0 |
 | `bits-ui` | 1.8.0 |
+| `bitset` | 5.3.0 |
 | `bittorrent-dht` | 11.0.12 |
 | `bittorrent-lsd` | 2.0.3 |
 | `bittorrent-peerid` | 2.0.2 |
@@ -2121,6 +2145,7 @@
 | `@blazediff/core` | 1.9.3 |
 | `@blazediff/types` | 1.4.1 |
 | `@blazity/nest-file-fastify` | 1.0.0 |
+| `blazy` | 1.8.2 |
 | `ble-host` | 1.0.3 |
 | `blech32` | 1.1.2 |
 | `blend-promise-utils` | 1.29.2 |
@@ -2167,6 +2192,7 @@
 | `blockhash-core` | 0.1.0 |
 | `blocking-elements` | 0.1.1 |
 | `blocking-proxy` | 1.0.1 |
+| `@blocklet/constant` | 1.17.12 |
 | `@blocklet/env` | 1.17.12 |
 | `@blocklet/error` | 0.3.5 |
 | `@blocklet/labels` | 2.6.25 |
@@ -2193,6 +2219,7 @@
 | `@blocknote/shadcn` | 0.51.4 |
 | `@blocknote/xl-ai` | 0.57.1 |
 | `@blocknote/xl-multi-column` | 0.51.4 |
+| `@blocknote/xl-pdf-exporter` | 0.56.0 |
 | `@blockprotocol/type-system` | 0.2.3 |
 | `blocks-html-renderer` | 1.0.7 |
 | `blockstore-core` | latest |
@@ -2218,6 +2245,7 @@
 | `@blotoutio/edgetag-sdk-js` | 1.63.3 |
 | `@blotoutio/providers-attentive-sdk` | 1.78.1 |
 | `@blotoutio/providers-criteo-sdk` | 1.78.3 |
+| `@blotoutio/providers-google-ads-clicks-sdk` | 1.76.0 |
 | `@blowfishxyz/api-client` | 0.1.20 |
 | `@blowfishxyz/blocklist` | 0.0.11 |
 | `bls-eth-wasm` | 1.7.0 |
@@ -2290,6 +2318,7 @@
 | `bodybuilder` | 2.5.1 |
 | `@bogeychan/elysia-logger` | 0.1.10 |
 | `bogon` | 1.3.0 |
+| `@bokeh/bokehjs` | 3.10.1 |
 | `@bokeh/numbro` | 1.6.2 |
 | `@bokeh/slickgrid` | 2.4.4103 |
 | `@bokuweb/zstd-wasm` | 0.0.27 |
@@ -2353,6 +2382,7 @@
 | `@boost/module` | 5.0.0 |
 | `@boost/pipeline` | 5.0.0 |
 | `@boost/translate` | 5.0.0 |
+| `boosted` | 5.3.8 |
 | `bootbox` | 6.0.4 |
 | `bootlint` | 1.1.0 |
 | `bootprint` | 4.0.4 |
@@ -2363,6 +2393,7 @@
 | `bootstrap-colorpicker` | 3.4.0 |
 | `bootstrap-css-only` | 4.4.1 |
 | `bootstrap-datepicker` | 1.10.1 |
+| `bootstrap-dialog` | 1.34.6 |
 | `bootstrap-fileinput` | 5.5.4 |
 | `bootstrap-fonts-complete` | 1.0.0 |
 | `bootstrap-icons` | 1.13.1 |
@@ -2389,7 +2420,9 @@
 | `bootstrap-tagsinput` | 0.7.1 |
 | `bootstrap-tokenfield` | latest |
 | `bootstrap-touchspin` | 5.1.0 |
+| `bootstrap-tour` | 0.12.0 |
 | `bootstrap-v4-rtl` | 4.6.2-5 |
+| `bootstrap-validator` | 0.11.9 |
 | `bootstrap-vue` | 2.23.1 |
 | `bootstrap-vue-3` | 0.5.1 |
 | `bootstrap-vue-next` | 0.45.7 |
@@ -2399,6 +2432,7 @@
 | `bootstrap3-dialog` | 1.35.4 |
 | `bootstrap3-sass` | 3.4.4 |
 | `bootstrap4-duallistbox` | 4.0.2 |
+| `bootstrap4-toggle` | 3.6.1 |
 | `bootswatch` | 5.3.8 |
 | `bops` | latest |
 | `borc` | 3.0.0 |
@@ -2500,6 +2534,7 @@
 | `@bpmn-io/diagram-js-ui` | latest |
 | `@bpmn-io/dmn-migrate` | 0.7.1 |
 | `@bpmn-io/dmn-variable-resolver` | 0.7.0 |
+| `@bpmn-io/draggle` | 4.1.2 |
 | `@bpmn-io/element-template-chooser` | 3.0.0 |
 | `@bpmn-io/element-template-icon-renderer` | 1.0.0 |
 | `@bpmn-io/element-templates-validator` | 2.24.0 |
@@ -2509,6 +2544,7 @@
 | `@bpmn-io/form-js` | 2.1.1 |
 | `@bpmn-io/form-js-carbon-styles` | 1.24.0 |
 | `@bpmn-io/form-js-editor` | 2.1.1 |
+| `@bpmn-io/form-js-playground` | 2.1.1 |
 | `@bpmn-io/form-js-viewer` | 1.21.3 |
 | `@bpmn-io/lang-feel` | 4.0.2 |
 | `@bpmn-io/lezer-feel` | 3.0.1 |
@@ -2583,7 +2619,9 @@
 | `@braneframe/plugin-graph` | 0.6.7 |
 | `@braneframe/plugin-grid` | 0.6.7 |
 | `@braneframe/plugin-kanban` | 0.6.7 |
+| `@braneframe/plugin-layout` | 0.6.5 |
 | `@braneframe/plugin-markdown` | 0.6.7 |
+| `@braneframe/plugin-mermaid` | 0.6.7 |
 | `@braneframe/plugin-navtree` | 0.6.7 |
 | `@braneframe/plugin-observability` | 0.6.7 |
 | `@braneframe/plugin-pwa` | 0.6.7 |
@@ -2612,6 +2650,7 @@
 | `breadth-filter` | latest |
 | `break-styled-lines` | 1.3.1 |
 | `breakable` | 1.0.0 |
+| `breakjs` | 1.0.0 |
 | `breakpoint-sass` | latest |
 | `breakword` | latest |
 | `bree` | latest |
@@ -2628,8 +2667,10 @@
 | `brfs` | 2.0.2 |
 | `@brianmcallister/react-auto-scroll` | 2.0.0 |
 | `@brianmd/citty` | 0.0.1 |
+| `bricks.js` | 1.8.0 |
 | `@briebug/jest-schematic` | 6.0.0 |
 | `@briebug/ngrx-auto-entity` | 21.1.0 |
+| `bright` | 1.0.0 |
 | `@brightcove/player-url` | 1.3.0 |
 | `@brightcove/react-player-loader` | latest |
 | `brighterscript` | 0.73.8 |
@@ -2710,6 +2751,7 @@
 | `broccoli-slow-trees` | 3.1.0 |
 | `broccoli-source` | 3.0.1 |
 | `broccoli-sri-hash` | 2.1.2 |
+| `broccoli-static-compiler` | 0.2.2 |
 | `broccoli-stew` | 3.0.0 |
 | `broccoli-string-replace` | latest |
 | `broccoli-style-manifest` | 1.5.2 |
@@ -2757,9 +2799,11 @@
 | `browser-id3-writer` | 6.3.1 |
 | `browser-image-compression` | 2.0.2 |
 | `browser-image-hash` | 0.0.7 |
+| `browser-image-size` | 1.1.0 |
 | `browser-info` | 1.3.0 |
 | `browser-interaction-time` | 3.0.0 |
 | `browser-lang` | 0.2.1 |
+| `browser-locale` | 1.0.3 |
 | `@browser-logos/chrome` | 2.0.0 |
 | `@browser-logos/firefox` | 3.0.10 |
 | `browser-manifest` | 1.0.0 |
@@ -2821,6 +2865,7 @@
 | `@browserify/uglifyify` | 6.0.0 |
 | `browserkeymap` | 2.0.2 |
 | `browserlist` | 1.0.2 |
+| `browsernizr` | 2.3.0 |
 | `browserslist` | latest |
 | `browserslist-config-baseline` | 0.5.0 |
 | `browserslist-config-cozy` | 0.11.4 |
@@ -2847,6 +2892,7 @@
 | `@browserstack/ai-sdk-node` | 1.5.17 |
 | `@browserstack/wdio-browserstack-service` | 2.0.2 |
 | `browserstacktunnel-wrapper` | 2.0.5 |
+| `browsersync` | latest |
 | `brq` | 0.2.1 |
 | `bruce-millis` | 1.0.0 |
 | `bruce-millis-option` | 1.0.0 |
@@ -2872,6 +2918,7 @@
 | `@bsv/sdk` | 4.0.0 |
 | `btch-downloader` | 6.0.37 |
 | `@btckit/types` | 0.0.19 |
+| `bthreads` | 0.5.1 |
 | `@btmills/prettier` | 3.3.3 |
 | `btoa` | 1.2.1 |
 | `btoa-lite` | latest |
@@ -2953,6 +3000,7 @@
 | `@bufferapp/buffer-tracking-node-ts` | 0.0.418 |
 | `@bufferapp/posts-table` | 2.0.0-beta-35 |
 | `buffercursor` | 0.0.12 |
+| `buffered-async-iterable` | 1.0.1 |
 | `buffered-messenger-node` | 0.1.0 |
 | `buffered-spawn` | latest |
 | `bufferedstream` | 3.1.1 |
@@ -3099,6 +3147,7 @@
 | `bulma-helpers` | 0.4.3 |
 | `bulma-switch` | 2.0.4 |
 | `bulma-timeline` | 3.0.5 |
+| `bulma-tooltip` | 3.0.2 |
 | `bulmaswatch` | 0.8.1 |
 | `bumbag-native` | 2.7.21 |
 | `@bumbag/emotion-cache` | 11.4.0-1 |

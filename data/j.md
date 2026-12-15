@@ -1,4 +1,4 @@
-# 字母 J 开头的兼容包（1757 个）
+# 字母 J 开头的兼容包（1788 个）
 
 > [← 返回首页](../README.md)
 
@@ -17,6 +17,7 @@
 | `jaco` | 5.0.0 |
 | `@jacobmischka/gatsby-plugin-react-svg` | 1.1.0 |
 | `jacoco-parse` | 2.0.1 |
+| `jaconv` | 1.1.2 |
 | `jade-loader` | latest |
 | `jaeger-client` | 3.19.0 |
 | `@jagi/jest-transform-graphql` | 1.0.2 |
@@ -99,11 +100,13 @@
 | `@jasminejs/reporters` | 1.1.0 |
 | `jasminewd` | 1.1.0 |
 | `jasminewd2` | 2.2.0 |
+| `jasny-bootstrap` | 4.0.0 |
 | `java-ast` | 0.4.1 |
 | `java-invoke-local` | latest |
 | `java-lint` | 0.3.0 |
 | `java-parser` | 3.0.1 |
 | `java-properties` | latest |
+| `java-props` | 2.3.1 |
 | `java-random` | 0.4.0 |
 | `javascript-brunch` | 2.10.0 |
 | `javascript-color-gradient` | 2.5.0 |
@@ -173,6 +176,7 @@
 | `jest-circus` | latest |
 | `jest-clean-console-reporter` | 0.3.0 |
 | `jest-cli` | latest |
+| `jest-coffee-preprocessor` | 1.0.0 |
 | `jest-config` | latest |
 | `jest-console-group-reporter` | 1.1.1 |
 | `jest-coverage-badges` | latest |
@@ -323,6 +327,7 @@
 | `jest-runner` | latest |
 | `jest-runner-eslint` | 2.3.0 |
 | `jest-runner-groups` | 2.2.0 |
+| `jest-runner-stylelint` | 2.3.7 |
 | `jest-runner-tsc` | 1.6.0 |
 | `jest-runner-tsd` | 6.0.0 |
 | `jest-runtime` | latest |
@@ -452,6 +457,7 @@
 | `@jfonx/console-utils` | 1.0.3 |
 | `@jfonx/file-utils` | 3.0.1 |
 | `jfrog-client-js` | 2.9.0 |
+| `jfs` | 0.3.0 |
 | `jgexml` | 0.4.4 |
 | `@jgoz/esbuild-plugin-livereload` | 2.1.4 |
 | `@jgoz/esbuild-plugin-sass` | 3.0.0 |
@@ -535,6 +541,7 @@
 | `@jitsi/sdp-interop` | 1.0.5 |
 | `@jitsu/js` | 1.11.0 |
 | `@jitsu/protocols` | 1.11.0 |
+| `@jitsu/sdk-js` | latest |
 | `jittered-fractional-indexing` | 1.0.1 |
 | `jju` | latest |
 | `jjv` | 1.0.2 |
@@ -674,6 +681,7 @@
 | `jquery-autosize` | 1.18.18 |
 | `jquery-bar-rating` | 1.2.2 |
 | `jquery-base64` | 1.0.0 |
+| `jquery-bridget` | 3.0.1 |
 | `jquery-color` | 3.0.0 |
 | `jquery-contextmenu` | 2.10.1 |
 | `jquery-countdown` | 2.2.0 |
@@ -686,10 +694,13 @@
 | `jquery-extend` | 2.0.3 |
 | `jquery-extendext` | 1.0.0 |
 | `jquery-hoverintent` | latest |
+| `jquery-jpostal-ja` | 2.14.85 |
 | `jquery-knob` | 1.2.11 |
 | `jquery-knob-chif` | 1.2.13 |
+| `jquery-lazyload` | 1.9.7 |
 | `jquery-match-height` | 0.7.2 |
 | `jquery-migrate` | 4.0.2 |
+| `jquery-minicolors` | 2.1.10 |
 | `jquery-mockjax` | 3.0.1 |
 | `jquery-modal` | 0.9.2 |
 | `jquery-node` | 0.3.0 |
@@ -700,24 +711,35 @@
 | `jquery-simulate-ext` | 1.3.0 |
 | `jquery-sparkline` | latest |
 | `jquery-steps` | 1.1.0 |
+| `jquery-sticky` | 1.0.4 |
 | `jquery-textcomplete` | 1.8.5 |
+| `jquery-timepicker` | 1.3.3 |
 | `jquery-touchswipe` | latest |
+| `jquery-typeahead` | 2.11.1 |
 | `jquery-ui-dist` | 1.13.3 |
+| `jquery-ui-multiselect-widget` | 3.0.1 |
 | `jquery-ui-sortable` | 1.0.0 |
 | `jquery-ui-themes` | 1.12.0 |
 | `jquery-validation-unobtrusive` | latest |
+| `jquery-zoom` | 1.7.22 |
 | `jquery.animate-number` | 0.0.14 |
 | `jquery.browser` | latest |
 | `jquery.caret` | 0.3.1 |
+| `jquery.dirtyforms` | 2.0.0 |
 | `jquery.easing` | latest |
 | `jquery.fancytree` | 2.38.5 |
+| `jquery.flot` | 0.8.3 |
 | `jquery.flot.tooltip` | 0.9.0 |
 | `jquery.growl` | 1.3.5 |
+| `jquery.iframe-transport` | 1.0.0 |
+| `jquery.inputmask` | 3.3.4 |
 | `jquery.maskedinput` | 1.4.1 |
 | `jquery.payment` | 3.0.0 |
 | `jquery.rateit` | 1.1.6 |
 | `jquery.scrollto` | latest |
+| `jquery.terminal` | 2.48.1 |
 | `jquery.ui.widget` | 1.10.3 |
+| `jqvmap` | 1.5.1 |
 | `jqvmap-novulnerability` | 1.5.1 |
 | `jrcf-server` | 1.0.103 |
 | `@jridgewell/gen-mapping` | latest |
@@ -1206,6 +1228,7 @@
 | `json5-jest` | 2.0.0 |
 | `json5-loader` | 4.0.1 |
 | `json5-writer` | 0.2.0 |
+| `json8` | 1.0.5 |
 | `json8-patch` | 1.0.6 |
 | `json8-pointer` | 1.0.6 |
 | `json_` | 3.0.1 |
@@ -1335,6 +1358,7 @@
 | `jsosort` | 0.0.0 |
 | `jsotp` | 1.0.4 |
 | `jsox` | 1.2.125 |
+| `jspack` | 0.0.4 |
 | `jspath` | latest |
 | `jspdf` | latest |
 | `jspdf-autotable` | 5.0.8 |
@@ -1347,10 +1371,12 @@
 | `jspm` | 4.6.1 |
 | `jspm-config` | 0.3.4 |
 | `jspm-github` | 0.13.26 |
+| `jspm-npm` | 0.30.5 |
 | `jspm-registry` | 0.4.4 |
 | `@jspm/core` | latest |
 | `@jspm/generator` | 2.16.3 |
 | `@jspm/import-map` | 1.5.0 |
+| `jspreadsheet` | latest |
 | `jspreadsheet-ce` | latest |
 | `@jspreadsheet/formula` | latest |
 | `@jspreadsheet/formula-pro` | 7.1.1 |
@@ -1567,6 +1593,7 @@
 | `@jupyter-widgets/base` | latest |
 | `@jupyter-widgets/base-manager` | 1.0.13 |
 | `@jupyter-widgets/jupyterlab-manager` | latest |
+| `@jupyter-widgets/output` | 6.0.12 |
 | `@jupyter-widgets/schema` | 0.5.6 |
 | `@jupyter/react-components` | latest |
 | `@jupyter/ydoc` | latest |
@@ -1600,6 +1627,7 @@
 | `@jupyterlab/docregistry` | 4.6.1 |
 | `@jupyterlab/documentsearch` | 4.6.1 |
 | `@jupyterlab/documentsearch-extension` | latest |
+| `@jupyterlab/faq-extension` | 0.19.1 |
 | `@jupyterlab/filebrowser` | 4.6.1 |
 | `@jupyterlab/filebrowser-extension` | latest |
 | `@jupyterlab/fileeditor` | 4.5.10 |
@@ -1626,6 +1654,7 @@
 | `@jupyterlab/markdownviewer-extension` | latest |
 | `@jupyterlab/markedparser-extension` | 4.5.10 |
 | `@jupyterlab/mathjax-extension` | 4.6.1 |
+| `@jupyterlab/mathjax2-extension` | 4.0.0 |
 | `@jupyterlab/mermaid` | 4.6.1 |
 | `@jupyterlab/mermaid-extension` | 4.5.10 |
 | `@jupyterlab/metadataform` | 4.6.1 |
@@ -1654,6 +1683,7 @@
 | `@jupyterlab/statedb` | latest |
 | `@jupyterlab/statusbar` | 4.5.10 |
 | `@jupyterlab/statusbar-extension` | 4.6.1 |
+| `@jupyterlab/tabmanager-extension` | 2.3.1 |
 | `@jupyterlab/terminal` | latest |
 | `@jupyterlab/terminal-extension` | latest |
 | `@jupyterlab/testing` | 4.6.1 |
@@ -1750,6 +1780,7 @@
 | `jwk-thumbprint` | 0.1.4 |
 | `jwk-to-pem` | 2.0.7 |
 | `jwks-rsa` | latest |
+| `@jwplayer/jwplayer-react` | 2.0.0 |
 | `jws` | 4.0.1 |
 | `jwt-builder` | 1.1.0 |
 | `jwt-check-expiration` | 1.0.5 |

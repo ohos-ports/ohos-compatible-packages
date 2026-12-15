@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2098 个）
+# 字母 I 开头的兼容包（2128 个）
 
 > [← 返回首页](../README.md)
 
@@ -287,6 +287,7 @@
 | `identitate` | 2.0.0 |
 | `@identity-connect/api` | 0.8.0 |
 | `@identity-connect/crypto` | 0.3.1 |
+| `@identity-connect/dapp-sdk` | 0.16.2 |
 | `@identity-connect/wallet-api` | 0.2.0 |
 | `identity-function` | latest |
 | `identity-obj-proxy` | latest |
@@ -321,12 +322,14 @@
 | `iframe-resizer-react` | 5.1.5 |
 | `@iframe-resizer/child` | 5.5.9 |
 | `@iframe-resizer/core` | latest |
+| `@iframe-resizer/jquery` | 5.5.9 |
 | `@iframe-resizer/parent` | 5.5.9 |
 | `@iframe-resizer/react` | 5.5.9 |
 | `iframely` | latest |
 | `@iframely/embed.js` | 1.11.0 |
 | `ifrau` | 0.42.1 |
 | `iftype` | 4.0.9 |
+| `ifvisible` | 1.1.0 |
 | `ifvisible.js` | 3.0.0 |
 | `ify-loader` | 1.1.0 |
 | `igniculus` | 1.5.0 |
@@ -385,6 +388,7 @@
 | `imaadpcm` | 5.0.0 |
 | `image-blob-reduce` | 5.0.1 |
 | `image-client-api` | 1.4060.0 |
+| `image-compare-viewer` | 1.6.2 |
 | `image-conversion` | 2.1.1 |
 | `image-data-uri` | latest |
 | `image-decode` | 1.2.2 |
@@ -413,6 +417,7 @@
 | `imagekit-javascript` | 4.0.1 |
 | `@imagekit/javascript` | 5.5.1 |
 | `@imagekit/react` | 5.0.3 |
+| `imagekitio-react` | 4.3.0 |
 | `imagemagick` | latest |
 | `imagemagick-cli` | 0.5.0 |
 | `@imagemagick/magick-wasm` | 0.0.41 |
@@ -629,12 +634,14 @@
 | `infestines` | 0.4.11 |
 | `infima` | 0.2.0-alpha.45 |
 | `@infineon/design-system-tokens` | 7.1.0 |
+| `@infineon/infineon-design-system-angular` | 41.12.2 |
 | `@infineon/infineon-design-system-react` | 41.1.1 |
 | `@infineon/infineon-design-system-stencil` | latest |
 | `@infineon/infineon-design-system-vue` | 41.0.2 |
 | `@infinex/evm-sdk` | 0.0.76 |
 | `@infinex/manifest` | 0.0.74 |
 | `infinispan` | latest |
+| `infinite-scroll` | 5.0.0 |
 | `@infinite-table/infinite-react` | 9.4.1 |
 | `infinite-timeout` | 0.1.0 |
 | `infinite-tree` | 1.18.0 |
@@ -656,7 +663,9 @@
 | `@influxdata/influxdb-client` | 1.35.0 |
 | `@influxdata/influxdb-client-apis` | latest |
 | `@influxdata/influxdb-client-browser` | 1.35.0 |
+| `@influxdata/influxdb3-client` | 2.4.0 |
 | `influxdb-lite` | latest |
+| `influxdb-nodejs` | 3.1.0 |
 | `info-symbol` | 0.1.0 |
 | `@infobip-api/sdk` | 0.3.2 |
 | `infobox-parser` | latest |
@@ -719,6 +728,7 @@
 | `ink-text-input` | latest |
 | `ink-use-stdout-dimensions` | 1.0.5 |
 | `@inkeep/agents-core` | 0.80.7 |
+| `@inkeep/agents-manage-api` | latest |
 | `@inkeep/agents-manage-ui` | 0.80.7 |
 | `@inkeep/agents-run-api` | 0.41.2 |
 | `@inkeep/agents-sdk` | 0.80.7 |
@@ -774,6 +784,7 @@
 | `@inline-svg-unique-id/react` | 1.2.3 |
 | `inline-worker` | 1.1.0 |
 | `inlineresources` | 1.2.0 |
+| `inner-image-zoom` | 1.1.0 |
 | `innertext` | 1.0.3 |
 | `inngest` | 4.18.1 |
 | `@inngest/agent-kit` | 0.13.2 |
@@ -799,6 +810,7 @@
 | `input-core` | 2.1.0 |
 | `input-from-file` | 0.5.8 |
 | `input-from-file-json` | 0.5.9 |
+| `input-from-script` | 0.5.9 |
 | `input-moment` | 0.4.0 |
 | `input-otp` | 1.4.2 |
 | `input-range-scss` | 2.0.1 |
@@ -868,6 +880,7 @@
 | `insert-string-after` | 1.0.0 |
 | `insert-string-before` | 1.0.0 |
 | `insert-text-at-cursor` | 0.3.0 |
+| `insertion-query` | 1.1.0 |
 | `inside` | 1.0.0 |
 | `insight` | 0.12.0 |
 | `@insin/npm-install-webpack-plugin` | 5.0.0 |
@@ -889,6 +902,7 @@
 | `@instacart/prettier-config` | 0.1.1 |
 | `@instacart/tsconfig` | 0.1.1 |
 | `instagram-private-api` | 1.46.1 |
+| `instagram-url-direct` | 2.0.7 |
 | `install` | 0.13.0 |
 | `install-artifact-from-github` | 1.6.0 |
 | `install-changed` | 1.1.0 |
@@ -937,6 +951,7 @@
 | `@instructure/i18nliner-runtime` | 1.0.2 |
 | `@instructure/instructure-theme` | 9.11.1 |
 | `@instructure/instui-cli` | 8.56.4 |
+| `@instructure/media-capture` | 12.0.0 |
 | `@instructure/outcomes-ui` | 4.2.6 |
 | `@instructure/pkg-utils` | 8.56.4 |
 | `@instructure/postcss-themeable-styles` | 7.5.1 |
@@ -944,6 +959,7 @@
 | `@instructure/quiz-core` | 22.18.0 |
 | `@instructure/quiz-grading` | 22.18.0 |
 | `@instructure/quiz-i18n` | 22.18.0 |
+| `@instructure/quiz-number-input` | 22.18.0 |
 | `@instructure/quiz-pages` | 22.18.0 |
 | `@instructure/quiz-rce` | 22.18.0 |
 | `@instructure/quiz-results-feedback` | 22.18.0 |
@@ -1134,6 +1150,7 @@
 | `@intervolga/optimize-cssnano-plugin` | 1.0.6 |
 | `interweave` | 13.1.1 |
 | `interweave-autolink` | 5.1.2 |
+| `interweave-ssr` | 2.0.0 |
 | `@intevation/tiptap-extension-office-paste` | 0.1.2 |
 | `@inthepocket/npm-license-scraper` | 2.4.0 |
 | `@intility/bifrost-react` | 6.29.0 |
@@ -1231,10 +1248,12 @@
 | `io-ts-reporters` | 2.0.1 |
 | `io-ts-types` | latest |
 | `io.appium.settings` | latest |
+| `iobroker.admin` | 8.3.1 |
 | `iobroker.ical` | 1.21.2 |
 | `iobroker.iot` | 7.1.9 |
 | `iobroker.javascript` | 10.5.5 |
 | `iobroker.js-controller` | 7.2.2 |
+| `iobroker.lovelace` | 7.4.1 |
 | `iobroker.shelly` | 12.1.2 |
 | `@iobroker/adapter-core` | 3.4.3 |
 | `@iobroker/db-base` | 7.2.2 |
@@ -1266,6 +1285,7 @@
 | `ionic-angular` | 3.9.10 |
 | `@ionic-native/app-version` | 5.36.0 |
 | `@ionic-native/core` | latest |
+| `@ionic-native/device` | 5.36.0 |
 | `@ionic-native/geolocation` | 5.36.0 |
 | `@ionic-native/http` | 5.36.0 |
 | `@ionic-native/in-app-browser` | 5.36.0 |
@@ -1389,6 +1409,7 @@
 | `ipfs-unixfs-exporter` | latest |
 | `ipfs-unixfs-importer` | 17.0.1 |
 | `ipfs-utils` | latest |
+| `@iplab/ngx-color-picker` | 22.1.1 |
 | `@iplab/ngx-file-upload` | 22.1.0 |
 | `ipld` | 0.30.2 |
 | `ipld-block` | 0.11.1 |
@@ -1592,6 +1613,7 @@
 | `is-in-browser` | latest |
 | `is-in-ci` | latest |
 | `is-in-subnet` | latest |
+| `is-in-viewport` | 3.0.4 |
 | `is-index-x` | 2.1.2 |
 | `is-inner-link` | 5.0.0 |
 | `is-inside-container` | latest |
@@ -1875,6 +1897,7 @@
 | `@isograph/reference-counted-pointer` | 0.5.6 |
 | `isolate-hooks` | 1.6.2 |
 | `isolate-package` | 1.35.1 |
+| `isolated-scroll` | 0.1.0 |
 | `isom` | 2.1.3 |
 | `isomorphic-base64` | 1.0.2 |
 | `isomorphic-config` | 0.2.3 |
@@ -1883,6 +1906,7 @@
 | `isomorphic-fetch` | latest |
 | `isomorphic-form-data` | 2.0.0 |
 | `isomorphic-git` | 1.38.6 |
+| `@isomorphic-git/idb-keyval` | 3.3.2 |
 | `@isomorphic-git/lightning-fs` | 4.10.5 |
 | `@isomorphic-git/pgp-plugin` | 0.0.7 |
 | `@isomorphic-pgp/parser` | 0.1.0 |
@@ -2032,6 +2056,7 @@
 | `itty-time` | 2.0.2 |
 | `@itwin/access-control-client` | 4.4.1 |
 | `@itwin/appui-abstract` | 5.11.3 |
+| `@itwin/appui-react` | 5.35.1 |
 | `@itwin/backend-webpack-tools` | 4.11.5 |
 | `@itwin/browser-authorization` | 2.0.4 |
 | `@itwin/build-tools` | 5.11.3 |
@@ -2042,6 +2067,7 @@
 | `@itwin/core-extension` | 5.16.1 |
 | `@itwin/core-geometry` | 5.11.2 |
 | `@itwin/core-i18n` | 5.11.3 |
+| `@itwin/core-markup` | 5.14.4 |
 | `@itwin/core-mobile` | 5.15.2 |
 | `@itwin/core-orbitgt` | 5.11.3 |
 | `@itwin/core-quantity` | 5.11.3 |
@@ -2058,6 +2084,7 @@
 | `@itwin/imodel-components-react` | 5.35.0 |
 | `@itwin/imodels-access-backend` | 6.1.3 |
 | `@itwin/imodels-access-common` | 6.1.2 |
+| `@itwin/imodels-access-frontend` | 6.1.3 |
 | `@itwin/imodels-client-authoring` | 6.2.2 |
 | `@itwin/imodels-client-management` | 6.2.1 |
 | `@itwin/insights-client` | 0.17.0 |
@@ -2092,13 +2119,16 @@
 | `@itwin/webgl-compatibility` | 5.11.3 |
 | `ityped` | 1.0.3 |
 | `@ivanv/vue-collapse-transition` | 1.0.2 |
+| `iview` | 3.5.4 |
 | `@ivotoby/openapi-mcp-server` | 1.18.0 |
 | `iwanthue` | 2.1.1 |
 | `iwer` | 2.3.0 |
 | `@iwer/devui` | 2.3.0 |
+| `@iwer/sem` | 2.6.0 |
 | `@iwsio/json-csv-core` | 1.2.5 |
 | `@iwsio/json-csv-node` | 6.2.4 |
 | `ix` | 7.0.0 |
 | `@iyawoqu/dxxtool_share` | latest |
+| `iyzipay` | 2.0.70 |
 | `iziswap-sdk` | 3.0.3 |
 | `izitoast` | 1.4.0 |

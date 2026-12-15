@@ -1,4 +1,4 @@
-# 字母 Q 开头的兼容包（252 个）
+# 字母 Q 开头的兼容包（257 个）
 
 > [← 返回首页](../README.md)
 
@@ -32,6 +32,7 @@
 | `qiao-ajax` | 5.2.4 |
 | `qified` | 0.12.0 |
 | `qiniu` | 7.15.2 |
+| `@qiwi/multi-semantic-release` | 7.1.2 |
 | `@qiwi/npm-registry-client` | 8.9.1 |
 | `@qiwi/semantic-release-gh-pages-plugin` | 5.4.3 |
 | `@qiwi/substrate-types` | 2.1.0 |
@@ -43,6 +44,7 @@
 | `@qlik/browserslist-config` | 3.1.0 |
 | `@qlik/embed-react` | 2.5.4 |
 | `@qlik/embed-runtime` | 1.6.2 |
+| `@qlik/embed-web-components` | 1.7.5 |
 | `@qlik/prettier-config` | 1.0.2 |
 | `@qlik/runtime-module-loader` | 1.5.0 |
 | `@qlik/tsconfig` | 1.0.2 |
@@ -201,6 +203,7 @@
 | `quill-delta-to-markdown` | 0.6.0 |
 | `quill-delta-to-plaintext` | 1.0.0 |
 | `quill-emoji` | latest |
+| `quill-html-edit-button` | 3.0.0 |
 | `quill-image-drop-module` | 1.0.3 |
 | `quill-image-resize-module-react` | 3.0.0 |
 | `quill-image-uploader` | latest |
@@ -208,6 +211,7 @@
 | `quill-markdown-shortcuts` | 0.0.10 |
 | `quill-paste-smart` | 2.0.0 |
 | `quill-resize-image` | latest |
+| `quill-table-better` | 1.2.3 |
 | `quill-table-ui` | 1.0.7 |
 | `quilljs-markdown` | 1.2.0 |
 | `quilljs-parser` | 1.0.14 |
@@ -244,6 +248,7 @@
 | `quote-unquote` | latest |
 | `quoted-printable` | 1.0.1 |
 | `quotemeta` | latest |
+| `@quramy/jest-prisma` | 1.8.2 |
 | `@quramy/jest-prisma-core` | latest |
 | `@quramy/jest-prisma-node` | 1.8.2 |
 | `@quramy/prisma-fabbrica` | 2.3.3 |

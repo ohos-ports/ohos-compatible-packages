@@ -1,4 +1,4 @@
-# 字母 V 开头的兼容包（2311 个）
+# 字母 V 开头的兼容包（2365 个）
 
 > [← 返回首页](../README.md)
 
@@ -118,6 +118,7 @@
 | `@vaadin/tabsheet` | latest |
 | `@vaadin/text-area` | latest |
 | `@vaadin/tooltip` | 25.2.1 |
+| `@vaadin/vaadin-avatar` | 23.6.7 |
 | `@vaadin/vaadin-button` | 23.6.5 |
 | `@vaadin/vaadin-combo-box` | 23.6.4 |
 | `@vaadin/vaadin-control-state-mixin` | 21.0.5 |
@@ -135,6 +136,7 @@
 | `@vaadin/vaadin-login` | 23.6.6 |
 | `@vaadin/vaadin-lumo-styles` | 25.2.4 |
 | `@vaadin/vaadin-material-styles` | 24.9.17 |
+| `@vaadin/vaadin-messages` | 23.6.7 |
 | `@vaadin/vaadin-overlay` | 23.6.4 |
 | `@vaadin/vaadin-progress-bar` | 23.6.8 |
 | `@vaadin/vaadin-radio-button` | 23.6.6 |
@@ -235,6 +237,7 @@
 | `values.js` | latest |
 | `vandium-utils` | latest |
 | `vanilla-autokana` | 1.3.0 |
+| `vanilla-caret-js` | 1.1.0 |
 | `vanilla-cookieconsent` | latest |
 | `@vanilla-extract/babel-plugin` | latest |
 | `@vanilla-extract/babel-plugin-debug-ids` | 1.2.2 |
@@ -438,6 +441,7 @@
 | `@veramo/message-handler` | 7.0.2 |
 | `@veramo/utils` | 7.0.2 |
 | `verb-corpus` | 3.5.0 |
+| `verbal-expressions` | 1.0.2 |
 | `verbalize` | 0.2.0 |
 | `vercel` | 58.3.0 |
 | `@vercel/analytics` | 2.0.1 |
@@ -538,6 +542,7 @@
 | `verkit` | 0.5.0 |
 | `verror` | latest |
 | `@verrou/core` | 0.5.2 |
+| `version` | 0.1.2 |
 | `version-bump-prompt` | 6.1.0 |
 | `version-compare` | 3.12.0 |
 | `version-guard` | 1.1.3 |
@@ -557,6 +562,8 @@
 | `vest` | latest |
 | `vest-utils` | latest |
 | `vestjs-runtime` | latest |
+| `vexflow` | 5.0.0 |
+| `vexip-ui` | 2.3.40 |
 | `@vexip-ui/config` | 1.11.1 |
 | `@vexip-ui/hooks` | latest |
 | `@vexip-ui/utils` | latest |
@@ -674,6 +681,7 @@
 | `videojs-font` | 4.2.0 |
 | `videojs-hls-quality-selector` | 2.0.0 |
 | `videojs-hotkeys` | 0.2.30 |
+| `videojs-http-source-selector` | 1.1.6 |
 | `videojs-ie8` | 1.1.2 |
 | `videojs-ima` | latest |
 | `videojs-markers` | 1.0.1 |
@@ -713,6 +721,7 @@
 | `@villedemontreal/auth-core` | 1.1.6 |
 | `@villedemontreal/auth-oidc` | 1.1.6 |
 | `villus` | 3.5.2 |
+| `vim-os-js-browser` | 2.0.20 |
 | `@vimeo/player` | 2.30.4 |
 | `vin-generator` | 1.0.1 |
 | `vin-validator` | 1.0.0 |
@@ -936,6 +945,7 @@
 | `vite-plugin-istanbul` | 9.0.1 |
 | `vite-plugin-javascript-obfuscator` | 3.1.0 |
 | `vite-plugin-json5` | 1.5.0 |
+| `vite-plugin-jspm` | 0.6.3 |
 | `vite-plugin-legacy-swc` | 2.1.1 |
 | `vite-plugin-libcss` | 1.1.2 |
 | `vite-plugin-license` | 0.0.2 |
@@ -1012,6 +1022,7 @@
 | `vite-plugin-solid-svg` | 0.8.1 |
 | `vite-plugin-source-identifier` | 1.1.2 |
 | `vite-plugin-sri` | 0.0.2 |
+| `vite-plugin-sri3` | 2.0.0 |
 | `vite-plugin-ssr` | 0.4.142 |
 | `vite-plugin-static-copy` | 4.1.1 |
 | `vite-plugin-stimulus-hmr` | latest |
@@ -1111,6 +1122,7 @@
 | `vitest-localstorage-mock` | 0.1.2 |
 | `vitest-location-mock` | 1.0.4 |
 | `vitest-markdown-reporter` | 0.1.2 |
+| `vitest-matchmedia-mock` | 2.0.4 |
 | `vitest-mock-axios` | 0.1.0 |
 | `vitest-mock-express` | 2.2.0 |
 | `vitest-mock-extended` | 4.0.0 |
@@ -1149,6 +1161,7 @@
 | `@vivjs/layers` | 0.23.0 |
 | `@vivjs/types` | 0.23.0 |
 | `@vivjs/views` | 0.23.0 |
+| `vivus` | 0.4.6 |
 | `vixeny` | 0.1.53 |
 | `viz-annotation` | 0.0.6 |
 | `@viz-js/viz` | latest |
@@ -1260,9 +1273,11 @@
 | `@volo/audit-logging` | 11.0.1 |
 | `@volo/file-management` | 11.0.1 |
 | `@volo/identity` | 11.0.0 |
+| `@volo/ngx-lepton-x.core` | 5.7.0 |
 | `@volo/saas` | 11.0.1 |
 | `@volosoft/abp.ng.theme.lepton-x` | 6.0.0 |
 | `@volosoft/ngx-lepton-x` | 6.0.1 |
+| `volta.js` | 4.18.87 |
 | `@voltagent/a2a-server` | 2.0.3 |
 | `@voltagent/core` | 2.11.0 |
 | `@voltagent/internal` | 1.0.3 |
@@ -1410,6 +1425,7 @@
 | `@vtex/node-error-report` | 0.0.3 |
 | `@vtex/order-manager` | 0.5.3 |
 | `@vtex/prettier-config` | 1.0.0 |
+| `@vtex/styleguide` | 5.6.5 |
 | `@vtex/test-tools` | 3.4.3 |
 | `@vtex/tsconfig` | 0.6.0 |
 | `@vtmn/css` | 3.0.2 |
@@ -1470,8 +1486,10 @@
 | `vue-apollo` | 3.1.2 |
 | `vue-async-computed` | 4.0.1 |
 | `vue-at` | 3.0.0-alpha.3 |
+| `vue-audio-visual` | 3.1.1 |
 | `vue-authenticate` | 1.5.0 |
 | `vue-autosuggest` | 2.2.0 |
+| `vue-avatar` | 2.3.3 |
 | `vue-awesome` | 4.5.0 |
 | `vue-awesome-paginate` | 1.2.0 |
 | `vue-awesome-swiper` | latest |
@@ -1542,6 +1560,7 @@
 | `vue-context` | 6.0.0 |
 | `vue-cookie` | 1.1.4 |
 | `vue-cookie-accept-decline` | 6.1.0 |
+| `vue-cookie-law` | latest |
 | `vue-cookie-next` | 1.3.0 |
 | `vue-cool-lightbox` | 2.7.5 |
 | `vue-count-to` | 1.0.13 |
@@ -1569,7 +1588,9 @@
 | `vue-devtools-stub` | 0.1.0 |
 | `vue-diff` | 1.2.4 |
 | `vue-directive-tooltip` | 1.6.3 |
+| `vue-dndrop` | 1.3.4 |
 | `vue-docgen-api` | 4.79.2 |
+| `vue-docgen-cli` | 4.79.0 |
 | `vue-docgen-loader` | 2.0.1 |
 | `vue-dog-form` | 3.0.0 |
 | `vue-dompurify-html` | 5.3.0 |
@@ -1587,7 +1608,9 @@
 | `vue-echarts` | 8.0.1 |
 | `vue-element-loading` | 2.0.2 |
 | `vue-element-resize-detector` | 1.0.6 |
+| `vue-ellipse-progress` | 2.2.0 |
 | `vue-email` | 0.8.11 |
+| `vue-email-editor` | 2.2.0 |
 | `@vue-email/body` | 0.0.3 |
 | `@vue-email/button` | 0.0.3 |
 | `@vue-email/code-block` | 0.0.3 |
@@ -1613,6 +1636,7 @@
 | `vue-emoji-picker` | 1.0.3 |
 | `vue-eslint-parser` | latest |
 | `vue-eslint-parser-template-tokenizer-pug` | 1.0.0 |
+| `vue-events` | 3.1.0 |
 | `vue-excel-xlsx` | 1.2.2 |
 | `vue-facing-decorator` | latest |
 | `vue-feather` | 2.0.0 |
@@ -1650,6 +1674,7 @@
 | `vue-fusioncharts` | 3.4.0 |
 | `vue-gettext` | 2.1.12 |
 | `vue-github-button` | 3.1.3 |
+| `vue-github-buttons` | 3.1.0 |
 | `vue-global-events` | 3.0.1 |
 | `vue-good-table` | 2.21.11 |
 | `vue-good-table-next` | 0.2.2 |
@@ -1666,8 +1691,11 @@
 | `vue-highlight-words` | 3.0.1 |
 | `vue-horizontal` | 0.8.13 |
 | `vue-hot-reload-api` | 2.3.4 |
+| `vue-hotjar` | 1.4.0 |
+| `vue-hotjar-next` | 2.1.0 |
 | `vue-html-loader` | 1.2.4 |
 | `vue-html-secure` | 1.0.10 |
+| `vue-html-to-paper` | 2.0.3 |
 | `vue-html2pdf` | 1.8.0 |
 | `vue-i18n` | latest |
 | `vue-i18n-bridge` | 9.14.1 |
@@ -1689,7 +1717,9 @@
 | `vue-infinite-scroll` | 2.0.2 |
 | `vue-inline-svg` | latest |
 | `vue-input-autowidth` | 1.0.11 |
+| `vue-input-facade` | 2.2.0 |
 | `vue-input-tag` | 2.0.7 |
+| `vue-inputmask` | 0.2.1 |
 | `vue-instantsearch` | 4.26.11 |
 | `vue-intersect` | 1.1.6 |
 | `vue-intl` | 8.1.4 |
@@ -1723,8 +1753,10 @@
 | `vue-loader` | latest |
 | `vue-loading-overlay` | latest |
 | `vue-loading-skeleton` | 1.1.9 |
+| `vue-localstorage` | 0.6.2 |
 | `vue-lodash` | 2.1.2 |
 | `vue-logger-plugin` | 2.2.3 |
+| `vue-lottie` | 0.2.1 |
 | `vue-ls` | 4.2.0 |
 | `@vue-macros/better-define` | 3.1.3 |
 | `@vue-macros/boolean-prop` | latest |
@@ -1762,6 +1794,7 @@
 | `vue-marquee-text-component` | 2.0.1 |
 | `vue-masonry` | 0.16.0 |
 | `vue-masonry-css` | 1.0.3 |
+| `vue-match-heights` | 0.1.1 |
 | `vue-material` | 1.0.0-beta-16 |
 | `vue-material-design-icons` | 5.3.1 |
 | `vue-mention` | 1.1.0 |
@@ -1799,6 +1832,7 @@
 | `@vue-pdf-viewer/viewer` | 4.4.0 |
 | `vue-perfect-scrollbar` | latest |
 | `vue-phone-number-input` | 1.12.13 |
+| `vue-picture-cropper` | 1.0.0 |
 | `vue-picture-input` | 5.0.0 |
 | `vue-plugin-helper-decorator` | 0.0.12 |
 | `vue-plugin-load-script` | 2.1.1 |
@@ -1856,6 +1890,7 @@
 | `vue-sfc-transformer` | latest |
 | `vue-shepherd` | 6.0.0 |
 | `vue-shortkey` | 3.1.7 |
+| `vue-showdown` | latest |
 | `vue-sidebar-menu` | 5.9.1 |
 | `vue-simple-calendar` | 7.3.0 |
 | `vue-simple-context-menu` | 4.1.0 |
@@ -1872,12 +1907,15 @@
 | `vue-slider-component` | 3.2.24 |
 | `vue-smooth-dnd` | 0.8.1 |
 | `vue-smooth-reflow` | 0.1.12 |
+| `vue-snip` | 2.0.2 |
 | `vue-snotify` | 3.2.1 |
 | `vue-social-sharing` | 3.0.9 |
+| `vue-socials` | 2.0.5 |
 | `vue-socket.io` | 3.0.10 |
 | `vue-sonner` | 2.0.9 |
 | `vue-sortable` | 0.1.3 |
 | `vue-spinner` | latest |
+| `vue-splitpane` | 1.0.6 |
 | `vue-ssr-carousel` | 2.5.0 |
 | `vue-star-rating` | 1.7.0 |
 | `vue-starport` | 0.4.0 |
@@ -1895,6 +1933,7 @@
 | `vue-style-loader` | 4.1.3 |
 | `vue-styled-components` | 1.6.0 |
 | `vue-styleguidist` | 4.72.4 |
+| `vue-svg-inline-loader` | 2.1.5 |
 | `vue-svg-loader` | latest |
 | `vue-svg-loader-2` | 0.17.1 |
 | `vue-svgicon` | 3.3.2 |
@@ -1924,6 +1963,7 @@
 | `vue-timer-hook` | 1.0.113 |
 | `vue-timers` | 2.0.4 |
 | `vue-titlecase` | 0.2.1 |
+| `vue-to-print` | 1.5.1 |
 | `vue-toast-notification` | latest |
 | `vue-toastification` | 1.7.14 |
 | `vue-toastr` | 2.1.2 |
@@ -1937,6 +1977,7 @@
 | `vue-ts-types` | latest |
 | `vue-tsc` | latest |
 | `vue-turbolinks` | 2.2.2 |
+| `vue-turnstile` | 1.0.11 |
 | `vue-typeahead` | 2.3.2 |
 | `vue-typeahead-bootstrap` | 2.12.0 |
 | `vue-typed-mixins` | 0.2.0 |
@@ -1965,6 +2006,7 @@
 | `vue-word-highlighter` | 1.2.6 |
 | `vue-wysiwyg` | 1.7.2 |
 | `vue-yandex-maps` | latest |
+| `vue-youtube-embed` | 2.2.2 |
 | `vue-zoom-img` | 1.0.2 |
 | `vue-zoomer` | 0.3.10 |
 | `@vue/apollo-components` | latest |
@@ -2014,6 +2056,7 @@
 | `@vue/devtools-api` | latest |
 | `@vue/devtools-applet` | 8.1.5 |
 | `@vue/devtools-core` | 8.1.5 |
+| `@vue/devtools-electron` | 8.2.1 |
 | `@vue/devtools-kit` | latest |
 | `@vue/devtools-shared` | latest |
 | `@vue/devtools-ui` | 8.2.1 |
@@ -2071,6 +2114,7 @@
 | `vue3-daterange-picker` | 1.0.1 |
 | `vue3-dnd` | 2.1.0 |
 | `vue3-draggable` | 2.0.9 |
+| `vue3-draggable-resizable` | 1.6.5 |
 | `vue3-dropzone` | 2.2.1 |
 | `vue3-easy-data-table` | 1.5.47 |
 | `vue3-editor` | 0.1.1 |
@@ -2081,6 +2125,7 @@
 | `vue3-google-address-autocomplete` | 1.1.3 |
 | `vue3-google-login` | 2.1.4 |
 | `vue3-google-map` | 0.27.2 |
+| `vue3-google-signin` | 3.0.1 |
 | `vue3-grid-layout-next` | 1.0.7 |
 | `vue3-icon` | 3.0.3 |
 | `vue3-json-editor` | 1.1.5 |
@@ -2093,13 +2138,18 @@
 | `vue3-markdown-it` | 1.0.10 |
 | `vue3-marquee` | 4.2.2 |
 | `vue3-mq` | 4.1.0 |
+| `vue3-native-notification` | 0.2.0 |
 | `vue3-notion` | 0.1.46 |
+| `vue3-observe-visibility` | 1.0.7 |
 | `vue3-openlayers` | 12.2.2 |
 | `vue3-otp-input` | latest |
 | `vue3-pdf-app` | 1.0.3 |
 | `vue3-perfect-scrollbar` | 2.0.0 |
 | `vue3-popper` | latest |
+| `vue3-quill` | 0.3.1 |
 | `vue3-radial-progress` | 1.1.1 |
+| `vue3-recaptcha-v2` | 2.1.0 |
+| `vue3-recaptcha2` | 1.8.0 |
 | `vue3-runtime-template` | 1.0.2 |
 | `vue3-seamless-scroll` | 3.0.2 |
 | `vue3-select-component` | 1.0.1 |
@@ -2122,13 +2172,16 @@
 | `vue3-text-clamp` | 0.1.2 |
 | `vue3-timepicker` | 1.0.0-beta.2 |
 | `vue3-touch-events` | 5.0.15 |
+| `vue3-tour` | 1.0.3 |
 | `vue3-treeselect` | 0.1.10 |
 | `vue3-treeview` | 0.4.2 |
 | `vue3-ts-jsoneditor` | 3.4.1 |
 | `vue3-uuid` | 1.0.0 |
 | `vue3-virtual-scroll-list` | 0.2.1 |
 | `vue3-virtual-scroller` | 0.2.3 |
+| `vuebar` | 0.0.20 |
 | `vuedraggable` | latest |
+| `@vuedx/compiler-sfc` | latest |
 | `@vuedx/compiler-tsx` | 0.8.1 |
 | `@vuedx/projectconfig` | 0.7.3 |
 | `@vuedx/shared` | 0.7.5 |
@@ -2145,6 +2198,7 @@
 | `@vuejs-community/vue-filter-date-format` | 1.7.1 |
 | `vuejs-datepicker` | latest |
 | `vuejs-datetimepicker` | 1.1.13 |
+| `vuejs-dialog` | 1.4.2 |
 | `vuejs-logger` | 1.5.5 |
 | `vuejs-paginate` | latest |
 | `vuejs-paginate-next` | 1.0.2 |

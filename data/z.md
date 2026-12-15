@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（523 个）
+# 字母 Z 开头的兼容包（529 个）
 
 > [← 返回首页](../README.md)
 
@@ -287,6 +287,7 @@
 | `@zetapush/core` | 1.0.0 |
 | `@zetapush/platform-legacy` | 1.0.0 |
 | `@zetapush/user-management` | 1.0.0 |
+| `@zetapush/worker` | 1.0.0 |
 | `@zgfe/z-modules-user` | 1.1.3 |
 | `zh-web-sdk` | 4.0.0 |
 | `zhead` | 2.2.4 |
@@ -419,6 +420,7 @@
 | `@zondax/ledger-filecoin` | 3.0.9 |
 | `@zondax/ledger-icp` | 3.2.8 |
 | `@zondax/ledger-js` | latest |
+| `@zondax/ledger-live-icp` | 1.4.2 |
 | `@zondax/ledger-mina-js` | 1.0.0 |
 | `@zondax/ledger-stacks` | 1.2.0 |
 | `@zondax/ledger-substrate` | 2.3.5 |
@@ -431,6 +433,7 @@
 | `zookeeper-watcher` | 1.0.2 |
 | `zoology` | 2.0.1 |
 | `@zoom-image/core` | 0.42.0 |
+| `@zoom-image/svelte` | 0.3.9 |
 | `@zoom/appssdk` | latest |
 | `@zoom/meetingsdk` | 5.0.0 |
 | `@zoom/videosdk` | latest |
@@ -459,6 +462,7 @@
 | `zrender` | latest |
 | `zrender-nightly` | 6.0.1-dev.20251209 |
 | `zs-extract` | 1.4.2 |
+| `zsa` | 0.6.0 |
 | `zsa-react` | 0.2.3 |
 | `zsa-react-query` | 0.2.1 |
 | `zscroller` | 0.7.1 |
@@ -476,7 +480,9 @@
 | `@zuplo/editor` | 1.0.27765005350 |
 | `@zuplo/errors` | 7.13.10 |
 | `@zuplo/eslint-config` | 1.3277.0 |
+| `@zuplo/graphql` | 7.12.7 |
 | `@zuplo/openapi-tools` | 7.13.1 |
+| `@zuplo/otel` | 7.12.6 |
 | `@zuplo/runtime` | 6.72.15 |
 | `@zuplo/test` | 7.17.3 |
 | `zurk` | 0.11.10 |

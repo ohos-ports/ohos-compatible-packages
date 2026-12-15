@@ -1,9 +1,10 @@
-# 字母 U 开头的兼容包（1641 个）
+# 字母 U 开头的兼容包（1666 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 |
 |------|------|
+| `@u-elements/u-combobox` | 3.0.0 |
 | `@u-elements/u-datalist` | 2.0.3 |
 | `@u-elements/u-details` | 1.0.0 |
 | `@u-elements/u-progress` | 1.1.1 |
@@ -86,6 +87,7 @@
 | `@udecode/plate-math` | 49.0.0 |
 | `@udecode/plate-md-serializer` | 8.3.0 |
 | `@udecode/plate-media` | latest |
+| `@udecode/plate-media-embed-ui` | 9.0.0 |
 | `@udecode/plate-mention` | 49.0.0 |
 | `@udecode/plate-node-id` | 49.0.0 |
 | `@udecode/plate-normalizers` | 49.0.0 |
@@ -112,6 +114,7 @@
 | `@udecode/plate-ui-code-block` | 21.5.1 |
 | `@udecode/plate-ui-combobox` | 21.5.1 |
 | `@udecode/plate-ui-comments` | 21.5.1 |
+| `@udecode/plate-ui-cursor` | 21.5.1 |
 | `@udecode/plate-ui-dnd` | 21.5.1 |
 | `@udecode/plate-ui-emoji` | 21.5.1 |
 | `@udecode/plate-ui-find-replace` | 21.5.1 |
@@ -134,6 +137,7 @@
 | `udomdiff` | 1.1.2 |
 | `@udondan/common-substrings` | 3.0.2 |
 | `udsv` | 0.7.3 |
+| `uevent` | 3.0.0 |
 | `ufo` | 1.6.4 |
 | `uglify-es` | 3.3.9 |
 | `uglify-js` | latest |
@@ -236,6 +240,7 @@
 | `@uirouter/react-hybrid` | 3.0.0 |
 | `@uirouter/rx` | 1.0.0 |
 | `@uirouter/sticky-states` | 1.5.1 |
+| `@uirouter/visualizer` | 7.2.1 |
 | `uiv` | 2.0.6 |
 | `@uiw/bootstrap-icons` | 1.4.1 |
 | `@uiw/codemirror-extensions-basic-setup` | 4.25.10 |
@@ -308,6 +313,7 @@
 | `@uiw/react-heat-map` | 2.3.4 |
 | `@uiw/react-iframe` | 1.0.4 |
 | `@uiw/react-json-view` | 2.0.0-alpha.43 |
+| `@uiw/react-markdown-editor` | 6.1.4 |
 | `@uiw/react-markdown-preview` | 5.2.1 |
 | `@uiw/react-md-editor` | 4.1.1 |
 | `@uiw/react-signature` | 1.3.5 |
@@ -344,6 +350,7 @@
 | `ultimate-pagination` | latest |
 | `ultra-runner` | 3.10.5 |
 | `ultracite` | latest |
+| `@ultradent/upi-frontend` | 1.5.5 |
 | `ultrahtml` | 1.6.0 |
 | `ultramatter` | 0.0.4 |
 | `@ultraq/function-utils` | 0.5.2 |
@@ -396,10 +403,12 @@
 | `@umijs/deps` | 3.5.43 |
 | `@umijs/did-you-know` | 1.0.4 |
 | `@umijs/error-code-map` | 1.0.1 |
+| `@umijs/es-module-parser-win32-x64-msvc` | 0.0.7 |
 | `@umijs/fabric` | latest |
 | `@umijs/history` | latest |
 | `@umijs/lint` | 4.6.81 |
 | `@umijs/mako-darwin-x64` | 0.11.15 |
+| `@umijs/mako-win32-x64-msvc` | 0.11.15 |
 | `@umijs/max` | 4.6.82 |
 | `@umijs/max-plugin-openapi` | 2.0.3 |
 | `@umijs/mem-fs-editor` | 6.0.2 |
@@ -422,10 +431,12 @@
 | `@umijs/plugin-umi-request-compat` | 1.0.0 |
 | `@umijs/plugins` | latest |
 | `@umijs/preset-ant-design-pro` | 1.3.3 |
+| `@umijs/preset-built-in` | 3.5.43 |
 | `@umijs/preset-dumi` | 1.1.54 |
 | `@umijs/preset-react` | 2.1.7 |
 | `@umijs/preset-umi` | 4.6.77 |
 | `@umijs/react-refresh-webpack-plugin` | latest |
+| `@umijs/renderer-mpa` | 3.5.43 |
 | `@umijs/renderer-react` | 4.6.77 |
 | `@umijs/request-record` | 1.1.4 |
 | `@umijs/route-utils` | 4.0.3 |
@@ -559,7 +570,9 @@
 | `uni-string` | 2.0.10 |
 | `@uni/env` | 1.1.1 |
 | `unicode` | latest |
+| `unicode-10.0.0` | latest |
 | `unicode-12.0.0` | 0.8.0 |
+| `unicode-13.0.0` | latest |
 | `unicode-5.2.0` | 0.7.5 |
 | `unicode-7.0.0` | 0.7.5 |
 | `unicode-8.0.0` | 0.7.5 |
@@ -635,6 +648,7 @@
 | `@uniformdev/canvas-next-rsc` | 20.89.1 |
 | `@uniformdev/canvas-next-rsc-shared` | 20.89.1 |
 | `@uniformdev/canvas-react` | 20.84.0 |
+| `@uniformdev/cli` | 20.83.0 |
 | `@uniformdev/context` | 20.72.2 |
 | `@uniformdev/context-gtag` | 20.89.1 |
 | `@uniformdev/context-next` | 20.89.0 |
@@ -734,6 +748,7 @@
 | `unist-util-visit-children` | 3.0.0 |
 | `unist-util-visit-parents` | latest |
 | `unistore` | latest |
+| `@uniswap/analytics` | 1.7.2 |
 | `@uniswap/analytics-events` | 2.43.0 |
 | `@uniswap/client-data-api` | 0.0.313 |
 | `@uniswap/client-platform-service` | 0.0.47 |
@@ -764,6 +779,7 @@
 | `@uniswap/v4-sdk` | 2.3.0 |
 | `unit-compare` | 1.0.1 |
 | `@unit-finance/unit-node-sdk` | 1.4.5 |
+| `unit-fns` | 0.2.3 |
 | `@unito/integration-api` | 8.2.3 |
 | `units-css` | 0.4.0 |
 | `unitsnet-js` | 4.0.10 |
@@ -1074,6 +1090,7 @@
 | `upgrade` | 1.1.0 |
 | `upgradeps` | 2.3.1 |
 | `uphold-scripts` | 0.11.1 |
+| `@uphold/anonymizer` | 6.0.2 |
 | `@uphold/github-changelog-generator` | 4.0.2 |
 | `@uphold/http-errors` | 2.0.2 |
 | `@uphold/opentelemetry-baggage-span-processor` | 3.1.0 |
@@ -1085,6 +1102,7 @@
 | `upload` | 1.3.2 |
 | `upload-js` | 2.24.3 |
 | `uploadcare-widget` | 3.24.0 |
+| `uploadcare-widget-tab-effects` | 1.7.2 |
 | `@uploadcare/blocks` | 0.50.4 |
 | `@uploadcare/cname-prefix` | latest |
 | `@uploadcare/file-uploader` | 1.31.1 |
@@ -1161,6 +1179,7 @@
 | `@upstash/search` | 0.1.7 |
 | `@upstash/semantic-cache` | 1.0.5 |
 | `@upstash/vector` | latest |
+| `@upswot/uilib` | 5.10.9 |
 | `@uptrace/core` | 2.4.0 |
 | `@upword_ai/uikit` | 0.0.416-beta.74 |
 | `@uqee/black-scholes` | 1.0.7 |
@@ -1232,6 +1251,7 @@
 | `urlencode` | 2.0.0 |
 | `urlencoded-body-parser` | 3.0.0 |
 | `urlgrey` | 2.1.0 |
+| `urlhash` | 0.1.3 |
 | `urlify` | 0.3.6 |
 | `urlize` | 0.2.2 |
 | `urljoin` | latest |
@@ -1330,6 +1350,7 @@
 | `use-error-boundary` | 2.0.6 |
 | `use-event-callback` | latest |
 | `use-events` | 1.4.5 |
+| `use-exit-intent` | 1.1.0 |
 | `use-eye-dropper` | 1.8.0 |
 | `use-feature` | 2.0.0 |
 | `use-file-picker` | latest |
@@ -1350,6 +1371,7 @@
 | `use-immer` | 0.11.0 |
 | `use-interval` | latest |
 | `use-intl` | 4.13.1 |
+| `use-is-in-viewport` | 1.0.9 |
 | `use-is-mounted-ref` | 2.1.1 |
 | `use-isomorphic-layout-effect` | latest |
 | `@use-it/event-listener` | latest |
@@ -1387,6 +1409,7 @@
 | `use-places-autocomplete` | 4.0.1 |
 | `use-plugin` | 13.2.0 |
 | `use-popper` | 1.1.6 |
+| `use-prefers-color-scheme` | 1.1.3 |
 | `use-presence` | 2.0.0 |
 | `use-previous` | latest |
 | `use-propagate` | 0.2.2 |
@@ -1566,6 +1589,7 @@
 | `utils` | latest |
 | `utils-copy` | latest |
 | `utils-copy-error` | latest |
+| `utils-decorators` | 2.10.0 |
 | `utils-flatten` | latest |
 | `utils-indexof` | latest |
 | `utils-is-little-endian` | 1.0.0 |
@@ -1633,6 +1657,7 @@
 | `uuidv5` | 1.0.0 |
 | `uuidv7` | 1.2.1 |
 | `uv` | 1.4.0 |
+| `uview-plus` | 3.8.138 |
 | `uvu` | 0.5.6 |
 | `@uwdata/flechette` | 2.7.0 |
 | `@uwdata/mosaic-core` | 0.35.1 |

@@ -1,10 +1,12 @@
-# 字母 L 开头的兼容包（2543 个）
+# 字母 L 开头的兼容包（2593 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 |
 |------|------|
 | `l7eval5` | 0.0.3 |
+| `l7hammerjs` | 0.0.8 |
+| `l7regl` | 0.0.20 |
 | `laabr` | 6.1.3 |
 | `lab` | 18.0.2 |
 | `lab-transform-typescript` | 3.0.1 |
@@ -58,6 +60,7 @@
 | `lamejs` | latest |
 | `@laminar/type-definitions` | latest |
 | `lan-network` | 0.2.1 |
+| `@lancedb/lancedb-win32-x64-msvc` | 0.40.0 |
 | `lande` | 1.0.10 |
 | `lang-detector` | 1.0.6 |
 | `lang-feel` | 4.0.2 |
@@ -143,6 +146,7 @@
 | `laravel-mix-eslint` | 0.2.0 |
 | `laravel-mix-make-file-hash` | 2.2.0 |
 | `laravel-mix-merge-manifest` | 2.1.0 |
+| `laravel-mix-polyfill` | latest |
 | `laravel-mix-purgecss` | 6.0.0 |
 | `laravel-mix-stylelint` | 1.0.0 |
 | `laravel-mix-tailwind` | 0.1.2 |
@@ -211,6 +215,7 @@
 | `@latticexyz/recs` | 2.2.23 |
 | `@latticexyz/schema-type` | 2.2.23 |
 | `@latticexyz/store` | 2.2.23 |
+| `@latticexyz/utils` | 2.2.23 |
 | `@latticexyz/world` | 2.2.23 |
 | `launch-editor` | latest |
 | `launch-editor-middleware` | 2.14.1 |
@@ -309,11 +314,13 @@
 | `@layerzerolabs/lz-core` | 3.0.168 |
 | `@layerzerolabs/lz-corekit-solana` | 3.0.168 |
 | `@layerzerolabs/lz-definitions` | latest |
+| `@layerzerolabs/lz-evm-messagelib-v2` | 3.0.168 |
 | `@layerzerolabs/lz-evm-oapp-v2` | 3.0.168 |
 | `@layerzerolabs/lz-evm-protocol-v2` | 3.0.168 |
 | `@layerzerolabs/lz-evm-sdk-v1` | 3.1.19 |
 | `@layerzerolabs/lz-evm-sdk-v1-0.7` | 1.5.16 |
 | `@layerzerolabs/lz-evm-sdk-v2` | 3.1.21 |
+| `@layerzerolabs/lz-evm-v1-0.7` | 3.0.168 |
 | `@layerzerolabs/lz-foundation` | 3.0.168 |
 | `@layerzerolabs/lz-serdes` | 3.0.168 |
 | `@layerzerolabs/lz-solana-sdk-v2` | 3.0.168 |
@@ -415,10 +422,14 @@
 | `le-table` | 9.0.0 |
 | `leac` | latest |
 | `lead` | latest |
+| `leader-line-new` | 1.1.9 |
 | `leadfoot` | 1.7.6 |
 | `@leadhome/react-snap-sitemap` | 0.1.4 |
 | `leafdoc` | 2.4.0 |
 | `leaflet` | latest |
+| `leaflet-ant-path` | 1.3.0 |
+| `leaflet-arrowheads` | 1.4.0 |
+| `leaflet-contextmenu` | 1.4.0 |
 | `leaflet-control-geocoder` | 4.0.0 |
 | `leaflet-defaulticon-compatibility` | 0.1.2 |
 | `leaflet-draw-locales` | 1.2.3 |
@@ -428,10 +439,12 @@
 | `leaflet-geometryutil` | 0.10.3 |
 | `leaflet-geosearch` | latest |
 | `leaflet-gesture-handling` | 1.2.2 |
+| `leaflet-minimap` | 3.6.1 |
 | `leaflet-path-transform` | 1.9.0 |
 | `leaflet-polylinedecorator` | 1.6.0 |
 | `leaflet-polylineoffset` | 1.1.1 |
 | `leaflet-rotatedmarker` | latest |
+| `leaflet-tilelayer-here` | 2.0.1 |
 | `leaflet.featuregroup.subgroup` | 1.0.2 |
 | `leaflet.heat` | latest |
 | `leaflet.locatecontrol` | 0.90.0 |
@@ -535,12 +548,14 @@
 | `@ledgerhq/coin-framework` | 7.1.0 |
 | `@ledgerhq/coin-module-framework` | 9.1.0 |
 | `@ledgerhq/concordium-core` | 0.6.0 |
+| `@ledgerhq/connect-kit-loader` | 1.1.8 |
 | `@ledgerhq/context-module` | 2.1.0 |
 | `@ledgerhq/crypto-icons` | 2.0.6 |
 | `@ledgerhq/cryptoassets` | latest |
 | `@ledgerhq/cryptoassets-evm-signatures` | 13.7.1 |
 | `@ledgerhq/device-management-kit` | 1.7.1 |
 | `@ledgerhq/device-signer-kit-ethereum` | 1.16.0 |
+| `@ledgerhq/device-transport-kit-web-hid` | 1.2.4 |
 | `@ledgerhq/devices` | latest |
 | `@ledgerhq/domain-service` | 1.8.8 |
 | `@ledgerhq/errors` | latest |
@@ -835,7 +850,9 @@
 | `@lg-chat/rich-links` | 4.0.8 |
 | `@lg-chat/suggestions` | 0.2.9 |
 | `@lg-chat/title-bar` | 5.0.2 |
+| `lg-fullscreen.js` | latest |
 | `lg-thumbnail` | 1.2.1 |
+| `lg-thumbnail.js` | 1.2.0 |
 | `@lg-tools/test-harnesses` | 0.3.4 |
 | `@lgaitan/pace-progress` | 1.0.7 |
 | `@lglab/react-qr-code` | 1.9.0 |
@@ -845,6 +862,7 @@
 | `@lhci/viewer` | 0.15.1 |
 | `@lhncbc/ucum-lhc` | latest |
 | `li` | latest |
+| `liability` | 24.7.4-fixed |
 | `liang-barsky` | 1.0.12 |
 | `@liaoliaots/nestjs-redis` | latest |
 | `@liaoliaots/nestjs-redis-health` | 9.0.4 |
@@ -852,6 +870,7 @@
 | `lib` | 5.1.0 |
 | `lib-esm` | 0.4.2 |
 | `lib-font` | 3.0.1 |
+| `lib-image-conversion` | 2.1.1 |
 | `lib-r-math.js` | 3.0.2 |
 | `lib-sass-data-uri` | 0.0.5 |
 | `lib0` | latest |
@@ -1010,6 +1029,7 @@
 | `lie` | latest |
 | `@lifechurch/react-ion` | 12.24.6 |
 | `lifecycle-utils` | 3.1.1 |
+| `@lifeomic/alpha` | 7.1.1 |
 | `@lifeomic/attempt` | 3.1.0 |
 | `@lifeomic/axios-fetch` | latest |
 | `@lifeomic/eslint-plugin-node` | 2.0.1 |
@@ -1095,6 +1115,8 @@
 | `lightning` | 12.2.0 |
 | `lightning-flow-scanner-core` | 6.0.4 |
 | `lightning-pool` | 4.12.0 |
+| `@lightningjs/core` | 2.20.5 |
+| `lightpick` | 1.6.2 |
 | `@lightprotocol/compressed-token` | 0.23.3 |
 | `@lightprotocol/stateless.js` | 0.23.3 |
 | `lightrun` | 1.96.2 |
@@ -1112,6 +1134,7 @@
 | `@lightspeed/flame` | 2.1.0 |
 | `lightstep-tracer` | 0.35.0 |
 | `lightstreamer-client` | 7.3.2 |
+| `lightstreamer-client-web` | 9.2.3 |
 | `lighttalk_nodes` | 1.0.4 |
 | `@lihbr/listr-update-renderer` | 0.5.3 |
 | `@likashefqet/react-native-image-zoom` | latest |
@@ -1127,11 +1150,13 @@
 | `@lillallol/outline-pdf-data-structure` | 1.0.3 |
 | `limax` | latest |
 | `@limegrass/eslint-plugin-import-alias` | latest |
+| `@limetech/lime-elements` | 40.18.0 |
 | `limit-it` | latest |
 | `limit-spawn` | latest |
 | `limited-request-queue` | 5.1.0 |
 | `limiter` | 3.0.0 |
 | `limiter-es6-compat` | latest |
+| `linaria` | 8.2.0 |
 | `@linaria/babel-preset` | latest |
 | `@linaria/core` | latest |
 | `@linaria/logger` | 5.0.0 |
@@ -1158,6 +1183,7 @@
 | `line-diff` | 2.1.2 |
 | `line-ending-corrector` | 1.0.1 |
 | `line-interpolate-points` | 1.0.5 |
+| `line-intersect` | latest |
 | `line-numbers` | 0.2.2 |
 | `line-reader` | 0.4.0 |
 | `line-reader-sync` | 0.1.0 |
@@ -1174,6 +1200,7 @@
 | `linear-sum-assignment` | 1.0.9 |
 | `@linear/sdk` | 88.3.0 |
 | `linebreak` | latest |
+| `linebyline` | 1.3.0 |
 | `lineclip` | 2.0.0 |
 | `linefix` | 0.1.1 |
 | `lineman-angular` | 0.3.0 |
@@ -1295,6 +1322,7 @@
 | `@liskhq/lisk-transactions` | 6.1.0 |
 | `list` | 2.0.19 |
 | `list-github-dir-content` | 4.0.4 |
+| `list-installed` | 7.0.0 |
 | `list-it` | 1.3.13 |
 | `list-item` | 2.0.0 |
 | `list-react-files` | 0.2.0 |
@@ -1347,6 +1375,7 @@
 | `@lit-protocol/lit-third-party-libs` | 3.1.4 |
 | `@lit-protocol/logger` | 8.0.2 |
 | `@lit-protocol/misc` | 7.4.0 |
+| `@lit-protocol/misc-browser` | 7.4.0 |
 | `@lit-protocol/schemas` | 8.0.3 |
 | `@lit-protocol/types` | latest |
 | `@lit-protocol/uint8arrays` | 7.4.0 |
@@ -1361,6 +1390,7 @@
 | `@lit/reactive-element` | latest |
 | `@lit/task` | 1.0.3 |
 | `lite-emit` | 4.0.0 |
+| `lite-ready` | 1.0.4 |
 | `lite-server` | 2.6.1 |
 | `litefs-js` | 2.0.2 |
 | `@litehex/node-vault` | 1.1.7 |
@@ -1375,6 +1405,7 @@
 | `little-state-machine` | 5.0.1 |
 | `littlezipper` | 0.1.5 |
 | `littoral-templates` | 0.5.1 |
+| `lity` | 2.4.1 |
 | `@liuli-util/fs-extra` | 0.1.0 |
 | `live-connect-common` | 4.1.0 |
 | `live-plugin-manager` | 1.1.0 |
@@ -1403,6 +1434,7 @@
 | `@livekit/components-core` | 0.12.14 |
 | `@livekit/components-react` | 2.9.23 |
 | `@livekit/components-styles` | latest |
+| `@livekit/egress-sdk` | 0.2.1 |
 | `@livekit/mutex` | 1.1.1 |
 | `@livekit/protocol` | latest |
 | `@livekit/react-native-expo-plugin` | 1.1.0 |
@@ -1424,10 +1456,12 @@
 | `@livestore/react` | 0.5.0 |
 | `@livestore/solid` | 0.5.0 |
 | `@livestore/sqlite-wasm` | 0.4.0 |
+| `@livestore/sync-electric` | 0.4.0 |
 | `@livestore/sync-s2` | 0.5.0 |
 | `@livestore/utils` | latest |
 | `@livetiles/reach-components-react` | latest |
 | `@livetiles/reach-plugin-types` | 0.4.185 |
+| `@livingdocs/editable.js` | 5.3.0 |
 | `livr` | 2.10.2 |
 | `livr-extra-rules` | 1.7.0 |
 | `@lix-js/client` | latest |
@@ -1442,6 +1476,7 @@
 | `@ljharb/resumer` | latest |
 | `@ljharb/through` | latest |
 | `@lk77/vue3-color` | 3.0.6 |
+| `llama-cloud-services` | 0.5.4 |
 | `@llama-flow/core` | 0.4.4 |
 | `llama-stack-client` | 0.7.3 |
 | `llama-tokenizer-js` | 1.2.2 |
@@ -1487,6 +1522,7 @@
 | `llmonitor` | 0.6.1 |
 | `llmwhisperer-client` | 2.5.1 |
 | `@lmstudio/lms-isomorphic` | 0.5.0 |
+| `@lmstudio/sdk` | 2.0.0 |
 | `ln-service` | 60.1.7 |
 | `ln-sync` | 9.0.0 |
 | `lnfs` | 3.0.1 |
@@ -1506,6 +1542,7 @@
 | `load-plugin` | 6.0.3 |
 | `load-script` | latest |
 | `load-source-map` | 3.0.1 |
+| `load-styles` | 2.0.0 |
 | `load-templates` | 2.0.0 |
 | `load-tsconfig` | latest |
 | `load-yaml-file` | latest |
@@ -1556,6 +1593,7 @@
 | `loading-spinner` | 1.2.1 |
 | `loadjs` | 4.3.0 |
 | `loads` | 0.0.4 |
+| `loadsh` | latest |
 | `loadtest` | 8.2.1 |
 | `loadware` | 2.0.0 |
 | `loady` | 0.0.5 |
@@ -1835,6 +1873,7 @@
 | `lodash.intersectionby` | 4.7.0 |
 | `lodash.intersectionwith` | 4.4.0 |
 | `lodash.invert` | latest |
+| `lodash.invertby` | 4.7.0 |
 | `lodash.invoke` | 4.5.2 |
 | `lodash.invokemap` | 4.6.0 |
 | `lodash.isarguments` | latest |
@@ -2045,6 +2084,8 @@
 | `logic-solver` | 2.0.1 |
 | `logical-not` | 1.0.9 |
 | `logicdn` | 1.0.773 |
+| `@logicflow/core` | 2.2.5 |
+| `@logicflow/extension` | 2.3.1 |
 | `@logicroom/validator` | 2.3.0 |
 | `logidrom` | 1.3.0 |
 | `@logion/node-api` | latest |
@@ -2182,6 +2223,7 @@
 | `loopback-connector-composer` | 0.20.9 |
 | `loopback-connector-kv-redis` | 4.0.0 |
 | `loopback-connector-mongodb` | 8.0.1 |
+| `loopback-connector-mysql` | 9.0.3 |
 | `loopback-connector-postgresql` | 9.0.4 |
 | `loopback-connector-remote` | latest |
 | `loopback-connector-rest` | 7.0.1 |
@@ -2252,11 +2294,15 @@
 | `@lottiefiles/dotlottie-react` | latest |
 | `@lottiefiles/dotlottie-vue` | 0.11.20 |
 | `@lottiefiles/dotlottie-wc` | 0.9.21 |
+| `@lottiefiles/lottie-interactivity` | 1.6.2 |
+| `@lottielab/lottie-player` | 1.1.3 |
 | `loud-rejection` | latest |
 | `@louislam/sqlite3` | 15.1.6 |
 | `loupe` | latest |
 | `lout` | 11.2.3 |
 | `lovable-tagger` | latest |
+| `@lowcodeunit-devkit/ng-lcu` | 1.28.161 |
+| `@lowcodeunit/lcu-map-common` | 1.18.754 |
 | `@lowcodeunit/lcu-map-demo` | 1.18.754 |
 | `lowdb` | latest |
 | `@lowdefy/helpers` | 7.2.0 |
@@ -2333,6 +2379,7 @@
 | `lucid-ui` | 8.16.0 |
 | `lucide` | 1.24.0 |
 | `lucide-angular` | latest |
+| `lucide-astro` | 0.556.0 |
 | `lucide-preact` | 1.47.0 |
 | `lucide-react` | latest |
 | `lucide-react-native` | latest |
@@ -2358,6 +2405,7 @@
 | `@lukeed/uuid` | 2.0.1 |
 | `@lukemorales/query-key-factory` | 1.3.4 |
 | `lum_lokijs` | 1.5.11 |
+| `lum_request-stats` | 3.2.0 |
 | `@luma.gl/addons` | 7.3.2 |
 | `@luma.gl/constants` | latest |
 | `@luma.gl/core` | latest |
@@ -2502,6 +2550,7 @@
 | `lws-static` | 3.1.1 |
 | `lx-valid` | 1.2.4 |
 | `@lxg/l10n` | 2.6.0 |
+| `@lydell/node-pty-darwin-x64` | 1.2.0-beta.15 |
 | `@lydell/node-pty-linux-arm64` | 1.2.0-beta.18 |
 | `@lydell/node-pty-win32-arm64` | 1.2.0-beta.15 |
 | `lygia` | 1.4.1 |
@@ -2534,6 +2583,7 @@
 | `@lynx-js/web-webpack-plugin` | 0.6.7 |
 | `@lynx-js/webpack-dev-transport` | 0.4.1 |
 | `@lynx-js/webpack-runtime-globals` | 0.0.9 |
+| `@lyracom/embedded-form-glue` | 1.4.4 |
 | `lz-string` | 1.5.0 |
 | `lz-ts` | 1.1.2 |
 | `lz-utils` | 2.1.1 |

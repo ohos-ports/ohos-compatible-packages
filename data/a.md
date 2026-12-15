@@ -1,4 +1,4 @@
-# 字母 A 开头的兼容包（5453 个）
+# 字母 A 开头的兼容包（5563 个）
 
 > [← 返回首页](../README.md)
 
@@ -12,6 +12,8 @@
 | `a11y-accordion-component` | 1.2.6 |
 | `a11y-contrast-color` | 1.1.0 |
 | `a11y-dialog` | 8.1.5 |
+| `a11y-dialog-component` | 5.5.1 |
+| `a11y-dropdown-component` | 1.2.0 |
 | `a11y-focus-store` | 1.0.0 |
 | `a11y-status` | latest |
 | `@a11y/focus-trap` | 1.0.5 |
@@ -30,6 +32,7 @@
 | `@aashutoshrathi/word-wrap` | latest |
 | `@aave/contract-helpers` | 1.38.0 |
 | `@aave/core-v3` | 1.19.3 |
+| `@aave/math-utils` | 1.38.0 |
 | `@aave/protocol-js` | 4.3.0 |
 | `@aave/protocol-v2` | 1.0.1 |
 | `ab-testing` | 3.1.8 |
@@ -44,6 +47,7 @@
 | `abbajs` | 0.1.4 |
 | `abbrev` | latest |
 | `abc` | 0.6.1 |
+| `abcjs` | 6.7.2 |
 | `abcq` | 1.0.2 |
 | `abi-coder` | 5.0.0 |
 | `abi-to-sol` | 0.8.0 |
@@ -65,13 +69,16 @@
 | `abort-utils` | 3.0.0 |
 | `abortable-iterator` | 5.1.0 |
 | `abowire` | 2.31.6 |
+| `abp-web-resources` | 6.1.0 |
 | `@abp/aspnetcore.mvc.ui` | 10.7.0 |
 | `@abp/aspnetcore.mvc.ui.theme.leptonxlite` | 6.0.0 |
 | `@abp/aspnetcore.mvc.ui.theme.shared` | 10.7.0 |
 | `@abp/bootstrap` | 10.6.1 |
 | `@abp/bootstrap-datepicker` | 10.7.0 |
+| `@abp/bootstrap-daterangepicker` | 10.7.0 |
 | `@abp/chart.js` | 11.0.1 |
 | `@abp/core` | 10.5.0 |
+| `@abp/datatables.net` | 10.7.0 |
 | `@abp/datatables.net-bs5` | 10.7.0 |
 | `@abp/flag-icon-css` | 11.0.1 |
 | `@abp/font-awesome` | 10.6.1 |
@@ -81,18 +88,23 @@
 | `@abp/jstree` | 11.0.1 |
 | `@abp/lodash` | 10.7.0 |
 | `@abp/luxon` | 10.6.1 |
+| `@abp/malihu-custom-scrollbar-plugin` | 10.7.0 |
 | `@abp/moment` | 10.7.0 |
 | `@abp/ng.account` | 11.0.0 |
 | `@abp/ng.account.core` | 11.0.0 |
 | `@abp/ng.feature-management` | 10.7.1 |
+| `@abp/ng.oauth` | 10.7.0 |
 | `@abp/ng.permission-management` | 10.7.0 |
 | `@abp/ng.schematics` | 10.7.0 |
+| `@abp/ng.setting-management` | 10.7.0 |
 | `@abp/ng.tenant-management` | 11.0.1 |
 | `@abp/ng.theme.basic` | 11.0.1 |
 | `@abp/ng.theme.shared` | 10.7.0 |
 | `@abp/qrcode` | 10.7.0 |
+| `@abp/select2` | 10.7.0 |
 | `@abp/signalr` | 11.0.1 |
 | `@abp/sweetalert2` | 10.7.0 |
+| `@abp/timeago` | 10.7.0 |
 | `@abp/uppy` | 10.7.0 |
 | `@abp/zxcvbn` | 10.7.0 |
 | `@abraham/reflection` | latest |
@@ -117,6 +129,7 @@
 | `abstract-winston-transport` | 0.5.1 |
 | `abstractionkit` | 0.4.1 |
 | `@abstractswap/permit2-sdk` | 1.1.0 |
+| `@abstractswap/router-sdk` | 0.0.10 |
 | `@abstractswap/sdk-core` | 0.0.9 |
 | `@abstractswap/smart-order-router` | 3.59.0 |
 | `@abstractswap/universal-router-sdk` | 0.0.9 |
@@ -147,6 +160,7 @@
 | `@acala-network/types` | 6.3.0 |
 | `@acalcutt/node-pre-gyp-github` | 2.0.3 |
 | `@acceleratxr/react-shared` | 3.11.5-alpha.0 |
+| `accent-cli` | latest |
 | `accept` | 3.1.3 |
 | `accept-language` | 3.0.20 |
 | `accept-language-parser` | 1.5.0 |
@@ -191,6 +205,7 @@
 | `@account-kit/wallet-client` | 4.88.5 |
 | `@accounter/client` | 0.0.12 |
 | `@accounter/green-invoice-graphql` | 0.8.7 |
+| `@accounter/hashavshevet-mesh` | 0.2.13 |
 | `@accounter/pcn874-generator` | 0.6.8 |
 | `accounting` | 0.4.1 |
 | `accounting-js` | latest |
@@ -279,6 +294,7 @@
 | `active-model-adapter` | 5.0.0 |
 | `active-x-obfuscator` | latest |
 | `@activeadmin/activeadmin` | latest |
+| `activeadmin_addons` | 2.0.0-beta.4 |
 | `activecampaign` | 1.2.5 |
 | `activedirectory` | 0.7.2 |
 | `activedirectory2` | 2.2.0 |
@@ -289,6 +305,7 @@
 | `@activepieces/piece-delay` | 0.4.3 |
 | `@activepieces/piece-dust` | 0.3.2 |
 | `@activepieces/piece-file-helper` | 0.3.3 |
+| `@activepieces/piece-gmail` | 0.18.1 |
 | `@activepieces/piece-google-drive` | 0.7.10 |
 | `@activepieces/piece-google-forms` | 0.8.0 |
 | `@activepieces/piece-google-sheets` | 0.19.3 |
@@ -322,6 +339,7 @@
 | `@acuris/eventstore-postgresql` | 3.0.1 |
 | `@acusti/react-code-input` | 3.11.0 |
 | `@ada-support/embed-types` | 1.9.5 |
+| `@ada-support/react-native-sdk` | 3.2.8 |
 | `@ada-support/web-storage` | 1.5.4 |
 | `adal-angular` | latest |
 | `adal-node` | 0.2.4 |
@@ -411,6 +429,7 @@
 | `admin-bro` | 4.0.1 |
 | `admin-lte` | latest |
 | `adminforth` | 4.12.1 |
+| `@adminide-stack/billing-api-browser` | 13.1.3-alpha.21 |
 | `@adminide-stack/git-api` | 13.1.3-alpha.21 |
 | `@adminide-stack/react-shared-components` | latest |
 | `@adminide-stack/registry-api-core` | 13.1.3-alpha.21 |
@@ -427,6 +446,7 @@
 | `@adobe-mcid/visitor-js-server` | 2.1.0 |
 | `@adobe-mcid/visitor-js-shared` | 0.0.11 |
 | `@adobe/adobe-client-data-layer` | 3.0.1 |
+| `@adobe/aem-cli` | 16.22.16 |
 | `@adobe/aem-core-components-react-base` | 1.1.8 |
 | `@adobe/aem-core-components-react-spa` | 1.2.0 |
 | `@adobe/aem-headless-client-js` | 4.0.0 |
@@ -607,6 +627,7 @@
 | `advanced-pool` | 0.3.3 |
 | `adverb-where` | latest |
 | `@adviser/cement` | 0.5.37 |
+| `advisory-lock` | 2.0.0 |
 | `adyen-cse-js` | 0.1.19 |
 | `@adyen/api-library` | 31.0.0 |
 | `@adyen/bento-design-tokens` | latest |
@@ -621,6 +642,7 @@
 | `aem-clientlib-generator` | latest |
 | `aemsync` | 5.2.4 |
 | `@aeolun/graphql-redis-subscriptions` | 3.0.0 |
+| `aerosync-web-sdk` | 2.2.0 |
 | `aes-cbc-mac` | 1.0.1 |
 | `aes-decrypter` | 4.0.2 |
 | `aes-js` | latest |
@@ -661,11 +683,13 @@
 | `@ag-grid-community/react` | 32.3.9 |
 | `@ag-grid-community/theming` | 32.3.9 |
 | `@ag-grid-community/vue` | 31.3.4 |
+| `@ag-grid-community/vue3` | 32.3.9 |
 | `@ag-grid-devtools/cli` | 35.0.0 |
 | `ag-grid-enterprise` | 36.0.1 |
 | `@ag-grid-enterprise/advanced-filter` | 32.3.9 |
 | `@ag-grid-enterprise/all-modules` | 27.3.0 |
 | `@ag-grid-enterprise/charts` | latest |
+| `@ag-grid-enterprise/charts-enterprise` | 32.3.9 |
 | `@ag-grid-enterprise/clipboard` | 32.3.9 |
 | `@ag-grid-enterprise/column-tool-panel` | 32.3.9 |
 | `@ag-grid-enterprise/core` | 32.3.9 |
@@ -730,6 +754,7 @@
 | `@agnostack/next-shopify` | 4.0.0 |
 | `agora-access-token` | 2.0.4 |
 | `agora-chat` | 1.4.0 |
+| `agora-extension-ai-denoiser` | 2.0.2 |
 | `@agora-js/media` | 4.24.6 |
 | `@agora-js/protocol` | 4.24.9 |
 | `@agora-js/report` | 4.24.6 |
@@ -880,6 +905,7 @@
 | `@aigne/uuid` | 13.0.1 |
 | `@aigne/xai` | 0.7.62 |
 | `@aikidosec/safe-chain` | 1.5.12 |
+| `@air/react-drag-to-select` | 5.0.11 |
 | `airbnb` | 0.0.2 |
 | `airbnb-browser-shims` | 3.3.0 |
 | `airbnb-js-shims` | 2.2.1 |
@@ -913,10 +939,13 @@
 | `@airtasker/form-schema-compiler` | 0.1.4 |
 | `@airtasker/spot` | 2.0.0 |
 | `@airtop/core` | 0.0.1 |
+| `@airtop/json-schema-adapter` | 1.0.0-alpha2.2 |
 | `@airtop/json-schema-adapter-zod` | 1.0.0-alpha2.2 |
 | `@airtop/sdk` | 0.1.47 |
+| `airwallex-payment-elements` | 1.160.0 |
 | `@airwallex/airtracker` | 3.2.0 |
 | `@airwallex/node-sdk` | 2.0.0-beta.4 |
+| `@airwallex/payouts-web-sdk` | 1.5.0 |
 | `@aitodotai/json-stringify-pretty-compact` | 1.3.0 |
 | `@aivenio/aquarium` | 7.1.0 |
 | `@aivenio/eslint-config-aiven` | 11.0.0 |
@@ -1351,6 +1380,7 @@
 | `@allurereport/static-server` | 3.22.1 |
 | `@allurereport/summary` | 3.17.0 |
 | `@allurereport/web-allure2` | 3.3.1 |
+| `@allurereport/web-awesome` | 3.16.0 |
 | `@allurereport/web-classic` | 3.16.0 |
 | `@allurereport/web-commons` | 3.22.1 |
 | `@allurereport/web-components` | 3.22.1 |
@@ -1408,10 +1438,15 @@
 | `@altinn/altinn-components` | 0.81.4 |
 | `@altinn/altinn-design-system` | 0.30.2 |
 | `@altinn/figma-design-tokens` | 6.0.1 |
+| `@alugha/ima` | 2.2.1 |
+| `@alvarosabu/utils` | 3.2.0 |
 | `alveron` | 8.0.3 |
 | `always-error` | 1.0.0 |
 | `@alwaysmeticulous/api` | latest |
 | `@alwaysmeticulous/cli` | 3.4.0 |
+| `@alwaysmeticulous/client` | 3.0.0 |
+| `@alwaysmeticulous/common` | 3.4.0 |
+| `@alwaysmeticulous/downloading-helpers` | 3.4.1 |
 | `@alwaysmeticulous/recorder-loader` | 2.303.1 |
 | `@alwaysmeticulous/replay-debugger-ui` | 3.1.0 |
 | `@alwaysmeticulous/sdk-bundles-api` | latest |
@@ -1457,8 +1492,10 @@
 | `@amazon-connect/voice` | 1.0.14 |
 | `@amazon-connect/workspace-types` | 1.0.15 |
 | `amazon-dax-client` | 1.2.10 |
+| `amazon-ivs-chat-messaging` | 1.1.1 |
 | `amazon-kinesis-video-streams-webrtc` | latest |
 | `amazon-paapi` | 1.1.0 |
+| `amazon-qldb-driver-nodejs` | 3.1.0 |
 | `amazon-quicksight-embedding-sdk` | 2.11.3 |
 | `amazon-s3-uri` | latest |
 | `amazon-sp-api` | 1.2.1 |
@@ -1498,6 +1535,7 @@
 | `amf-client-js` | 5.10.2-10 |
 | `@aminbaghbanzadeh/form-maker` | 1.3.98 |
 | `@amino-ui/core` | 3.4.51 |
+| `@aminya/cmake-ts` | 0.3.0-aminya.7 |
 | `@aminya/eslint-plugin-only-warn` | 1.2.2 |
 | `@aminya/node-gyp-build` | 4.8.1-aminya.1 |
 | `@amir04lm26/react-modern-calendar-date-picker` | 1.0.1 |
@@ -1618,6 +1656,7 @@
 | `@amplitude/rrweb-snapshot` | latest |
 | `@amplitude/rrweb-types` | latest |
 | `@amplitude/rrweb-utils` | latest |
+| `@amplitude/segment-session-replay-wrapper` | 0.4.0 |
 | `@amplitude/session-replay-browser` | latest |
 | `@amplitude/storybook-addon-amplitude` | 3.0.0 |
 | `@amplitude/targeting` | 0.3.4 |
@@ -1648,6 +1687,7 @@
 | `analytics-events` | 2.2.5 |
 | `analytics-node` | latest |
 | `analytics-utils` | 1.1.1 |
+| `@analytics/amplitude` | 0.1.3 |
 | `@analytics/cookie-utils` | 0.2.14 |
 | `@analytics/core` | 0.13.2 |
 | `@analytics/form-utils` | 0.3.15 |
@@ -1659,6 +1699,7 @@
 | `@analytics/mixpanel` | 0.4.0 |
 | `@analytics/perfumejs` | 0.2.1 |
 | `@analytics/session-storage-utils` | 0.0.9 |
+| `@analytics/session-utils` | 0.2.4 |
 | `@analytics/storage-utils` | 0.4.4 |
 | `@analytics/type-utils` | 0.6.4 |
 | `@analytics/url-utils` | 0.2.5 |
@@ -1686,6 +1727,7 @@
 | `android-string-resource` | latest |
 | `android-versions` | latest |
 | `angle-between-landmarks` | 1.1.4 |
+| `angucomplete-alt` | 3.0.0 |
 | `angular-2-local-storage` | 3.0.2 |
 | `angular-animate` | 1.8.3 |
 | `angular-animations` | 0.11.0 |
@@ -1699,7 +1741,9 @@
 | `angular-auto-focus` | 1.0.4 |
 | `angular-bindonce` | 0.3.1 |
 | `angular-block-ui` | 0.2.2 |
+| `angular-bootstrap-colorpicker` | 3.0.32 |
 | `angular-bootstrap-datetimepicker` | 4.0.2 |
+| `angular-bootstrap-md` | 15.0.0 |
 | `angular-bootstrap-multiselect` | latest |
 | `angular-breadcrumb` | 0.5.0 |
 | `@angular-builders/common` | 6.0.1 |
@@ -1713,10 +1757,12 @@
 | `angular-cd-timer` | 3.0.0 |
 | `angular-chart.js` | 2.1.1 |
 | `angular-cli-ghpages` | 3.1.2 |
+| `angular-clipboard` | 1.7.0 |
 | `angular-code-input` | 2.0.0 |
 | `angular-confirmation-popover` | 7.0.0 |
 | `angular-cookie` | 4.1.0 |
 | `angular-cookies` | 1.8.3 |
+| `angular-cropperjs` | 14.0.1 |
 | `angular-csv-ext` | 1.0.5 |
 | `angular-daterangepicker` | 0.2.3-alpha1 |
 | `angular-device-information` | 5.1.5 |
@@ -1731,6 +1777,7 @@
 | `@angular-devkit/schematics-cli` | latest |
 | `angular-drag-and-drop-lists` | 2.1.0 |
 | `angular-draggable-droppable` | 9.0.1 |
+| `angular-dual-listbox` | 7.0.0 |
 | `angular-dynamic-locale` | latest |
 | `angular-elastic` | 2.5.1 |
 | `angular-email-editor` | 15.3.0 |
@@ -1774,12 +1821,14 @@
 | `angular-iban` | 21.0.0 |
 | `angular-imask` | 7.6.1 |
 | `angular-in-memory-web-api` | 0.22.0 |
+| `angular-input-masks` | 4.4.1 |
 | `angular-inview` | 3.1.0 |
 | `angular-ios9-uiwebview-patch` | 1.1.1 |
 | `angular-jquery-timepicker` | 0.13.1 |
 | `angular-l10n` | 17.0.1 |
 | `angular-local-storage` | latest |
 | `angular-localforage` | 1.3.8 |
+| `@angular-magic/ngx-gp-autocomplete` | 2.0.2 |
 | `angular-marked` | latest |
 | `angular-material` | latest |
 | `@angular-material-components/color-picker` | 16.0.1 |
@@ -1787,6 +1836,7 @@
 | `@angular-material-components/moment-adapter` | latest |
 | `angular-material-css-vars` | 11.0.0 |
 | `@angular-material-extensions/password-strength` | 16.0.0 |
+| `angular-material-icons` | 0.7.1 |
 | `angular-material-rail-drawer` | 3.0.2 |
 | `angular-material-styles` | 1.1.21 |
 | `angular-md5` | 0.1.10 |
@@ -1795,14 +1845,17 @@
 | `angular-mocks` | 1.8.3 |
 | `angular-moment` | 1.3.0 |
 | `angular-moment-picker` | 0.10.2 |
+| `angular-mydatepicker` | 0.11.5 |
 | `angular-ng-autocomplete` | 2.0.12 |
 | `angular-ng-stepper` | 2.0.0 |
 | `angular-notification-icons` | 1.0.0 |
+| `angular-notifier` | 14.0.0 |
 | `angular-nvd3` | 1.0.9 |
 | `angular-oauth2-oidc` | 22.0.2 |
 | `angular-oauth2-oidc-jwks` | latest |
 | `angular-password-strength-meter` | 12.0.0 |
 | `angular-permission` | 6.0.0 |
+| `angular-pipes` | 10.0.0 |
 | `angular-plotly.js` | latest |
 | `angular-progress-bar` | 1.0.11 |
 | `angular-qrcode` | 7.2.0 |
@@ -1818,6 +1871,7 @@
 | `angular-router-loader` | 0.8.5 |
 | `@angular-ru/cdk` | 19.0.0 |
 | `angular-sanitize` | 1.8.3 |
+| `angular-schema-form` | 0.8.13 |
 | `angular-selector` | 1.6.1 |
 | `angular-server-side-configuration` | 22.1.2 |
 | `angular-simple-logger` | 2.1.8 |
@@ -1844,9 +1898,11 @@
 | `angular-translate-loader-static-files` | 2.19.1 |
 | `angular-translate-loader-url` | 2.19.1 |
 | `angular-translate-storage-cookie` | 2.19.1 |
+| `angular-translate-storage-local` | 2.19.1 |
 | `angular-tree-component` | 8.5.6 |
 | `angular-tree-control` | 0.2.30 |
 | `angular-truncate-2` | 0.4.2 |
+| `angular-ui-ace` | 0.2.3 |
 | `angular-ui-calendar` | 1.0.2 |
 | `angular-ui-codemirror` | 0.3.0 |
 | `angular-ui-mask` | latest |
@@ -1854,11 +1910,14 @@
 | `angular-ui-scroll` | 1.9.1 |
 | `angular-ui-sortable` | latest |
 | `angular-ui-switch` | 0.1.1 |
+| `angular-ui-tinymce` | 0.0.19 |
 | `angular-ui-tree` | 2.22.6 |
 | `angular-ui-utils` | 0.1.1 |
+| `angular-ui-validate` | 1.2.3 |
 | `angular-user-idle` | latest |
 | `angular-utils-pagination` | 0.11.1 |
 | `angular-validation-match` | 1.9.0 |
+| `angular-vs-repeat` | 2.0.14 |
 | `angular-websocket` | 2.0.1 |
 | `angular-xeditable` | 0.10.2 |
 | `@angular/animations` | latest |
@@ -1894,6 +1953,7 @@
 | `@angular/tsc-wrapped` | 4.4.6 |
 | `@angular/upgrade` | 22.0.8 |
 | `@angular/youtube-player` | latest |
+| `angular2-color-picker` | 1.3.1 |
 | `angular2-counto` | 1.2.5 |
 | `angular2-draggable` | 16.0.0 |
 | `angular2-jwt` | 0.2.3 |
@@ -1913,12 +1973,15 @@
 | `@angularclass/hmr-loader` | 3.0.4 |
 | `angularfire2` | 5.4.2 |
 | `angularjs-jest` | 0.1.4 |
+| `angularjs-scroll-glue` | 2.2.0 |
 | `angularjs-slider` | 7.1.0 |
 | `angularjs-template-loader` | 0.1.2 |
 | `angularjs-toaster` | latest |
+| `angulartics-google-analytics` | 0.5.0 |
 | `angulartics2` | latest |
 | `angularx-flatpickr` | 8.1.0 |
 | `angularx-qrcode` | 21.0.5 |
+| `angularx-social-login` | 4.1.0 |
 | `@anilakgunes/expo-app-icon-variations` | 1.0.1 |
 | `@animaapp/anima-sdk` | 0.27.0 |
 | `@animaapp/anima-sdk-react` | 0.27.0 |
@@ -2019,6 +2082,7 @@
 | `ansi2html` | 0.0.1 |
 | `ansi_up` | latest |
 | `ansible-vault` | 1.3.0 |
+| `@ansible/ansible-ui-framework` | 2.4.2748 |
 | `ansicolor` | latest |
 | `ansicolors` | latest |
 | `ansidec` | 0.3.5 |
@@ -2066,6 +2130,7 @@
 | `@ant-design/pro-skeleton` | 2.2.1 |
 | `@ant-design/pro-table` | 3.21.0 |
 | `@ant-design/pro-utils` | 2.18.0 |
+| `@ant-design/react-native` | 5.4.3 |
 | `@ant-design/react-slick` | latest |
 | `@ant-design/static-style-extract` | 2.1.0 |
 | `@ant-design/tools` | 19.2.0 |
@@ -2096,12 +2161,14 @@
 | `@antebudimir/eslint-plugin-vanilla-extract` | 1.17.0 |
 | `@antfu/eslint-config` | 9.1.0 |
 | `@antfu/eslint-config-basic` | latest |
+| `@antfu/eslint-config-react` | 0.43.1 |
 | `@antfu/eslint-config-ts` | latest |
 | `@antfu/eslint-config-vue` | latest |
 | `@antfu/eslint-define-config` | 1.23.0-2 |
 | `@antfu/install-pkg` | latest |
 | `@antfu/ni` | 30.2.0 |
 | `@antfu/utils` | latest |
+| `anthropic-ai` | latest |
 | `@anthropic-ai/bedrock-sdk` | 0.32.0 |
 | `@anthropic-ai/dxt` | 0.2.6 |
 | `@anthropic-ai/mcpb` | 2.1.2 |
@@ -2169,6 +2236,7 @@
 | `@antv/l7-layers` | latest |
 | `@antv/l7-map` | 2.29.1 |
 | `@antv/l7-maps` | latest |
+| `@antv/l7-react` | 2.4.3 |
 | `@antv/l7-renderer` | latest |
 | `@antv/l7-scene` | latest |
 | `@antv/l7-source` | latest |
@@ -2181,6 +2249,7 @@
 | `@antv/util` | 3.3.11 |
 | `@antv/vendor` | latest |
 | `@antv/x6` | 3.1.7 |
+| `@antv/x6-common` | 2.0.17 |
 | `@antv/x6-geometry` | 2.0.5 |
 | `@antv/x6-plugin-clipboard` | 2.1.6 |
 | `@antv/x6-plugin-export` | 2.1.6 |
@@ -2223,12 +2292,15 @@
 | `anymatch` | latest |
 | `anypoint-apb` | 2.2.4 |
 | `anypoint-cli-account-plugin` | 1.0.9 |
+| `anypoint-cli-api-mgr-plugin` | latest |
+| `anypoint-cli-cloudhub-plugin` | 1.4.13 |
 | `anypoint-cli-command` | 1.6.8 |
 | `anypoint-cli-datagraph-plugin` | 1.0.9 |
 | `anypoint-cli-designcenter-plugin` | 1.0.20 |
 | `anypoint-cli-exchange-plugin` | 1.0.12 |
 | `anypoint-cli-governance-plugin` | 1.0.18 |
 | `anypoint-cli-runtime-mgr-plugin` | 1.0.9 |
+| `anypoint-cli-secrets-mgr-plugin` | 1.0.7 |
 | `anypoint-cli-v4` | 1.6.14 |
 | `anyproxy` | 4.1.3 |
 | `anysort` | 2.0.0 |
@@ -2343,6 +2415,7 @@
 | `@apify/validations` | 1.1.2 |
 | `apigeelint` | 2.85.1 |
 | `apigeetool` | 0.16.8 |
+| `@apiida/vue-components` | 18.0.2 |
 | `@apimatic/authentication-adapters` | 0.5.14 |
 | `@apimatic/axios-client-adapter` | 0.3.21 |
 | `@apimatic/core` | 0.10.30 |
@@ -2358,6 +2431,7 @@
 | `@apisyouwonthate/style-guide` | 1.5.0 |
 | `@apitools/openapi-parser` | latest |
 | `@apiture/openapi-down-convert` | 0.14.2 |
+| `@apla/clickhouse` | 1.6.4 |
 | `@apm-js-collab/code-transformer` | 0.18.0 |
 | `@apm-js-collab/code-transformer-bundler-plugins` | 0.7.4 |
 | `@apm-js-collab/tracing-hooks` | 0.11.0 |
@@ -2546,6 +2620,7 @@
 | `@appbaseio/analytics` | 1.2.0 |
 | `@appbaseio/reactivecore` | 10.4.0 |
 | `@appbaseio/reactivesearch` | 4.3.1 |
+| `appboy-web-sdk` | 3.5.1 |
 | `appcd-fs` | 2.1.2 |
 | `appcelerator` | 6.0.1 |
 | `appcenter-cli` | 3.0.4 |
@@ -2616,6 +2691,7 @@
 | `applause` | 2.0.4 |
 | `apple-auth` | 1.0.9 |
 | `apple-data-compression` | 0.4.1 |
+| `apple-pay-button` | 1.2.1 |
 | `apple-signin-auth` | 2.0.0 |
 | `apple-uikit-colors` | 1.0.0 |
 | `@apple/app-store-server-library` | 3.1.0 |
@@ -2646,12 +2722,14 @@
 | `@applitools/eg-frpc` | 1.0.5 |
 | `@applitools/eg-socks5-proxy-server` | 1.1.0 |
 | `@applitools/eyes` | latest |
+| `@applitools/eyes-api` | 1.13.12 |
 | `@applitools/eyes-cypress` | 3.60.9 |
 | `@applitools/eyes-playwright` | latest |
 | `@applitools/eyes-puppeteer` | 1.31.28 |
 | `@applitools/eyes-sdk-core` | latest |
 | `@applitools/eyes-storybook` | latest |
 | `@applitools/eyes-testcafe` | 6.3.50 |
+| `@applitools/eyes-webdriverio` | 5.61.11 |
 | `@applitools/functional-commons` | 2.0.2 |
 | `@applitools/http-commons` | 3.0.2 |
 | `@applitools/isomorphic-fetch` | 3.0.0 |
@@ -2672,6 +2750,7 @@
 | `@applitools/ufg-client` | latest |
 | `@applitools/utils` | 1.15.1 |
 | `@applitools/visual-grid-client` | 15.14.1 |
+| `apply-clients` | 3.5.6-57 |
 | `apply-loader` | 2.0.0 |
 | `apply-ref` | 1.0.0 |
 | `approvejs` | 3.1.2 |
@@ -2864,6 +2943,7 @@
 | `args-tokens` | 1.4.0 |
 | `argsarray` | 0.0.1 |
 | `argsparser` | 0.0.7 |
+| `argsplit` | 1.0.5 |
 | `argue-cli` | 3.1.0 |
 | `arguejs` | 0.2.3 |
 | `argument-vector` | 1.0.2 |
@@ -2876,6 +2956,9 @@
 | `aria-hidden` | latest |
 | `aria-query` | latest |
 | `@aria-ui/collection` | 0.0.7 |
+| `@aria-ui/core` | 0.2.1 |
+| `@aria-ui/listbox` | 0.0.26 |
+| `@aria-ui/overlay` | 0.0.26 |
 | `@aria-ui/presence` | 0.0.21 |
 | `@aria-ui/tooltip` | 0.0.31 |
 | `ariakit` | latest |
@@ -2951,6 +3034,7 @@
 | `array-difference` | 0.0.2 |
 | `array-each` | latest |
 | `array-equal` | latest |
+| `array-events` | 2.0.1 |
 | `array-every` | 0.1.2 |
 | `array-filter` | latest |
 | `array-find` | 1.0.0 |
@@ -3239,6 +3323,7 @@
 | `assetgraph-plugin-sitemap` | 1.0.0 |
 | `assets` | latest |
 | `assets-webpack-plugin` | 7.1.1 |
+| `assign` | 0.1.7 |
 | `assign-deep` | 1.0.1 |
 | `assign-symbols` | latest |
 | `assignment` | 2.2.1 |
@@ -3257,6 +3342,7 @@
 | `@assistant-ui/tap` | latest |
 | `assume` | 2.3.0 |
 | `assured` | 2.0.0 |
+| `@ast-grep/cli-darwin-arm64` | 0.51.0 |
 | `@ast-grep/cli-win32-ia32-msvc` | 0.51.3 |
 | `@ast-grep/lang-bash` | 0.0.8 |
 | `@ast-grep/lang-json` | 0.0.7 |
@@ -3853,6 +3939,7 @@
 | `@aurelia/testing` | 2.0.0-rc.2 |
 | `@aurelia/validation` | 2.0.0-rc.2 |
 | `@aurelia/webpack-loader` | 2.0.0-rc.2 |
+| `@aurodesignsystem/auro-button` | 13.0.2 |
 | `@aurodesignsystem/auro-icon` | 9.2.1 |
 | `@aurodesignsystem/auro-library` | 5.13.1 |
 | `@aurodesignsystem/auro-loader` | 6.3.0 |
@@ -3882,6 +3969,7 @@
 | `auth0-lock` | latest |
 | `auth0-password-policies` | 3.1.0 |
 | `@auth0/angular-jwt` | 5.2.0 |
+| `@auth0/auth0-acul-js` | 1.10.0 |
 | `@auth0/auth0-api-js` | 1.7.0 |
 | `@auth0/auth0-auth-js` | 1.18.0 |
 | `@auth0/auth0-fastify-api` | 1.3.0 |
@@ -3916,6 +4004,7 @@
 | `@auto-canary/omit-release-notes` | 8.1.0-canary.789.10408.0 |
 | `@auto-canary/pr-body-labels` | 9.53.2-canary.1554.19010.0 |
 | `@auto-canary/slack` | 8.1.0-canary.789.10408.0 |
+| `@auto-canary/twitter` | 8.1.0-canary.789.10408.0 |
 | `@auto-canary/upload-assets` | 8.1.0-canary.789.10408.0 |
 | `auto-changelog` | 2.6.0 |
 | `auto-config-loader` | latest |
@@ -4032,6 +4121,7 @@
 | `@autorest/typescript` | 6.0.74 |
 | `autosave` | 1.0.3 |
 | `autosize` | 6.0.1 |
+| `autosize-input` | 1.0.2 |
 | `autosuggest-highlight` | latest |
 | `autosuggest-trie` | 2.1.1 |
 | `@autotelic/fastify-opentelemetry` | 0.23.0 |
@@ -4052,6 +4142,7 @@
 | `@ava/write-file-atomic` | latest |
 | `avadaio-node` | 1.0.0 |
 | `available-typed-arrays` | latest |
+| `availity-reactstrap-validation` | 2.7.1 |
 | `@availity/api-axios` | 13.3.5 |
 | `@availity/block-ui` | 2.0.1 |
 | `@availity/resolve-url` | 5.4.0 |
@@ -4089,6 +4180,7 @@
 | `await-lock` | 3.0.0 |
 | `await-notify` | 1.0.1 |
 | `await-of` | 3.1.1 |
+| `await-outside` | 3.0.0 |
 | `await-semaphore` | 0.1.3 |
 | `await-sleep` | 0.0.1 |
 | `await-spawn` | 4.0.2 |
@@ -4108,9 +4200,12 @@
 | `@awesome-cordova-plugins/camera` | 9.6.0 |
 | `@awesome-cordova-plugins/core` | latest |
 | `@awesome-cordova-plugins/deeplinks` | 9.7.0 |
+| `@awesome-cordova-plugins/device` | 9.7.0 |
 | `@awesome-cordova-plugins/file-opener` | 9.2.0 |
 | `@awesome-cordova-plugins/http` | 9.2.0 |
 | `@awesome-cordova-plugins/in-app-browser` | latest |
+| `@awesome-cordova-plugins/screen-orientation` | 9.7.0 |
+| `@awesome-cordova-plugins/status-bar` | 9.7.0 |
 | `awesome-debounce-promise` | 2.1.0 |
 | `awesome-graphql-client` | 3.0.0 |
 | `awesome-imperative-promise` | 1.0.1 |
@@ -4128,6 +4223,7 @@
 | `aws-amplify` | 6.18.0 |
 | `aws-amplify-angular` | 6.0.60 |
 | `aws-amplify-react` | 5.1.43 |
+| `aws-amplify-react-native` | 7.0.8 |
 | `aws-amplify-vue` | 2.1.9 |
 | `@aws-amplify/adapter-nextjs` | 1.7.3 |
 | `@aws-amplify/ai-constructs` | 1.6.2 |
@@ -4253,9 +4349,11 @@
 | `@aws-appsync/utils` | latest |
 | `aws-architect` | 6.8.182 |
 | `aws-arn-parser` | latest |
+| `aws-azure-login` | latest |
 | `@aws-blocks/hosting` | 0.3.1 |
 | `@aws-blocks/pipeline` | 0.2.2 |
 | `aws-cdk` | latest |
+| `@aws-cdk-containers/ecs-service-extensions` | 2.0.1-alpha.781 |
 | `aws-cdk-github-oidc` | 4.2.5 |
 | `aws-cdk-lib` | 2.262.2 |
 | `aws-cdk-ses-domain-identity` | 2.2.0 |
@@ -4427,6 +4525,7 @@
 | `@aws-cdk/service-spec-types` | 0.0.260 |
 | `@aws-cdk/toolkit-lib` | latest |
 | `@aws-cdk/yaml-cfn` | 1.204.0 |
+| `aws-cli` | 0.0.2 |
 | `aws-client-factories` | 12.0.1 |
 | `aws-cloudfront-sign` | 3.0.2 |
 | `aws-config` | 1.4.0 |
@@ -4459,6 +4558,7 @@
 | `@aws-crypto/supports-web-crypto` | latest |
 | `@aws-crypto/util` | latest |
 | `@aws-crypto/web-crypto-backend` | 5.0.2 |
+| `aws-delivlib` | 15.4.1 |
 | `aws-dynamodb-local` | 0.0.14 |
 | `aws-elasticsearch-connector` | latest |
 | `aws-elasticsearch-js` | 1.0.3 |
@@ -4471,6 +4571,8 @@
 | `aws-jwt-verify` | latest |
 | `aws-kinesis-agg` | 4.2.8 |
 | `aws-kinesis-writable` | 4.3.0 |
+| `aws-kms-ethers-signer` | 0.1.3 |
+| `aws-kms-signer` | 0.5.3 |
 | `aws-lambda` | 1.0.7 |
 | `aws-lambda-fastify` | 2.2.0 |
 | `aws-lambda-graphql` | 1.0.0-alpha.24 |
@@ -5042,6 +5144,7 @@
 | `@aws-solutions-constructs/core` | 2.103.0 |
 | `@aws-solutions-constructs/resources` | 2.103.0 |
 | `aws-ssl-profiles` | latest |
+| `aws-sso-credentials-getter` | 2.0.1 |
 | `aws-testing-library` | 4.0.7 |
 | `@aws-toolkits/telemetry` | 1.0.341 |
 | `aws-xray-sdk` | latest |
@@ -5056,8 +5159,10 @@
 | `@aws/aws-core-plugin-for-backstage-common` | 0.8.0 |
 | `@aws/aws-distro-opentelemetry-node-autoinstrumentation` | 0.12.0 |
 | `@aws/chat-client` | 0.1.58 |
+| `@aws/chat-client-ui-types` | 0.1.72 |
 | `@aws/cloudformation-validate` | 1.10.0 |
 | `@aws/codecatalyst-adk` | 1.0.20 |
+| `@aws/codecatalyst-adk-core` | 1.0.20 |
 | `@aws/codecatalyst-adk-model-parser` | 1.0.20 |
 | `@aws/codecatalyst-adk-utils` | 1.0.20 |
 | `@aws/codecatalyst-project` | 1.0.20 |
@@ -5115,6 +5220,8 @@
 | `axe-reporter-html` | 2.0.0 |
 | `axe-result-pretty-print` | 1.0.2 |
 | `axe-sarif-converter` | 3.1.0 |
+| `axe-testcafe` | 3.0.0 |
+| `axe-webdriverjs` | 2.3.0 |
 | `@axelar-network/axelar-cgp-solidity` | 6.5.0 |
 | `@axelar-network/axelar-gmp-sdk-solidity` | 6.2.0 |
 | `@axelar-network/axelarjs-sdk` | 0.22.0 |
@@ -5287,6 +5394,7 @@
 | `@azure-tools/codemodel-v3` | 3.1.266 |
 | `@azure-tools/json` | latest |
 | `@azure-tools/jsonschema` | 1.3.1 |
+| `@azure-tools/linq` | 3.1.263 |
 | `@azure-tools/openapi` | 3.6.1 |
 | `@azure-tools/openapi-tools-common` | latest |
 | `@azure-tools/rlc-common` | 0.54.0 |
@@ -5356,6 +5464,7 @@
 | `@azure/arm-mysql` | latest |
 | `@azure/arm-mysql-flexible` | latest |
 | `@azure/arm-network` | 37.0.0 |
+| `@azure/arm-operationalinsights` | 11.0.0 |
 | `@azure/arm-policy` | 8.0.0 |
 | `@azure/arm-postgresql` | latest |
 | `@azure/arm-postgresql-flexible` | 9.0.0 |
@@ -5443,6 +5552,7 @@
 | `@azure/openai-assistants` | latest |
 | `@azure/openapi-markdown` | 0.9.4 |
 | `@azure/opentelemetry-instrumentation-azure-sdk` | 1.0.0 |
+| `@azure/playwright` | 1.1.6 |
 | `@azure/schema-registry` | 1.3.0 |
 | `@azure/search-documents` | 13.0.0 |
 | `@azure/storage-blob` | 12.33.0 |

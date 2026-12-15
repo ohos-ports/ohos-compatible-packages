@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（1647 个）
+# 字母 H 开头的兼容包（1665 个）
 
 > [← 返回首页](../README.md)
 
@@ -184,6 +184,7 @@
 | `@hapi/podium` | 5.0.2 |
 | `@hapi/scooter` | 8.0.0 |
 | `@hapi/shot` | 6.0.3 |
+| `@hapi/sntp` | 4.0.0 |
 | `@hapi/somever` | 4.1.1 |
 | `@hapi/statehood` | 8.2.1 |
 | `@hapi/subtext` | 8.1.3 |
@@ -209,6 +210,7 @@
 | `@happy-dom/jest-environment` | 20.10.6 |
 | `happypack` | 5.0.1 |
 | `har-schema` | latest |
+| `@har-sdk/core` | 1.5.0 |
 | `@har-sdk/openapi-sampler` | 2.4.2 |
 | `har-to-k6` | 0.14.17 |
 | `har-to-openapi` | 3.0.1 |
@@ -237,9 +239,11 @@
 | `haraka-plugin-graph` | 1.0.6 |
 | `haraka-plugin-greylist` | 1.2.1 |
 | `haraka-plugin-headers` | 1.2.0 |
+| `haraka-plugin-helo.checks` | 1.1.3 |
 | `haraka-plugin-karma` | 2.5.2 |
 | `haraka-plugin-known-senders` | 1.2.0 |
 | `haraka-plugin-limit` | 1.3.2 |
+| `haraka-plugin-mail_from.is_resolvable` | 1.3.0 |
 | `haraka-plugin-messagesniffer` | 1.0.2 |
 | `haraka-plugin-p0f` | 1.0.15 |
 | `haraka-plugin-qmail-deliverable` | 1.4.0 |
@@ -271,6 +275,7 @@
 | `hardhat-deploy-ethers` | latest |
 | `hardhat-erc1820` | 0.1.0 |
 | `hardhat-gas-reporter` | 2.3.0 |
+| `hardhat-storage-layout` | 0.1.7 |
 | `hardhat-tracer` | 3.4.0 |
 | `hardhat-typechain` | 0.3.5 |
 | `hardhat-watcher` | latest |
@@ -363,6 +368,7 @@
 | `hasha` | latest |
 | `hasharray` | 1.1.2 |
 | `hashcode` | 1.0.3 |
+| `hasher` | 1.2.0 |
 | `hashery` | 3.0.5 |
 | `@hashgraph/cryptography` | 1.17.0 |
 | `@hashgraph/proto` | 2.25.0 |
@@ -456,6 +462,7 @@
 | `@hattip/adapter-node` | 0.0.49 |
 | `@hattip/core` | 0.0.49 |
 | `@hattip/headers` | 0.0.49 |
+| `@hattip/polyfills` | 0.0.49 |
 | `@hattip/walk` | 0.0.49 |
 | `haunted` | 6.1.0 |
 | `haute` | 4.0.0 |
@@ -477,6 +484,7 @@
 | `@hcaptcha/loader` | 2.3.0 |
 | `@hcaptcha/react-hcaptcha` | 2.0.2 |
 | `@hcaptcha/types` | 1.2.0 |
+| `@hcaptcha/vue-hcaptcha` | 1.3.0 |
 | `@hcaptcha/vue3-hcaptcha` | 1.3.0 |
 | `hcl-to-json` | 0.1.1 |
 | `hcl2-json-parser` | 1.0.1 |
@@ -586,6 +594,7 @@
 | `helper-yaml` | 0.1.0 |
 | `helpertypes` | 0.0.19 |
 | `helpful-decorators` | 2.1.0 |
+| `helphero` | 3.9.1 |
 | `@helpscout/helix` | 0.2.0 |
 | `@helpscout/hsds-react` | 3.58.0 |
 | `@helpscout/javascript-sdk` | 0.10.0 |
@@ -610,6 +619,7 @@
 | `@here/flexpolyline` | 0.1.0 |
 | `hereby` | 1.15.1 |
 | `heredoc` | 1.3.1 |
+| `heresy` | 1.0.4 |
 | `hermes-eslint` | 0.37.0 |
 | `hermes-estree` | latest |
 | `hermes-profile-transformer` | 0.0.9 |
@@ -632,6 +642,7 @@
 | `@heroku-cli/plugin-orgs-v5` | 8.11.2 |
 | `@heroku-cli/plugin-pg-v5` | 8.11.2 |
 | `@heroku-cli/plugin-ps` | 8.1.7 |
+| `@heroku-cli/plugin-ps-exec` | 2.7.0 |
 | `@heroku-cli/plugin-redis-v5` | 8.11.1 |
 | `@heroku-cli/plugin-run` | 8.1.4 |
 | `@heroku-cli/plugin-run-v5` | 8.11.5 |
@@ -874,6 +885,7 @@
 | `highs` | 1.15.4 |
 | `hightable` | 0.26.4 |
 | `hijack-stream` | latest |
+| `hijackresponse` | 5.0.0 |
 | `hijri-converter` | 1.1.1 |
 | `hijri-date` | 0.2.2 |
 | `hike` | 1.0.2 |
@@ -1045,6 +1057,7 @@
 | `homebridge-alexa` | 0.9.3 |
 | `homebridge-camera-ffmpeg` | 3.1.4 |
 | `homebridge-config-ui-x` | 5.29.0 |
+| `homebridge-denon-tv` | 6.6.1 |
 | `homebridge-enphase-envoy` | latest |
 | `homebridge-govee` | 10.15.0 |
 | `homebridge-honeywell-home` | 11.4.4 |
@@ -1145,7 +1158,9 @@
 | `@hoprnet/hopr-core-connector-interface` | 1.70.12 |
 | `@hoprnet/hopr-core-ethereum` | 1.93.7-next.1 |
 | `@hoprnet/hopr-demo-seeds` | 1.70.12 |
+| `@hoprnet/hopr-ethereum` | 1.92.0-next.39 |
 | `@hoprnet/hopr-testing` | 1.70.12 |
+| `hopscotch` | 0.3.1 |
 | `hoshimi-venus` | 0.21.2 |
 | `host-validation` | 2.0.1 |
 | `host-validation-middleware` | 0.1.4 |
@@ -1184,6 +1199,7 @@
 | `hpal` | 2.6.0 |
 | `hparser` | 0.5.0 |
 | `@hpcc-js/codemirror` | 3.10.6 |
+| `@hpcc-js/common` | 3.12.1 |
 | `@hpcc-js/comms` | 3.23.2 |
 | `@hpcc-js/util` | 3.8.0 |
 | `@hpcc-js/wasm` | latest |
@@ -1213,6 +1229,7 @@
 | `hsluv` | 1.0.2 |
 | `hsts` | latest |
 | `hsv2rgb` | 1.1.0 |
+| `@ht-sdks/events-sdk-js-browser` | 1.7.0 |
 | `@ht-sdks/events-sdk-js-core` | 1.1.1 |
 | `@ht-sdks/events-sdk-js-node` | 2.0.0 |
 | `htm` | 3.1.1 |
@@ -1498,6 +1515,7 @@
 | `@hugeicons/react-native` | 1.0.18 |
 | `hugerte` | 1.0.12 |
 | `@hugerte/framework-integration-shared` | 1.2.0 |
+| `@hugerte/hugerte-react` | 2.0.2 |
 | `@huggingface/gguf` | 0.4.6 |
 | `@huggingface/inference` | 4.13.23 |
 | `@huggingface/jinja` | 0.5.9 |

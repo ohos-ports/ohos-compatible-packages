@@ -1,4 +1,4 @@
-# 字母 Y 开头的兼容包（407 个）
+# 字母 Y 开头的兼容包（408 个）
 
 > [← 返回首页](../README.md)
 
@@ -149,6 +149,7 @@
 | `yaml-validator` | 5.1.0 |
 | `yamlify-object` | 3.0.0 |
 | `yamlify-object-colors` | 1.0.3 |
+| `yamlinc` | 0.1.10 |
 | `yamlish` | latest |
 | `yamljs` | latest |
 | `yamlparser` | 0.0.2 |

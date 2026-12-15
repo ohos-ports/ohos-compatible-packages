@@ -143,6 +143,7 @@
 {"name": "yaml-validator", "version": "5.1.0"}
 {"name": "yamlify-object", "version": "3.0.0"}
 {"name": "yamlify-object-colors", "version": "1.0.3"}
+{"name": "yamlinc", "version": "0.1.10"}
 {"name": "yamlish", "version": "latest"}
 {"name": "yamljs", "version": "latest"}
 {"name": "yamlparser", "version": "0.0.2"}
