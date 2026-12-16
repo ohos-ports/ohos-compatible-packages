@@ -1,4 +1,4 @@
-# 字母 E 开头的兼容包（3988 个）
+# 字母 E 开头的兼容包（4016 个）
 
 > [← 返回首页](../README.md)
 
@@ -39,6 +39,7 @@
 | `easing-coordinates` | 2.0.2 |
 | `easing-lib` | 0.2.0 |
 | `easings-css` | latest |
+| `east` | 2.0.3 |
 | `east-mongo` | 1.0.0 |
 | `eastasianwidth` | latest |
 | `easy-bem` | 1.1.1 |
@@ -238,6 +239,8 @@
 | `editorjs-html` | 4.0.5 |
 | `editorjs-latex` | 1.0.5 |
 | `editorjs-parser` | 3.2.2 |
+| `editorjs-text-alignment-blocktune` | 1.0.3 |
+| `editorjs-text-color-plugin` | 2.0.4 |
 | `editorjs-undo` | latest |
 | `@editorjs/attaches` | 1.3.2 |
 | `@editorjs/caret` | latest |
@@ -591,6 +594,7 @@
 | `electron-mock-ipc` | 0.3.14 |
 | `electron-packager-plugin-non-proprietary-codecs-ffmpeg` | 1.0.2 |
 | `electron-playwright-helpers` | 2.1.0 |
+| `electron-positioner` | 4.1.0 |
 | `electron-prebuilt` | 1.4.13 |
 | `electron-publish` | 26.15.3 |
 | `electron-publisher-s3` | 20.17.2 |
@@ -679,6 +683,7 @@
 | `@elizaos/plugin-openai` | 1.6.0 |
 | `@elizaos/plugin-redpill` | 1.2.1 |
 | `@elizaos/plugin-sql` | 1.7.2 |
+| `@elizaos/server` | 1.7.2 |
 | `elkjs` | 0.11.1 |
 | `@elliemae/ds-accessibility` | 3.70.3 |
 | `@elliemae/ds-banner` | 3.70.2 |
@@ -697,8 +702,10 @@
 | `@elliemae/ds-comments` | 3.70.2 |
 | `@elliemae/ds-controlled-form` | 3.70.3 |
 | `@elliemae/ds-data-table` | 3.70.2 |
+| `@elliemae/ds-datagrids` | 3.57.15 |
 | `@elliemae/ds-date-range-picker` | 3.57.15 |
 | `@elliemae/ds-date-range-selector` | 3.57.15 |
+| `@elliemae/ds-date-time-picker` | 3.70.3 |
 | `@elliemae/ds-date-time-recurrence-picker` | 3.57.15 |
 | `@elliemae/ds-drag-and-drop` | 3.70.3 |
 | `@elliemae/ds-dropdownmenu` | 3.57.15 |
@@ -748,12 +755,14 @@
 | `@elliemae/ds-legacy-utilities` | 1.0.25 |
 | `@elliemae/ds-list-section-header` | 3.57.15 |
 | `@elliemae/ds-loading-indicator` | 3.70.3 |
+| `@elliemae/ds-mini-toolbar` | 3.57.15 |
 | `@elliemae/ds-mobile` | 3.70.2 |
 | `@elliemae/ds-modal` | latest |
 | `@elliemae/ds-modal-slide` | 3.70.2 |
 | `@elliemae/ds-notification-badge` | 3.70.2 |
 | `@elliemae/ds-page-layout` | 3.70.2 |
 | `@elliemae/ds-playground` | 1.37.1 |
+| `@elliemae/ds-popper` | 3.57.15 |
 | `@elliemae/ds-popperjs` | 3.61.11 |
 | `@elliemae/ds-portal` | 3.70.2 |
 | `@elliemae/ds-props-helpers` | 3.70.2 |
@@ -771,6 +780,7 @@
 | `@elliemae/ds-tabs` | 3.70.2 |
 | `@elliemae/ds-test-utils` | 3.70.4 |
 | `@elliemae/ds-text-wrapper` | 3.57.15 |
+| `@elliemae/ds-time-picker` | 3.57.15 |
 | `@elliemae/ds-toast` | 3.70.2 |
 | `@elliemae/ds-toolbar` | 3.57.15 |
 | `@elliemae/ds-tooltip-v3` | 3.70.2 |
@@ -783,6 +793,8 @@
 | `@elliemae/ds-uploader` | 3.57.15 |
 | `@elliemae/ds-utilities` | 3.70.2 |
 | `@elliemae/ds-wizard` | 3.70.2 |
+| `@elliemae/ds-wysiwygeditor` | 3.57.15 |
+| `@elliemae/pui-dimsum` | 1.2.0 |
 | `@elliemae/pui-theme` | 2.13.0 |
 | `@elliemae/react-popper` | 1.0.2 |
 | `ellipsize` | 0.7.0 |
@@ -799,6 +811,7 @@
 | `elt-react-credit-cards` | 0.0.1 |
 | `@elvia/elvis-typography` | 3.1.1 |
 | `elysia` | 1.4.29 |
+| `elysia-helmet` | 3.1.0 |
 | `elysia-ip` | 2.0.0 |
 | `elysia-rate-limit` | 5.1.2 |
 | `@elysiajs/bearer` | 1.4.4 |
@@ -1051,6 +1064,7 @@
 | `ember-decorators-polyfill` | 1.1.5 |
 | `@ember-decorators/babel-transforms` | 5.2.0 |
 | `@ember-decorators/component` | 7.0.0 |
+| `ember-deep-set` | 0.3.0 |
 | `ember-destroyable-polyfill` | latest |
 | `ember-diff-attrs` | 0.2.3 |
 | `ember-disable-prototype-extensions` | 1.1.3 |
@@ -1071,6 +1085,7 @@
 | `ember-focus-trap` | latest |
 | `ember-font-awesome` | 4.0.0-rc.4 |
 | `ember-functions-as-helper-polyfill` | latest |
+| `ember-gestures` | 2.0.1 |
 | `ember-get-config` | 2.1.1 |
 | `ember-getowner-polyfill` | latest |
 | `ember-hash-helper-polyfill` | 0.2.1 |
@@ -1308,6 +1323,7 @@
 | `emojilib` | latest |
 | `emojione` | 4.5.0 |
 | `emojis-list` | latest |
+| `emojisplosion` | 4.0.0 |
 | `emoticon` | 4.1.0 |
 | `emotion` | 11.0.0 |
 | `@emotion-icons/emotion-icon` | 4.1.0 |
@@ -1348,6 +1364,7 @@
 | `@emotion/utils` | latest |
 | `@emotion/weak-memoize` | latest |
 | `empathic` | latest |
+| `@empathyco/x-adapter` | 19.0.0 |
 | `@empathyco/x-components` | 10.3.0 |
 | `@empathyco/x-deep-merge` | 2.0.3-alpha.14 |
 | `@empathyco/x-storage-service` | 2.0.3-alpha.11 |
@@ -1382,6 +1399,7 @@
 | `@enact/core` | latest |
 | `@enact/dev-utils` | 7.0.6 |
 | `@enact/i18n` | 5.5.2 |
+| `@enact/spotlight` | 5.7.0 |
 | `@enact/storybook-utils` | 8.1.0 |
 | `@enact/ui` | 5.6.0 |
 | `@enact/webos` | latest |
@@ -1510,6 +1528,7 @@
 | `enquire.js` | 2.1.6 |
 | `enquirer` | 2.4.1 |
 | `@ensdomains/address-encoder` | latest |
+| `@ensdomains/buffer` | 0.1.3 |
 | `@ensdomains/content-hash` | latest |
 | `@ensdomains/dnsprovejs` | 1.0.1 |
 | `@ensdomains/ens` | latest |
@@ -1623,6 +1642,7 @@
 | `envsafe` | 2.0.3 |
 | `envsub` | latest |
 | `envvar` | 2.0.0 |
+| `@enzedonline/quill-blot-formatter2` | 3.3.0 |
 | `@enzoferey/ethers-error-parser` | 0.2.3 |
 | `enzyme` | latest |
 | `enzyme-adapter-preact-pure` | 4.1.0 |
@@ -1730,6 +1750,7 @@
 | `eraro` | 3.1.1 |
 | `@erase2d/fabric` | 1.2.2 |
 | `erb` | 1.3.3 |
+| `@erboladaiorg/illum-in` | 0.0.1-security.0 |
 | `@erboladaiorg/illum-tempora-harum` | 0.0.1-security.0 |
 | `@erboladaiorg/laudantium-voluptate` | 0.0.1-security.0 |
 | `@erboladaiorg/libero-illo-temporibus` | 0.0.1-security.0 |
@@ -1867,6 +1888,7 @@
 | `@esbuild-kit/core-utils` | latest |
 | `esbuild-loader` | 4.5.0 |
 | `esbuild-minify-templates` | 0.13.1 |
+| `esbuild-node-builtins` | 0.1.0 |
 | `esbuild-node-externals` | 1.23.1 |
 | `esbuild-node-tsc` | 2.0.5 |
 | `esbuild-plugin-alias` | 0.2.1 |
@@ -2314,6 +2336,7 @@
 | `eslint-plugin-ban` | 2.0.0 |
 | `eslint-plugin-baseline-js` | 0.7.7 |
 | `eslint-plugin-baseui` | 13.0.0 |
+| `eslint-plugin-bdd` | 2.1.1 |
 | `eslint-plugin-better-max-params` | 1.0.0 |
 | `eslint-plugin-better-mutation` | 2.1.0 |
 | `eslint-plugin-better-styled-components` | 1.1.2 |
@@ -2983,6 +3006,7 @@
 | `esrefactor` | latest |
 | `esrever` | 0.2.0 |
 | `esri-extent` | 1.1.3 |
+| `esri-leaflet-cluster` | 3.0.1 |
 | `esri-leaflet-geocoder` | 3.1.7 |
 | `esri-leaflet-vector` | 4.3.2 |
 | `esri-loader` | 3.7.0 |
@@ -3075,6 +3099,7 @@
 | `@eth-optimism/contracts-bedrock` | 0.17.3 |
 | `@eth-optimism/core-utils` | 0.13.2 |
 | `@eth-optimism/sdk` | latest |
+| `@eth-optimism/tokenlist` | 10.0.1773 |
 | `eth-permit` | 0.2.3 |
 | `eth-phishing-detect` | latest |
 | `eth-query` | latest |
@@ -3337,10 +3362,12 @@
 | `exa-js` | 2.16.0 |
 | `@exa-labs/prom-client` | 15.1.3 |
 | `exa-mcp-server` | 3.4.2 |
+| `exact` | 1.0.1 |
 | `exact-math` | 2.2.3 |
 | `exact-mirror` | 1.2.2 |
 | `exact-segment-intersect` | 2.0.0 |
 | `exact-trie` | 1.0.13 |
+| `excalibur` | 1.0.1 |
 | `@excalidraw/eslint-config` | 1.0.3 |
 | `@excalidraw/laser-pointer` | latest |
 | `@excalidraw/markdown-to-text` | 0.1.2 |
@@ -3753,6 +3780,7 @@
 | `express-history-api-fallback` | 2.2.1 |
 | `express-http-context` | 2.0.1 |
 | `express-http-context2` | 2.0.0 |
+| `express-http-problem-details` | 0.2.1 |
 | `express-http-proxy` | 2.1.2 |
 | `express-http-to-https` | 1.1.4 |
 | `express-https-redirect` | 1.0.0 |

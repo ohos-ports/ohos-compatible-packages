@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（946 个）
+# 字母 K 开头的兼容包（957 个）
 
 > [← 返回首页](../README.md)
 
@@ -68,11 +68,14 @@
 | `@kaizen/stylelint-plugin` | 2.4.46 |
 | `@kaizen/tailwind` | latest |
 | `@kaizen/typography` | 2.4.0 |
+| `kakao.maps.d.ts` | 0.1.40 |
+| `@kakkuk/serverless-aws-apigateway-documentation` | 1.3.1 |
 | `kalmanjs` | 1.1.0 |
 | `@kalmia/jsf-common` | 9.4.7 |
 | `kamboja` | 0.4.0 |
 | `kamboja-core` | 0.4.0 |
 | `kamboja-express` | 0.4.0 |
+| `@kameleoon/javascript-sdk` | 4.29.0 |
 | `@kameleoon/javascript-sdk-core` | 5.25.2 |
 | `@kameleoon/nodejs-event-source` | 1.3.0 |
 | `@kameleoon/nodejs-requester` | 1.3.0 |
@@ -136,6 +139,7 @@
 | `karma-html-reporter` | 0.2.7 |
 | `karma-html2js-preprocessor` | latest |
 | `karma-htmlfile-reporter` | 0.3.8 |
+| `karma-intl-shim` | 1.0.3 |
 | `karma-jasmine` | 5.1.0 |
 | `karma-jasmine-ajax` | 0.1.13 |
 | `karma-jasmine-async` | 0.0.1 |
@@ -155,10 +159,13 @@
 | `karma-junit-reporter` | 2.0.1 |
 | `karma-mocha` | 2.0.1 |
 | `karma-mocha-reporter` | latest |
+| `karma-mocha-snapshot` | 0.2.1 |
+| `karma-mocha-webworker` | 1.3.0 |
 | `karma-ng-html2js-preprocessor` | latest |
 | `karma-ng-json2js-preprocessor` | 2.0.1 |
 | `karma-ng-scenario` | 1.0.0 |
 | `karma-notify-reporter` | 1.3.0 |
+| `karma-openui5` | 0.2.3 |
 | `karma-opera-launcher` | 1.0.0 |
 | `karma-parallel` | 0.3.1 |
 | `karma-phantomjs-shim` | 1.5.0 |
@@ -472,6 +479,7 @@
 | `kicadts` | 0.0.66 |
 | `@kickstartds/blog` | 4.2.0 |
 | `@kickstartds/content` | 4.1.4 |
+| `@kickstartds/design-system` | 2.5.25 |
 | `@kickstartds/ds-agency` | 3.6.59 |
 | `@kickstartds/form` | 4.2.0 |
 | `@kie/act-js` | 2.6.2 |
@@ -625,6 +633,7 @@
 | `@knorm/timestamps` | 3.0.0 |
 | `@knorm/to-json` | 3.0.0 |
 | `knot.js` | 1.1.5 |
+| `knotapi-js` | 1.2.0 |
 | `@knotel/cinderblock` | 2.3.2 |
 | `know-your-http-well` | 0.5.0 |
 | `known-css-properties` | latest |
@@ -822,6 +831,7 @@
 | `@krupnik/render` | 60.0.1 |
 | `kruptein` | 3.4.0 |
 | `krustykrab` | latest |
+| `@ks89/angular-modal-gallery` | 16.0.0 |
 | `kse-visilia` | 1.6.5997 |
 | `@ksmithut/prettier-standard` | 0.2.0 |
 | `kss` | 3.1.0 |
@@ -932,6 +942,7 @@
 | `@kyper/tokenprovider` | 4.4.0 |
 | `@kyper/tooltip` | 1.3.0 |
 | `kysely` | 0.29.4 |
+| `kysely-bun-sqlite` | 0.4.0 |
 | `kysely-codegen` | 0.20.0 |
 | `kysely-ctl` | 0.21.0 |
 | `kysely-d1` | 0.4.0 |

@@ -1,4 +1,4 @@
-# 字母 L 开头的兼容包（2593 个）
+# 字母 L 开头的兼容包（2608 个）
 
 > [← 返回首页](../README.md)
 
@@ -307,6 +307,7 @@
 | `layered-loader` | 17.0.0 |
 | `layerr` | 3.0.0 |
 | `@layerstack/svelte-state` | 0.1.0-next.23 |
+| `@layerstack/svelte-stores` | 1.0.2 |
 | `@layerstack/tailwind` | latest |
 | `@layerstack/utils` | latest |
 | `@layerzerolabs/devtools` | 2.0.5 |
@@ -338,6 +339,7 @@
 | `layout-bin-packer` | 2.0.0 |
 | `layout-bmfont-text` | latest |
 | `layouts` | latest |
+| `layui` | 2.13.9 |
 | `laz-perf` | 0.0.7 |
 | `lazify` | 1.0.0 |
 | `lazy` | latest |
@@ -439,12 +441,15 @@
 | `leaflet-geometryutil` | 0.10.3 |
 | `leaflet-geosearch` | latest |
 | `leaflet-gesture-handling` | 1.2.2 |
+| `leaflet-image` | 0.4.0 |
 | `leaflet-minimap` | 3.6.1 |
 | `leaflet-path-transform` | 1.9.0 |
 | `leaflet-polylinedecorator` | 1.6.0 |
 | `leaflet-polylineoffset` | 1.1.1 |
 | `leaflet-rotatedmarker` | latest |
+| `leaflet-textpath` | 1.3.2 |
 | `leaflet-tilelayer-here` | 2.0.1 |
+| `leaflet.awesome-markers` | 2.0.5 |
 | `leaflet.featuregroup.subgroup` | 1.0.2 |
 | `leaflet.heat` | latest |
 | `leaflet.locatecontrol` | 0.90.0 |
@@ -531,6 +536,7 @@
 | `@leanup/cli-lit-element` | 1.3.54 |
 | `@leanup/cli-react` | 1.3.54 |
 | `@leanup/cli-svelte` | 1.3.54 |
+| `@leanup/cli-vue` | 1.3.54 |
 | `@leanup/form` | 1.3.54 |
 | `@leanup/git-hooks` | 1.3.54 |
 | `@leanup/lib` | 1.3.54 |
@@ -542,6 +548,7 @@
 | `leb` | 1.0.0 |
 | `lebab` | 3.2.9 |
 | `leche` | 2.3.0 |
+| `ledger-bitcoin` | 0.3.0 |
 | `ledger-cosmos-js` | 2.1.8 |
 | `@ledgerhq/coin-concordium` | 1.2.0 |
 | `@ledgerhq/coin-evm` | 15.0.0 |
@@ -854,6 +861,8 @@
 | `lg-thumbnail` | 1.2.1 |
 | `lg-thumbnail.js` | 1.2.0 |
 | `@lg-tools/test-harnesses` | 0.3.4 |
+| `lg-video` | 1.4.0 |
+| `lg-zoom` | 1.3.0 |
 | `@lgaitan/pace-progress` | 1.0.7 |
 | `@lglab/react-qr-code` | 1.9.0 |
 | `lgtm` | 1.2.1 |
@@ -899,6 +908,7 @@
 | `libnpmteam` | 8.0.2 |
 | `libnpmversion` | 8.0.4 |
 | `libnpx` | 10.2.4 |
+| `liboneandone` | 1.2.0 |
 | `libp2p-bootstrap` | 0.14.0 |
 | `libp2p-crypto` | latest |
 | `libp2p-delegated-content-routing` | 0.11.2 |
@@ -1157,6 +1167,7 @@
 | `limiter` | 3.0.0 |
 | `limiter-es6-compat` | latest |
 | `linaria` | 8.2.0 |
+| `@linaria/atomic` | 8.4.0 |
 | `@linaria/babel-preset` | latest |
 | `@linaria/core` | latest |
 | `@linaria/logger` | 5.0.0 |
@@ -1265,6 +1276,7 @@
 | `linkify-urls` | 5.2.0 |
 | `linkifyjs` | latest |
 | `linkinator` | 8.0.2 |
+| `linklocal` | 2.8.2 |
 | `linkmore-design` | 3.1.1 |
 | `linkstate` | 2.0.1 |
 | `linkup-sdk` | 3.7.2 |
@@ -2042,6 +2054,7 @@
 | `@lodev09/react-native-true-sheet` | 3.11.9 |
 | `@lodgify/ui` | 1.298.0 |
 | `log` | 6.3.2 |
+| `log-buffer` | 0.0.3 |
 | `log-chopper` | 1.0.2 |
 | `log-driver` | 1.2.7 |
 | `log-instance` | 1.9.0 |
@@ -2274,6 +2287,7 @@
 | `loose-envify` | latest |
 | `loose-ts-check` | 2.0.0 |
 | `lop` | latest |
+| `@lordicon/element` | 3.0.2 |
 | `@lordicon/helpers` | 1.11.0 |
 | `@lordicon/react` | 2.0.0 |
 | `lorem-hipsum` | 0.1.7 |
@@ -2292,6 +2306,7 @@
 | `lottie-web-light` | 1.1.0 |
 | `lottie-web-vue` | latest |
 | `@lottiefiles/dotlottie-react` | latest |
+| `@lottiefiles/dotlottie-svelte` | 0.12.2 |
 | `@lottiefiles/dotlottie-vue` | 0.11.20 |
 | `@lottiefiles/dotlottie-wc` | 0.9.21 |
 | `@lottiefiles/lottie-interactivity` | 1.6.2 |

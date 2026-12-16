@@ -1,4 +1,4 @@
-# 字母 A 开头的兼容包（5563 个）
+# 字母 A 开头的兼容包（5585 个）
 
 > [← 返回首页](../README.md)
 
@@ -78,6 +78,7 @@
 | `@abp/bootstrap-daterangepicker` | 10.7.0 |
 | `@abp/chart.js` | 11.0.1 |
 | `@abp/core` | 10.5.0 |
+| `@abp/cropperjs` | 11.0.1 |
 | `@abp/datatables.net` | 10.7.0 |
 | `@abp/datatables.net-bs5` | 10.7.0 |
 | `@abp/flag-icon-css` | 11.0.1 |
@@ -105,6 +106,7 @@
 | `@abp/signalr` | 11.0.1 |
 | `@abp/sweetalert2` | 10.7.0 |
 | `@abp/timeago` | 10.7.0 |
+| `@abp/toastr` | 10.7.1 |
 | `@abp/uppy` | 10.7.0 |
 | `@abp/zxcvbn` | 10.7.0 |
 | `@abraham/reflection` | latest |
@@ -206,6 +208,7 @@
 | `@accounter/client` | 0.0.12 |
 | `@accounter/green-invoice-graphql` | 0.8.7 |
 | `@accounter/hashavshevet-mesh` | 0.2.13 |
+| `@accounter/payper-mesh` | 0.2.13 |
 | `@accounter/pcn874-generator` | 0.6.8 |
 | `accounting` | 0.4.1 |
 | `accounting-js` | latest |
@@ -216,6 +219,7 @@
 | `ace-builds` | 1.44.0 |
 | `ace-code` | 1.44.0 |
 | `ace-context` | 1.0.1 |
+| `ace-diff` | 4.0.1 |
 | `@aceforth/nuxt-optimized-images` | 1.4.0 |
 | `@acemarke/react-prod-sourcemaps` | 0.3.2 |
 | `@acemir/cssom` | 0.9.31 |
@@ -269,6 +273,7 @@
 | `acquerello` | 4.0.3 |
 | `acquit` | 1.4.0 |
 | `acquit-ignore` | 0.2.2 |
+| `acquit-require` | 0.1.1 |
 | `acrcloud` | latest |
 | `@acrodata/code-editor` | 0.6.1 |
 | `@acrodata/color-picker` | 1.5.0 |
@@ -302,6 +307,7 @@
 | `@activepieces/piece-amazon-s3` | 0.9.1 |
 | `@activepieces/piece-azure-openai` | 0.3.1 |
 | `@activepieces/piece-data-mapper` | 0.3.23 |
+| `@activepieces/piece-date-helper` | 0.2.3 |
 | `@activepieces/piece-delay` | 0.4.3 |
 | `@activepieces/piece-dust` | 0.3.2 |
 | `@activepieces/piece-file-helper` | 0.3.3 |
@@ -442,6 +448,7 @@
 | `@adminjs/sequelize` | 4.1.1 |
 | `@adminjs/typeorm` | 5.0.1 |
 | `@adminjs/upload` | 4.0.2 |
+| `@adminkit/core` | 4.1.0 |
 | `adnl` | 1.0.3 |
 | `@adobe-mcid/visitor-js-server` | 2.1.0 |
 | `@adobe-mcid/visitor-js-shared` | 0.0.11 |
@@ -468,6 +475,7 @@
 | `@adobe/aio-cli-plugin-events` | 4.2.1 |
 | `@adobe/aio-cli-plugin-info` | 4.1.0 |
 | `@adobe/aio-cli-plugin-runtime` | 8.5.0 |
+| `@adobe/aio-lib-analytics` | 4.0.2 |
 | `@adobe/aio-lib-campaign-standard` | 4.0.3 |
 | `@adobe/aio-lib-cloudmanager` | 3.1.2 |
 | `@adobe/aio-lib-console` | 5.8.0 |
@@ -629,6 +637,7 @@
 | `@adviser/cement` | 0.5.37 |
 | `advisory-lock` | 2.0.0 |
 | `adyen-cse-js` | 0.1.19 |
+| `@adyen/adyen-document-viewer` | 1.4.5 |
 | `@adyen/api-library` | 31.0.0 |
 | `@adyen/bento-design-tokens` | latest |
 | `adze` | 2.3.0 |
@@ -1008,6 +1017,7 @@
 | `@alcalzone/release-script-plugin-git` | 5.2.0 |
 | `@alcalzone/release-script-plugin-iobroker` | 5.2.0 |
 | `@alcalzone/release-script-plugin-license` | 5.2.2 |
+| `@alcalzone/release-script-plugin-manual-review` | 5.2.0 |
 | `@alcalzone/release-script-plugin-package` | 5.2.0 |
 | `@alcalzone/release-script-plugin-version` | 5.2.0 |
 | `alce` | latest |
@@ -1031,6 +1041,7 @@
 | `@alephium/web3` | 3.0.4 |
 | `@alephium/web3-wallet` | 3.0.5 |
 | `alert` | 6.0.2 |
+| `alertify.js` | 1.0.12 |
 | `alertifyjs` | 1.14.0 |
 | `alex` | latest |
 | `@alex_neo/jest-expect-message` | 1.0.5 |
@@ -1258,8 +1269,10 @@
 | `@alicloud/console-os-browser-vm` | 1.4.42 |
 | `@alicloud/console-os-events` | 1.4.5 |
 | `@alicloud/console-os-kernal` | 1.4.40 |
+| `@alicloud/console-os-react-app` | 1.4.30-alpha.2 |
 | `@alicloud/cookie` | 1.6.2 |
 | `@alicloud/credentials` | 2.4.5 |
+| `@alicloud/darabonba-array` | 0.1.2 |
 | `@alicloud/darabonba-map` | 0.0.1 |
 | `@alicloud/darabonba-signature-util` | 0.0.5 |
 | `@alicloud/darabonba-string` | 1.0.3 |
@@ -1318,6 +1331,7 @@
 | `all-properties-lazy` | 0.1.0 |
 | `all-the-cities` | 3.1.0 |
 | `all-the-package-names` | 2.0.2294 |
+| `@allboatsrise/expo-marketingcloudsdk` | 55.0.2 |
 | `allchange` | 1.3.0 |
 | `@allmarkedup/fang` | 2.0.0 |
 | `@alloc/quick-lru` | latest |
@@ -1662,6 +1676,7 @@
 | `@amplitude/targeting` | 0.3.4 |
 | `@amplitude/types` | 1.10.2 |
 | `@amplitude/ua-parser-js` | 0.7.33 |
+| `@amplitude/unified` | 1.3.1 |
 | `@amplitude/utils` | 1.10.2 |
 | `@ampproject/remapping` | latest |
 | `@ampproject/rollup-plugin-closure-compiler` | 0.27.0 |
@@ -1686,6 +1701,7 @@
 | `analytics` | 0.8.19 |
 | `analytics-events` | 2.2.5 |
 | `analytics-node` | latest |
+| `analytics-plugin-tab-events` | 0.2.1 |
 | `analytics-utils` | 1.1.1 |
 | `@analytics/amplitude` | 0.1.3 |
 | `@analytics/cookie-utils` | 0.2.14 |
@@ -1743,6 +1759,7 @@
 | `angular-block-ui` | 0.2.2 |
 | `angular-bootstrap-colorpicker` | 3.0.32 |
 | `angular-bootstrap-datetimepicker` | 4.0.2 |
+| `angular-bootstrap-lightbox` | 0.12.0 |
 | `angular-bootstrap-md` | 15.0.0 |
 | `angular-bootstrap-multiselect` | latest |
 | `angular-breadcrumb` | 0.5.0 |
@@ -1826,6 +1843,7 @@
 | `angular-ios9-uiwebview-patch` | 1.1.1 |
 | `angular-jquery-timepicker` | 0.13.1 |
 | `angular-l10n` | 17.0.1 |
+| `angular-loader` | 1.8.3 |
 | `angular-local-storage` | latest |
 | `angular-localforage` | 1.3.8 |
 | `@angular-magic/ngx-gp-autocomplete` | 2.0.2 |
@@ -2769,6 +2787,7 @@
 | `@appsignal/stimulus` | 1.0.21 |
 | `@appsignal/types` | latest |
 | `@appsignal/vue` | 1.1.7 |
+| `@appsmithorg/design-system` | 2.1.43 |
 | `appstore-connect-sdk` | 2.5.0 |
 | `@appthreat/atom` | latest |
 | `@appthreat/atom-common` | latest |
@@ -2834,6 +2853,7 @@
 | `arcgis-pbf-parser` | 0.0.4 |
 | `@arcgis/api-extractor` | 5.2.13 |
 | `@arcgis/arcade-languageservice` | 5.2.11 |
+| `@arcgis/coding-components` | 5.2.12 |
 | `@arcgis/common-components` | 5.1.24 |
 | `@arcgis/components-build-utils` | 5.2.11 |
 | `@arcgis/components-controllers` | 4.34.9 |
@@ -3333,6 +3353,7 @@
 | `@assistant-ui/core` | 0.3.28 |
 | `@assistant-ui/react` | 0.14.27 |
 | `@assistant-ui/react-ai-sdk` | 1.3.40 |
+| `@assistant-ui/react-data-stream` | 0.12.43 |
 | `@assistant-ui/react-edge` | 0.2.13 |
 | `@assistant-ui/react-langgraph` | 0.14.38 |
 | `@assistant-ui/react-markdown` | latest |
@@ -4458,6 +4479,7 @@
 | `@aws-cdk/aws-pinpoint` | 1.204.0 |
 | `@aws-cdk/aws-pipes-alpha` | 2.275.0-alpha.0 |
 | `@aws-cdk/aws-pipes-sources-alpha` | 2.275.0-alpha.0 |
+| `@aws-cdk/aws-pipes-targets-alpha` | 2.278.0-alpha.0 |
 | `@aws-cdk/aws-ram` | 1.204.0 |
 | `@aws-cdk/aws-rds` | latest |
 | `@aws-cdk/aws-redshift` | 1.204.0 |

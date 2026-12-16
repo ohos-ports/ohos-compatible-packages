@@ -1,4 +1,4 @@
-# 字母 U 开头的兼容包（1666 个）
+# 字母 U 开头的兼容包（1675 个）
 
 > [← 返回首页](../README.md)
 
@@ -121,6 +121,7 @@
 | `@udecode/plate-ui-line-height` | 21.5.1 |
 | `@udecode/plate-ui-link` | 21.5.1 |
 | `@udecode/plate-ui-media` | 21.5.1 |
+| `@udecode/plate-ui-media-embed` | 22.0.0 |
 | `@udecode/plate-ui-mention` | 21.5.1 |
 | `@udecode/plate-ui-placeholder` | 21.5.1 |
 | `@udecode/plate-ui-table` | 21.5.1 |
@@ -196,6 +197,7 @@
 | `ui7` | 0.2.3 |
 | `@uiball/loaders` | 1.3.1 |
 | `uid` | latest |
+| `uid-generator` | 2.0.0 |
 | `uid-number` | 0.0.6 |
 | `uid-promise` | 2.0.5 |
 | `uid-safe` | 2.1.5 |
@@ -211,6 +213,7 @@
 | `@uifabric/theme-samples` | 7.5.34 |
 | `@uifabric/utilities` | latest |
 | `@uifabric/variants` | 7.3.4 |
+| `uifx` | 3.0.5 |
 | `uikit` | latest |
 | `uint` | 21.6.2 |
 | `uint-buffer` | 1.0.0 |
@@ -406,6 +409,7 @@
 | `@umijs/es-module-parser-win32-x64-msvc` | 0.0.7 |
 | `@umijs/fabric` | latest |
 | `@umijs/history` | latest |
+| `@umijs/hooks` | 1.9.3 |
 | `@umijs/lint` | 4.6.81 |
 | `@umijs/mako-darwin-x64` | 0.11.15 |
 | `@umijs/mako-win32-x64-msvc` | 0.11.15 |
@@ -1100,6 +1104,7 @@
 | `@uphold/request-logger` | 3.0.0 |
 | `@uphold/validator.js` | 3.0.2 |
 | `upload` | 1.3.2 |
+| `upload-files-express` | 0.5.0 |
 | `upload-js` | 2.24.3 |
 | `uploadcare-widget` | 3.24.0 |
 | `uploadcare-widget-tab-effects` | 1.7.2 |
@@ -1108,6 +1113,7 @@
 | `@uploadcare/file-uploader` | 1.31.1 |
 | `@uploadcare/react-adapter` | 0.4.0 |
 | `@uploadcare/react-uploader` | 1.17.0 |
+| `@uploadcare/react-widget` | 3.0.1 |
 | `@uploadcare/rest-client` | 6.24.0 |
 | `@uploadcare/signed-uploads` | 6.25.1 |
 | `@uploadcare/upload-client` | 6.19.0 |
@@ -1526,6 +1532,7 @@
 | `@usewaypoint/block-divider` | 0.0.4 |
 | `@usewaypoint/block-heading` | 0.0.3 |
 | `@usewaypoint/block-html` | 0.0.3 |
+| `@usewaypoint/block-image` | 0.0.5 |
 | `@usewaypoint/block-spacer` | 0.0.3 |
 | `@usewaypoint/block-text` | 0.0.7 |
 | `@usewaypoint/document-core` | 0.0.6 |
@@ -1562,11 +1569,13 @@
 | `utf8-stream` | 0.0.0 |
 | `utf8-string-bytes` | 1.0.3 |
 | `utfstring` | 3.1.3 |
+| `utfx` | 1.0.1 |
 | `uti` | 8.11.3 |
 | `utif` | 3.1.0 |
 | `utif2` | 4.1.0 |
 | `util` | latest |
 | `util-arity` | 1.1.0 |
+| `util-browser` | 0.0.2 |
 | `util-deprecate` | latest |
 | `util-ex` | 2.7.1 |
 | `util-extend` | 1.0.3 |

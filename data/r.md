@@ -1,4 +1,4 @@
-# 字母 R 开头的兼容包（6142 个）
+# 字母 R 开头的兼容包（6171 个）
 
 > [← 返回首页](../README.md)
 
@@ -431,6 +431,7 @@
 | `rcfinder` | latest |
 | `rci` | 0.2.0 |
 | `@rclnodejs/ref-array-di` | 1.2.2 |
+| `@rclnodejs/ref-struct-di` | 1.1.1 |
 | `rcloader` | latest |
 | `rcolor` | 2.0.2 |
 | `rcon-client` | 5.0.0 |
@@ -746,6 +747,7 @@
 | `react-bem-helper` | latest |
 | `react-big-calendar` | 1.20.0 |
 | `react-block-ui` | 1.3.6 |
+| `react-blockies` | 1.4.1 |
 | `react-blurhash` | latest |
 | `react-bnb-gallery` | 2.2.1 |
 | `react-body-classname` | 1.3.1 |
@@ -1527,6 +1529,7 @@
 | `@react-jvectormap/world` | 1.1.2 |
 | `react-jw-player` | 1.19.1 |
 | `react-jwt` | latest |
+| `react-kakao-maps-sdk` | 1.2.2 |
 | `react-kapsule` | 2.6.0 |
 | `react-katex` | 3.1.0 |
 | `react-kawaii` | 1.6.0 |
@@ -1759,6 +1762,7 @@
 | `react-native-awesome-alerts` | 2.0.0 |
 | `react-native-awesome-gallery` | latest |
 | `react-native-background-timer` | 2.4.1 |
+| `react-native-barcode-builder` | 2.0.0 |
 | `react-native-barcode-mask` | 1.2.4 |
 | `react-native-barcode-svg` | 0.0.15 |
 | `react-native-base64` | 0.2.2 |
@@ -1854,6 +1858,7 @@
 | `react-native-dom-parser` | 1.5.3 |
 | `react-native-dotenv` | 3.4.11 |
 | `react-native-dots-pagination` | 0.3.1 |
+| `react-native-drag-sort` | 2.4.4 |
 | `react-native-draggable` | 3.3.0 |
 | `react-native-draggable-flatlist` | 4.0.3 |
 | `react-native-draggable-grid` | 2.2.2 |
@@ -1899,6 +1904,7 @@
 | `react-native-floating-label-input` | 1.4.3 |
 | `react-native-format-currency` | 1.0.0 |
 | `react-native-game-engine` | 1.2.0 |
+| `react-native-games` | 1.18.0 |
 | `react-native-geocoding` | 0.5.0 |
 | `react-native-geolocation-service` | 5.3.1 |
 | `react-native-get-item-layout-section-list` | 0.1.1 |
@@ -1911,6 +1917,7 @@
 | `react-native-hash` | 3.0.3 |
 | `react-native-helmet-async` | 2.0.4 |
 | `react-native-heroicons` | 4.0.0 |
+| `react-native-highlight-updates` | 1.2.0 |
 | `react-native-highlight-words` | 1.0.1 |
 | `react-native-html-parser` | 0.1.0 |
 | `react-native-html-to-pdf` | 1.3.0 |
@@ -1948,6 +1955,7 @@
 | `react-native-localize` | latest |
 | `react-native-log-ios` | 1.5.0 |
 | `react-native-logs` | 5.6.0 |
+| `@react-native-macos/virtualized-lists` | 0.83.0 |
 | `react-native-map-clustering` | 4.0.0 |
 | `react-native-map-link` | latest |
 | `react-native-markdown-display` | 7.0.2 |
@@ -1991,6 +1999,7 @@
 | `react-native-orientation-locker` | 1.7.0 |
 | `react-native-oss-license` | 0.7.0 |
 | `react-native-otp-entry` | 1.8.6 |
+| `react-native-otp-inputs` | 7.4.0 |
 | `react-native-otp-textinput` | 1.1.7 |
 | `react-native-outside-press` | 1.2.2 |
 | `react-native-page-indicator` | 2.5.0 |
@@ -2064,6 +2073,7 @@
 | `react-native-shared-element` | 0.8.9 |
 | `react-native-shimmer` | 0.6.0 |
 | `react-native-shimmer-placeholder` | latest |
+| `react-native-side-menu` | 1.1.3 |
 | `react-native-simple-bottom-sheet` | 1.0.4 |
 | `react-native-simple-toast` | latest |
 | `react-native-size-matters` | 0.4.2 |
@@ -2147,6 +2157,7 @@
 | `react-native-web-internals` | 1.112.1 |
 | `react-native-web-linear-gradient` | latest |
 | `react-native-web-lite` | 1.112.4 |
+| `react-native-web-maps` | 0.3.0 |
 | `react-native-web-sound` | 0.2.1 |
 | `react-native-web-swiper` | 2.2.4 |
 | `react-native-web-webview` | 1.0.2 |
@@ -2276,6 +2287,7 @@
 | `react-path-tooltip` | 1.0.25 |
 | `react-pay-icons` | 4.0.0 |
 | `react-payment-inputs` | 1.2.0 |
+| `react-paypal-button-v2` | 2.6.3 |
 | `react-paystack` | 6.0.0 |
 | `react-pdf` | 10.4.1 |
 | `react-pdf-charts` | 1.0.2 |
@@ -2426,6 +2438,7 @@
 | `react-reconciler` | latest |
 | `react-redux` | latest |
 | `react-redux-component-loader` | 7.9.5 |
+| `react-redux-firebase` | 4.0.0 |
 | `react-redux-form` | 1.16.14 |
 | `react-redux-i18n` | 1.9.3 |
 | `react-redux-lifecycle` | 2.2.0 |
@@ -2858,6 +2871,7 @@
 | `react-svg-pathline` | 0.6.0 |
 | `react-svg-piechart` | 2.4.2 |
 | `react-svg-spinner` | 1.0.4 |
+| `react-svg-timeline` | 0.25.0 |
 | `react-svg-tooltip` | 0.0.11 |
 | `react-svg-unique-id` | 1.3.3 |
 | `react-svg-worldmap` | 2.3.0 |
@@ -2908,6 +2922,7 @@
 | `react-tether` | latest |
 | `react-text-collapse` | 0.6.1 |
 | `react-text-loop` | 2.3.0 |
+| `react-text-loop-next` | 0.0.3 |
 | `react-text-mask` | latest |
 | `react-text-selection-popover` | 2.0.2 |
 | `react-text-transition` | 3.1.0 |
@@ -3138,6 +3153,7 @@
 | `react-vis` | latest |
 | `react-vis-types` | 0.0.6 |
 | `react-visibility-sensor` | 5.1.1 |
+| `react-visjs-timeline` | 1.6.0 |
 | `react-vnc` | 3.2.0 |
 | `react-voice-visualizer` | latest |
 | `react-vtree` | latest |
@@ -3411,6 +3427,7 @@
 | `recma-nextjs-static-props` | 2.0.2 |
 | `recma-parse` | 1.0.0 |
 | `recma-stringify` | 1.0.0 |
+| `@recogito/annotorious` | 2.7.14 |
 | `recoil` | 0.7.7 |
 | `recoil-next` | 0.4.4 |
 | `recoil-nexus` | 0.5.1 |
@@ -3852,7 +3869,9 @@
 | `reframe.js` | 4.0.2 |
 | `refresh-fetch` | 0.9.0 |
 | `reftools` | latest |
+| `refuel-sdk` | 0.25.0 |
 | `refun` | 3.1.0 |
+| `refx` | 3.1.1 |
 | `reg-cli` | 0.18.16 |
 | `reg-gh-app-interface` | latest |
 | `reg-keygen-git-hash-plugin` | 0.14.5 |
@@ -4027,6 +4046,7 @@
 | `reify` | 0.20.12 |
 | `@reinmar/ckeditor5-maximum-length` | 0.0.1 |
 | `reinterval` | 1.1.0 |
+| `rejoinder` | 2.1.0 |
 | `reka-ui` | latest |
 | `@rekog/mcp-nest` | latest |
 | `relateurl` | latest |
@@ -4235,6 +4255,7 @@
 | `remark-mdx-filter-imports` | 0.1.3 |
 | `remark-mdx-frontmatter` | 5.2.0 |
 | `remark-mdx-images` | 3.0.0 |
+| `remark-mdx-react-docgen-typescript` | 1.0.1 |
 | `remark-mdx-remove-esm` | 1.3.2 |
 | `remark-mdx-remove-exports` | 2.0.0 |
 | `remark-mdx-remove-imports` | 2.0.0 |
@@ -4425,6 +4446,7 @@
 | `@remix-run/react` | 2.17.5 |
 | `@remix-run/route-config` | 2.17.5 |
 | `@remix-run/router` | latest |
+| `@remix-run/routes-option-adapter` | 2.17.5 |
 | `@remix-run/serve` | 2.17.5 |
 | `@remix-run/server-runtime` | 2.17.5 |
 | `@remix-run/testing` | 2.17.5 |
@@ -4483,6 +4505,7 @@
 | `@remotion/lambda-client` | 4.0.489 |
 | `@remotion/layout-utils` | 4.0.539 |
 | `@remotion/licensing` | latest |
+| `@remotion/lottie` | 4.0.548 |
 | `@remotion/media-parser` | 4.0.489 |
 | `@remotion/media-utils` | latest |
 | `@remotion/motion-blur` | 4.0.545 |
@@ -4641,6 +4664,7 @@
 | `@replit/codemirror-minimap` | 0.5.2 |
 | `@replit/codemirror-vim` | latest |
 | `@replit/codemirror-vscode-keymap` | 6.0.2 |
+| `@replit/database` | 3.0.1 |
 | `@replit/object-storage` | 1.0.0 |
 | `@replit/protocol` | 0.6.4 |
 | `@replit/river` | 0.225.0 |
@@ -4880,6 +4904,7 @@
 | `response-stream` | 0.0.0 |
 | `response-time` | latest |
 | `responselike` | latest |
+| `@responsible-ai/core-ui` | 0.37.0-2015 |
 | `@responsible-ai/fairness` | 0.36.0-1975 |
 | `@responsible-ai/localization` | 0.36.0-1975 |
 | `@responsive-email/react-email` | 0.0.4 |
@@ -5095,6 +5120,7 @@
 | `@ricokahler/pool` | 1.2.0 |
 | `@ricons/fluent` | 0.13.0 |
 | `ricos-build-cache` | latest |
+| `ricos-viewer` | 9.18.4 |
 | `@ridedott/eslint-plugin` | 1.7.205 |
 | `@ridedott/firestore-extensions` | 6.19.4 |
 | `riek` | 1.1.0 |
@@ -5148,6 +5174,7 @@
 | `@rio-cloud/cdk-v2-constructs` | 9.0.1 |
 | `@riophae/vue-treeselect` | latest |
 | `riot` | 10.1.6 |
+| `riot-cli` | 5.1.2 |
 | `riot-compiler` | 3.6.0 |
 | `riot-observable` | 3.0.0 |
 | `riot-route` | 3.1.4 |
@@ -5174,6 +5201,7 @@
 | `@rive-app/react-canvas` | latest |
 | `@rive-app/react-canvas-lite` | 4.29.5 |
 | `@rive-app/react-webgl2` | 4.29.5 |
+| `rive-react` | 4.24.0 |
 | `rivet-graphql` | 0.5.0 |
 | `@rivet-health/design-system` | 40.39.3 |
 | `riveter` | 0.2.0 |
@@ -5467,6 +5495,7 @@
 | `rollup-plugin-cleaner` | 1.0.0 |
 | `rollup-plugin-cleanup` | 3.2.1 |
 | `rollup-plugin-clear` | 2.0.7 |
+| `rollup-plugin-coffee-script` | 2.0.0 |
 | `rollup-plugin-command` | 1.1.3 |
 | `rollup-plugin-commonjs` | 10.1.0 |
 | `rollup-plugin-compat` | 0.22.4 |

@@ -1,4 +1,4 @@
-# 字母 W 开头的兼容包（1745 个）
+# 字母 W 开头的兼容包（1758 个）
 
 > [← 返回首页](../README.md)
 
@@ -120,6 +120,7 @@
 | `@walletpass/pass-js` | 7.2.0 |
 | `wanakana` | latest |
 | `@wandelbots/nova-api` | 26.9.1 |
+| `@wangeditor-next/editor` | 6.7.1 |
 | `@wangeditor/basic-modules` | 1.1.7 |
 | `@wangeditor/code-highlight` | 1.0.3 |
 | `@wangeditor/core` | 1.1.19 |
@@ -235,6 +236,7 @@
 | `wavesurfer.js` | latest |
 | `@wavesurfer/react` | latest |
 | `wawoff2` | 2.0.1 |
+| `wayfarer` | 7.0.1 |
 | `@waylaidwanderer/fetch-event-source` | 3.0.1 |
 | `@wayward/types` | 2.15.4-beta |
 | `@wbce-d9/composables` | 10.0.5 |
@@ -351,6 +353,7 @@
 | `weasel-words` | latest |
 | `@weather-cloud/lcu-el-departure-table` | 0.4.1600-integration |
 | `@weather-cloud/lcu-el-wc-delay-risk` | 0.4.1600-integration |
+| `@weather-cloud/lcu-el-wc-forecast-plots` | 0.4.1600-integration |
 | `@weather-cloud/lcu-el-wc-route-map` | 0.4.1600-integration |
 | `@weather-cloud/lcu-sln-weather-cloud` | 0.4.1600-integration |
 | `weather-icons` | 1.3.2 |
@@ -488,6 +491,7 @@
 | `@web3auth/base-plugin` | 8.3.0 |
 | `@web3auth/base-provider` | 9.7.0 |
 | `@web3auth/ethereum-provider` | 9.7.0 |
+| `@web3auth/openlogin-adapter` | 8.12.4 |
 | `@web3auth/sign-in-with-solana` | 5.0.0 |
 | `@web3auth/solana-provider` | 9.7.0 |
 | `@web3auth/ui` | 9.7.0 |
@@ -545,6 +549,7 @@
 | `@webbuf/webbuf` | 4.0.1 |
 | `@webcarrot/xirr` | 3.1.0 |
 | `webcola` | latest |
+| `webcomponent-qr-code` | 2.0.0 |
 | `webcomponents.js` | 0.7.24 |
 | `@webcomponents/custom-elements` | 1.6.0 |
 | `@webcomponents/scoped-custom-element-registry` | latest |
@@ -588,6 +593,7 @@
 | `@webex/internal-plugin-feature` | 3.12.0 |
 | `@webex/internal-plugin-flag` | 3.13.1 |
 | `@webex/internal-plugin-locus` | 3.12.0 |
+| `@webex/internal-plugin-lyra` | 3.13.1 |
 | `@webex/internal-plugin-mercury` | 3.12.0 |
 | `@webex/internal-plugin-metrics` | 3.12.0 |
 | `@webex/internal-plugin-team` | 3.13.1 |
@@ -835,6 +841,7 @@
 | `webworker-shim` | latest |
 | `@webxr-input-profiles/assets` | 1.0.20 |
 | `@webxr-input-profiles/motion-controllers` | 1.0.0 |
+| `@webzlodimir/vue-bottom-sheet` | 3.0.5 |
 | `wechat-crypto` | 0.0.2 |
 | `wechatpay-node-v3` | 2.2.1 |
 | `wechaty-puppet` | 1.20.2 |
@@ -910,6 +917,7 @@
 | `@whatwg-node/server-plugin-cookies` | latest |
 | `whatwg-url` | latest |
 | `whatwg-url-without-unicode` | latest |
+| `@wheatstalk/cdk-intrinsic-validator` | 0.3.41 |
 | `wheel` | latest |
 | `wheel-gestures` | 2.2.48 |
 | `whelk` | 6.0.2 |
@@ -1126,6 +1134,7 @@
 | `with-query` | 1.3.0 |
 | `with-server` | 2.1.0 |
 | `@with/sharding` | 2.0.0 |
+| `@withabound/node-sdk` | 6.0.68 |
 | `@withease/factories` | 1.0.5 |
 | `@withfig/eslint-plugin-fig-linter` | 1.4.1 |
 | `within-element` | 0.1.0 |
@@ -1310,6 +1319,7 @@
 | `@wix/wix-ui-icons-common` | latest |
 | `@wixc3/board-core` | 4.6.2 |
 | `@wixc3/react-board` | 4.6.2 |
+| `@wizardhealth/stimulus-multiselect` | 1.0.0 |
 | `wkhtmltopdf` | latest |
 | `@wkovacs64/add-icon` | 1.2.2 |
 | `wkt` | 0.1.1 |
@@ -1327,6 +1337,7 @@
 | `wnumb` | latest |
 | `woff2-encoder` | 2.0.0 |
 | `woff2sfnt-sfnt2woff` | 1.0.0 |
+| `@wogns3623/eslint-plugin-better-exhaustive-deps` | 1.2.5 |
 | `@wojtekmaj/async-array-utils` | 2.0.0 |
 | `@wojtekmaj/date-utils` | 2.0.2 |
 | `@wojtekmaj/enzyme-adapter-react-17` | latest |
@@ -1626,6 +1637,7 @@
 | `@wormhole-foundation/wormhole-query-sdk` | 0.0.14 |
 | `wouter` | 3.10.0 |
 | `wouter-preact` | 3.13.0 |
+| `wow.js` | 1.2.2 |
 | `wowjs` | 1.1.3 |
 | `wp-error` | 1.3.0 |
 | `@wp-g2/context` | 0.0.164 |
@@ -1689,6 +1701,7 @@
 | `ws-heartbeat` | 1.3.0 |
 | `ws-parser` | 0.6.4 |
 | `ws-pure` | 0.8.0 |
+| `ws3-fca` | 3.5.2 |
 | `wscat` | 6.1.0 |
 | `wsdl-tsclient` | 1.7.1 |
 | `wsl-utils` | latest |

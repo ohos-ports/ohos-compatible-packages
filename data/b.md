@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3278 个）
+# 字母 B 开头的兼容包（3298 个）
 
 > [← 返回首页](../README.md)
 
@@ -93,6 +93,7 @@
 | `babel-plugin-add-module-metadata` | 2.32.2 |
 | `babel-plugin-add-react-displayname` | 0.0.5 |
 | `babel-plugin-add-react-mobx-observer-displayname` | 1.1.0 |
+| `babel-plugin-alias-modules` | 2.32.2 |
 | `babel-plugin-amd-to-esm` | 2.0.4 |
 | `babel-plugin-angularjs-annotate` | latest |
 | `babel-plugin-annotate-pure-calls` | latest |
@@ -531,6 +532,7 @@
 | `babel-runtime` | latest |
 | `babel-runtime-jsx-plus` | 0.1.5 |
 | `babel-standalone` | 6.26.0 |
+| `babel-tape-runner` | 3.0.0 |
 | `babel-template` | latest |
 | `babel-test` | 0.2.4 |
 | `babel-timing` | 0.9.1 |
@@ -797,6 +799,7 @@
 | `backfill-hasher` | 6.7.15 |
 | `backfill-logger` | 5.4.3 |
 | `backfill-utils-dotenv` | 5.3.3 |
+| `backgrid` | 0.3.8 |
 | `background-only` | 0.0.1 |
 | `backlog-js` | 1.0.2 |
 | `backlog-mcp-server` | 0.23.3 |
@@ -816,6 +819,7 @@
 | `@backstage-community/plugin-announcements-backend` | 0.30.0 |
 | `@backstage-community/plugin-announcements-common` | 0.25.0 |
 | `@backstage-community/plugin-announcements-node` | 0.23.0 |
+| `@backstage-community/plugin-announcements-react` | 0.30.0 |
 | `@backstage-community/plugin-azure-devops` | 0.37.0 |
 | `@backstage-community/plugin-azure-devops-backend` | 0.33.1 |
 | `@backstage-community/plugin-azure-devops-common` | 0.27.0 |
@@ -840,6 +844,7 @@
 | `@backstage-community/plugin-rbac-backend` | 8.1.6 |
 | `@backstage-community/plugin-rbac-common` | 2.1.1 |
 | `@backstage-community/plugin-rbac-node` | 2.1.1 |
+| `@backstage-community/plugin-search-backend-module-announcements` | 0.23.0 |
 | `@backstage-community/plugin-search-backend-module-explore` | 0.13.0 |
 | `@backstage-community/plugin-sentry` | 1.24.0 |
 | `@backstage-community/plugin-shortcuts` | 0.25.1 |
@@ -963,6 +968,7 @@
 | `@backstage/plugin-catalog-unprocessed-entities-common` | 0.0.16 |
 | `@backstage/plugin-circleci` | 0.3.35 |
 | `@backstage/plugin-cloudbuild` | 0.5.2 |
+| `@backstage/plugin-code-coverage` | 0.2.28 |
 | `@backstage/plugin-cost-insights` | 0.12.24 |
 | `@backstage/plugin-devtools-backend` | 0.5.19 |
 | `@backstage/plugin-devtools-common` | 0.1.25 |
@@ -1044,6 +1050,7 @@
 | `@backstage/plugin-signals-react` | 0.0.23 |
 | `@backstage/plugin-sonarqube-backend` | 0.2.20 |
 | `@backstage/plugin-sonarqube-react` | 0.1.16 |
+| `@backstage/plugin-stack-overflow` | 0.1.30 |
 | `@backstage/plugin-stack-overflow-backend` | 0.2.22 |
 | `@backstage/plugin-tech-insights` | 0.3.27 |
 | `@backstage/plugin-tech-insights-backend` | 0.5.32 |
@@ -1350,6 +1357,7 @@
 | `basic-katakana` | 1.0.1 |
 | `basic-lru` | 1.0.1 |
 | `basicauth-middleware` | 3.1.1 |
+| `basiclightbox` | 5.0.4 |
 | `basicprimitivesreact` | 6.6.1 |
 | `basicscroll` | 3.0.4 |
 | `basil.js` | 0.4.11 |
@@ -1357,6 +1365,7 @@
 | `@basis-theory/basis-theory-react` | 1.32.5 |
 | `@basis-theory/basis-theory-reactor-formulas-sdk-js` | 1.5.3 |
 | `@basis-theory/node-sdk` | 6.4.0 |
+| `@basis-theory/react-elements` | 3.7.2 |
 | `@basis-theory/web-elements` | 3.3.1 |
 | `@basketry/ast` | 0.2.0 |
 | `@basketry/express` | 0.4.6 |
@@ -1453,6 +1462,7 @@
 | `bdd-lazy-var` | 2.6.1 |
 | `bddgen` | 1.0.5 |
 | `@bdelab/jscat` | 5.3.2 |
+| `@bdelab/roar-firekit` | 9.17.0 |
 | `@bdellegrazie/playwright-sonar-reporter` | 0.5.2 |
 | `be-navigation` | 6.5.2 |
 | `beachball` | latest |
@@ -1634,6 +1644,8 @@
 | `@better-scroll/mouse-wheel` | 2.5.1 |
 | `@better-scroll/movable` | 2.5.1 |
 | `@better-scroll/nested-scroll` | 2.5.1 |
+| `@better-scroll/observe-dom` | 2.5.1 |
+| `@better-scroll/pull-down` | 2.5.1 |
 | `@better-scroll/pull-up` | 2.5.1 |
 | `@better-scroll/scroll-bar` | 2.5.1 |
 | `@better-scroll/shared-utils` | 2.5.1 |
@@ -1745,6 +1757,7 @@
 | `bigint-mod-arith` | 3.3.1 |
 | `bigint-money` | 2.0.1 |
 | `bigint-typescript-definitions` | 5.5.3-0 |
+| `biginteger` | 1.0.3 |
 | `@biglup/is-cid` | 1.0.3 |
 | `@bigmi/client` | 0.10.0 |
 | `@bigmi/core` | latest |
@@ -2237,6 +2250,7 @@
 | `@bloomberg/record-tuple-polyfill` | 0.0.4 |
 | `bloomfilter` | 1.2.0 |
 | `@bloomreach/discovery-web-sdk` | 2.0.2 |
+| `@bloomreach/react-sdk` | 28.2.0 |
 | `@bloomreach/spa-sdk` | 28.0.0 |
 | `bloomrun` | 4.1.1 |
 | `@blooo/hw-app-acre` | 1.1.1 |
@@ -2245,6 +2259,7 @@
 | `@blotoutio/edgetag-sdk-js` | 1.63.3 |
 | `@blotoutio/providers-attentive-sdk` | 1.78.1 |
 | `@blotoutio/providers-criteo-sdk` | 1.78.3 |
+| `@blotoutio/providers-facebook-sdk` | 1.78.1 |
 | `@blotoutio/providers-google-ads-clicks-sdk` | 1.76.0 |
 | `@blowfishxyz/api-client` | 0.1.20 |
 | `@blowfishxyz/blocklist` | 0.0.11 |
@@ -2388,6 +2403,7 @@
 | `bootprint` | 4.0.4 |
 | `bootprint-base` | 4.0.4 |
 | `bootstrap` | latest |
+| `bootstrap-2.3.2` | 1.0.0 |
 | `bootstrap-4-grid` | 3.4.0 |
 | `bootstrap-additions` | 0.3.1 |
 | `bootstrap-colorpicker` | 3.4.0 |
@@ -2561,6 +2577,7 @@
 | `bpmn-js-element-templates` | 2.40.2 |
 | `bpmn-js-executable-fix` | 0.2.2 |
 | `bpmn-js-properties-panel` | latest |
+| `bpmn-js-token-simulation` | 1.1.0 |
 | `bpmn-moddle` | 10.0.0 |
 | `bpmnlint` | 11.12.1 |
 | `bpmnlint-loader` | 0.1.6 |
@@ -2612,6 +2629,7 @@
 | `brandi-react` | 5.1.0 |
 | `@brandless/tsutility` | 0.1.11141 |
 | `@brandonblack/musig` | 0.0.1-alpha.1 |
+| `@brandond/findthelyrics` | 2.0.5 |
 | `@brandondunc/typescript-rest` | 3.0.7 |
 | `@brandontom/prettier` | 2.0.2 |
 | `@braneframe/plugin-debug` | 0.6.7 |
@@ -3162,6 +3180,7 @@
 | `bun-git-hooks` | 0.3.2 |
 | `bun-match-svg` | 0.0.15 |
 | `bun-only` | 0.0.1 |
+| `bun-plugin-pino` | 1.5.0 |
 | `bun-types` | 1.3.14 |
 | `bunchee` | 6.12.0 |
 | `@bunchtogether/vite-plugin-flow` | 1.0.2 |
@@ -3243,6 +3262,7 @@
 | `butternut` | 0.4.6 |
 | `@buxlabs/amd-to-es6` | 0.16.4 |
 | `buying-catalogue-components` | 5.0.17 |
+| `@buynomics/bn-components` | 0.15.2-feature-bd-947.0 |
 | `buzzapi` | 2.1.2 |
 | `bvh.js` | 0.0.13 |
 | `bwip-js` | 4.11.2 |

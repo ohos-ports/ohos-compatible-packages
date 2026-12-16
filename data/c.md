@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（5619 个）
+# 字母 C 开头的兼容包（5659 个）
 
 > [← 返回首页](../README.md)
 
@@ -19,6 +19,8 @@
 | `@c4312/scip` | 0.1.0 |
 | `c8` | 12.0.0 |
 | `@c88/v8-coverage` | 0.1.1 |
+| `@c8y/apps` | 1018.0.240 |
+| `@c8y/cli` | 1018.0.240 |
 | `@c8y/client` | 1024.10.1 |
 | `@c8y/ng1-modules` | 1024.1.8 |
 | `@c8y/ngx-components` | 1024.20.8 |
@@ -306,6 +308,7 @@
 | `canvas-fit` | latest |
 | `canvas-flatten` | 1.0.1 |
 | `canvas-hypertxt` | 1.0.3 |
+| `@canvas-panel/slideshow` | 0.2.0 |
 | `canvas-renderer` | 2.2.1 |
 | `canvas-roundrect-polyfill` | 0.0.1 |
 | `canvas-size` | 2.0.0 |
@@ -336,6 +339,7 @@
 | `@capacitor-community/background-geolocation` | 1.3.1 |
 | `@capacitor-community/barcode-scanner` | 4.0.1 |
 | `@capacitor-community/camera-preview` | 8.0.2 |
+| `@capacitor-community/electron` | 5.0.1 |
 | `@capacitor-community/file-opener` | 8.0.1 |
 | `@capacitor-community/generic-oauth2` | 7.1.0 |
 | `@capacitor-community/http` | 1.4.1 |
@@ -460,6 +464,7 @@
 | `cardboard-vr-display` | 1.0.19 |
 | `cardinal` | latest |
 | `cardinal-spline-js` | 2.3.10 |
+| `@cardstack/workflow` | 0.14.38-patch.0 |
 | `@careevolution/mydatahelps-ui` | 4.6.0 |
 | `careful-downloader` | 3.0.0 |
 | `caret-pos` | 2.0.0 |
@@ -586,6 +591,7 @@
 | `cdk-amazon-chime-resources` | latest |
 | `cdk-assets` | 4.5.0 |
 | `cdk-aurora-globaldatabase` | 2.4.75 |
+| `cdk-certbot-dns-route53` | 2.5.138 |
 | `cdk-cli` | 1.1.0 |
 | `@cdk-cloudformation/datadog-dashboards-dashboard` | 2.1.0-alpha.7 |
 | `@cdk-cloudformation/datadog-monitors-monitor` | 4.11.0-alpha.7 |
@@ -604,6 +610,7 @@
 | `cdk-eventbridge-partner-processors` | 0.0.522 |
 | `cdk-events-notify` | 2.3.54 |
 | `cdk-fargate-run-task` | 2.0.397 |
+| `cdk-fck-nat` | 1.6.22 |
 | `cdk-from-cfn` | 0.312.0 |
 | `cdk-generate-synthetic-examples` | 0.2.63 |
 | `cdk-gitlab-runner` | 2.4.74 |
@@ -891,6 +898,7 @@
 | `chai-oauth2orize-grant` | 0.3.0 |
 | `chai-openapi-response-validator` | 0.14.2 |
 | `chai-passport-strategy` | 3.0.0 |
+| `chai-pdf` | 1.0.9 |
 | `chai-samsam` | 0.0.2 |
 | `chai-shallow-deep-equal` | 1.4.6 |
 | `chai-sorted` | 0.2.0 |
@@ -1207,6 +1215,7 @@
 | `@chatscope/chat-ui-kit-react` | latest |
 | `@chatscope/chat-ui-kit-styles` | latest |
 | `@chatscope/use-chat` | 3.1.2 |
+| `@chatui/core` | 3.9.0 |
 | `@chatwoot/ninja-keys` | 1.2.3 |
 | `@chatwoot/prosemirror-schema` | 1.3.22 |
 | `@chax-at/transactional-prisma-testing` | 1.5.0 |
@@ -1341,6 +1350,7 @@
 | `chrome-launcher` | latest |
 | `chrome-modheader` | 2.0.7 |
 | `chrome-net` | 3.3.4 |
+| `chrome-page-eval` | 1.4.0 |
 | `chrome-paths` | 1.0.1 |
 | `chrome-remote-debug-protocol` | 1.2.20180422 |
 | `chrome-trace-event` | latest |
@@ -2280,8 +2290,10 @@
 | `codeceptjs-chai` | 2.3.5 |
 | `codeceptjs-cmdhelper` | 2.4.2 |
 | `codeceptjs-ctrf-json-reporter` | 0.2.0 |
+| `codeceptjs-cucumber` | 5.0.0 |
 | `codeceptjs-cucumber-json-reporter` | 1.0.14 |
 | `codeceptjs-dbhelper` | 1.2.2 |
+| `codeceptjs-saucehelper` | 1.4.0 |
 | `codeceptjs-saucelabs` | 5.3.2 |
 | `@codeceptjs/allure-legacy` | 1.0.2 |
 | `@codeceptjs/configure` | 1.0.6 |
@@ -2326,6 +2338,7 @@
 | `codemirror-lang-mermaid` | 0.5.0 |
 | `codemirror-lang-spreadsheet` | 1.3.0 |
 | `codemirror-readonly-ranges` | 0.1.0-alpha.2 |
+| `codemirror-solidity` | 0.2.5 |
 | `codemirror-theme-vars` | 0.1.2 |
 | `codemirror-wrapped-line-indent` | 1.0.9 |
 | `@codemirror/autocomplete` | latest |
@@ -2404,6 +2417,7 @@
 | `codesandboxer` | 1.0.3 |
 | `codesandboxer-fs` | 1.0.3 |
 | `@codesee/babel-plugin-instrument` | 0.587.0 |
+| `@codesee/diagram-core` | 0.728.0 |
 | `@codesee/instrument-express` | 0.728.0 |
 | `@codesee/prettier-config` | 0.629.0 |
 | `@codesee/tracker` | 0.587.0 |
@@ -2459,6 +2473,7 @@
 | `@codingame/monaco-vscode-2a94c04a-b85b-5669-b06b-89c1bfa11cb9-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2c64d2c2-fdf7-5675-a2fe-f6f65fbdedbf-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2e67e044-0db9-5fa6-8bd1-3737a7d586d4-common` | 16.1.1 |
+| `@codingame/monaco-vscode-3109a756-1f83-5d09-945b-9f0fcad928f0-common` | 23.3.0 |
 | `@codingame/monaco-vscode-33833ac7-3af3-5e9d-8fb9-11838d852c59-common` | 23.3.0 |
 | `@codingame/monaco-vscode-33de3d75-8b1a-53f0-9e27-0c71c327e1a1-common` | 19.1.4 |
 | `@codingame/monaco-vscode-34a0ffd3-b9f5-5699-b43b-38af5732f38a-common` | latest |
@@ -2475,6 +2490,7 @@
 | `@codingame/monaco-vscode-464d4abe-0937-5367-af84-1b9279e14ea3-common` | 14.0.6 |
 | `@codingame/monaco-vscode-47923ab1-c4c8-58b5-89ac-fa1b998eb5dd-common` | 13.1.7 |
 | `@codingame/monaco-vscode-4893679b-56e5-52c5-a8fb-c366cce9660f-common` | 16.1.1 |
+| `@codingame/monaco-vscode-494be54c-bd37-5b3c-af70-02f086e28768-common` | 23.3.0 |
 | `@codingame/monaco-vscode-4a316137-39d1-5d77-8b53-112db3547c1e-common` | 23.3.0 |
 | `@codingame/monaco-vscode-4a36e358-d94d-55e0-86ee-3bcd543d9d3f-common` | 13.1.7 |
 | `@codingame/monaco-vscode-4a3ac544-9a61-534c-88df-756262793ef7-common` | 23.3.0 |
@@ -2573,6 +2589,7 @@
 | `@codingame/monaco-vscode-configuration-service-override` | latest |
 | `@codingame/monaco-vscode-css-default-extension` | 36.0.0 |
 | `@codingame/monaco-vscode-d0569cfb-4706-5ad6-b0b0-5115ad8685db-common` | latest |
+| `@codingame/monaco-vscode-d26a96d3-122c-5a3d-a04d-deb5ff0f19c0-common` | 23.3.0 |
 | `@codingame/monaco-vscode-d481a59e-259c-524e-bee1-76483d75d3a1-common` | 23.3.0 |
 | `@codingame/monaco-vscode-d609a7d3-bf87-551a-884f-550a8b327ec5-common` | 23.3.0 |
 | `@codingame/monaco-vscode-d6e33d82-c101-549d-a885-0807ab3e0cfb-common` | 13.1.7 |
@@ -2639,9 +2656,11 @@
 | `@codingame/monaco-vscode-theme-service-override` | latest |
 | `@codingame/monaco-vscode-treesitter-service-override` | 35.0.1 |
 | `@codingame/monaco-vscode-user-data-profile-service-override` | 36.0.0 |
+| `@codingame/monaco-vscode-view-banner-service-override` | 41.0.0 |
 | `@codingame/monaco-vscode-view-common-service-override` | 35.0.1 |
 | `@codingame/monaco-vscode-view-status-bar-service-override` | 38.0.4 |
 | `@codingame/monaco-vscode-views-service-override` | 36.0.0 |
+| `@codingame/monaco-vscode-workbench-service-override` | 41.0.0 |
 | `codsen-format-diagnostic-value` | 1.1.1 |
 | `codsen-utils` | 1.7.3 |
 | `@codspeed/benchmark.js-plugin` | 5.7.1 |
@@ -2795,6 +2814,7 @@
 | `@colyseus/greeting-banner` | 4.0.2 |
 | `@colyseus/httpie` | 2.0.1 |
 | `@colyseus/loadtest` | 0.18.4 |
+| `@colyseus/monitor` | 0.18.7 |
 | `@colyseus/msgpackr` | 1.11.3 |
 | `@colyseus/playground` | 0.18.6 |
 | `@colyseus/redis-driver` | 0.18.5 |
@@ -2886,6 +2906,7 @@
 | `@commercetools-backend/express` | 27.15.0 |
 | `@commercetools-backend/loggers` | 27.16.0 |
 | `@commercetools-community-kit/i18n` | 0.3.0 |
+| `@commercetools-docs/gatsby-theme-api-docs` | 24.11.0 |
 | `@commercetools-docs/gatsby-theme-code-examples` | 24.11.0 |
 | `@commercetools-frontend/actions-global` | 27.16.0 |
 | `@commercetools-frontend/application-components` | 27.15.0 |
@@ -3005,6 +3026,7 @@
 | `@commercetools-uikit/utils` | 20.6.7 |
 | `@commercetools-uikit/view-switcher` | 20.6.7 |
 | `@commercetools/api-request-builder` | 7.0.1 |
+| `@commercetools/checkout-browser-sdk` | 1.7.5 |
 | `@commercetools/composable-commerce-test-data` | 13.13.1 |
 | `@commercetools/enzyme-extensions` | 5.0.0 |
 | `@commercetools/frontend-sdk` | 2.1.1 |
@@ -3177,6 +3199,7 @@
 | `component-emitter2` | 1.3.5 |
 | `component-event` | 0.2.1 |
 | `component-flatten` | 1.0.1 |
+| `component-ie` | 1.0.0 |
 | `component-indexof` | 0.0.3 |
 | `component-inherit` | 0.0.3 |
 | `component-ls` | 2.1.0 |
@@ -3208,6 +3231,7 @@
 | `compose-middleware` | 5.0.1 |
 | `composed-offset-position` | 0.0.6 |
 | `composer` | latest |
+| `composer-common` | 0.20.9 |
 | `composer-connector-embedded` | 0.20.9 |
 | `composer-connector-proxy` | 0.20.9 |
 | `composer-connector-server` | 0.20.9 |
@@ -3425,6 +3449,7 @@
 | `@comunica/actor-query-operation-update-drop` | 5.4.0 |
 | `@comunica/actor-query-operation-update-load` | 5.4.0 |
 | `@comunica/actor-query-operation-update-move-rewrite` | 2.10.1 |
+| `@comunica/actor-query-operation-values` | 5.5.1 |
 | `@comunica/actor-query-parse-graphql` | 5.5.1 |
 | `@comunica/actor-query-parse-sparql` | 5.4.0 |
 | `@comunica/actor-query-process-explain-logical` | 5.5.1 |
@@ -3809,6 +3834,7 @@
 | `@contentful/experiences-components-react` | 4.0.1 |
 | `@contentful/experiences-core` | 4.0.1 |
 | `@contentful/experiences-sdk-react` | 4.0.1 |
+| `@contentful/experiences-validators` | 4.0.2 |
 | `@contentful/experiences-visual-editor-react` | 4.0.1 |
 | `@contentful/f36-accordion` | 6.13.0 |
 | `@contentful/f36-asset` | 6.12.0 |
@@ -3904,6 +3930,7 @@
 | `@contentstack/cli-cm-bulk-publish` | 1.13.0 |
 | `@contentstack/cli-cm-export` | 2.0.2 |
 | `@contentstack/cli-cm-export-to-csv` | 2.0.2 |
+| `@contentstack/cli-cm-import-setup` | 2.0.2 |
 | `@contentstack/cli-cm-migrate-rte` | 2.0.2 |
 | `@contentstack/cli-cm-seed` | 2.0.2 |
 | `@contentstack/cli-command` | 2.0.2 |
@@ -3952,6 +3979,7 @@
 | `@contrast/reporter` | 1.71.0 |
 | `@contrast/route-coverage` | 1.64.0 |
 | `@contrast/scopes` | 1.40.0 |
+| `@contrast/telemetry` | 1.47.0 |
 | `controla` | 0.2.1 |
 | `@controlplane/cli` | 3.18.0 |
 | `conventional-changelog` | latest |
@@ -4095,6 +4123,7 @@
 | `copy-dereference` | 1.0.0 |
 | `copy-descriptor` | latest |
 | `copy-dir` | 1.3.0 |
+| `copy-dynamodb-table` | 2.2.1 |
 | `copy-file` | 11.1.0 |
 | `copy-files` | 0.1.0 |
 | `copy-files-from-to` | 4.0.1 |
@@ -4111,6 +4140,7 @@
 | `@coral-xyz/anchor-errors` | 0.32.1 |
 | `@coral-xyz/borsh` | latest |
 | `@coral-xyz/common` | 0.10.174-latest.7244 |
+| `@coral-xyz/common-public` | 0.2.0-latest.3375 |
 | `@coral-xyz/spl-token` | 0.32.1 |
 | `@coral-xyz/themes` | 0.9.9-latest.52 |
 | `@coral-xyz/xnft` | 0.2.60 |
@@ -4191,6 +4221,7 @@
 | `@coreui/chartjs` | 4.2.0 |
 | `@coreui/coreui` | 5.9.0 |
 | `@coreui/coreui-chartjs` | 2.0.0-beta.0 |
+| `@coreui/coreui-plugin-chartjs-custom-tooltips` | 1.3.1 |
 | `@coreui/coreui-plugin-npm-postinstall` | 1.0.2 |
 | `@coreui/coreui-pro` | latest |
 | `@coreui/icons` | 3.1.0 |
@@ -4212,6 +4243,7 @@
 | `cornerstone-math` | 0.1.10 |
 | `cornerstone-tools` | 6.0.10 |
 | `cornerstone-wado-image-loader` | 4.13.2 |
+| `cornerstone-web-image-loader` | 2.1.1 |
 | `@cornerstonejs/adapters` | 5.13.1 |
 | `@cornerstonejs/calculate-suv` | 1.1.0 |
 | `@cornerstonejs/codec-libjpeg-turbo-8bit` | 1.2.2 |
@@ -4255,6 +4287,7 @@
 | `@cosmjs/tendermint-rpc` | 0.39.0 |
 | `@cosmjs/utils` | latest |
 | `cosmokit` | 1.8.1 |
+| `@cosmology/ast` | 2.4.1 |
 | `@cosmology/lcd` | 0.17.0 |
 | `@cosmology/proto-parser` | 2.3.0 |
 | `@cosmology/protobufjs` | 7.3.2 |
@@ -4360,6 +4393,7 @@
 | `coverify` | 1.5.1 |
 | `covert` | 1.1.1 |
 | `coverup` | 0.1.1 |
+| `@cowprotocol/app-data` | 3.3.1 |
 | `@cowprotocol/contracts` | 1.8.0 |
 | `@cowprotocol/cow-sdk` | 9.3.0 |
 | `@cowprotocol/events` | 5.1.0 |
@@ -4698,6 +4732,7 @@
 | `@crowdin/ota-client` | latest |
 | `@crownframework/svelte-error-boundary` | 1.0.3 |
 | `@cruglobal/serverless-merge-config` | 1.1.0 |
+| `crunker` | 2.4.2 |
 | `@crustio/type-definitions` | latest |
 | `crx` | latest |
 | `crx-hotreload` | 1.0.6 |
@@ -5219,6 +5254,7 @@
 | `@ctx-core/solid-nanostores` | 31.1.54 |
 | `@ctx-core/string` | 12.4.208 |
 | `@ctx-core/svelte` | 16.0.163 |
+| `@ctx-core/svg` | 19.0.142 |
 | `@ctx-core/switch` | 11.2.28 |
 | `@ctx-core/uri` | 12.7.99 |
 | `ctype` | latest |
@@ -5290,6 +5326,7 @@
 | `@cucumber/pretty-formatter` | 4.0.0 |
 | `@cucumber/query` | 16.0.1 |
 | `@cucumber/react` | 19.2.0 |
+| `@cucumber/react-components` | 24.5.2 |
 | `@cucumber/tag-expressions` | latest |
 | `cucumberjs-junitxml` | 1.0.0 |
 | `@cuemath/leap` | latest |
@@ -5364,6 +5401,7 @@
 | `custom-metrics` | 1.1.0 |
 | `custom-property-extract` | 1.2.1 |
 | `custom-resource-helper` | 1.0.15 |
+| `custom-return` | 1.0.13 |
 | `custom-tslint-formatters` | 2.4.0 |
 | `custom-vue-scrollbar` | 0.0.8 |
 | `customerio-expo-plugin` | 3.6.2 |
@@ -5583,6 +5621,7 @@
 | `@cypress/unique-selector` | 2.2.0 |
 | `@cypress/vite-dev-server` | 7.3.4 |
 | `@cypress/vue` | latest |
+| `@cypress/vue2` | 2.1.1 |
 | `@cypress/webpack-preprocessor` | 7.1.1 |
 | `@cypress/what-is-circular` | 1.0.1 |
 | `@cypress/xpath` | latest |
@@ -5597,6 +5636,7 @@
 | `cytoscape-cola` | latest |
 | `cytoscape-context-menus` | 4.2.1 |
 | `cytoscape-cose-bilkent` | latest |
+| `cytoscape-cxtmenu` | 3.5.0 |
 | `cytoscape-d3-force` | 1.1.4 |
 | `cytoscape-dagre` | latest |
 | `cytoscape-edgehandles` | 4.0.1 |

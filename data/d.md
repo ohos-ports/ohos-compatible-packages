@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（2623 个）
+# 字母 D 开头的兼容包（2649 个）
 
 > [← 返回首页](../README.md)
 
@@ -106,6 +106,7 @@
 | `@d3fc/d3fc-discontinuous-scale` | 4.1.1 |
 | `@d3fc/d3fc-element` | 6.2.0 |
 | `@d3fc/d3fc-extent` | 4.0.2 |
+| `@d3fc/d3fc-financial-feed` | 7.1.0 |
 | `@d3fc/d3fc-group` | 3.0.1 |
 | `@d3fc/d3fc-label-layout` | 7.0.4 |
 | `@d3fc/d3fc-random-data` | 4.0.2 |
@@ -182,6 +183,7 @@
 | `@danmarshall/deckgl-typings` | latest |
 | `@danmarshall/jscad-typings` | 1.0.0 |
 | `danmu.js` | 1.2.1 |
+| `@dao-dao/cosmiframe` | 1.0.0 |
 | `@dao-xyz/borsh` | 6.0.1 |
 | `dapjs` | 2.3.0 |
 | `@dapplets/unicode-escape-webpack-plugin` | 0.1.1 |
@@ -197,6 +199,7 @@
 | `@dark-yasiya/imgbb.js` | 0.0.1 |
 | `@dark-yasiya/news-scrap` | 2.0.1 |
 | `@dark-yasiya/nexara` | 1.0.0 |
+| `@dark-yasiya/yt-dl.js` | 1.0.5 |
 | `darkreader` | 4.9.128 |
 | `@darkroom.engineering/tempus` | 0.0.46 |
 | `@darraghor/eslint-plugin-nestjs-typed` | 7.2.5 |
@@ -224,6 +227,7 @@
 | `data-async-iterators` | 1.4.7 |
 | `data-bind-mapper` | latest |
 | `data-cancel-token` | 1.1.0 |
+| `data-confirm-modal` | 1.6.2 |
 | `@data-driven-forms/common` | 4.2.0 |
 | `@data-driven-forms/mui-component-mapper` | 4.2.3 |
 | `@data-driven-forms/pf4-component-mapper` | 4.2.0 |
@@ -572,6 +576,7 @@
 | `@dbos-inc/otel` | 5.3.0 |
 | `@dbpiper/timer` | 1.0.0-beta.2 |
 | `dbug` | latest |
+| `dbus-native` | 0.16.3 |
 | `dbus-next` | 0.10.2 |
 | `dc` | 4.2.7 |
 | `dc-delivery-sdk-js` | 1.4.0 |
@@ -708,6 +713,7 @@
 | `decentraland-ecs` | 6.12.4 |
 | `decentraland-kernel` | 6.6.5 |
 | `decentraland-renderer` | 1.0.75030 |
+| `decentraland-ui` | 7.3.1 |
 | `decimal` | 0.0.2 |
 | `decimal-format` | 4.1.1 |
 | `decimal-number-to-words` | 1.3.3 |
@@ -938,11 +944,13 @@
 | `delims` | 0.4.2 |
 | `deline` | 1.0.4 |
 | `deliver-types` | 1.1.369 |
+| `@delon/abc` | 22.2.0 |
 | `@delon/acl` | 22.2.0 |
 | `@delon/auth` | 22.2.0 |
 | `@delon/cache` | 22.2.0 |
 | `@delon/mock` | 22.2.0 |
 | `@delon/theme` | 22.2.0 |
+| `@delorenj/mcp-server-ticketmaster` | 0.2.5 |
 | `delta-e` | latest |
 | `demeine` | 1.3.1 |
 | `@demouth/mb_strwidth` | 2.0.3 |
@@ -950,6 +958,7 @@
 | `@dendronhq/common-all` | 0.122.0 |
 | `@dendronhq/common-server` | 0.122.0 |
 | `deno-path-from-file-url` | 0.0.7 |
+| `@deno/eszip` | 0.106.0 |
 | `@deno/shim-crypto` | 0.3.1 |
 | `@deno/shim-deno` | 0.19.2 |
 | `@deno/shim-deno-test` | 0.5.0 |
@@ -966,6 +975,7 @@
 | `@department-of-veterans-affairs/eslint-plugin` | 1.20.0 |
 | `@department-of-veterans-affairs/formation` | 12.0.0 |
 | `@department-of-veterans-affairs/generator-vets-website` | 4.0.2 |
+| `@department-of-veterans-affairs/react-components` | 28.6.0 |
 | `@department-of-veterans-affairs/react-jsonschema-form` | 1.2.8 |
 | `@department-of-veterans-affairs/va-forms-system-core` | 1.6.2 |
 | `@department-of-veterans-affairs/vagov-platform` | 0.0.1 |
@@ -1016,6 +1026,7 @@
 | `dereference-json-schema` | 0.2.2 |
 | `derequire` | latest |
 | `@derhuerst/http-basic` | 8.2.4 |
+| `@deriv-com/analytics` | 1.44.0 |
 | `@deriv-com/auth-client` | 1.5.8 |
 | `@deriv-com/quill-tokens` | 2.0.31 |
 | `@deriv-com/quill-ui` | 1.24.15 |
@@ -1144,6 +1155,7 @@
 | `detox-copilot` | latest |
 | `dets` | 1.0.0 |
 | `detype` | 3.0.1 |
+| `@dev-blinq/cucumber-js` | 1.0.141 |
 | `dev-ip` | 1.0.1 |
 | `dev-null` | latest |
 | `@dev-plugins/react-native-mmkv` | 0.4.0 |
@@ -1246,6 +1258,7 @@
 | `@devrev/meerkat-dbm` | 0.1.49 |
 | `@devrev/typescript-sdk` | 1.1.79 |
 | `devtools` | latest |
+| `devtools-detector` | 2.0.25 |
 | `@devtools-ds/object-inspector` | 1.2.1 |
 | `@devtools-ds/object-parser` | 1.2.1 |
 | `@devtools-ds/themes` | 1.2.1 |
@@ -1276,6 +1289,7 @@
 | `@devvit/settings` | 0.15.6 |
 | `@devvit/shared` | 0.14.4 |
 | `@devvit/shared-types` | 0.13.8 |
+| `@devvit/splash` | 0.12.24 |
 | `@devvit/template-package` | 0.13.9 |
 | `@devvit/tsconfig` | 0.13.8 |
 | `@devvit/ui-renderer` | 0.13.9 |
@@ -1388,6 +1402,7 @@
 | `diagram-js-direct-editing` | 3.5.1 |
 | `diagram-js-grid` | 2.1.0 |
 | `diagram-js-minimap` | 5.6.0 |
+| `diagram-js-origin` | 1.4.2 |
 | `@dialectlabs/blinks` | 0.22.5 |
 | `@dialectlabs/blinks-core` | 0.20.7 |
 | `dialog-polyfill` | 0.5.6 |
@@ -1637,6 +1652,7 @@
 | `discord-chatbot` | 2.1.0 |
 | `discord-economy-super` | 1.7.7 |
 | `discord-giveaways` | 6.0.1 |
+| `discord-html-transcripts` | 3.3.0 |
 | `discord-hybrid-sharding` | 3.0.1 |
 | `discord-interactions` | 4.4.0 |
 | `discord-markdown-parser` | 1.3.1 |
@@ -1738,6 +1754,7 @@
 | `dnd-core-cjs` | 9.5.1 |
 | `dnd-kit-sortable-tree` | 0.1.73 |
 | `@dnd-kit-svelte/accessibility` | 0.0.11 |
+| `@dnd-kit-svelte/core` | 0.0.11 |
 | `@dnd-kit-svelte/sortable` | 0.0.11 |
 | `@dnd-kit-svelte/utilities` | 0.0.11 |
 | `@dnd-kit/abstract` | latest |
@@ -1809,6 +1826,7 @@
 | `@docknetwork/node-types` | latest |
 | `dockview` | 7.0.2 |
 | `dockview-core` | latest |
+| `dockview-react` | 8.11.1 |
 | `@docling/docling-core` | 2.108.0 |
 | `docma` | 3.2.2 |
 | `docma-template-zebra` | 2.3.1 |
@@ -1837,6 +1855,7 @@
 | `@documenso/nodemailer-resend` | 6.0.1 |
 | `document-highlighter` | 2.1.0 |
 | `document-model` | 6.2.3 |
+| `document-offset` | 1.0.4 |
 | `document-register-element` | latest |
 | `document.contains` | 1.0.2 |
 | `documental` | 0.3.10 |
@@ -1974,6 +1993,7 @@
 | `dom-serialize` | latest |
 | `dom-serializer` | latest |
 | `dom-set` | 1.1.1 |
+| `dom-support` | 0.0.2 |
 | `dom-testing-library` | 5.0.0 |
 | `dom-to-semantic-markdown` | 1.5.0 |
 | `dom-urls` | 1.1.0 |
@@ -2111,6 +2131,7 @@
 | `downgrade-root` | latest |
 | `download` | latest |
 | `download-cli` | 1.1.1 |
+| `download-file` | 0.1.5 |
 | `download-file-sync` | 1.0.4 |
 | `download-git-repo` | 3.0.2 |
 | `download-status` | 2.2.1 |
@@ -2230,6 +2251,7 @@
 | `draggable-helper` | 6.0.5 |
 | `draggable-resizable-vue3` | 1.0.94-beta |
 | `draggable-vue-directive` | 2.1.0 |
+| `dragscroll` | 0.0.8 |
 | `dragselect` | 3.1.2 |
 | `dragula` | 3.7.3 |
 | `draht` | latest |
@@ -2248,6 +2270,7 @@
 | `dredd` | 14.1.0 |
 | `dredd-transactions` | 10.1.0 |
 | `dree` | 5.1.5 |
+| `dref` | 0.1.2 |
 | `drift-zoom` | 1.5.1 |
 | `driftless` | 2.0.3 |
 | `drip` | latest |
@@ -2286,6 +2309,7 @@
 | `@dropins/build-tools` | 1.2.1 |
 | `@dropins/storefront-auth` | 4.1.1 |
 | `@dropins/storefront-pdp` | 3.4.0 |
+| `@dropins/tools` | 3.0.0 |
 | `@droppedcode/index-generator` | 1.0.4 |
 | `dropzone` | 6.0.0-beta.2 |
 | `@dropzone-ui/react` | 7.0.4 |
@@ -2418,6 +2442,7 @@
 | `dxf-parser` | 1.1.2 |
 | `dxf-writer` | 1.18.4 |
 | `@dxfeed/api` | 1.6.0 |
+| `@dxfeed/dxlink-api` | 0.10.0 |
 | `@dxfeed/dxlink-feed` | 0.10.0 |
 | `@dxfeed/dxlink-websocket-client` | 0.10.0 |
 | `@dxfom/mtext` | 0.4.0 |
@@ -2603,6 +2628,7 @@
 | `dynamodb-marshaler` | 2.0.0 |
 | `dynamodb-onetable` | latest |
 | `dynamodb-streams-processor` | 1.0.2 |
+| `dynamodb-streams-readable` | 5.0.0 |
 | `dynamodb-toolbox` | latest |
 | `dynamoose` | 4.2.0 |
 | `dynamoose-logger` | 4.2.0 |

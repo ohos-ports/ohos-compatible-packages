@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（529 个）
+# 字母 Z 开头的兼容包（532 个）
 
 > [← 返回首页](../README.md)
 
@@ -44,6 +44,7 @@
 | `@zag-js/element-rect` | 1.8.1 |
 | `@zag-js/file-upload` | latest |
 | `@zag-js/floating-panel` | latest |
+| `@zag-js/focus-scope` | 0.49.0 |
 | `@zag-js/focus-trap` | latest |
 | `@zag-js/focus-visible` | latest |
 | `@zag-js/form-utils` | 0.81.1 |
@@ -439,6 +440,7 @@
 | `@zoom/videosdk` | latest |
 | `zoominfo-api-auth-client` | 1.0.1 |
 | `zooming` | 2.1.1 |
+| `@zoomus/websdk` | 2.18.3 |
 | `@zootools/email-spell-checker` | 1.12.0 |
 | `@zopauk/react-components` | 5.71.10 |
 | `zopflipng-bin` | 7.1.0 |
@@ -532,4 +534,5 @@
 | `@zxing/library` | latest |
 | `@zxing/ngx-scanner` | latest |
 | `@zxing/text-encoding` | latest |
+| `@zydon/common` | 2.9.88 |
 | `@zzzen/pyright-internal` | 1.2.0-dev.20251207 |

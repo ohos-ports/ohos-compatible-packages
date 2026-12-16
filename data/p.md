@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（4683 个）
+# 字母 P 开头的兼容包（4741 个）
 
 > [← 返回首页](../README.md)
 
@@ -41,6 +41,7 @@
 | `p-props` | latest |
 | `p-queue` | 9.3.3 |
 | `p-queue-compat` | latest |
+| `p-race` | 3.1.0 |
 | `p-ratelimit` | 1.0.1 |
 | `p-reduce` | latest |
 | `p-reflect` | 3.1.0 |
@@ -158,6 +159,7 @@
 | `paho-mqtt` | 1.1.0 |
 | `@pahud/cdk-github-oidc` | 0.0.387 |
 | `paillier-bigint` | latest |
+| `painterro` | 1.2.92 |
 | `pajv` | 1.2.0 |
 | `pako` | latest |
 | `@pakwoon/client-api` | 1.0.291 |
@@ -433,6 +435,7 @@
 | `parse-function` | 5.6.10 |
 | `parse-git-config` | 3.0.0 |
 | `parse-git-diff` | 0.0.20 |
+| `parse-git-patch` | 2.1.1 |
 | `parse-git-url` | 1.4.0 |
 | `parse-github-repo-url` | 1.4.1 |
 | `parse-github-url` | latest |
@@ -729,6 +732,7 @@
 | `@pathofdev/react-tag-input` | 1.0.7 |
 | `pathpida` | 0.26.1 |
 | `paths-js` | 0.4.11 |
+| `pathseg` | 1.2.1 |
 | `pathspec` | 0.9.2 |
 | `pathval` | latest |
 | `patreon` | 0.4.1 |
@@ -736,11 +740,37 @@
 | `@patrtorg/id-at` | 0.0.1-security.1 |
 | `@patrtorg/illum-facilis-sint` | 0.0.1-security.1 |
 | `@patrtorg/in-occaecati` | 0.0.1-security.1 |
+| `@patrtorg/incidunt-cumque` | 0.0.1-security.1 |
+| `@patrtorg/iure-non` | 0.0.1-security.1 |
+| `@patrtorg/iusto-dicta` | 0.0.1-security.1 |
+| `@patrtorg/laudantium-saepe-doloremque` | 0.0.1-security.1 |
+| `@patrtorg/magnam-esse` | 0.0.1-security.1 |
+| `@patrtorg/magni-repellendus-iste` | 0.0.1-security.1 |
+| `@patrtorg/nam-aut-nemo` | 0.0.1-security.1 |
+| `@patrtorg/nam-explicabo` | 0.0.1-security.1 |
 | `@patrtorg/neque-est` | 2.6.114 |
+| `@patrtorg/neque-sint` | 0.0.1-security.1 |
 | `@patrtorg/nobis-est` | 0.0.1-security.1 |
+| `@patrtorg/nostrum-atque-debitis` | 0.0.1-security.1 |
+| `@patrtorg/officia-autem` | 0.0.1-security.1 |
+| `@patrtorg/officiis-repellendus` | 0.0.1-security.1 |
 | `@patrtorg/pariatur-aliquam` | 0.0.1-security.1 |
 | `@patrtorg/pariatur-deleniti-quaerat` | 0.0.1-security.1 |
+| `@patrtorg/perspiciatis-ipsam` | 0.0.1-security.1 |
+| `@patrtorg/perspiciatis-quod-mollitia` | 0.0.1-security.1 |
+| `@patrtorg/possimus-quos-occaecati` | 0.0.1-security.1 |
+| `@patrtorg/qui-asperiores-eum` | 0.0.1-security.1 |
+| `@patrtorg/quisquam-accusamus-repudiandae` | 0.0.1-security.1 |
+| `@patrtorg/ratione-fugit-adipisci` | 0.0.1-security.1 |
+| `@patrtorg/ratione-vel` | 0.0.1-security.1 |
+| `@patrtorg/reiciendis-odio` | 0.0.1-security.1 |
+| `@patrtorg/repudiandae-esse` | 0.0.1-security.1 |
+| `@patrtorg/sapiente-omnis-similique` | 0.0.1-security.1 |
+| `@patrtorg/sint-nostrum-totam` | 0.0.1-security.1 |
+| `@patrtorg/soluta-veniam` | 0.0.1-security.1 |
 | `@patrtorg/unde-saepe-maiores` | 0.0.1-security.1 |
+| `@patrtorg/ut-expedita-veniam` | 0.0.1-security.1 |
+| `@patrtorg/vitae-illo-placeat` | 0.0.1-security.1 |
 | `@patrtorg/voluptatibus-repellat` | 3.8.97 |
 | `patrun` | 7.3.0 |
 | `pattern-key-compare` | 2.0.0 |
@@ -865,6 +895,7 @@
 | `pcap-parser` | 0.2.1 |
 | `@pcarreira/ui-components` | 0.0.464 |
 | `pcg` | 3.0.0 |
+| `pcln-autocomplete` | 6.1.10 |
 | `pcln-carousel` | 3.4.8 |
 | `pcln-design-system` | 6.29.0 |
 | `pcln-icons` | 7.0.1 |
@@ -888,7 +919,9 @@
 | `pdf-thumbnail` | 1.0.6 |
 | `pdf-to-base64` | 1.0.3 |
 | `pdf-to-img` | latest |
+| `pdf-to-text` | 0.0.7 |
 | `pdf-ts` | 0.0.2 |
+| `pdf-vue3` | 2.0.1 |
 | `pdf.js-extract` | latest |
 | `pdf2html` | 4.4.0 |
 | `pdf2json` | 4.0.3 |
@@ -1253,6 +1286,7 @@
 | `@phosphor/properties` | 1.1.3 |
 | `@phosphor/signaling` | 1.3.1 |
 | `@phosphor/widgets` | latest |
+| `@photo-sphere-viewer/autorotate-plugin` | 5.15.1 |
 | `@photo-sphere-viewer/core` | latest |
 | `@photo-sphere-viewer/equirectangular-video-adapter` | 5.14.3 |
 | `@photo-sphere-viewer/markers-plugin` | 5.15.1 |
@@ -1280,6 +1314,7 @@
 | `@php-wasm/universal` | 3.1.54 |
 | `@php-wasm/util` | 3.1.54 |
 | `@php-wasm/web` | 3.1.61 |
+| `@php-wasm/web-service-worker` | 3.1.67 |
 | `phpdie` | 1.7.0 |
 | `phpegjs` | 1.0.0-beta7 |
 | `phpunserialize` | 1.3.0 |
@@ -1297,6 +1332,7 @@
 | `piccolore` | 0.1.3 |
 | `pick-by-alias` | latest |
 | `pick-deep` | 1.0.0 |
+| `pick-dom-element` | 0.2.3 |
 | `pick-item` | 1.0.4 |
 | `pick-port` | 2.2.1 |
 | `pick-random` | 4.0.0 |
@@ -1327,6 +1363,7 @@
 | `@pie-element/charting` | 13.0.7 |
 | `@pie-element/complex-rubric` | 8.0.11 |
 | `@pie-element/drag-in-the-blank` | 11.0.7 |
+| `@pie-element/ebsr` | 15.0.10 |
 | `@pie-element/explicit-constructed-response` | 12.1.0 |
 | `@pie-element/extended-text-entry` | 16.1.2 |
 | `@pie-element/function-entry` | 3.9.9 |
@@ -1918,6 +1955,7 @@
 | `@pmndrs/handle` | 6.6.32 |
 | `@pmndrs/msdfonts` | 1.0.77 |
 | `@pmndrs/pointer-events` | 6.6.30 |
+| `@pmndrs/uikit` | 1.0.78 |
 | `@pmndrs/xr` | 6.6.30 |
 | `pmtiles` | 4.4.1 |
 | `pn` | latest |
@@ -2382,15 +2420,18 @@
 | `@polymer/iron-selector` | 3.0.1 |
 | `@polymer/iron-validatable-behavior` | 3.0.1 |
 | `@polymer/iron-validator-behavior` | 3.0.1 |
+| `@polymer/marked-element` | 3.0.1 |
 | `@polymer/neon-animation` | 3.0.1 |
 | `@polymer/paper-behaviors` | 3.0.1 |
 | `@polymer/paper-button` | 3.0.1 |
+| `@polymer/paper-card` | 3.0.1 |
 | `@polymer/paper-dialog-behavior` | 3.0.1 |
 | `@polymer/paper-dialog-scrollable` | 3.0.1 |
 | `@polymer/paper-dropdown-menu` | 3.2.0 |
 | `@polymer/paper-icon-button` | 3.0.2 |
 | `@polymer/paper-listbox` | 3.0.1 |
 | `@polymer/paper-menu-button` | 3.1.0 |
+| `@polymer/paper-radio-button` | 3.0.1 |
 | `@polymer/paper-ripple` | 3.0.2 |
 | `@polymer/paper-slider` | 3.0.1 |
 | `@polymer/paper-styles` | latest |
@@ -2725,6 +2766,7 @@
 | `postcss-partial-import` | 4.1.0 |
 | `postcss-place` | latest |
 | `postcss-plugin` | 1.0.0 |
+| `postcss-plugin-constparse` | 4.3.3 |
 | `postcss-plugin-namespace` | 0.0.3 |
 | `postcss-plugin-px2rem` | 0.8.1 |
 | `postcss-position` | 1.1.0 |
@@ -2832,6 +2874,7 @@
 | `postgraphile-plugin-nested-mutations` | 1.1.0 |
 | `postgrator` | latest |
 | `postgrator-cli` | 10.0.0 |
+| `postgrejs` | 3.17.1 |
 | `postgres` | 3.4.9 |
 | `postgres-array` | 3.0.4 |
 | `postgres-bytea` | 3.0.0 |
@@ -2909,6 +2952,7 @@
 | `postman-sandbox` | 6.7.0 |
 | `postman-to-openapi` | 3.0.1 |
 | `postman-url-encoder` | 3.0.8 |
+| `postman-ws` | 7.5.13-postman.1 |
 | `@postman/aether-icons` | 2.23.1 |
 | `@postman/csv-parse` | 4.0.2 |
 | `@postman/form-data` | 3.1.1 |
@@ -2987,6 +3031,7 @@
 | `pouchdb-selector-core` | latest |
 | `pouchdb-size` | 4.2.0 |
 | `pouchdb-update` | 4.2.0 |
+| `pouchdb-upsert` | 2.2.0 |
 | `pouchdb-utils` | latest |
 | `pouchdb-validation` | 4.2.0 |
 | `pouchdb-wrappers` | 5.0.0 |
@@ -3033,6 +3078,7 @@
 | `@pqina/pintura` | 8.100.4 |
 | `@pqina/react-pintura` | 9.0.4 |
 | `@practical-fp/union-types` | 1.5.1 |
+| `pragma-views2` | 2023.6.0-34 |
 | `@pragmatic-divops/cli` | 1.13.62 |
 | `@praha/byethrow` | 0.13.0 |
 | `@praha/drizzle-factory` | 1.6.0 |
@@ -3131,6 +3177,7 @@
 | `prember-crawler` | 1.0.0 |
 | `premove` | 4.0.0 |
 | `prepare-response` | 2.1.1 |
+| `prepare-transition` | 0.1.1 |
 | `prepend` | 2.0.0 |
 | `prepend-http` | latest |
 | `prepin` | 1.0.3 |
@@ -3164,6 +3211,7 @@
 | `present` | 1.0.0 |
 | `presentable-error` | 0.0.1 |
 | `preserve` | latest |
+| `@preset-sdk/embedded` | 0.3.2 |
 | `press-any-key` | 1.1.0 |
 | `presscentric-next-ui` | 1.0.740 |
 | `prestakit` | latest |
@@ -3407,6 +3455,7 @@
 | `prisma-field-encryption` | latest |
 | `prisma-generate-schema` | 1.34.12 |
 | `prisma-generator-fake-data` | 0.19.0 |
+| `prisma-generator-typescript-interfaces` | 3.1.0 |
 | `prisma-graphql-type-decimal` | 4.0.4 |
 | `prisma-import` | 1.0.5 |
 | `prisma-json-schema` | latest |
@@ -3603,6 +3652,7 @@
 | `@procore/core-css-webpack-plugin` | 8.2.0 |
 | `@procore/core-i18n-js` | 10.30.0 |
 | `@procore/core-icons` | 12.18.0 |
+| `@procore/core-logger` | 10.0.3 |
 | `@procore/core-prettier` | 10.2.0 |
 | `@procore/core-react` | latest |
 | `@procore/core-scripts` | latest |
@@ -3918,6 +3968,7 @@
 | `prompt-sui` | 3.2.1 |
 | `prompt-sync` | 4.2.0 |
 | `@prompt-template/core` | 0.11.1 |
+| `@promptbook/anthropic-claude` | 0.114.0-50 |
 | `@promptbook/core` | 0.114.0-50 |
 | `@promptbook/execute-javascript` | 0.86.31 |
 | `@promptbook/node` | 0.114.0-50 |
@@ -3988,7 +4039,9 @@
 | `@prosekit/preact` | 0.8.4 |
 | `@prosekit/react` | 0.8.4 |
 | `@prosekit/solid` | 0.9.0 |
+| `@prosekit/svelte` | 0.11.4 |
 | `@prosekit/vue` | 0.9.0 |
+| `@prosekit/web` | 0.10.4 |
 | `@prosemirror-adapter/core` | latest |
 | `@prosemirror-adapter/react` | latest |
 | `@prosemirror-adapter/solid` | 0.5.5 |
@@ -4073,6 +4126,7 @@
 | `@protobufs/cosmos` | 0.1.0 |
 | `@protobufs/cosmos_proto` | 0.0.10 |
 | `@protobufs/gogoproto` | 0.0.10 |
+| `@protobufs/google` | 0.0.10 |
 | `@protobufs/ibc` | 0.1.0 |
 | `@protobufs/tendermint` | 0.0.10 |
 | `protoc-gen-js` | latest |
@@ -4087,6 +4141,7 @@
 | `protodef` | 1.19.0 |
 | `protodef-validator` | 1.4.0 |
 | `protoduck` | 5.0.1 |
+| `protomaps-leaflet` | 5.1.0 |
 | `@protomaps/basemaps` | 5.7.2 |
 | `protomux` | 3.12.0 |
 | `protomux-rpc` | 1.10.1 |
@@ -4265,6 +4320,7 @@
 | `@pulumi/alicloud` | 3.108.0 |
 | `@pulumi/auth0` | 3.48.0 |
 | `@pulumi/aws` | 7.39.0 |
+| `@pulumi/aws-apigateway` | 3.0.0 |
 | `@pulumi/aws-compliance-policies` | 0.0.23 |
 | `@pulumi/aws-native` | latest |
 | `@pulumi/awsguard` | 0.4.0 |
@@ -4316,10 +4372,12 @@
 | `@pulumi/std` | latest |
 | `@pulumi/synced-folder` | 0.12.4 |
 | `@pulumi/tailscale` | 0.29.2 |
+| `@pulumi/terraform` | 6.2.0 |
 | `@pulumi/tls` | 5.5.0 |
 | `@pulumi/vault` | 7.10.0 |
 | `@pulumiverse/buildkite` | 3.4.0 |
 | `@pulumiverse/doppler` | 0.9.0 |
+| `@pulumiverse/dynatrace` | 0.47.0 |
 | `@pulumiverse/grafana` | 2.34.1 |
 | `@pulumiverse/scaleway` | 1.64.0 |
 | `@pulumiverse/sentry` | latest |

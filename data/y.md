@@ -1,4 +1,4 @@
-# 字母 Y 开头的兼容包（408 个）
+# 字母 Y 开头的兼容包（410 个）
 
 > [← 返回首页](../README.md)
 
@@ -279,6 +279,7 @@
 | `@yext/eslint-plugin-export-star` | 1.2.0 |
 | `@yext/pages-components` | 2.3.2 |
 | `@yext/search-core` | 2.8.0 |
+| `@yext/search-headless` | 2.8.1 |
 | `@yext/search-headless-react` | 2.7.1 |
 | `yggdrasil` | 1.8.0 |
 | `@ygoto3/omap-core` | 0.0.4 |
@@ -380,6 +381,7 @@
 | `yt-search` | 2.13.1 |
 | `yt-uikit` | 0.10.42 |
 | `ytdl-core` | latest |
+| `ytsave` | 1.0.7 |
 | `yub` | 0.11.1 |
 | `@yudiel/react-qr-scanner` | 2.6.0 |
 | `yuglify` | latest |

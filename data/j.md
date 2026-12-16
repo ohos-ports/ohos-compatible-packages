@@ -1,4 +1,4 @@
-# 字母 J 开头的兼容包（1788 个）
+# 字母 J 开头的兼容包（1803 个）
 
 > [← 返回首页](../README.md)
 
@@ -119,6 +119,7 @@
 | `javascript-stringify` | latest |
 | `javascript-time-ago` | 2.6.4 |
 | `javascript-unwind` | 1.4.0 |
+| `javaxscript` | 1.1.109 |
 | `jay-peg` | 1.1.1 |
 | `jayson` | 4.3.0 |
 | `jazelle` | 0.0.0-standalone.105 |
@@ -682,6 +683,7 @@
 | `jquery-bar-rating` | 1.2.2 |
 | `jquery-base64` | 1.0.0 |
 | `jquery-bridget` | 3.0.1 |
+| `jquery-circle-progress` | 1.2.2 |
 | `jquery-color` | 3.0.0 |
 | `jquery-contextmenu` | 2.10.1 |
 | `jquery-countdown` | 2.2.0 |
@@ -714,6 +716,7 @@
 | `jquery-sticky` | 1.0.4 |
 | `jquery-textcomplete` | 1.8.5 |
 | `jquery-timepicker` | 1.3.3 |
+| `jquery-tooltipster` | 3.3.0 |
 | `jquery-touchswipe` | latest |
 | `jquery-typeahead` | 2.11.1 |
 | `jquery-ui-dist` | 1.13.3 |
@@ -731,16 +734,20 @@
 | `jquery.flot` | 0.8.3 |
 | `jquery.flot.tooltip` | 0.9.0 |
 | `jquery.growl` | 1.3.5 |
+| `jquery.hotkeys` | 0.1.0 |
 | `jquery.iframe-transport` | 1.0.0 |
 | `jquery.inputmask` | 3.3.4 |
+| `jquery.json-viewer` | 1.5.0 |
 | `jquery.maskedinput` | 1.4.1 |
 | `jquery.payment` | 3.0.0 |
+| `jquery.qrcode` | 1.0.3 |
 | `jquery.rateit` | 1.1.6 |
 | `jquery.scrollto` | latest |
 | `jquery.terminal` | 2.48.1 |
 | `jquery.ui.widget` | 1.10.3 |
 | `jqvmap` | 1.5.1 |
 | `jqvmap-novulnerability` | 1.5.1 |
+| `jqwidgets-scripts` | 27.2.1 |
 | `jrcf-server` | 1.0.103 |
 | `@jridgewell/gen-mapping` | latest |
 | `@jridgewell/remapping` | latest |
@@ -752,6 +759,7 @@
 | `js` | 0.1.0 |
 | `js-abbreviation-number` | 1.4.0 |
 | `js-angusj-clipper` | 1.3.1 |
+| `js-audio-recorder` | 1.0.7 |
 | `js-base64` | latest |
 | `js-base64-file` | 2.0.3 |
 | `js-big-decimal` | latest |
@@ -819,6 +827,7 @@
 | `js-library-detector` | 6.7.0 |
 | `js-lnurl` | 0.6.0 |
 | `js-logger` | 1.6.1 |
+| `js-lru` | 1.0.0 |
 | `js-managed-css` | latest |
 | `js-marker-clusterer` | 1.0.0 |
 | `js-md2` | 0.3.0 |
@@ -907,6 +916,7 @@
 | `jscrambler` | latest |
 | `jscrambler-webpack-plugin` | 8.6.3 |
 | `@jscrambler/https-proxy-agent` | 5.0.1 |
+| `jscrollpane` | 2.2.3-rc.2 |
 | `jscs` | latest |
 | `jscs-jsdoc` | latest |
 | `jscs-preset-wikimedia` | latest |
@@ -1041,6 +1051,7 @@
 | `json-csv` | 4.0.24 |
 | `json-custom-numbers` | latest |
 | `json-cycle` | 1.5.0 |
+| `json-cyclic` | 1.0.2 |
 | `json-date-parser` | 1.0.1 |
 | `json-diff-kit` | 1.0.35 |
 | `json-diff-react` | 1.0.1 |
@@ -1161,6 +1172,7 @@
 | `json-schema-typescript-generator` | 2.2.7 |
 | `json-schema-walker` | 3.3.1 |
 | `json-schema-yup-transformer` | 1.6.12 |
+| `json-select` | 2.2.0 |
 | `json-server` | latest |
 | `json-server-auth` | 2.1.0 |
 | `json-set-map` | 1.1.2 |
@@ -1262,6 +1274,7 @@
 | `jsonfn` | 0.31.0 |
 | `jsonformatter` | 0.7.0 |
 | `@jsonforms/angular` | 3.8.0 |
+| `@jsonforms/angular-material` | 3.8.0 |
 | `@jsonforms/core` | 3.8.0 |
 | `@jsonforms/examples` | 3.8.0 |
 | `@jsonforms/material-renderers` | 3.8.0 |
@@ -1381,6 +1394,7 @@
 | `@jspreadsheet/formula` | latest |
 | `@jspreadsheet/formula-pro` | 7.1.1 |
 | `jsprim` | latest |
+| `jsprintmanager` | 9.0.3 |
 | `@jsprismarine/errors` | 0.28.0 |
 | `jspurefix` | latest |
 | `jsqr-es6` | 1.4.0-1 |
@@ -1654,6 +1668,7 @@
 | `@jupyterlab/markdownviewer-extension` | latest |
 | `@jupyterlab/markedparser-extension` | 4.5.10 |
 | `@jupyterlab/mathjax-extension` | 4.6.1 |
+| `@jupyterlab/mathjax2` | 3.6.8 |
 | `@jupyterlab/mathjax2-extension` | 4.0.0 |
 | `@jupyterlab/mermaid` | 4.6.1 |
 | `@jupyterlab/mermaid-extension` | 4.5.10 |

@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2128 个）
+# 字母 I 开头的兼容包（2136 个）
 
 > [← 返回首页](../README.md)
 
@@ -576,6 +576,7 @@
 | `increase-memory-limit` | 1.0.7 |
 | `increment-buffer` | 1.0.1 |
 | `incremental-convex-hull` | 1.0.1 |
+| `incremental-dom` | 0.7.0 |
 | `incremental-encoder` | 0.0.1 |
 | `incstr` | 1.2.3 |
 | `indefinite` | 2.5.2 |
@@ -610,6 +611,7 @@
 | `inert` | 5.1.3 |
 | `@inertiajs/core` | latest |
 | `@inertiajs/inertia` | latest |
+| `@inertiajs/inertia-react` | 0.8.1 |
 | `@inertiajs/inertia-vue` | 0.8.0 |
 | `@inertiajs/inertia-vue3` | 0.6.0 |
 | `@inertiajs/progress` | 0.2.7 |
@@ -772,6 +774,7 @@
 | `inline-critical` | latest |
 | `inline-css` | 4.0.3 |
 | `inline-loops.macro` | 2.0.4 |
+| `inline-manifest-webpack-plugin` | 4.0.2 |
 | `inline-process-browser` | 2.0.1 |
 | `inline-source` | latest |
 | `inline-source-map` | 0.6.3 |
@@ -884,6 +887,7 @@
 | `inside` | 1.0.0 |
 | `insight` | 0.12.0 |
 | `@insin/npm-install-webpack-plugin` | 5.0.0 |
+| `inspecjs` | 2.15.0 |
 | `inspect-custom-symbol` | 1.1.1 |
 | `inspect-function` | 0.4.0 |
 | `inspect-loader` | 2.0.0 |
@@ -1284,6 +1288,7 @@
 | `ionic` | 5.4.16 |
 | `ionic-angular` | 3.9.10 |
 | `@ionic-native/app-version` | 5.36.0 |
+| `@ionic-native/camera` | 5.36.0 |
 | `@ionic-native/core` | latest |
 | `@ionic-native/device` | 5.36.0 |
 | `@ionic-native/geolocation` | 5.36.0 |
@@ -1292,6 +1297,7 @@
 | `@ionic-native/network` | 5.36.0 |
 | `@ionic-native/splash-screen` | 5.36.0 |
 | `ionic-plugin-deeplinks` | 1.0.24 |
+| `ionic-selectable` | 8.0.0 |
 | `@ionic/angular` | 8.8.13 |
 | `@ionic/angular-server` | 8.8.15 |
 | `@ionic/angular-toolkit` | 12.3.0 |
@@ -1346,6 +1352,7 @@
 | `@iota/kerl` | 1.0.0-beta.30 |
 | `@iota/pad` | 1.0.0-beta.30 |
 | `@iota/signing` | 1.0.0-beta.30 |
+| `@iota/transaction` | 1.0.0-beta.30 |
 | `@iota/validators` | 1.0.0-beta.30 |
 | `@iotexproject/iotex-address-ts` | 1.0.4 |
 | `@iov/crypto` | 2.5.0 |
@@ -2077,6 +2084,7 @@
 | `@itwin/ecschema-locaters` | 5.16.1 |
 | `@itwin/ecschema-metadata` | 5.11.3 |
 | `@itwin/ecschema-rpcinterface-common` | 5.11.3 |
+| `@itwin/ecschema-rpcinterface-impl` | 5.16.0 |
 | `@itwin/editor-common` | 5.15.2 |
 | `@itwin/eslint-plugin` | 6.1.0 |
 | `@itwin/express-server` | 5.15.2 |

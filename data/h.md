@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（1665 个）
+# 字母 H 开头的兼容包（1668 个）
 
 > [← 返回首页](../README.md)
 
@@ -479,6 +479,7 @@
 | `hbo-dnsd` | 0.9.8 |
 | `hbs` | 4.2.1 |
 | `hbs-dedent-helper` | 0.3.0 |
+| `hbsfy` | 2.8.1 |
 | `@hbsnow/rehype-sectionize` | 1.0.7 |
 | `hcaptcha` | 0.2.0 |
 | `@hcaptcha/loader` | 2.3.0 |
@@ -821,6 +822,7 @@
 | `hey-listen` | 1.0.8 |
 | `@heymantle/client` | 1.1.75 |
 | `@heyputer/kv.js` | 0.2.1 |
+| `hh-mm-ss` | 1.2.0 |
 | `hi-base32` | latest |
 | `hi-dtp` | 1.19.5 |
 | `@hi18n/cli` | 0.2.2 |
@@ -1534,6 +1536,7 @@
 | `human-readable-ids` | 1.0.4 |
 | `human-readable-numbers` | 0.9.5 |
 | `human-signals` | latest |
+| `human-size` | 1.1.0 |
 | `human-standard-token-abi` | 2.0.0 |
 | `human-time` | latest |
 | `@humanfs/core` | latest |

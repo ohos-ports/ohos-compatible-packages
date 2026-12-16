@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（2754 个）
+# 字母 F 开头的兼容包（2764 个）
 
 > [← 返回首页](../README.md)
 
@@ -71,6 +71,7 @@
 | `fake-xml-http-request` | latest |
 | `fakefilter` | 1.1.1712 |
 | `fakegato-history` | 0.6.7 |
+| `Faker` | 0.7.2 |
 | `faker-br` | 0.5.0 |
 | `@faker-js/faker` | 10.5.0 |
 | `fakerator` | 0.3.6 |
@@ -117,6 +118,7 @@
 | `fancy-regex` | 0.6.3 |
 | `fancy-test` | 3.0.16 |
 | `@fancyapps/fancybox` | 3.5.7 |
+| `fancybox` | 3.0.1 |
 | `@fanoutio/grip` | 4.4.0 |
 | `@fantasticmrdavid/emoji-mart` | 5.5.2-c |
 | `@fantasticmrdavid/emoji-mart-react` | 1.1.1-e |
@@ -620,6 +622,7 @@
 | `fetch-factory` | 0.2.1 |
 | `fetch-h2` | latest |
 | `fetch-har` | 12.0.4 |
+| `fetch-ie8` | 1.5.0 |
 | `fetch-intercept` | latest |
 | `fetch-mock` | 12.6.0 |
 | `fetch-mock-cache` | 3.1.0 |
@@ -1170,6 +1173,7 @@
 | `flat-util` | 1.1.11 |
 | `flatbuffers` | latest |
 | `flatbush` | 4.6.2 |
+| `@flatfile/angular-sdk` | 1.5.3 |
 | `@flatfile/api` | 1.23.0 |
 | `@flatfile/api-preview` | 0.0.31 |
 | `@flatfile/blueprint` | 0.0.15 |
@@ -1565,6 +1569,7 @@
 | `@fluidframework/map` | 3.1.0 |
 | `@fluidframework/matrix` | 3.7.0 |
 | `@fluidframework/merge-tree` | 3.10.0 |
+| `@fluidframework/mocha-test-setup` | 1.4.0 |
 | `@fluidframework/odsp-doclib-utils` | 3.7.0 |
 | `@fluidframework/odsp-driver` | 3.7.0 |
 | `@fluidframework/odsp-driver-definitions` | 3.7.0 |
@@ -1624,6 +1629,7 @@
 | `fly-import` | 1.0.0 |
 | `@flydotio/dockerfile` | 0.7.10 |
 | `flydrive` | 2.1.0 |
+| `@flyerhq/react-native-link-preview` | 1.6.0 |
 | `@flystorage/aws-s3` | 1.2.0 |
 | `@flystorage/chaos` | 1.1.0 |
 | `@flystorage/dynamic-import` | 1.0.0 |
@@ -1673,6 +1679,7 @@
 | `focus-within-polyfill` | 5.2.1 |
 | `focusable` | 2.3.0 |
 | `focusable-selectors` | 0.8.4 |
+| `focusin` | 2.0.0 |
 | `@focuson/fetcher` | 1.44.3 |
 | `@focuson/focuson` | 1.44.3 |
 | `@focuson/lens` | 1.44.3 |
@@ -1718,6 +1725,7 @@
 | `font-list` | 2.1.0 |
 | `font-logos` | 1.4.0 |
 | `font-mfizz` | 2.4.1 |
+| `font-picker-react` | 3.5.2 |
 | `font-snapper` | 1.2.0 |
 | `font-tracer` | 3.7.1 |
 | `fontace` | 0.4.1 |
@@ -2477,6 +2485,7 @@
 | `@frosted-ui/colors` | 0.0.1-canary.164 |
 | `@froxz/vite-plugin-s3` | 2.1.4 |
 | `frr-web` | 4.3.6 |
+| `@frsource/autoresize-textarea` | 2.0.243 |
 | `@frsource/base64` | latest |
 | `@frsource/cypress-plugin-visual-regression-diff` | latest |
 | `@frxjs/ngx-timeline` | 22.0.1 |
@@ -2577,6 +2586,7 @@
 | `ftp-deploy` | 2.4.7 |
 | `ftp-response-parser` | latest |
 | `ftp-srv` | 4.6.3 |
+| `ftp-ts` | 1.1.0 |
 | `fu` | 0.1.0 |
 | `@fudge-ai/nextjs` | 0.13.1270 |
 | `fuel-auth` | 3.3.0 |

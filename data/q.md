@@ -1,4 +1,4 @@
-# 字母 Q 开头的兼容包（257 个）
+# 字母 Q 开头的兼容包（259 个）
 
 > [← 返回首页](../README.md)
 
@@ -82,6 +82,7 @@
 | `qrcodejs2` | latest |
 | `qrcodejs2-fix` | 0.0.1 |
 | `qrcodejs2-fixes` | 0.0.2 |
+| `qrjs` | 0.2.0 |
 | `@qrvey/event-broker` | 1.1.6-1517 |
 | `@qrvey/fetch` | 1.2.4-782 |
 | `qs` | latest |
@@ -235,6 +236,7 @@
 | `qunit-assertions-extra` | 1.0.3 |
 | `qunit-dom` | 3.6.0 |
 | `qunit-extras` | 3.0.0 |
+| `qunit-notifications` | 1.0.0 |
 | `qunit-reporter-junit` | 1.1.1 |
 | `qunit-sinon-assertions` | 1.0.0 |
 | `qunit-tap` | 1.5.1 |

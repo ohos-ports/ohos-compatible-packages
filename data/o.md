@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（1746 个）
+# 字母 O 开头的兼容包（1768 个）
 
 > [← 返回首页](../README.md)
 
@@ -269,6 +269,7 @@
 | `oci-blockchain` | 2.145.0 |
 | `oci-budget` | 2.144.0 |
 | `oci-capacitymanagement` | 2.144.0 |
+| `oci-certificates` | 2.148.0 |
 | `oci-certificatesmanagement` | 2.144.0 |
 | `oci-cims` | 2.144.0 |
 | `oci-cloudbridge` | 2.144.0 |
@@ -277,6 +278,7 @@
 | `oci-clusterplacementgroups` | 2.144.0 |
 | `oci-common` | latest |
 | `oci-computecloudatcustomer` | 2.143.0 |
+| `oci-computeinstanceagent` | 2.148.0 |
 | `oci-containerengine` | 2.143.0 |
 | `oci-containerinstances` | 2.144.0 |
 | `oci-core` | 2.137.0 |
@@ -291,6 +293,7 @@
 | `oci-datalabelingservice` | 2.143.0 |
 | `oci-datalabelingservicedataplane` | 2.144.0 |
 | `oci-datasafe` | 2.143.0 |
+| `oci-datascience` | 2.148.0 |
 | `oci-dblm` | 2.147.0 |
 | `oci-dbmulticloud` | 2.149.0 |
 | `oci-delegateaccesscontrol` | 2.148.0 |
@@ -346,21 +349,25 @@
 | `oci-modeldeployment` | 2.148.0 |
 | `oci-monitoring` | 2.144.0 |
 | `oci-multicloud` | 2.148.0 |
+| `oci-mysql` | 2.148.0 |
 | `oci-networkfirewall` | 2.143.0 |
 | `oci-networkloadbalancer` | 2.143.0 |
 | `oci-nosql` | 2.144.0 |
 | `oci-objectstorage` | latest |
 | `oci-oce` | 2.144.0 |
 | `oci-ocicontrolcenter` | 2.145.0 |
+| `oci-ocvp` | 2.148.0 |
 | `oci-oda` | 2.143.0 |
 | `oci-onesubscription` | 2.144.0 |
 | `oci-ons` | 2.144.0 |
 | `oci-opa` | 2.144.0 |
 | `oci-opensearch` | 2.144.0 |
 | `oci-operatoraccesscontrol` | 2.144.0 |
+| `oci-opsi` | 2.148.0 |
 | `oci-optimizer` | 2.144.0 |
 | `oci-osmanagement` | 2.115.0 |
 | `oci-osmanagementhub` | 2.144.0 |
+| `oci-ospgateway` | 2.148.0 |
 | `oci-osubbillingschedule` | 2.143.0 |
 | `oci-osuborganizationsubscription` | 2.143.0 |
 | `oci-osubsubscription` | 2.144.0 |
@@ -385,6 +392,7 @@
 | `oci-tenantmanagercontrolplane` | 2.144.0 |
 | `oci-threatintelligence` | 2.144.0 |
 | `oci-usage` | 2.145.0 |
+| `oci-usageapi` | 2.148.0 |
 | `oci-vault` | 2.143.0 |
 | `oci-vbsinst` | 2.144.0 |
 | `oci-visualbuilder` | 2.145.0 |
@@ -660,6 +668,7 @@
 | `on-net-listen` | 1.1.2 |
 | `on-one` | 1.1.4 |
 | `on-stream-close` | 1.0.0 |
+| `onborda` | 1.2.5 |
 | `once` | latest |
 | `@oncehub/markdown-safe` | 1.0.0 |
 | `@oncehub/relative-luminance` | 2.1.6 |
@@ -794,6 +803,7 @@
 | `open-swagger-ui` | 1.3.0 |
 | `@open-truss/open-truss` | 1.0.1 |
 | `@open-turo/eslint-config-react` | 26.0.4 |
+| `@open-turo/semantic-release-config` | 10.1.8 |
 | `@open-wa/wa-decrypt` | 4.4.0 |
 | `@open-wc/building-rollup` | 3.0.2 |
 | `@open-wc/building-utils` | 3.0.1 |
@@ -1013,7 +1023,9 @@
 | `@openmeteo/sdk` | 1.28.0 |
 | `@openmeter/sdk` | 1.0.0-beta.233 |
 | `openmoji` | 17.0.0 |
+| `@openmrs/esm-active-visits-app` | 12.1.1 |
 | `@openmrs/esm-api` | 11.0.0 |
+| `@openmrs/esm-appointments-app` | 12.1.1 |
 | `@openmrs/esm-breadcrumbs` | 5.3.2 |
 | `@openmrs/esm-config` | 11.0.0 |
 | `@openmrs/esm-context` | 11.0.0 |
@@ -1027,6 +1039,7 @@
 | `@openmrs/esm-form-entry-app` | 12.3.4 |
 | `@openmrs/esm-framework` | 11.0.0 |
 | `@openmrs/esm-generic-patient-widgets-app` | 13.0.1 |
+| `@openmrs/esm-globals` | 11.0.0 |
 | `@openmrs/esm-help-menu-app` | 11.0.0 |
 | `@openmrs/esm-login-app` | 11.0.0 |
 | `@openmrs/esm-navigation` | 11.0.0 |
@@ -1041,6 +1054,7 @@
 | `@openmrs/esm-patient-conditions-app` | 12.3.4 |
 | `@openmrs/esm-patient-flags-app` | 13.0.1 |
 | `@openmrs/esm-patient-immunizations-app` | 12.3.4 |
+| `@openmrs/esm-patient-labs-app` | 8.2.0 |
 | `@openmrs/esm-patient-list-app` | 5.1.0 |
 | `@openmrs/esm-patient-list-management-app` | 12.1.1 |
 | `@openmrs/esm-patient-lists-app` | 13.0.1 |
@@ -1050,6 +1064,7 @@
 | `@openmrs/esm-patient-registration-app` | 12.1.1 |
 | `@openmrs/esm-patient-search-app` | 12.0.0 |
 | `@openmrs/esm-patient-test-results-app` | 5.0.0 |
+| `@openmrs/esm-react-utils` | 11.0.0 |
 | `@openmrs/esm-routes` | 11.0.0 |
 | `@openmrs/esm-service-queues-app` | 12.1.1 |
 | `@openmrs/esm-state` | 11.0.0 |
@@ -1058,6 +1073,8 @@
 | `@openmrs/esm-utils` | 11.0.0 |
 | `@openmrs/esm-ward-app` | 12.1.1 |
 | `@openobserve/browser-core` | 0.4.3 |
+| `@openobserve/browser-logs` | 0.4.3 |
+| `@openobserve/browser-rum` | 0.4.3 |
 | `@openobserve/browser-rum-core` | 0.4.3 |
 | `@openobserve/node-sql-parser` | 0.1.5 |
 | `@openpanel/sdk` | 1.3.1 |
@@ -1078,6 +1095,7 @@
 | `@opensdks/fetch-links` | 0.0.22 |
 | `@opensdks/runtime` | 0.0.22 |
 | `opensea-js` | 8.1.1 |
+| `@opensea/embedded-wallet-sdk` | 1.2.266 |
 | `@opensea/seaport-js` | 4.1.4 |
 | `@opensea/vessel` | 1.2.266 |
 | `@opensea/wallet` | 1.2.260 |
@@ -1101,6 +1119,7 @@
 | `@opensumi/ide-connection` | 3.9.0 |
 | `@opensumi/ide-core-common` | 3.9.0 |
 | `@opensumi/ide-decoration` | 3.9.0 |
+| `@opensumi/ide-electron-basic` | 3.9.0 |
 | `@opensumi/ide-extension-storage` | 3.9.0 |
 | `@opensumi/ide-file-scheme` | 3.9.0 |
 | `@opensumi/ide-file-tree-next` | 3.9.0 |
@@ -1123,6 +1142,7 @@
 | `@opensumi/sumi` | 3.9.0 |
 | `opentap-restapi-clients` | 2.10.4 |
 | `@opentdf/sdk` | 0.23.0 |
+| `opentelemetry` | 0.1.0 |
 | `opentelemetry-esbuild-plugin-node` | 4.5.0 |
 | `opentelemetry-instrumentation-aws-sdk` | 0.26.0 |
 | `opentelemetry-instrumentation-elasticsearch` | latest |
@@ -1678,8 +1698,10 @@
 | `over` | latest |
 | `overlap` | 2.2.11 |
 | `overlap-area` | 1.1.0 |
+| `overlapping-marker-spiderfier` | 1.1.4 |
 | `overlay-kit` | 1.9.0 |
 | `overlayscrollbars` | 2.16.0 |
+| `overlayscrollbars-ngx` | 0.5.2 |
 | `overlayscrollbars-react` | 0.5.6 |
 | `overlayscrollbars-vue` | 0.5.10 |
 | `overload-protection` | 1.2.3 |

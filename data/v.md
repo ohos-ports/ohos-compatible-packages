@@ -1,4 +1,4 @@
-# 字母 V 开头的兼容包（2365 个）
+# 字母 V 开头的兼容包（2384 个）
 
 > [← 返回首页](../README.md)
 
@@ -32,6 +32,7 @@
 | `v-pool` | 1.1.4 |
 | `v-protocol` | 1.1.1 |
 | `v-runtime-template` | 1.10.1 |
+| `v-select2-component` | 0.4.7 |
 | `v-tables-3` | 0.4.7 |
 | `v-viewer` | latest |
 | `v-viewer-vue3` | 1.0.0 |
@@ -84,6 +85,7 @@
 | `@vaadin/hilla-generator-plugin-subtypes` | 25.3.4 |
 | `@vaadin/hilla-generator-plugin-transfertypes` | 25.3.7 |
 | `@vaadin/hilla-generator-utils` | 25.3.4 |
+| `@vaadin/hilla-lit-form` | 24.7.21 |
 | `@vaadin/hilla-react-auth` | 24.7.18 |
 | `@vaadin/hilla-react-crud` | 24.9.28 |
 | `@vaadin/hilla-react-form` | 25.2.13 |
@@ -121,6 +123,7 @@
 | `@vaadin/vaadin-avatar` | 23.6.7 |
 | `@vaadin/vaadin-button` | 23.6.5 |
 | `@vaadin/vaadin-combo-box` | 23.6.4 |
+| `@vaadin/vaadin-confirm-dialog` | 23.6.8 |
 | `@vaadin/vaadin-control-state-mixin` | 21.0.5 |
 | `@vaadin/vaadin-core-shrinkwrap` | 22.0.6 |
 | `@vaadin/vaadin-crud` | 23.6.8 |
@@ -408,6 +411,7 @@
 | `@veltdev/types` | 6.0.34 |
 | `@vencord/discord-types` | 1.0.2 |
 | `@vencord/types` | 1.15.15 |
+| `@vendasta/core` | 55.0.3 |
 | `@vendease/common` | 1.0.372 |
 | `@vendia/serverless-express` | latest |
 | `vendor-copy` | 3.0.1 |
@@ -418,6 +422,7 @@
 | `@vendure/cli` | 3.8.2 |
 | `@vendure/common` | 3.7.3 |
 | `@vendure/core` | 3.7.3 |
+| `@vendure/email-plugin` | 3.8.2 |
 | `@vendure/harden-plugin` | 3.8.3 |
 | `@vendure/job-queue-plugin` | 3.8.2 |
 | `@vendure/ngx-translate-extract` | latest |
@@ -722,9 +727,11 @@
 | `@villedemontreal/auth-oidc` | 1.1.6 |
 | `villus` | 3.5.2 |
 | `vim-os-js-browser` | 2.0.20 |
+| `@vime/core` | 5.4.2 |
 | `@vimeo/player` | 2.30.4 |
 | `vin-generator` | 1.0.1 |
 | `vin-validator` | 1.0.0 |
+| `@vincjo/datatables` | 2.8.1 |
 | `vindi-ds-components` | 3.15.3 |
 | `vindi-ds-icons` | 1.2.12 |
 | `vindi-ds-tokens` | 1.1.2 |
@@ -798,6 +805,7 @@
 | `@visactor/vrender-core` | 1.1.5 |
 | `@visactor/vrender-kits` | 1.1.12 |
 | `@visactor/vscale` | 1.0.27 / 1.0.28 |
+| `@visactor/vtable` | 1.26.9 |
 | `@visactor/vutils` | 1.0.23 |
 | `@visactor/vutils-extension` | 2.2.0 |
 | `vise` | 3.0.2 |
@@ -806,6 +814,7 @@
 | `visibilityjs` | 2.0.2 |
 | `vision` | 5.4.4 |
 | `visit-values` | 2.0.0 |
+| `visjs-network` | 4.24.11 |
 | `@vismaux/vud` | 1.8.4 |
 | `@vismaux/vud-icons` | 1.8.4 |
 | `visual-dom-diff` | 0.7.3 |
@@ -1259,6 +1268,7 @@
 | `@volo/abp.aspnetcore.mvc.ui.theme.commercial` | 10.7.0 |
 | `@volo/abp.aspnetcore.mvc.ui.theme.leptonx` | 5.7.0 |
 | `@volo/abp.commercial.ng.ui` | 10.7.1 |
+| `@volo/abp.ng.account` | 11.0.1 |
 | `@volo/abp.ng.account.core` | 11.0.0 |
 | `@volo/abp.ng.audit-logging` | 11.0.0 |
 | `@volo/abp.ng.file-management` | 11.0.1 |
@@ -1511,6 +1521,7 @@
 | `vue-carousel-3d` | 2.1.1 |
 | `vue-cashfree-sdk` | 3.0.0-beta-patch-2 |
 | `vue-chart-3` | latest |
+| `vue-chartist` | 3.0.0 |
 | `vue-chartjs` | 5.3.4 |
 | `vue-chartkick` | 1.1.0 |
 | `vue-chat-scroll` | 1.4.0 |
@@ -1574,6 +1585,7 @@
 | `vue-ctk-date-time-picker` | 2.6.1 |
 | `vue-currency-filter` | 5.2.0 |
 | `vue-currency-input` | 3.2.2 |
+| `vue-currency-symbol` | 1.0.2 |
 | `vue-custom-element` | 3.3.0 |
 | `vue-custom-scrollbar` | 2.0.2 |
 | `vue-date-fns` | 2.0.2 |
@@ -1638,6 +1650,7 @@
 | `vue-eslint-parser-template-tokenizer-pug` | 1.0.0 |
 | `vue-events` | 3.1.0 |
 | `vue-excel-xlsx` | 1.2.2 |
+| `vue-extend-layout` | 2.0.6 |
 | `vue-facing-decorator` | latest |
 | `vue-feather` | 2.0.0 |
 | `vue-feather-icons` | 5.1.0 |
@@ -1744,6 +1757,7 @@
 | `vue-konva` | latest |
 | `vue-lazy-hydration` | 2.0.0-beta.4 |
 | `vue-lazyload` | 3.0.0 |
+| `vue-leaflet-markercluster` | 0.6.1 |
 | `@vue-leaflet/vue-leaflet` | latest |
 | `vue-letter` | 0.2.2 |
 | `vue-linkify` | 1.0.1 |
@@ -1819,6 +1833,8 @@
 | `vue-number-animation` | 2.0.2 |
 | `vue-numeric` | 2.5.1 |
 | `vue-observe-visibility` | latest |
+| `@vue-office/docx` | 1.6.3 |
+| `@vue-office/excel` | 1.7.14 |
 | `vue-on-click-outside` | 1.0.3 |
 | `vue-organization-chart` | 1.1.6 |
 | `vue-outside-events` | 1.1.3 |
@@ -1953,6 +1969,7 @@
 | `vue-template-compiler` | latest |
 | `vue-template-es2015-compiler` | 1.9.1 |
 | `vue-template-loader` | 1.1.0 |
+| `vue-template-validator` | 1.1.5 |
 | `vue-test-utils` | 1.0.0-beta.11 |
 | `vue-text-highlight` | 2.0.10 |
 | `vue-text-mask` | 6.1.2 |
@@ -2146,10 +2163,12 @@
 | `vue3-pdf-app` | 1.0.3 |
 | `vue3-perfect-scrollbar` | 2.0.0 |
 | `vue3-popper` | latest |
+| `vue3-print-nb` | 0.1.4 |
 | `vue3-quill` | 0.3.1 |
 | `vue3-radial-progress` | 1.1.1 |
 | `vue3-recaptcha-v2` | 2.1.0 |
 | `vue3-recaptcha2` | 1.8.0 |
+| `vue3-resize` | 0.2.0 |
 | `vue3-runtime-template` | 1.0.2 |
 | `vue3-seamless-scroll` | 3.0.2 |
 | `vue3-select-component` | 1.0.1 |
