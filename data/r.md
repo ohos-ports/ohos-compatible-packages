@@ -1,4 +1,4 @@
-# 字母 R 开头的兼容包（6171 个）
+# 字母 R 开头的兼容包（6131 个）
 
 > [← 返回首页](../README.md)
 
@@ -137,10 +137,8 @@
 | `raf-throttle` | 2.0.6 |
 | `rafl` | latest |
 | `rafor` | 1.0.2 |
-| `rafu` | 1.2.0 |
 | `rafz` | latest |
 | `rage-edit` | 1.2.0 |
-| `rai` | 0.1.12 |
 | `@raiadrogasil/pulso-design-tokens` | 2.0.0 |
 | `@raiadrogasil/pulso-tokens` | 2.10.1 |
 | `railroad-diagrams` | latest |
@@ -295,7 +293,6 @@
 | `@rauschma/env-var` | 1.0.1 |
 | `raven` | 2.6.4 |
 | `raven-for-redux` | 1.4.0 |
-| `raven-js` | 3.27.2 |
 | `raviger` | 5.3.0 |
 | `raw-body` | latest |
 | `raw-guid-converter` | 1.0.204 |
@@ -1803,7 +1800,6 @@
 | `react-native-collapsible` | 1.6.2 |
 | `react-native-color-matrix-image-filters` | 8.0.2 |
 | `react-native-communications` | 2.2.1 |
-| `@react-native-community/async-storage` | 1.12.1 |
 | `@react-native-community/blur` | 4.4.1 |
 | `@react-native-community/bob` | 0.17.1 |
 | `@react-native-community/cameraroll` | latest |
@@ -1884,7 +1880,6 @@
 | `react-native-exception-handler` | latest |
 | `react-native-extended-stylesheet` | 0.12.0 |
 | `react-native-external-keyboard` | 2.0.0 |
-| `react-native-fade-in-image` | 1.6.1 |
 | `react-native-fast-image` | 8.6.3 |
 | `react-native-fast-shadow` | 0.1.1 |
 | `react-native-fast-shimmer` | 1.3.5 |
@@ -1906,7 +1901,6 @@
 | `react-native-game-engine` | 1.2.0 |
 | `react-native-games` | 1.18.0 |
 | `react-native-geocoding` | 0.5.0 |
-| `react-native-geolocation-service` | 5.3.1 |
 | `react-native-get-item-layout-section-list` | 0.1.1 |
 | `react-native-get-location` | 6.0.1 |
 | `react-native-gifted-chat` | 3.4.0 |
@@ -1932,7 +1926,6 @@
 | `react-native-international-phone-number` | 0.12.3 |
 | `react-native-intersection-observer` | 0.3.1 |
 | `react-native-intlayer` | 9.7.0 |
-| `react-native-iphone-x-helper` | 1.3.1 |
 | `react-native-is-edge-to-edge` | latest |
 | `react-native-json-tree` | 1.5.0 |
 | `react-native-keep-awake` | latest |
@@ -1950,7 +1943,6 @@
 | `react-native-listener` | 1.1.0 |
 | `react-native-loading-dots` | 1.4.1 |
 | `react-native-loading-spinner-overlay` | 3.0.1 |
-| `react-native-localization` | 2.3.2 |
 | `react-native-localization-settings` | 1.2.0 |
 | `react-native-localize` | latest |
 | `react-native-log-ios` | 1.5.0 |
@@ -1967,13 +1959,11 @@
 | `react-native-masked-text` | 1.13.0 |
 | `@react-native-masked-view/masked-view` | 0.3.2 |
 | `react-native-material-design-styles` | 0.2.7 |
-| `react-native-material-ripple` | 0.9.1 |
 | `@react-native-material/core` | 1.3.7 |
 | `react-native-md5` | 1.0.0 |
 | `react-native-media-console` | 2.2.4 |
 | `react-native-media-query` | 2.0.1 |
 | `react-native-mime-types` | latest |
-| `react-native-mmkv` | 4.3.2 |
 | `react-native-mock` | 0.3.1 |
 | `react-native-mock-render` | 0.1.9 |
 | `react-native-modal` | 13.0.2 |
@@ -2034,7 +2024,6 @@
 | `react-native-radial-gradient` | 1.2.1 |
 | `react-native-radio-buttons-group` | 3.1.0 |
 | `react-native-rate` | latest |
-| `react-native-ratings` | 8.1.0 |
 | `react-native-react-query-devtools` | 1.5.1 |
 | `react-native-reanimated-dnd` | latest |
 | `react-native-reanimated-skeleton` | 1.6.0 |
@@ -2052,7 +2041,6 @@
 | `@react-native-reusables/cli` | 0.7.1 |
 | `react-native-root-toast` | latest |
 | `react-native-safari-view` | 2.1.0 |
-| `react-native-safe-area-view` | 1.1.1 |
 | `react-native-safe-module` | 1.2.0 |
 | `react-native-safe-modules` | latest |
 | `react-native-sass-transformer` | 3.0.0 |
@@ -2060,16 +2048,13 @@
 | `react-native-schemes-manager` | 2.0.0 |
 | `react-native-screenguard` | 2.0.2 |
 | `react-native-scroll-into-view` | 2.0.2 |
-| `react-native-scrollable-mixin` | 1.0.1 |
 | `react-native-section-alphabet-list` | 3.0.0 |
 | `react-native-section-list-get-item-layout` | 2.2.3 |
 | `react-native-sectioned-multi-select` | 0.10.0 |
 | `react-native-select-contact` | 1.6.3 |
 | `react-native-send-intent` | 1.3.0 |
 | `@react-native-seoul/masonry-list` | 1.4.2 |
-| `react-native-sha256` | 1.4.10 |
 | `react-native-shadow-2` | latest |
-| `react-native-shake` | 6.9.5 |
 | `react-native-shared-element` | 0.8.9 |
 | `react-native-shimmer` | 0.6.0 |
 | `react-native-shimmer-placeholder` | latest |
@@ -2089,7 +2074,6 @@
 | `react-native-startup-time` | latest |
 | `react-native-status-bar-height` | latest |
 | `react-native-step-indicator` | 1.0.3 |
-| `react-native-storage` | 1.0.1 |
 | `react-native-store-version` | 1.4.1 |
 | `react-native-storybook-loader` | latest |
 | `react-native-super-grid` | 6.0.2 |
@@ -2152,7 +2136,6 @@
 | `react-native-volume-manager` | 2.0.8 |
 | `react-native-wagmi-charts` | 2.10.0 |
 | `react-native-web` | 0.21.2 |
-| `react-native-web-hooks` | 3.0.2 |
 | `react-native-web-image-loader` | 0.1.1 |
 | `react-native-web-internals` | 1.112.1 |
 | `react-native-web-linear-gradient` | latest |
@@ -2291,7 +2274,6 @@
 | `react-paystack` | 6.0.0 |
 | `react-pdf` | 10.4.1 |
 | `react-pdf-charts` | 1.0.2 |
-| `react-pdf-highlighter` | 7.0.0 |
 | `react-pdf-html` | 2.1.5 |
 | `react-pdf-js` | 5.1.0 |
 | `react-pdf-tailwind` | 3.0.0 |
@@ -2338,7 +2320,6 @@
 | `react-phone-hooks` | 0.1.22 |
 | `react-phone-input-2` | latest |
 | `react-phone-input-material-ui` | 3.0.0 |
-| `react-phone-number-input` | 3.4.18 |
 | `react-photo-album` | latest |
 | `react-photo-gallery` | 8.0.0 |
 | `react-photo-view` | latest |
@@ -2726,7 +2707,6 @@
 | `@react-spectrum/statuslight` | 3.6.1 |
 | `@react-spectrum/switch` | 3.7.1 |
 | `@react-spectrum/table` | 3.18.1 |
-| `@react-spectrum/tabs` | 3.9.1 |
 | `@react-spectrum/tag` | 3.4.1 |
 | `@react-spectrum/text` | latest |
 | `@react-spectrum/textfield` | latest |
@@ -3200,7 +3180,6 @@
 | `react-zoom-pan-pinch` | 4.0.3 |
 | `react-zorm` | 0.9.0 |
 | `react-zxing` | 3.0.0 |
-| `react18-input-otp` | 1.1.4 |
 | `react18-json-view` | 0.2.10 |
 | `react18-loaders` | 1.1.12 |
 | `react18-themes` | 3.2.0 |
@@ -3485,7 +3464,6 @@
 | `@redhat-cloud-services/frontend-components-config-utilities` | 4.12.1 |
 | `@redhat-cloud-services/frontend-components-notifications` | 6.11.2 |
 | `@redhat-cloud-services/frontend-components-utilities` | 7.5.1 |
-| `@redhat-cloud-services/javascript-clients-shared` | 2.0.12 |
 | `@redhat-cloud-services/rbac-client` | 9.0.7 |
 | `@redhat-cloud-services/tsc-transform-imports` | 1.3.13 |
 | `@redhat-cloud-services/types` | 3.7.1 |
@@ -3740,7 +3718,6 @@
 | `redux-sentry-middleware` | 0.2.2 |
 | `redux-socket.io` | 1.4.0 |
 | `redux-starter-kit` | 2.0.0 |
-| `redux-state-sync` | 3.1.4 |
 | `redux-storage` | 4.1.2 |
 | `redux-storage-decorator-filter` | 1.1.8 |
 | `redux-storage-engine-localstorage` | 1.1.4 |
@@ -3872,7 +3849,6 @@
 | `refuel-sdk` | 0.25.0 |
 | `refun` | 3.1.0 |
 | `refx` | 3.1.1 |
-| `reg-cli` | 0.18.16 |
 | `reg-gh-app-interface` | latest |
 | `reg-keygen-git-hash-plugin` | 0.14.5 |
 | `reg-notify-github-plugin` | latest |
@@ -3911,7 +3887,6 @@
 | `regex-utilities` | latest |
 | `regexgen` | 1.3.0 |
 | `regexify-string` | 1.0.19 |
-| `regexp` | 1.0.0 |
 | `regexp-ast-analysis` | latest |
 | `regexp-cjk` | 4.0.0 |
 | `regexp-clone` | latest |
@@ -4093,7 +4068,6 @@
 | `@relmify/jest-fp-ts` | 2.1.1 |
 | `@relmify/jest-serializer-strip-ansi` | latest |
 | `reload` | 3.4.3 |
-| `@reltio/mdm-module` | 1.4.2126 |
 | `@reltio/mdm-sdk` | 1.4.2081 |
 | `@reltio/react-lib` | 1.4.1589 |
 | `@reltio/relations-table` | 1.4.1673 |
@@ -4302,7 +4276,6 @@
 | `remark-typescript-code-import` | 1.0.1 |
 | `remark-typography` | 0.8.10 |
 | `remark-unlink` | 5.0.0 |
-| `remark-unlink-protocols` | 1.0.0 |
 | `remark-unwrap-images` | latest |
 | `remark-usage` | 11.0.1 |
 | `remark-validate-links` | 13.1.0 |
@@ -4460,7 +4433,6 @@
 | `remix-themes` | 2.0.4 |
 | `remix-toast` | 4.0.0 |
 | `remix-typedjson` | latest |
-| `remix-utils` | 10.0.0 |
 | `remix-validated-form` | 5.1.7 |
 | `@remix-validated-form/with-zod` | 2.0.7 |
 | `remixicon` | 4.9.1 |
@@ -4646,7 +4618,6 @@
 | `replace-url-values` | 1.0.0 |
 | `replaceall` | latest |
 | `replacestream` | 4.0.3 |
-| `replay` | 2.4.0 |
 | `@replayio/jest` | 0.3.14 |
 | `@replayio/sourcemap-upload` | latest |
 | `replicache` | 15.3.0 |
@@ -5052,7 +5023,6 @@
 | `@revolist/revogrid-column-numeral` | 2.0.12 |
 | `@revolugo/booking-api-client` | 7.19.0 |
 | `@revolugo/cancellation-policies` | 5.5.5 |
-| `@revolugo/common` | 7.13.2 |
 | `@revolugo/elements-vue3` | 7.16.0 |
 | `@revolugo/invoicing` | 5.24.3 |
 | `@revolut/checkout` | 1.1.25 |
@@ -5890,7 +5860,6 @@
 | `rsc-env` | 0.0.2 |
 | `rsc-html-stream` | 0.0.7 |
 | `rsdi` | 3.4.0 |
-| `@rsdoctor/cli` | 1.6.0 |
 | `@rsdoctor/client` | 1.6.1 |
 | `@rsdoctor/graph` | 1.6.1 |
 | `@rsdoctor/mcp-server` | 0.1.5 |
@@ -5924,16 +5893,12 @@
 | `rspress-plugin-font-open-sans` | 1.0.4 |
 | `rspress-plugin-mermaid` | 2.0.0 |
 | `@rspress/plugin-algolia` | 2.0.23 |
-| `@rspress/plugin-auto-nav-sidebar` | 1.47.1 |
 | `@rspress/plugin-client-redirects` | 2.1.3 |
-| `@rspress/plugin-container-syntax` | 1.47.1 |
 | `@rspress/plugin-last-updated` | 1.47.1 |
 | `@rspress/plugin-llms` | 2.0.23 |
 | `@rspress/plugin-medium-zoom` | 1.47.1 |
 | `@rspress/plugin-rss` | 2.1.0 |
 | `@rspress/plugin-sitemap` | 2.0.23 |
-| `@rspress/runtime` | 1.47.1 |
-| `@rspress/shared` | 2.0.18 |
 | `@rspress/theme-default` | 1.47.1 |
 | `@rsql/ast` | 1.6.0 |
 | `@rsql/builder` | 1.6.0 |
@@ -6051,7 +6016,6 @@
 | `rush-sort-package-json` | 0.1.1 |
 | `rush-upgrade-self-plugin` | latest |
 | `rusha` | latest |
-| `@rushstack/credential-cache` | 0.2.26-beta.0 |
 | `@rushstack/debug-certificate-manager` | latest |
 | `@rushstack/eslint-bulk` | 0.5.32 |
 | `@rushstack/eslint-config` | latest |
@@ -6104,14 +6068,10 @@
 | `rut-helpers` | 0.1.1 |
 | `rut.js` | 2.1.0 |
 | `@rutter/rutter-link` | 1.2.8 |
-| `@ruvector/attention` | 2.2.2 |
 | `@ruvector/core` | 0.1.32 |
-| `@ruvector/gnn` | 0.1.25 |
-| `@ruvector/ruvllm` | 2.6.2 |
 | `@ruvector/rvf` | 0.3.4 |
 | `@ruvector/rvf-solver` | 0.1.8 |
 | `@ruvector/rvf-wasm` | 0.1.9 |
-| `@ruvector/tiny-dancer` | 0.1.22 |
 | `@rvagg/ripemd160` | 2.2.4 |
 | `@rvf/core` | 8.1.2 |
 | `@rvf/react` | 8.1.4 |

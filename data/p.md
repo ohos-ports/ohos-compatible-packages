@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（4741 个）
+# 字母 P 开头的兼容包（4724 个）
 
 > [← 返回首页](../README.md)
 
@@ -99,7 +99,6 @@
 | `package-lock-only` | 0.0.4 |
 | `package-lock.json` | 1.0.0 |
 | `package-manager-detector` | latest |
-| `package-manager-manager` | 0.2.0 |
 | `package-name-conflict` | 1.0.3 |
 | `package-name-regex` | 5.0.0 |
 | `package-options` | 0.2.0 |
@@ -120,7 +119,6 @@
 | `pacote` | 22.0.0 |
 | `@pact-foundation/absolute-version` | 0.0.4 |
 | `@pactflow/pact-msw-adapter` | latest |
-| `@pactsafe/pactsafe-react-sdk` | 2.15.0 |
 | `pactum` | 3.9.1 |
 | `pactum-matchers` | 1.2.0 |
 | `pad` | 3.3.0 |
@@ -242,7 +240,6 @@
 | `paperjs-offset` | 2.2.2 |
 | `@paperless/core` | 3.33.1 |
 | `@papersites/sdk` | 0.1.211 |
-| `@paperxyz/embedded-wallet-service-sdk` | 1.2.5 |
 | `@paperxyz/sdk-common-utilities` | 0.1.1 |
 | `papi` | 1.1.2 |
 | `papr` | 17.1.1 |
@@ -415,7 +412,6 @@
 | `parse-curl` | 0.2.6 |
 | `parse-dashboard` | 9.2.0 |
 | `parse-data-uri` | 0.2.0 |
-| `parse-database-url` | 0.3.0 |
 | `parse-decimal-number` | latest |
 | `parse-diff` | 0.12.0 |
 | `parse-dms` | 0.0.5 |
@@ -1322,7 +1318,6 @@
 | `@phun-ky/typeof` | 3.0.6 |
 | `@phygrid/thermal-printer` | 4.4.26 |
 | `@phygrid/thermal-printer-react` | 4.4.26 |
-| `phylo` | 1.0.0-rc.4 |
 | `physical-cpu-count` | latest |
 | `piall` | 0.2.1 |
 | `piano-analytics-js` | 6.18.0 |
@@ -1356,7 +1351,6 @@
 | `@picovoice/web-utils` | 1.4.8 |
 | `picture-tuber` | 2.0.0 |
 | `picturefill` | latest |
-| `pid-from-port` | 1.1.3 |
 | `pidof` | latest |
 | `pidtree` | latest |
 | `@pie-element/categorize` | 14.0.6 |
@@ -1668,7 +1662,6 @@
 | `pkce-challenge` | latest |
 | `pkcs7` | 1.0.4 |
 | `pkcs7-padding` | 0.1.1 |
-| `pkg` | 5.8.1 |
 | `pkg-add-deps` | 0.1.0 |
 | `pkg-conf` | latest |
 | `pkg-config` | latest |
@@ -1863,7 +1856,6 @@
 | `playwright-qase-reporter` | 2.5.7 |
 | `playwright-slack-report` | 1.1.112 |
 | `playwright-teamcity-reporter` | latest |
-| `playwright-test` | 14.1.15 |
 | `playwright-test-coverage` | latest |
 | `playwright-testmo-reporter` | 1.19.2 |
 | `playwright-testrail-reporter` | 1.3.3 |
@@ -1976,7 +1968,6 @@
 | `pnglib` | latest |
 | `pngparse` | 2.0.1 |
 | `@pnotify/core` | 5.2.0 |
-| `@pnotify/mobile` | 5.2.0 |
 | `pnp-webpack-plugin` | latest |
 | `@pnp/cli-microsoft365` | 11.11.0 |
 | `@pnp/core` | 4.22.0 |
@@ -2409,7 +2400,6 @@
 | `@polymer/iron-image` | 3.0.2 |
 | `@polymer/iron-input` | 3.0.1 |
 | `@polymer/iron-list` | 3.1.0 |
-| `@polymer/iron-location` | 3.0.2 |
 | `@polymer/iron-menu-behavior` | 3.0.2 |
 | `@polymer/iron-meta` | 3.0.1 |
 | `@polymer/iron-overlay-behavior` | 3.0.3 |
@@ -2641,7 +2631,6 @@
 | `postcss-easy-import` | 4.0.0 |
 | `postcss-easy-z` | 0.1.1 |
 | `postcss-editor-styles` | 0.5.0 |
-| `postcss-editor-styles-wrapper` | 1.0.1 |
 | `postcss-em-media-query` | 4.1.1 |
 | `postcss-email-important` | 1.0.0 |
 | `postcss-env-function` | latest |
@@ -3476,7 +3465,6 @@
 | `prisma-yml` | latest |
 | `prisma-zod-generator` | 2.1.4 |
 | `@prisma/accelerate-contract` | 6.19.3 |
-| `@prisma/adapter-better-sqlite3` | 7.10.0 |
 | `@prisma/adapter-d1` | 7.8.0 |
 | `@prisma/adapter-mariadb` | 7.8.0 |
 | `@prisma/adapter-mssql` | 7.8.0 |
@@ -3627,14 +3615,12 @@
 | `@process-engine/process_engine_contracts` | 47.1.0 |
 | `@process-engine/process_engine_runtime` | 9.7.0 |
 | `process-es6` | 0.11.6 |
-| `process-fast` | 1.0.0 |
 | `process-files` | 1.0.0 |
 | `process-nextick-args` | latest |
 | `process-on-spawn` | latest |
 | `process-promises` | 1.0.0 |
 | `process-relative-require` | 1.0.0 |
 | `process-streams` | 1.0.3 |
-| `process-top` | 1.8.0 |
 | `process-tree` | 1.0.3 |
 | `process-utils` | 4.0.0 |
 | `process-warning` | latest |
@@ -4053,7 +4039,6 @@
 | `prosemirror-collab` | latest |
 | `prosemirror-commands` | latest |
 | `prosemirror-dev-toolkit` | 1.1.8 |
-| `prosemirror-docx` | 0.6.1 |
 | `prosemirror-drop-indicator` | 0.1.4 |
 | `prosemirror-dropcursor` | latest |
 | `prosemirror-example-setup` | latest |
@@ -4254,7 +4239,6 @@
 | `publish-browser-extension` | 5.1.0 |
 | `publish-if-not-exists` | 1.1.0 |
 | `publish-if-not-published` | 3.1.3 |
-| `publish-please` | 5.5.2 |
 | `pubnub` | 12.0.0 |
 | `pubnub-react` | 3.0.2 |
 | `@pubnub/chat` | 1.0.5 |
@@ -4530,7 +4514,6 @@
 | `@putout/formatter-stream` | 7.0.0 |
 | `@putout/formatter-time` | 5.0.2 |
 | `@putout/git-status-porcelain` | 3.0.0 |
-| `@putout/minify` | 6.1.3 |
 | `@putout/operate` | latest |
 | `@putout/operator-add-args` | 15.3.0 |
 | `@putout/operator-declare` | 17.1.0 |

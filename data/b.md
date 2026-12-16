@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3298 个）
+# 字母 B 开头的兼容包（3278 个）
 
 > [← 返回首页](../README.md)
 
@@ -1216,16 +1216,12 @@
 | `barcode-validator` | 1.0.2 |
 | `bare-addon-resolve` | 1.10.0 |
 | `bare-ansi-escapes` | 2.2.3 |
-| `bare-assert` | 1.2.0 |
 | `bare-cov` | 1.2.3 |
-| `bare-debug-log` | 2.0.0 |
 | `bare-encoding` | 1.0.3 |
 | `bare-events` | latest |
 | `bare-form-data` | 1.2.2 |
-| `bare-format` | 1.0.2 |
 | `bare-headers` | 1.35.0 |
 | `bare-http-parser` | 2.1.4 |
-| `bare-inspect` | 3.1.10 |
 | `bare-module-resolve` | 1.12.2 |
 | `bare-path` | latest |
 | `bare-semver` | 1.1.0 |
@@ -1359,7 +1355,6 @@
 | `basicauth-middleware` | 3.1.1 |
 | `basiclightbox` | 5.0.4 |
 | `basicprimitivesreact` | 6.6.1 |
-| `basicscroll` | 3.0.4 |
 | `basil.js` | 0.4.11 |
 | `@basis-theory/basis-theory-js` | 4.30.2 |
 | `@basis-theory/basis-theory-react` | 1.32.5 |
@@ -1703,7 +1698,6 @@
 | `bgutils-js` | 4.0.3 |
 | `@bhplugin/vue3-datatable` | 3.0.0 |
 | `bhttp` | 1.2.8 |
-| `biased-opener` | 0.2.8 |
 | `biblatex-csl-converter` | 3.6.0 |
 | `bic` | 1.1.1 |
 | `bic-validator` | 1.27.0 |
@@ -1730,7 +1724,6 @@
 | `@bigbinary/babel-preset-neeto` | 1.2.0 |
 | `@bigbinary/eslint-plugin-neeto` | 2.0.2 |
 | `@bigbinary/neeto-cist` | 1.0.17 |
-| `@bigbinary/neetoui` | 8.13.3 |
 | `bigbuffer` | 0.0.5 |
 | `@bigcommerce/big-design-icons` | 3.0.0 |
 | `@bigcommerce/bigpay-client` | 5.31.0 |
@@ -1800,7 +1793,6 @@
 | `@binance-chain/javascript-sdk` | 4.2.2 |
 | `@binance/common` | 2.5.8 |
 | `@binance/connector` | 3.6.1 |
-| `@binance/w3w-core` | 1.1.10 |
 | `@binance/w3w-ethereum-provider` | 1.1.13 |
 | `@binance/w3w-http-client` | 1.1.4 |
 | `@binance/w3w-qrcode-modal` | 1.1.7 |
@@ -1870,7 +1862,6 @@
 | `bip38` | 3.1.2 |
 | `bip39` | 3.1.0 |
 | `bip39-light` | 1.0.7 |
-| `bip44-constants` | 407.0.0 |
 | `bip65` | 1.0.3 |
 | `bip66` | 2.0.0 |
 | `bip68` | 1.0.4 |
@@ -2203,7 +2194,6 @@
 | `@blockfrost/blockfrost-js` | 6.1.1 |
 | `@blockfrost/openapi` | 0.1.90 |
 | `blockhash-core` | 0.1.0 |
-| `blocking-elements` | 0.1.1 |
 | `blocking-proxy` | 1.0.1 |
 | `@blocklet/constant` | 1.17.12 |
 | `@blocklet/env` | 1.17.12 |
@@ -2418,7 +2408,6 @@
 | `bootstrap-less` | latest |
 | `bootstrap-less-port` | 2.5.1 |
 | `bootstrap-loader` | 4.0.5 |
-| `bootstrap-maxlength` | 2.0.0 |
 | `bootstrap-mireco` | 4.1.0 |
 | `bootstrap-notify` | latest |
 | `bootstrap-react-treetable` | 2.0.2 |
@@ -2483,7 +2472,6 @@
 | `@bothub-chat/ui` | 2.80.32 |
 | `botid` | latest |
 | `botium-core` | 1.15.19 |
-| `botkit` | 4.15.0 |
 | `botkit-studio-sdk` | 1.0.9 |
 | `@botpress/client` | 2.5.0 |
 | `@botpress/messaging-base` | 1.2.0 |
@@ -2644,13 +2632,11 @@
 | `@braneframe/plugin-observability` | 0.6.7 |
 | `@braneframe/plugin-pwa` | 0.6.7 |
 | `@braneframe/plugin-registry` | 0.6.7 |
-| `@braneframe/plugin-settings` | 0.6.7 |
 | `@braneframe/plugin-sketch` | 0.6.7 |
 | `@braneframe/plugin-status-bar` | 0.6.7 |
 | `@braneframe/plugin-theme` | 0.6.7 |
 | `@braneframe/plugin-thread` | 0.6.7 |
 | `@braneframe/plugin-wildcard` | 0.6.7 |
-| `@braneframe/types` | 0.6.7 |
 | `brave-search` | 1.0.1 |
 | `@brave/brave-search-mcp-server` | 2.1.0 |
 | `@brave/n8n-nodes-brave-search` | 1.1.8 |
@@ -2852,9 +2838,7 @@
 | `browser-use-sdk` | 3.12.1 |
 | `browser-util-inspect` | 0.2.0 |
 | `browser_fingerprint` | 2.0.5 |
-| `browserama` | 3.2.2 |
 | `@browserbasehq/sdk` | 2.15.0 |
-| `@browserbasehq/stagehand` | 4.1.0 |
 | `browserfs` | 1.4.3 |
 | `browserify` | 17.0.1 |
 | `browserify-aes` | latest |
@@ -2953,7 +2937,6 @@
 | `@bucketco/react-sdk` | 3.3.3 |
 | `@bucketeer/js-client-sdk` | 2.7.0 |
 | `@budibase/bbui` | 3.39.31 |
-| `@budibase/client` | 3.38.1 |
 | `@budibase/frontend-core` | 3.49.0 |
 | `@budibase/google-spreadsheet` | 4.1.5 |
 | `@budibase/handlebars-helpers` | 0.14.3 |
@@ -2988,7 +2971,6 @@
 | `buffer-crc32` | latest |
 | `buffer-equal` | latest |
 | `buffer-equals` | 2.0.0 |
-| `buffer-es6` | 4.9.3 |
 | `buffer-factory` | 1.0.9 |
 | `buffer-fill` | latest |
 | `buffer-from` | latest |
@@ -3189,7 +3171,6 @@
 | `bundle-loader` | 0.5.6 |
 | `bundle-n-require` | 1.1.2 |
 | `bundle-require` | 5.1.0 |
-| `bundle-squeeze` | 0.2.1 |
 | `bundle-stats` | latest |
 | `bundle-stats-webpack-plugin` | latest |
 | `@bundle-stats/cli-utils` | 4.22.2 |
@@ -3216,7 +3197,6 @@
 | `bundlewatch` | 0.4.2 |
 | `@bundlr-network/client` | 0.11.17 |
 | `bundt` | 1.1.5 |
-| `bunfig` | 0.15.15 |
 | `bungie-api-ts` | 5.10.0 |
 | `bunker` | latest |
 | `bunshi` | 2.2.0 |

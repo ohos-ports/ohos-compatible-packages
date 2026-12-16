@@ -1,4 +1,4 @@
-# 字母 U 开头的兼容包（1675 个）
+# 字母 U 开头的兼容包（1671 个）
 
 > [← 返回首页](../README.md)
 
@@ -719,7 +719,6 @@
 | `unique-temp-dir` | 1.0.0 |
 | `unique-username-generator` | 1.5.1 |
 | `uniqueid` | 1.0.0 |
-| `unirest` | 0.6.0 |
 | `unist` | 0.0.1 |
 | `unist-builder` | latest |
 | `unist-types` | 1.4.0 |
@@ -1029,7 +1028,6 @@
 | `@unrouted/fetch` | 0.6.0 |
 | `@unrouted/preset-api` | 0.6.0 |
 | `@unrouted/preset-node` | 0.6.0 |
-| `unrouting` | 0.2.3 |
 | `@unrs/resolver-binding-linux-s390x-gnu` | 1.12.2 |
 | `@unrs/rspack-resolver-binding-linux-ppc64-gnu` | 1.3.0 |
 | `@unrs/rspack-resolver-binding-win32-ia32-msvc` | 1.3.0 |
@@ -1074,7 +1072,6 @@
 | `upash` | 1.0.2 |
 | `upath` | latest |
 | `upath2` | latest |
-| `upcast` | 4.0.0 |
 | `updatable-log` | 0.2.0 |
 | `update` | 0.7.4 |
 | `update-browserslist-db` | latest |
@@ -1234,7 +1231,6 @@
 | `url-polyfill` | 1.1.14 |
 | `url-query-parser` | 2.0.6 |
 | `url-regex` | 5.0.0 |
-| `url-regex-safe` | 4.0.0 |
 | `url-regexp` | 1.0.2 |
 | `url-safe` | 2.0.0 |
 | `url-safe-base64` | 1.3.0 |

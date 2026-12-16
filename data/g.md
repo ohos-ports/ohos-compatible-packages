@@ -1,4 +1,4 @@
-# 字母 G 开头的兼容包（3039 个）
+# 字母 G 开头的兼容包（3031 个）
 
 > [← 返回首页](../README.md)
 
@@ -267,7 +267,6 @@
 | `@gelatonetwork/relay-sdk` | 5.7.0 |
 | `gelf` | 2.0.1 |
 | `gelf-pro` | 1.4.0 |
-| `gelfling` | 0.3.1 |
 | `@gem-sdk/components` | latest |
 | `@gem-sdk/core` | 26.0.0 |
 | `gemini-ai` | 2.2.1 |
@@ -373,7 +372,6 @@
 | `@genesislcap/stylelint-config` | 15.100.0 |
 | `@genesislcap/ts-builder` | 15.111.6 |
 | `genesys-cloud-client-logger` | 5.0.1 |
-| `genesys-cloud-streaming-client` | 20.2.0 |
 | `genesys.js` | 3.1.24 |
 | `genfun` | 5.0.0 |
 | `genius-lyrics` | 4.4.7 |
@@ -450,7 +448,6 @@
 | `geojson-stream` | 0.1.0 |
 | `geojson-to-kml` | 0.0.1 |
 | `geojson-types` | 2.0.1 |
-| `geojson-utils` | 1.1.0 |
 | `geojson-vt` | latest |
 | `geojson2h3` | 1.3.2 |
 | `geojson2svg` | 2.0.5 |
@@ -685,7 +682,6 @@
 | `gg-editor` | 3.1.3 |
 | `ggit` | 2.4.12 |
 | `gglobby` | 0.0.3 |
-| `gh` | 2.8.9 |
 | `gh-got` | latest |
 | `gh-pages` | 6.3.0 |
 | `gh-pages-generator` | 0.2.3 |
@@ -1039,7 +1035,6 @@
 | `glob-extra` | 5.0.2 |
 | `glob-filestream` | 0.3.2 |
 | `glob-fs-dotfiles` | 0.1.6 |
-| `glob-fs-gitignore` | 0.1.6 |
 | `glob-gitignore` | 1.0.15 |
 | `glob-hasher-darwin-arm64` | 1.4.2 |
 | `glob-hasher-win32-arm64-msvc` | 1.4.2 |
@@ -2681,7 +2676,6 @@
 | `@gtm-support/vue2-gtm` | 2.0.0 |
 | `gtoken` | latest |
 | `gtx-cli` | 2.28.4 |
-| `guacamole-common-js` | 1.5.0 |
 | `@guardian/ab-core` | 10.0.0 |
 | `@guardian/browserslist-config` | 9.0.0 |
 | `@guardian/cdk` | 66.0.0 |
@@ -2847,7 +2841,6 @@
 | `gulp-inline-ng2-template` | 6.0.0 |
 | `gulp-inline-source` | 4.0.0 |
 | `gulp-insert` | latest |
-| `gulp-install` | 1.1.0 |
 | `gulp-istanbul` | latest |
 | `gulp-jasmine` | 4.0.0 |
 | `gulp-jest` | 4.0.4 |
@@ -3028,7 +3021,6 @@
 | `gunzip-file` | 0.1.1 |
 | `gunzip-maybe` | latest |
 | `gunzip-stream` | 1.0.1 |
-| `@guolao/vue-monaco-editor` | 1.6.0 |
 | `@gustavnikolaj/async-main-wrap` | 4.0.0 |
 | `@gustavnikolaj/string-utils` | 2.0.0 |
 | `@gutenye/commander-completion-carapace` | 1.0.9 |

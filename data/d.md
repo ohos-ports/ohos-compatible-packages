@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（2649 个）
+# 字母 D 开头的兼容包（2625 个）
 
 > [← 返回首页](../README.md)
 
@@ -316,7 +316,6 @@
 | `@datadog/flagging-core` | 2.0.0 |
 | `@datadog/js-core` | 0.0.16 |
 | `@datadog/js-instrumentation-wasm` | 1.1.0 |
-| `@datadog/mobile-react-native-apollo-client` | 3.5.3 |
 | `@datadog/mobile-react-native-webview` | 3.5.3 |
 | `@datadog/native-iast-rewriter` | 2.8.0 |
 | `@datadog/native-iast-taint-tracking` | 4.2.0 |
@@ -549,7 +548,6 @@
 | `@dazn/lambda-powertools-logger` | 1.28.1 |
 | `@dazn/lambda-powertools-middleware-correlation-ids` | 1.29.0 |
 | `@dazn/lambda-powertools-middleware-sample-logging` | 1.29.0 |
-| `db-migrate` | 0.11.14 |
 | `db-migrate-base` | 2.3.1 |
 | `db-migrate-mysql` | latest |
 | `db-migrate-pg` | latest |
@@ -788,7 +786,6 @@
 | `@dedust/sdk` | 0.8.7 |
 | `@deeeed/hyperliquid-node20` | 0.23.1-node20.1 |
 | `deeks` | 3.2.1 |
-| `deemon` | 1.13.7 |
 | `deep-aplus` | 2.0.1 |
 | `deep-assign` | 3.0.0 |
 | `deep-bind` | latest |
@@ -1159,7 +1156,6 @@
 | `dev-ip` | 1.0.1 |
 | `dev-null` | latest |
 | `@dev-plugins/react-native-mmkv` | 0.4.0 |
-| `@dev-plugins/react-navigation` | 0.4.0 |
 | `devalue` | 5.8.2 |
 | `devalue-dual-bundle` | 5.1.1-exp.1 |
 | `@devbookhq/splitter` | 1.4.2 |
@@ -1731,7 +1727,6 @@
 | `djb2a` | 3.0.0 |
 | `djbx` | 1.0.3 |
 | `djipevents` | 2.0.7 |
-| `djv` | 2.1.4 |
 | `dkim-signer` | 0.2.2 |
 | `dldr` | 0.0.10 |
 | `@dlghq/dialog-components` | 0.311.0 |
@@ -2160,7 +2155,6 @@
 | `@dpc-sdp/ripple-anchor-links` | 1.38.3 |
 | `@dpc-sdp/ripple-grid` | 1.38.3 |
 | `dpdm` | 4.2.0 |
-| `dpdm-fast` | 1.0.14 |
 | `dpop` | latest |
 | `@dprint/formatter` | 0.5.1 |
 | `@dprint/json` | 0.26.0 |
@@ -2230,7 +2224,6 @@
 | `draft-js-utils` | 1.4.1 |
 | `@draftable/compare-api` | 1.4.4 |
 | `@draftbit/core` | 56.0.4 |
-| `@draftbit/theme` | 56.0.4-beta.0 |
 | `@draftbit/types` | 50.1.0 |
 | `drafter` | 2.0.0 |
 | `drafter.js` | latest |
@@ -2361,7 +2354,6 @@
 | `@dub/embed-core` | 0.0.19 |
 | `@ducanh2912/next-pwa` | latest |
 | `duck` | latest |
-| `duckdb` | 1.4.4 |
 | `ducks` | 1.0.2 |
 | `@duetds/date-picker` | 1.4.0 |
 | `@duffel/api` | latest |
@@ -2455,7 +2447,6 @@
 | `@dxos/bare-template` | 0.6.13 |
 | `@dxos/chain` | 0.7.4 |
 | `@dxos/client-protocol` | 0.16.0 |
-| `@dxos/client-services` | 0.10.0 |
 | `@dxos/codec-protobuf` | 0.11.1 |
 | `@dxos/compute` | 0.16.0 |
 | `@dxos/compute-runtime` | 0.11.1 |
@@ -2465,20 +2456,15 @@
 | `@dxos/create-bare` | 0.6.13 |
 | `@dxos/create-tasks` | 0.6.13 |
 | `@dxos/credentials` | 0.10.0 |
-| `@dxos/crypto` | 0.10.0 |
 | `@dxos/debug` | 0.10.0 |
 | `@dxos/display-name` | 0.11.1 |
 | `@dxos/echo` | 0.11.1 |
-| `@dxos/echo-client` | 0.16.0 |
 | `@dxos/echo-generator` | 0.17.0 |
-| `@dxos/echo-protocol` | 0.11.1 |
 | `@dxos/echo-query` | 0.16.0 |
 | `@dxos/echo-react` | 0.16.0 |
 | `@dxos/echo-schema` | 0.8.3 |
 | `@dxos/echo-signals` | 0.8.3 |
-| `@dxos/effect` | 0.17.0 |
 | `@dxos/errors` | 0.17.0 |
-| `@dxos/feed` | 0.11.1 |
 | `@dxos/feed-store` | 0.11.1 |
 | `@dxos/graph` | 0.11.1 |
 | `@dxos/hello-template` | 0.6.13 |
@@ -2488,9 +2474,7 @@
 | `@dxos/keyboard` | 0.11.1 |
 | `@dxos/keyring` | 0.10.0 |
 | `@dxos/keys` | 0.11.1 |
-| `@dxos/kv-store` | 0.11.1 |
 | `@dxos/link` | 0.11.1 |
-| `@dxos/lit-ui` | 0.17.0 |
 | `@dxos/live-object` | 0.8.3 |
 | `@dxos/local-storage` | 0.8.3 |
 | `@dxos/log` | 0.16.0 |
@@ -2502,10 +2486,8 @@
 | `@dxos/observability` | 0.11.1 |
 | `@dxos/operation` | 0.14.0 |
 | `@dxos/phoenix` | 0.17.0 |
-| `@dxos/plate` | 0.8.1 |
 | `@dxos/process` | 0.17.0 |
 | `@dxos/protobuf-compiler` | 0.11.1 |
-| `@dxos/protocols` | 0.10.0 |
 | `@dxos/random` | 0.16.0 |
 | `@dxos/random-access-storage` | 0.10.0 |
 | `@dxos/react-appkit` | 0.3.10 |
@@ -2514,7 +2496,6 @@
 | `@dxos/react-hooks` | 0.14.0 |
 | `@dxos/react-input` | 0.11.1 |
 | `@dxos/react-list` | 0.10.0 |
-| `@dxos/react-ui` | 0.14.0 |
 | `@dxos/react-ui-attention` | 0.17.0 |
 | `@dxos/react-ui-card` | 0.17.0 |
 | `@dxos/react-ui-components` | 0.16.0 |
@@ -2529,19 +2510,16 @@
 | `@dxos/react-ui-stack` | 0.9.0 |
 | `@dxos/react-ui-syntax-highlighter` | 0.11.1 |
 | `@dxos/react-ui-table` | 0.14.0 |
-| `@dxos/react-ui-theme` | 0.8.3 |
 | `@dxos/react-ui-types` | 0.8.3 |
 | `@dxos/rpc` | 0.10.0 |
 | `@dxos/rpc-tunnel` | 0.11.1 |
 | `@dxos/schema` | 0.11.1 |
 | `@dxos/shell` | 0.16.0 |
-| `@dxos/signal` | 0.8.3 |
 | `@dxos/sql-sqlite` | 0.11.1 |
 | `@dxos/tasks-template` | 0.6.13 |
 | `@dxos/teleport` | 0.16.0 |
 | `@dxos/teleport-extension-automerge-replicator` | 0.16.0 |
 | `@dxos/teleport-extension-gossip` | 0.14.0 |
-| `@dxos/teleport-extension-object-sync` | 0.11.1 |
 | `@dxos/teleport-extension-replicator` | 0.14.0 |
 | `@dxos/text-model` | 0.4.8 |
 | `@dxos/timeframe` | 0.11.1 |
@@ -2552,10 +2530,8 @@
 | `@dxos/ui-editor` | 0.14.0 |
 | `@dxos/ui-types` | 0.14.0 |
 | `@dxos/util` | 0.10.0 |
-| `@dxos/vendor-hypercore` | 0.17.0 |
 | `@dxos/web-context` | 0.16.0 |
 | `@dxos/websocket-rpc` | 0.14.0 |
-| `@dxos/worker-framework` | 0.11.1-beta.0 |
 | `@dxup/nuxt` | latest |
 | `@dxup/unimport` | latest |
 | `@dyad-sh/react-vite-component-tagger` | 0.9.0 |

@@ -1,4 +1,4 @@
-# 字母 M 开头的兼容包（3976 个）
+# 字母 M 开头的兼容包（3955 个）
 
 > [← 返回首页](../README.md)
 
@@ -97,7 +97,6 @@
 | `@magic-works/i18n-codegen` | 0.6.1 |
 | `@magic-xpa/angular-material-core` | 4.1101.3 |
 | `@magic-xpa/cli` | 4.1101.3 |
-| `@magic-xpa/gui` | 4.1202.0 |
 | `magicast` | latest |
 | `magicbell` | 4.5.1 |
 | `@magicbell/core` | 5.4.0 |
@@ -910,7 +909,6 @@
 | `@materializeinc/sql-lexer` | latest |
 | `@materializeinc/sql-pretty` | latest |
 | `materialui-daterange-picker` | 1.1.92 |
-| `math` | 0.1.0 |
 | `math-clamp-x` | 3.2.2 |
 | `math-codegen` | 0.4.3 |
 | `math-expression-evaluator` | 2.0.7 |
@@ -965,7 +963,6 @@
 | `matrix-web-i18n` | 3.6.0 |
 | `matrix-widget-api` | latest |
 | `@matrixoc/snippet` | 1.1.70 |
-| `matroska` | 2.2.5 |
 | `matroska-schema` | 2.1.0 |
 | `matsuri-ui` | 19.0.1 |
 | `@matteo.collina/tspl` | 0.2.0 |
@@ -1045,7 +1042,6 @@
 | `maybeasy` | 7.1.0 |
 | `maz-ui` | 4.9.3 |
 | `@maz-ui/icons` | 5.8.1 |
-| `@maz-ui/utils` | 4.7.6 |
 | `@mazui/cli` | 3.50.1 |
 | `mbox-parser` | 1.0.1 |
 | `mbr` | 1.1.3 |
@@ -1069,7 +1065,6 @@
 | `mcp-http-server` | 1.2.4 |
 | `mcp-proxy` | 6.5.2 |
 | `mcp-remote` | latest |
-| `@mcp-ui/client` | 7.1.1 |
 | `@mcp-ui/server` | 6.1.0 |
 | `mcpvals` | 0.4.0 |
 | `md-2-json` | 2.0.0 |
@@ -1227,7 +1222,6 @@
 | `measured` | 1.1.0 |
 | `measured-core` | latest |
 | `measured-reporting` | latest |
-| `meddleware` | 3.0.4 |
 | `@meddv/ngx-pinch-zoom` | 20.0.0 |
 | `media-captions` | latest |
 | `media-chrome` | 4.19.2 |
@@ -1419,9 +1413,6 @@
 | `memize` | 2.1.1 |
 | `memjs` | 1.3.2 |
 | `@memlab/cli` | 2.0.4 |
-| `@memlab/core` | 2.0.4 |
-| `@memlab/e2e` | 2.0.4 |
-| `@memlab/heap-analysis` | 2.0.4 |
 | `memo-again` | 0.13.0 |
 | `memo-decorator` | 2.0.1 |
 | `memoirist` | 1.1.0 |
@@ -1533,7 +1524,6 @@
 | `@merkl/api` | 1.20.21 |
 | `merkle-json` | 2.15.0 |
 | `merkle-lib` | latest |
-| `merkle-patricia-tree` | 4.2.4 |
 | `merkle-tools` | 1.4.1 |
 | `merkle-tree-stream` | 4.0.0 |
 | `merkletreejs` | 0.6.0 |
@@ -2344,12 +2334,9 @@
 | `midi-file` | 1.2.4 |
 | `midjourney` | 4.3.18 |
 | `@midscene/core` | 1.16.0 |
-| `@midscene/playground` | 1.18.2 |
 | `@midscene/recorder` | 1.10.0 |
-| `@midscene/shared` | 1.17.1 |
 | `midtrans-client` | 1.4.3 |
 | `@midudev/tailwind-animations` | 1.0.2 |
-| `@midwayjs/bootstrap` | 4.2.7 |
 | `@midwayjs/cli-plugin-faas` | 2.1.2 |
 | `@midwayjs/decorator` | 3.20.24 |
 | `@midwayjs/fcli-plugin-fc` | 2.1.2 |
@@ -2840,7 +2827,6 @@
 | `mocha-cakes-2` | 3.3.0 |
 | `mocha-chai-jest-snapshot` | 1.1.7 |
 | `mocha-circleci-reporter` | 0.0.3 |
-| `mocha-clean` | 1.0.0 |
 | `mocha-ctrf-json-reporter` | 0.0.11 |
 | `mocha-each` | latest |
 | `mocha-env-reporter` | 4.0.0 |
@@ -3021,7 +3007,6 @@
 | `@modern-js/bff-core` | 3.7.0 |
 | `@modern-js/bff-generator` | 3.7.70 |
 | `@modern-js/bff-runtime` | 3.9.3 |
-| `@modern-js/builder` | 3.9.1 |
 | `@modern-js/builder-cli` | 2.46.1 |
 | `@modern-js/builder-doc` | latest |
 | `@modern-js/builder-plugin-image-compress` | 2.46.1 |
@@ -3094,7 +3079,6 @@
 | `@modern-js/plugin-proxy` | 2.70.4 |
 | `@modern-js/plugin-router-v5` | 2.70.4 |
 | `@modern-js/plugin-sass` | 1.22.1 |
-| `@modern-js/plugin-server` | 2.70.4 |
 | `@modern-js/plugin-ssg` | 3.7.0 |
 | `@modern-js/plugin-storybook` | 2.39.1 |
 | `@modern-js/plugin-tailwindcss` | 2.70.4 |
@@ -3343,7 +3327,6 @@
 | `@mongodb-js/devtools-docker-test-envs` | 1.3.4 |
 | `@mongodb-js/devtools-github-repo` | latest |
 | `@mongodb-js/devtools-proxy-support` | 0.7.17 |
-| `@mongodb-js/diagramming` | 2.4.1 |
 | `@mongodb-js/dl-center` | latest |
 | `@mongodb-js/eslint-config-devtools` | latest |
 | `@mongodb-js/get-os-info` | 0.6.11 |
@@ -3390,7 +3373,6 @@
 | `mongoose-delete` | latest |
 | `mongoose-double` | 0.0.1 |
 | `mongoose-execution-time` | 1.1.1 |
-| `mongoose-field-encryption` | 7.0.1 |
 | `mongoose-float` | 1.0.4 |
 | `mongoose-geojson-schema` | 3.1.1 |
 | `mongoose-id-validator` | latest |
@@ -3660,7 +3642,6 @@
 | `@msagl/core` | 1.1.24 |
 | `@msagl/drawing` | latest |
 | `@msagl/parser` | latest |
-| `msal` | 1.4.18 |
 | `msal-react-tester` | 0.3.1 |
 | `@mscdex/eslint-config` | 1.1.1 |
 | `@mscharley/dot` | 2.2.3 |
@@ -3789,11 +3770,9 @@
 | `multi-input-input` | 0.0.3 |
 | `multi-integer-range` | latest |
 | `multi-part` | 4.0.0 |
-| `multi-part-lite` | 1.0.0 |
 | `multi-progress` | latest |
 | `multi-range-slider-react` | 2.0.7 |
 | `multi-range-slider-vue` | 1.1.4 |
-| `multi-semantic-release` | 3.1.0 |
 | `multi-sort-stream` | latest |
 | `multi-stage-sourcemap` | 0.3.1 |
 | `multi.js` | 0.5.3 |

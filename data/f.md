@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（2764 个）
+# 字母 F 开头的兼容包（2753 个）
 
 > [← 返回首页](../README.md)
 
@@ -793,7 +793,6 @@
 | `filepond-plugin-file-rename` | 1.1.8 |
 | `filepond-plugin-file-validate-size` | latest |
 | `filepond-plugin-file-validate-type` | 1.2.9 |
-| `filepond-plugin-image-crop` | 2.0.6 |
 | `filepond-plugin-image-edit` | 1.6.3 |
 | `filepond-plugin-image-exif-orientation` | 1.0.11 |
 | `filepond-plugin-image-resize` | 2.0.10 |
@@ -1108,7 +1107,6 @@
 | `fix-tsup-cjs` | 1.2.0 |
 | `fix-utf8` | 2.0.3 |
 | `fix-verbatim-module-syntax` | 1.0.0 |
-| `fix-webm-duration` | 1.0.6 |
 | `@fix-webm-duration/fix` | latest |
 | `@fix-webm-duration/parser` | latest |
 | `fixed-data-table` | 0.6.5 |
@@ -1183,7 +1181,6 @@
 | `@flatfile/gecko` | 0.1.17 |
 | `@flatfile/hooks` | latest |
 | `@flatfile/improv` | 0.3.1 |
-| `@flatfile/javascript` | 1.5.7 |
 | `@flatfile/listener` | 1.1.2 |
 | `@flatfile/listener-driver-pubsub` | 2.1.0 |
 | `@flatfile/plugin-constraints` | 8.0.2 |
@@ -1656,7 +1653,6 @@
 | `@fnet/args` | 0.1.34 |
 | `fnv-plus` | latest |
 | `fnv1a` | 1.1.1 |
-| `fnv1a-64` | 0.1.2 |
 | `@fnzc/nz-ird-validator` | 1.1.0 |
 | `fobject` | 0.0.4 |
 | `@foblex/drag-toolkit` | 1.1.1 |
@@ -1722,7 +1718,6 @@
 | `font-family` | 0.3.0 |
 | `font-family-papandreou` | latest |
 | `font-ligatures` | latest |
-| `font-list` | 2.1.0 |
 | `font-logos` | 1.4.0 |
 | `font-mfizz` | 2.4.1 |
 | `font-picker-react` | 3.5.2 |
@@ -2174,7 +2169,6 @@
 | `formatly` | latest |
 | `formatoid` | 1.2.5 |
 | `formats` | latest |
-| `formatter` | 0.4.2 |
 | `@formbricks/api` | 3.0.0 |
 | `@formbricks/js` | 5.0.0 |
 | `@formbricks/n8n-nodes-formbricks` | 1.0.2 |
@@ -2206,7 +2200,6 @@
 | `@formily/shared` | 2.3.7 |
 | `@formily/validator` | 2.3.7 |
 | `forming` | 0.0.22 |
-| `@formio/angular` | 11.0.5 |
 | `@formio/bootstrap` | 4.0.2 |
 | `@formio/bootstrap3` | latest |
 | `@formio/choices.js` | latest |
@@ -2648,7 +2641,6 @@
 | `@fullcalendar/resource-daygrid` | 6.1.21 |
 | `@fullcalendar/resource-timegrid` | 6.1.21 |
 | `@fullcalendar/resource-timeline` | 6.1.21 |
-| `@fullcalendar/rrule` | 6.1.21 |
 | `@fullcalendar/scrollgrid` | 6.1.21 |
 | `@fullcalendar/timeline` | 6.1.21 |
 | `@fullcalendar/vue` | latest |
@@ -2735,10 +2727,7 @@
 | `fusioncharts` | 4.2.2 |
 | `@fusioncharts/charts` | 4.2.2 |
 | `@fusioncharts/constructor` | 1.9.10 |
-| `@fusioncharts/core` | 1.9.10 |
-| `@fusioncharts/datatable` | 1.9.10 |
 | `@fusioncharts/maps` | latest |
-| `@fusioncharts/utils` | 1.9.11 |
 | `futil` | 1.76.4 |
 | `futil-js` | 1.76.2 |
 | `futoin-hkdf` | latest |

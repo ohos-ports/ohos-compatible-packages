@@ -1,4 +1,4 @@
-# 字母 X 开头的兼容包（541 个）
+# 字母 X 开头的兼容包（539 个）
 
 > [← 返回首页](../README.md)
 
@@ -401,7 +401,6 @@
 | `xtemplate` | 5.0.11 |
 | `xtend` | latest |
 | `xterm-addon-attach` | 0.9.0 |
-| `xterm-addon-fit` | 0.8.0 |
 | `xterm-addon-serialize` | 0.11.0 |
 | `xterm-addon-unicode11` | 0.6.0 |
 | `xterm-addon-web-links` | latest |
@@ -414,7 +413,6 @@
 | `@xterm/addon-unicode11` | latest |
 | `@xterm/addon-web-links` | latest |
 | `@xterm/headless` | 6.0.0 |
-| `@xterm/xterm` | 6.0.0 |
 | `xtpl` | 3.4.2 |
 | `xtraverse` | latest |
 | `@xtuc/ieee754` | latest |

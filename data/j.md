@@ -1,4 +1,4 @@
-# 字母 J 开头的兼容包（1803 个）
+# 字母 J 开头的兼容包（1796 个）
 
 > [← 返回首页](../README.md)
 
@@ -536,7 +536,6 @@
 | `@jitl/quickjs-wasmfile-release-asyncify` | 0.32.0 |
 | `jito-ts` | 4.2.1 |
 | `@jitsi/eslint-config` | 6.0.4 |
-| `@jitsi/js-utils` | 6.3.2 |
 | `@jitsi/logger` | 2.1.1 |
 | `@jitsi/react-sdk` | 1.4.4 |
 | `@jitsi/sdp-interop` | 1.0.5 |
@@ -738,7 +737,6 @@
 | `jquery.iframe-transport` | 1.0.0 |
 | `jquery.inputmask` | 3.3.4 |
 | `jquery.json-viewer` | 1.5.0 |
-| `jquery.maskedinput` | 1.4.1 |
 | `jquery.payment` | 3.0.0 |
 | `jquery.qrcode` | 1.0.3 |
 | `jquery.rateit` | 1.1.6 |
@@ -863,7 +861,6 @@
 | `js-tokens` | latest |
 | `js-toml` | 1.2.1 |
 | `js-types` | latest |
-| `js-untar` | 2.0.0 |
 | `js-utils-deep` | 1.1.4 |
 | `js-video-url-parser` | 0.5.1 |
 | `js-weighted-list` | 0.1.1 |
@@ -908,7 +905,6 @@
 | `jscodeshift-imports` | 1.1.0 |
 | `jsconfig.json` | 2.3.3 |
 | `jscoverage` | 0.6.0 |
-| `jscpd-sarif-reporter` | 4.2.5 |
 | `@jscpd/core` | 4.2.5 |
 | `@jscpd/finder` | 4.2.5 |
 | `@jscpd/html-reporter` | 4.2.5 |
@@ -934,7 +930,6 @@
 | `jsdiff` | 1.1.1 |
 | `jsdifflib` | 1.1.0 |
 | `jsdoc` | latest |
-| `jsdoc-75lb` | 3.6.0 |
 | `jsdoc-api` | 9.3.6 |
 | `jsdoc-babel` | latest |
 | `jsdoc-baseline` | latest |
@@ -990,7 +985,6 @@
 | `jsforce` | 3.10.19 |
 | `@jsforce/jsforce-node` | 3.10.19 |
 | `jsforce2` | 1.11.1 |
-| `jsftp` | 2.1.3 |
 | `jsftp-mkdirp` | 5.0.0 |
 | `jsgrid` | 1.5.3 |
 | `@jshaftoe/core` | 0.415.0 |
@@ -1806,4 +1800,3 @@
 | `jwt-simple` | latest |
 | `jwtgen` | 2.2.0 |
 | `jxon` | 2.0.0-beta.5 |
-| `jzz` | 1.9.6 |

@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2136 个）
+# 字母 I 开头的兼容包（2128 个）
 
 > [← 返回首页](../README.md)
 
@@ -365,11 +365,9 @@
 | `@ikas/admin-api-client` | 2.1.0 |
 | `@ikas/api-client` | 2.0.1 |
 | `@ikas/fe-api-client` | 1.0.33 |
-| `@ikas/popup-renderer` | 1.0.251 |
 | `@ikas/storefront-assets` | 6.1.0-beta.346 |
 | `@ikas/storefront-cmd` | 6.1.0-beta.346 |
 | `@ikas/storefront-config` | 6.1.0-beta.344 |
-| `@ikas/storefront-model-functions` | 6.1.0-beta.0 |
 | `@ikas/storefront-models` | 6.1.0-beta.344 |
 | `@ikas/storefront-next` | 6.1.0-beta.344 |
 | `@ikas/storefront-peer-deps` | 6.1.0-beta.382 |
@@ -387,7 +385,6 @@
 | `ima-babel6-polyfill` | 0.12.0 |
 | `imaadpcm` | 5.0.0 |
 | `image-blob-reduce` | 5.0.1 |
-| `image-client-api` | 1.4060.0 |
 | `image-compare-viewer` | 1.6.2 |
 | `image-conversion` | 2.1.1 |
 | `image-data-uri` | latest |
@@ -423,7 +420,6 @@
 | `@imagemagick/magick-wasm` | 0.0.41 |
 | `imagemin` | 9.0.1 |
 | `imagemin-cli` | latest |
-| `imagemin-jpegtran` | 8.0.0 |
 | `imagemin-keep-folder` | 5.3.2 |
 | `imagemin-pngquant` | 10.0.0 |
 | `imagemin-svgo` | 12.0.0 |
@@ -454,7 +450,6 @@
 | `imgix-url-params` | 11.36.0 |
 | `@imgix/gatsby` | 2.1.3 |
 | `@imgix/js-core` | 3.8.0 |
-| `@imgly/background-removal-node` | 1.4.5 |
 | `imgproxy` | 1.4.1 |
 | `@imgproxy/imgproxy-js-core` | 1.8.0 |
 | `@imgproxy/imgproxy-node` | 1.1.0 |
@@ -820,7 +815,6 @@
 | `inputformat-to-jstransformer` | 1.4.0 |
 | `inputmask` | latest |
 | `inputmask-core` | 2.2.0 |
-| `inquirer` | 14.0.2 |
 | `inquirer-autocomplete-prompt` | 3.0.1 |
 | `inquirer-autocomplete-prompt-ipt` | latest |
 | `inquirer-autocomplete-standalone` | 0.8.1 |
@@ -1100,7 +1094,6 @@
 | `@interchainjs/cosmos-types` | 1.21.0 |
 | `@interchainjs/crypto` | 1.22.1 |
 | `@interchainjs/encoding` | 1.20.0 |
-| `@interchainjs/math` | 1.20.0 |
 | `@interchainjs/pubkey` | 1.21.0 |
 | `@interchainjs/types` | 1.21.0 |
 | `@interchainjs/utils` | 1.22.0 |
@@ -1536,7 +1529,6 @@
 | `is-disposable` | 0.9.0 |
 | `is-docker` | latest |
 | `is-dom` | 1.1.0 |
-| `is-dom-node` | 1.0.4 |
 | `is-dom-node-list` | 1.2.1 |
 | `is-domain` | latest |
 | `is-domain-name` | 1.0.1 |

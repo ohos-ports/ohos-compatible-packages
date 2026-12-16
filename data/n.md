@@ -1,4 +1,4 @@
-# 字母 N 开头的兼容包（3411 个）
+# 字母 N 开头的兼容包（3392 个）
 
 > [← 返回首页](../README.md)
 
@@ -77,7 +77,6 @@
 | `n8n-nodes-zapi` | 0.1.0 |
 | `n8n-workflow` | latest |
 | `@n8n/agents` | 0.24.6 |
-| `@n8n/ai-utilities` | 0.32.4 |
 | `@n8n/ai-workflow-builder` | 1.30.3 |
 | `@n8n/api-types` | 1.30.3 |
 | `@n8n/backend-common` | 1.30.3 |
@@ -169,7 +168,6 @@
 | `nano-time` | 1.0.0 |
 | `nanoassert` | 3.1.0 |
 | `nanobar` | 0.4.2 |
-| `nanobench` | 3.0.0 |
 | `nanobuffer` | 3.0.0 |
 | `nanobus` | 4.5.0 |
 | `nanoclamp` | 2.0.18 |
@@ -222,7 +220,6 @@
 | `@napi-rs/lzma-linux-ppc64-gnu` | 1.5.1 |
 | `@napi-rs/lzma-linux-riscv64-gnu` | 1.5.1 |
 | `@napi-rs/nice-win32-ia32-msvc` | latest |
-| `@napi-rs/pinyin` | 1.8.0 |
 | `@napi-rs/snappy-openharmony-arm64` | 7.4.3 |
 | `@napi-rs/snappy-win32-ia32-msvc` | latest |
 | `@napi-rs/tar-freebsd-x64` | 1.1.1 |
@@ -249,7 +246,6 @@
 | `nat-sampler` | 1.0.1 |
 | `native-abort-controller` | latest |
 | `native-addon-loader` | 2.0.1 |
-| `native-base` | 3.4.28 |
 | `native-base-shoutem-theme` | 0.3.1 |
 | `native-copyfiles` | 2.1.1 |
 | `native-dash` | 1.25.0 |
@@ -504,7 +500,6 @@
 | `@neo4j-ndl/base` | 4.15.0 |
 | `@neo4j-ndl/react` | latest |
 | `@neo4j-ndl/react-charts` | 2.1.1 |
-| `@neo4j-nvl/base` | 2.0.0 |
 | `@neo4j-nvl/layout-workers` | 1.2.0 |
 | `@neo4j/cypher-builder` | latest |
 | `@neo4j/graph-schema-utils` | 1.0.0-next.24 |
@@ -727,7 +722,6 @@
 | `netlify-cms-lib-util` | 2.15.1 |
 | `netlify-cms-lib-widgets` | 1.8.1 |
 | `netlify-cms-proxy-server` | 1.3.24 |
-| `netlify-cms-ui-default` | 2.15.5 |
 | `netlify-cms-widget-boolean` | 2.4.1 |
 | `netlify-cms-widget-code` | 1.3.4 |
 | `netlify-cms-widget-date` | 2.6.3 |
@@ -1106,7 +1100,6 @@
 | `@nextcloud/timezones` | 1.0.2 |
 | `@nextcloud/typings` | 1.10.0 |
 | `@nextcloud/vite-config` | 2.5.4 |
-| `@nextcloud/vue-select` | 4.1.0 |
 | `@nextcloud/webpack-vue-config` | 7.1.0 |
 | `nextgen-events` | 1.5.3 |
 | `@nextjournal/lang-clojure` | 1.0.0 |
@@ -1366,7 +1359,6 @@
 | `@ngageoint/simple-features-js` | 1.1.1 |
 | `@ngard/tiny-isequal` | 1.1.0 |
 | `@ngbracket/ngx-layout` | latest |
-| `ngclipboard` | 2.0.0 |
 | `ngcomponent` | 4.1.0 |
 | `ngdraggable` | 0.1.10 |
 | `@nginfra/angular-linking` | 1.0.11 |
@@ -1886,7 +1878,6 @@
 | `no-arrowception` | 1.0.0 |
 | `no-case` | latest |
 | `no-cliches` | latest |
-| `no-kafka` | 3.4.4 |
 | `no-op` | 1.0.3 |
 | `no-profanity` | 1.5.1 |
 | `no-proxy` | 1.0.3 |
@@ -2001,7 +1992,6 @@
 | `node-diff3` | latest |
 | `node-dijkstra` | latest |
 | `node-dir` | latest |
-| `node-disk-info` | 1.3.0 |
 | `node-docker-api` | 1.1.22 |
 | `node-dogstatsd` | latest |
 | `node-domexception` | 2.0.2 |
@@ -2133,7 +2123,6 @@
 | `node-loggly-bulk` | 4.0.2 |
 | `node-lyrics` | 2.1.3 |
 | `node-lzw` | 0.3.1 |
-| `node-mailer` | 0.1.1 |
 | `node-mailjet` | 6.0.11 |
 | `node-mandrill` | 1.0.1 |
 | `node-markdown` | 0.1.1 |
@@ -2343,7 +2332,6 @@
 | `@node-red/registry` | latest |
 | `@node-red/runtime` | 5.0.1 |
 | `@node-red/util` | latest |
-| `node-redis-dump2` | 0.6.0 |
 | `node-redis-pubsub` | latest |
 | `node-redis-scan` | 1.3.12 |
 | `node-redis-script` | 2.0.1 |
@@ -2392,7 +2380,6 @@
 | `node-scp` | latest |
 | `node-scr` | 0.3.0 |
 | `node-scrapy` | 0.5.0 |
-| `node-screenshots` | 0.2.8 |
 | `node-self` | 1.0.2 |
 | `node-sequelize-stream` | 2.0.6 |
 | `node-serialize` | 0.0.4 |
@@ -2427,7 +2414,6 @@
 | `node-stream-zip` | latest |
 | `node-stringify` | 0.2.1 |
 | `node-style-text` | 2.1.2 |
-| `node-superfetch` | 0.3.5 |
 | `node-sync` | 0.5.6 |
 | `node-tcp-proxy` | 0.0.28 |
 | `node-tdd` | 6.3.1 |
@@ -2650,7 +2636,6 @@
 | `@nomicfoundation/hardhat-errors` | latest |
 | `@nomicfoundation/hardhat-ethers` | latest |
 | `@nomicfoundation/hardhat-ethers-chai-matchers` | 3.0.13 |
-| `@nomicfoundation/hardhat-foundry` | 3.0.4 |
 | `@nomicfoundation/hardhat-ignition` | latest |
 | `@nomicfoundation/hardhat-ignition-ethers` | latest |
 | `@nomicfoundation/hardhat-ignition-viem` | 3.1.6 |
@@ -2931,7 +2916,6 @@
 | `npm-registry-mock` | latest |
 | `npm-registry-utilities` | 1.0.0 |
 | `npm-remote-ls` | 1.3.2 |
-| `npm-run` | 5.0.1 |
 | `npm-run-all` | latest |
 | `npm-run-all2` | 9.0.2 |
 | `npm-run-parallel` | latest |
@@ -2994,7 +2978,6 @@
 | `npx-import` | 1.1.4 |
 | `npx-import-light` | 1.0.0 |
 | `npyjs` | 1.2.0 |
-| `nqr` | 1.0.0 |
 | `nrf-intel-hex` | 1.4.0 |
 | `nric` | 1.2.2 |
 | `@nrk/core-icons` | 19.3.0 |
@@ -3126,7 +3109,6 @@
 | `@nuskin/ns-dev-portal` | 3.35.36 |
 | `@nuskin/ns-mecommerce` | 3.14.2 |
 | `@nuskin/ns-profile` | 3.34.67 |
-| `@nuskin/nuskinjquery` | 2.3.1 |
 | `@nut-tree-fork/provider-interfaces` | 4.2.6 |
 | `@nut-tree-fork/shared` | 4.2.6 |
 | `@nutrient-sdk/viewer` | latest |
@@ -3257,7 +3239,6 @@
 | `@nuxt/kit` | 4.5.0 |
 | `@nuxt/kit-edge` | 3.8.0-28284309.b3d3d7f4 |
 | `@nuxt/kit-nightly` | 4.6.0-29853280.6c7f9fd4 |
-| `@nuxt/loading-screen` | 2.0.4 |
 | `@nuxt/module-builder` | latest |
 | `@nuxt/opencollective` | 0.4.1 |
 | `@nuxt/postcss8` | latest |

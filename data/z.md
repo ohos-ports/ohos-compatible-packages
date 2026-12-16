@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（532 个）
+# 字母 Z 开头的兼容包（529 个）
 
 > [← 返回首页](../README.md)
 
@@ -137,7 +137,6 @@
 | `@zazuko/prefixes` | 2.6.1 |
 | `@zazuko/rdf-utils-fs` | 3.3.1 |
 | `@zazuko/rdf-vocabularies` | 2023.1.19 |
-| `zca-js` | 2.2.0 |
 | `@zcong/node-grpc-health-check` | 0.1.3 |
 | `zcrmsdk` | 1.1.0 |
 | `zcs` | 2.8.4 |
@@ -305,7 +304,6 @@
 | `zigbee2mqtt-frontend` | 0.9.21 |
 | `zigbee2mqtt-windfront` | 2.15.5 |
 | `ziggy-js` | latest |
-| `zigpty` | 0.2.1 |
 | `@zilliqa-js/crypto` | 3.5.0 |
 | `@zilliqa-js/util` | 3.5.0 |
 | `@zilliz/milvus2-sdk-node` | 3.0.3 |
@@ -384,7 +382,6 @@
 | `zod-opts` | 1.0.0 |
 | `zod-package-json` | 2.1.0 |
 | `zod-prisma` | 0.5.4 |
-| `zod-prisma-types` | 3.3.11 |
 | `zod-request` | 1.0.2 |
 | `zod-schema-faker` | 3.0.1 |
 | `zod-search-params` | 0.2.1 |

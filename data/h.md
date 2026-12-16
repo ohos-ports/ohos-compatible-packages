@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（1668 个）
+# 字母 H 开头的兼容包（1664 个）
 
 > [← 返回首页](../README.md)
 
@@ -1149,7 +1149,6 @@
 | `hookified` | latest |
 | `hookpoint` | 4.1.0 |
 | `hookrouter` | 1.2.5 |
-| `hooks` | 0.3.2 |
 | `hooks-fixed` | latest |
 | `@hookstate/core` | latest |
 | `@hookstate/devtools` | 4.0.4 |
@@ -1352,7 +1351,6 @@
 | `html2pdf.js` | 0.14.0 |
 | `html2plaintext` | 2.1.4 |
 | `html4-id` | 1.0.0 |
-| `html5-file-selector` | 2.1.2 |
 | `html5-qrcode` | 2.3.8 |
 | `html5-tag` | 0.3.0 |
 | `html5parser` | latest |
@@ -1636,7 +1634,6 @@
 | `@hyperledger/aries-askar-shared` | 0.2.3 |
 | `@hyperledger/fabric-protos` | latest |
 | `@hyperledger/indy-vdr-shared` | 0.3.0 |
-| `@hyperledger/node-vcx-wrapper` | 0.62.0-main-7308 |
 | `@hyperline/zod` | 3.24.102 |
 | `hyperlink` | 5.0.4 |
 | `hyperlinker` | latest |
@@ -1650,7 +1647,6 @@
 | `hyperschema` | 1.26.2 |
 | `hyperscript-attribute-to-property` | latest |
 | `hyperscript.org` | 0.9.94 |
-| `hyperswarm` | 4.17.0 |
 | `hypertune` | 2.10.1 |
 | `@hyperwatch/useragent` | 4.2.0 |
 | `hyperx` | latest |

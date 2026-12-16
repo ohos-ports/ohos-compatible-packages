@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（1768 个）
+# 字母 O 开头的兼容包（1762 个）
 
 > [← 返回首页](../README.md)
 
@@ -35,7 +35,6 @@
 | `@o3r/storybook` | 11.6.13 |
 | `@o3r/stylelint-plugin` | 13.5.4 |
 | `@o3r/styling` | 14.4.4 |
-| `@o3r/telemetry` | 15.2.1 |
 | `@o3r/testing` | 14.5.0 |
 | `@o3r/third-party` | 15.1.1 |
 | `@o3r/workspace` | 14.5.0 |
@@ -614,7 +613,6 @@
 | `@olrtg/emmet-language-server` | 2.8.0 |
 | `omelette` | 0.4.17 |
 | `ometa` | latest |
-| `ometa-js` | 1.5.7 |
 | `omggif` | 1.0.10 |
 | `omgopass` | 3.2.1 |
 | `omise` | 1.1.0 |
@@ -918,7 +916,6 @@
 | `@openassistant/utils` | 1.0.0-alpha.0 |
 | `@openauthjs/openauth` | 0.4.3 |
 | `@openblockhq/dappsdk` | 5.0.15 |
-| `@openbook-dex/openbook-v2` | 0.2.10 |
 | `opencage-api-client` | 2.3.0 |
 | `opencc-js` | 1.4.1 |
 | `@opencensus/core` | 0.1.0 |
@@ -1718,11 +1715,8 @@
 | `ovh` | 2.0.3 |
 | `ovh-api-services` | 17.0.0 |
 | `@ovh-ux/manager-common-translations` | 0.28.3 |
-| `@ovh-ux/manager-core-api` | 0.21.3 |
-| `@ovh-ux/url-builder` | 2.4.3 |
 | `@ovhcloud/ods-react` | 20.0.0 |
 | `@ovhcloud/ods-theme-blue-jeans` | 17.2.2 |
-| `@ovhcloud/ods-themes` | 19.7.3 |
 | `@ovhcloud/pulumi-ovh` | latest |
 | `@ovhcloud/reket-core` | 0.2.1 |
 | `@ovotech/avro-decimal` | 0.1.5 |

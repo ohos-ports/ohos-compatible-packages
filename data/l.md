@@ -1,4 +1,4 @@
-# 字母 L 开头的兼容包（2608 个）
+# 字母 L 开头的兼容包（2591 个）
 
 > [← 返回首页](../README.md)
 
@@ -73,7 +73,6 @@
 | `@langchain/azure-openai` | 0.0.11 |
 | `@langchain/baidu-qianfan` | 1.0.3 |
 | `@langchain/cerebras` | 1.0.4 |
-| `@langchain/classic` | 1.0.48 |
 | `@langchain/cohere` | 1.1.0 |
 | `@langchain/core` | 1.2.3 |
 | `@langchain/deepseek` | 1.1.4 |
@@ -286,7 +285,6 @@
 | `@layer0/angular` | 4.20.0 |
 | `@layer0/apollo` | 4.20.0 |
 | `@layer0/cli` | 4.20.0 |
-| `@layer0/core` | 4.20.0 |
 | `@layer0/devtools` | 4.20.0 |
 | `@layer0/frontity` | 4.20.0 |
 | `@layer0/next` | 4.20.0 |
@@ -551,7 +549,6 @@
 | `ledger-bitcoin` | 0.3.0 |
 | `ledger-cosmos-js` | 2.1.8 |
 | `@ledgerhq/coin-concordium` | 1.2.0 |
-| `@ledgerhq/coin-evm` | 15.0.0 |
 | `@ledgerhq/coin-framework` | 7.1.0 |
 | `@ledgerhq/coin-module-framework` | 9.1.0 |
 | `@ledgerhq/concordium-core` | 0.6.0 |
@@ -570,24 +567,17 @@
 | `@ledgerhq/hw-app-aptos` | 6.38.6 |
 | `@ledgerhq/hw-app-btc` | 11.2.2 |
 | `@ledgerhq/hw-app-cosmos` | 6.37.0 |
-| `@ledgerhq/hw-app-near` | 6.38.0 |
 | `@ledgerhq/hw-app-solana` | latest |
 | `@ledgerhq/hw-app-starknet` | 3.0.2 |
 | `@ledgerhq/hw-app-str` | 7.7.5 |
-| `@ledgerhq/hw-app-sui` | 1.12.0 |
 | `@ledgerhq/hw-app-trx` | 6.36.5 |
-| `@ledgerhq/hw-app-xrp` | 6.39.0 |
-| `@ledgerhq/hw-bolos` | 6.36.7 |
 | `@ledgerhq/hw-transport` | latest |
 | `@ledgerhq/hw-transport-mocker` | 6.34.6 |
 | `@ledgerhq/hw-transport-u2f` | latest |
 | `@ledgerhq/hw-transport-webhid` | 6.36.0 |
-| `@ledgerhq/ledger-cal-service` | 1.18.2 |
 | `@ledgerhq/live-app-sdk` | 0.8.2 |
 | `@ledgerhq/live-config` | 3.8.0 |
-| `@ledgerhq/live-currency-format` | 0.15.0 |
 | `@ledgerhq/live-env` | 2.40.0 |
-| `@ledgerhq/live-hooks` | 0.6.0 |
 | `@ledgerhq/live-network` | 3.4.1 |
 | `@ledgerhq/live-promise` | 0.5.0 |
 | `@ledgerhq/logs` | latest |
@@ -863,7 +853,6 @@
 | `@lg-tools/test-harnesses` | 0.3.4 |
 | `lg-video` | 1.4.0 |
 | `lg-zoom` | 1.3.0 |
-| `@lgaitan/pace-progress` | 1.0.7 |
 | `@lglab/react-qr-code` | 1.9.0 |
 | `lgtm` | 1.2.1 |
 | `@lhci/server` | 0.15.1 |
@@ -988,7 +977,6 @@
 | `libpg-query` | latest |
 | `libphonenumber` | 0.0.10 |
 | `libphonenumber-geo-carrier` | 2.0.0 |
-| `libphonenumber-js` | 1.13.13 |
 | `libphonenumber-js-utils` | latest |
 | `libqp` | latest |
 | `@libre/atom` | 1.3.3 |
@@ -1653,7 +1641,6 @@
 | `locale-enum` | 1.1.1 |
 | `locale2` | 2.3.1 |
 | `localforage` | latest |
-| `localforage-cordovasqlitedriver` | 1.8.0 |
 | `localforage-driver-commons` | 1.0.3 |
 | `localforage-driver-memory` | 1.0.5 |
 | `localforage-memoryStorageDriver` | 0.9.2 |
@@ -2042,12 +2029,10 @@
 | `@lodder/grunt-postcss` | latest |
 | `@lodestar/api` | 1.50.0 |
 | `@lodestar/config` | 1.48.0 |
-| `@lodestar/db` | 1.50.1 |
 | `@lodestar/light-client` | 1.43.0 |
 | `@lodestar/logger` | 1.50.1 |
 | `@lodestar/params` | 1.48.0 |
 | `@lodestar/spec-test-util` | 2.0.0 |
-| `@lodestar/state-transition` | 1.50.0 |
 | `@lodestar/types` | 1.48.0 |
 | `@lodestar/utils` | 1.50.1 |
 | `@lodev09/react-native-exify` | 1.0.3 |
@@ -2178,7 +2163,6 @@
 | `@lokesh.dhakar/quantize` | 1.4.0 |
 | `loki` | latest |
 | `@loki/create-async-callback` | 0.35.1 |
-| `@loki/diff-graphics-magick` | 0.35.0 |
 | `@loki/diff-looks-same` | 0.35.0 |
 | `@loki/diff-pixelmatch` | 0.35.0 |
 | `@loki/integration-core` | latest |
@@ -2602,7 +2586,6 @@
 | `lz-string` | 1.5.0 |
 | `lz-ts` | 1.1.2 |
 | `lz-utils` | 2.1.1 |
-| `lz4-asm` | 0.4.2 |
 | `lz4-kafkajs` | 2.0.2 |
 | `lz4-wasm-nodejs` | 0.9.2 |
 | `lz4js` | 0.2.0 |

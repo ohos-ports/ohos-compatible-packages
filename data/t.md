@@ -1,4 +1,4 @@
-# 字母 T 开头的兼容包（9393 个）
+# 字母 T 开头的兼容包（9343 个）
 
 > [← 返回首页](../README.md)
 
@@ -82,7 +82,6 @@
 | `@taiga-ui/prettier-config` | 0.574.0 |
 | `@taiga-ui/stylelint-config` | 0.574.0 |
 | `@taiga-ui/tsconfig` | 0.573.0 |
-| `taiko` | 1.5.0 |
 | `tail` | 2.2.6 |
 | `tailgrids` | 2.4.0 |
 | `tailwind` | latest |
@@ -308,7 +307,6 @@
 | `@tamagui/react-native-svg` | 2.4.2 |
 | `@tamagui/react-native-use-pressable` | 2.4.5 |
 | `@tamagui/react-native-use-responder-events` | 2.4.5 |
-| `@tamagui/react-native-web-internals` | 2.5.1 |
 | `@tamagui/react-native-web-lite` | 2.4.5 |
 | `@tamagui/remove-scroll` | latest |
 | `@tamagui/roving-focus` | latest |
@@ -706,9 +704,7 @@
 | `@teambit/api-reference.models.api-reference-model` | 0.0.55 |
 | `@teambit/api-reference.renderers.api-node-details` | 0.0.89 |
 | `@teambit/api-reference.renderers.parameter` | 0.0.74 |
-| `@teambit/application` | 1.0.1229 |
 | `@teambit/aspect` | 1.0.1261 |
-| `@teambit/aspect-loader` | 1.0.1170 |
 | `@teambit/babel` | 1.0.1238 |
 | `@teambit/base-react.content.image` | 1.97.1 |
 | `@teambit/base-react.navigation.link` | 2.0.33 |
@@ -752,10 +748,7 @@
 | `@teambit/base-ui.utils.string.affix` | 1.0.0 |
 | `@teambit/bit-error` | 0.0.404 |
 | `@teambit/bit.get-bit-version` | 0.0.29 |
-| `@teambit/builder` | 1.0.1243 |
-| `@teambit/bundler` | 1.0.1170 |
 | `@teambit/bvm.path` | 1.0.0 |
-| `@teambit/cache` | 0.0.1505 |
 | `@teambit/changelog` | 1.0.1251 |
 | `@teambit/checkout` | 1.0.1237 |
 | `@teambit/cli-table` | 0.0.66 |
@@ -768,16 +761,13 @@
 | `@teambit/code.ui.queries.get-file-content` | 0.0.512 |
 | `@teambit/code.ui.utils.get-file-icon` | 0.0.496 |
 | `@teambit/community.constants.links` | 0.0.16 |
-| `@teambit/component` | 1.0.1170 |
 | `@teambit/component-compare` | 1.0.1291 |
 | `@teambit/component-descriptor` | 0.0.467 |
 | `@teambit/component-id` | 1.2.5 |
 | `@teambit/component-issues` | 0.0.188 |
 | `@teambit/component-package-version` | 0.0.466 |
 | `@teambit/component-sizer` | 1.0.1273 |
-| `@teambit/component-tree` | 1.0.1225 |
 | `@teambit/component-version` | 1.0.4 |
-| `@teambit/component-writer` | 1.0.1290 |
 | `@teambit/component.modules.component-url` | 0.0.187 |
 | `@teambit/component.modules.merge-helper` | 0.0.107 |
 | `@teambit/component.snap-distance` | 0.0.185 |
@@ -809,7 +799,6 @@
 | `@teambit/compositions.model.composition-id` | 0.0.512 |
 | `@teambit/compositions.model.composition-type` | 0.0.535 |
 | `@teambit/compositions.ui.hooks.use-composition` | 0.0.177 |
-| `@teambit/config-merger` | 0.0.1120 |
 | `@teambit/defender.eslint-linter` | 2.0.4 |
 | `@teambit/defender.prettier.config-mutator` | 0.0.134 |
 | `@teambit/defender.ui.test-loader` | 0.0.504 |
@@ -877,12 +866,9 @@
 | `@teambit/export` | 1.0.1278 |
 | `@teambit/forking` | 1.0.1303 |
 | `@teambit/formatter` | 1.0.1264 |
-| `@teambit/generator` | 1.0.1262 |
 | `@teambit/git.modules.git-executable` | 0.0.45 |
 | `@teambit/gitconfig` | 2.0.10 |
-| `@teambit/global-config` | 0.0.1444 |
 | `@teambit/graph.cleargraph` | 0.0.11 |
-| `@teambit/graphql` | 1.0.1167 |
 | `@teambit/harmony` | 0.4.12 |
 | `@teambit/harmony.modules.concurrency` | 0.0.45 |
 | `@teambit/harmony.modules.get-basic-log` | 0.0.195 |
@@ -890,13 +876,9 @@
 | `@teambit/harmony.modules.in-memory-cache` | 0.0.48 |
 | `@teambit/harmony.modules.load-trace` | 0.0.17 |
 | `@teambit/harmony.modules.requireable-component` | 0.0.527 |
-| `@teambit/host-initializer` | 0.0.955 |
-| `@teambit/importer` | 1.0.1170 |
 | `@teambit/insights` | 1.0.1256 |
 | `@teambit/install` | 1.0.1290 |
 | `@teambit/ipc-events` | 1.0.1287 |
-| `@teambit/isolator` | 1.0.1170 |
-| `@teambit/issues` | 1.0.1244 |
 | `@teambit/lane-id` | 0.0.312 |
 | `@teambit/lanes.entities.lane-diff` | 0.0.203 |
 | `@teambit/lanes.hooks.use-lane-components` | 0.0.321 |
@@ -919,18 +901,14 @@
 | `@teambit/legacy.scope-api` | 0.0.219 |
 | `@teambit/legacy.utils` | 0.0.51 |
 | `@teambit/linter` | 1.0.1229 |
-| `@teambit/lister` | 1.0.1172 |
-| `@teambit/logger` | 0.0.1504 |
 | `@teambit/mdx` | 1.0.1240 |
 | `@teambit/mdx.modules.mdx-v3-options` | 0.0.4 |
 | `@teambit/mdx.ui.mdx-layout` | 1.0.14 |
 | `@teambit/mdx.ui.mdx-scope-context` | 1.1.1 |
 | `@teambit/merge-lanes` | 1.0.1260 |
 | `@teambit/mocha` | 1.0.929 |
-| `@teambit/mover` | 1.0.1287 |
 | `@teambit/multi-compiler` | 1.0.1271 |
 | `@teambit/multi-tester` | 1.0.1295 |
-| `@teambit/new-component-helper` | 1.0.1229 |
 | `@teambit/notifications` | 1.0.1232 |
 | `@teambit/panels` | 0.0.1408 |
 | `@teambit/pkg` | 1.0.1243 |
@@ -942,7 +920,6 @@
 | `@teambit/pubsub` | 1.0.1214 |
 | `@teambit/react` | 1.0.1174 |
 | `@teambit/react-native` | 1.0.491 |
-| `@teambit/react-router` | 1.0.1205 |
 | `@teambit/react.rendering.ssr` | 1.0.5 |
 | `@teambit/react.ui.error-fallback` | 0.0.141 |
 | `@teambit/react.ui.highlighter.component-metadata.bit-component-meta` | 0.0.43 |
@@ -979,9 +956,7 @@
 | `@teambit/toolbox.time.time-format` | 0.0.502 |
 | `@teambit/toolbox.time.timer` | 0.0.23 |
 | `@teambit/toolbox.url.add-avatar-query-params` | 0.0.522 |
-| `@teambit/tracker` | 1.0.1269 |
 | `@teambit/typescript.typescript-compiler` | 5.1.1 |
-| `@teambit/ui` | 1.0.1046 |
 | `@teambit/ui-foundation.ui.buttons.collapser` | 0.0.216 |
 | `@teambit/ui-foundation.ui.constants.z-indexes` | 0.0.504 |
 | `@teambit/ui-foundation.ui.corner` | 0.0.520 |
@@ -1009,13 +984,9 @@
 | `@teambit/ui-foundation.ui.use-box.tab` | 0.0.122 |
 | `@teambit/ui-foundation.ui.use-box.tab-content` | 0.0.122 |
 | `@teambit/user-agent` | 1.0.1237 |
-| `@teambit/variants` | 0.0.1709 |
 | `@teambit/webpack.modules.config-mutator` | 0.0.176 |
 | `@teambit/webpack.modules.exclude-node-modules-js` | 0.0.1 |
 | `@teambit/webpack.modules.style-regexps` | 1.0.34 |
-| `@teambit/worker` | 0.0.1710 |
-| `@teambit/workspace` | 1.0.1229 |
-| `@teambit/workspace-config-files` | 1.0.1170 |
 | `@teambit/workspace.modules.match-pattern` | 0.0.539 |
 | `@teambit/workspace.modules.node-modules-linker` | 0.0.396 |
 | `@teambit/workspace.modules.workspace-locator` | 0.0.51 |
@@ -1165,7 +1136,6 @@
 | `tempy` | latest |
 | `@tenbin/core` | 0.5.0 |
 | `@tenbin/playwright` | 0.5.0 |
-| `@tencent-ai/codebuddy-code` | 2.119.4 |
 | `@tencent-sdk/common` | 1.0.0 |
 | `tencentcloud-sdk-nodejs` | latest |
 | `tencentcloud-sdk-nodejs-aa` | 4.0.781 |
@@ -1263,7 +1233,6 @@
 | `terra-mixins` | 1.41.0 |
 | `@terra-money/terra.proto` | 5.3.0-beta.0 |
 | `terra-popup` | 6.85.1 |
-| `terraform` | 1.28.0 |
 | `@terraform-visual/cli` | 0.2.1 |
 | `terraformer` | 1.0.12 |
 | `terraformer-arcgis-parser` | latest |
@@ -1324,9 +1293,7 @@
 | `test262-harness` | 10.0.0 |
 | `test262-parser` | 2.2.0 |
 | `test262-stream` | 1.4.0 |
-| `testable-playwright-test` | 0.1.14 |
 | `testable-utils` | latest |
-| `testbeats` | 2.7.1 |
 | `testcafe` | 3.7.6 |
 | `testcafe-browser-provider-saucelabs` | 3.0.0 |
 | `@testcafe-community/axe` | 3.5.0 |
@@ -1497,7 +1464,6 @@
 | `@textile/threads-client-grpc` | 1.1.5 |
 | `@textile/threads-id` | 0.6.1 |
 | `@textile/users-grpc` | 2.6.20 |
-| `textlinestream` | 1.1.1 |
 | `textlint` | latest |
 | `textlint-filter-rule-allowlist` | 4.0.0 |
 | `textlint-filter-rule-comments` | latest |
@@ -1647,7 +1613,6 @@
 | `@theguild/prettier-config` | 3.0.1 |
 | `@theguild/remark-mermaid` | 0.3.0 |
 | `@theguild/remark-npm2yarn` | 0.3.3 |
-| `@theguild/tailwind-config` | 0.6.4 |
 | `@thehubbleproject/bls` | 0.5.1 |
 | `@theia/ai-core` | 1.76.0 |
 | `@theia/ai-history` | 1.77.0 |
@@ -1923,7 +1888,6 @@
 | `thumbor` | 0.1.5 |
 | `thumbor-lite` | 0.1.8 |
 | `@thumbtack/thumbprint-react` | 14.18.2 |
-| `@thunder04/supermap` | 3.0.5 |
 | `thunk-mocha` | 1.0.8 |
 | `thunk-test` | 1.5.1 |
 | `thunkify` | latest |
@@ -2026,12 +1990,9 @@
 | `@times-components/author-head` | 1.2.1 |
 | `@times-components/caption` | 3.8.117 |
 | `@times-components/card` | 6.17.49 |
-| `@times-components/date-publication` | 0.31.48 |
 | `@times-components/error-view` | 2.6.123 |
 | `@times-components/gradient` | 3.5.123 |
-| `@times-components/icons` | 2.23.64 |
 | `@times-components/lazy-load` | 0.34.0 |
-| `@times-components/link` | 3.18.47 |
 | `@times-components/markup` | 3.9.62 |
 | `@times-components/markup-forest` | 1.9.2 |
 | `@times-components/message-bar` | 0.7.149 |
@@ -2044,9 +2005,7 @@
 | `@times-components/schema` | 0.7.5 |
 | `@times-components/ssr` | 2.65.60 |
 | `@times-components/tracking` | 2.27.22 |
-| `@times-components/ts-components` | 1.197.1 |
 | `@times-components/ts-newskit` | 1.189.0 |
-| `@times-components/ts-styleguide` | 1.56.41 |
 | `@times-components/user-state` | 0.7.49 |
 | `@times-components/video-label` | 2.11.126 |
 | `timescape` | 0.9.1 |
@@ -2060,7 +2019,6 @@
 | `timezone-mock` | 1.4.3 |
 | `timezone-phone-codes` | 0.0.2 |
 | `timezone-soft` | latest |
-| `timezone-support` | 3.1.0 |
 | `timezonecomplete` | 5.15.1 |
 | `timezoned-date` | latest |
 | `timezones-ical-library` | 2.2.1 |
@@ -2130,7 +2088,6 @@
 | `tiny-lru` | 13.0.0 |
 | `tiny-merge-patch` | latest |
 | `tiny-msgpack` | 2.2.0 |
-| `tiny-open` | 1.3.0 |
 | `tiny-opts-parser` | 0.0.3 |
 | `tiny-osmpbf` | 1.0.0-beta.1 |
 | `tiny-parse-argv` | latest |
@@ -2374,7 +2331,6 @@
 | `tman` | 1.10.0 |
 | `tmatch` | 5.0.0 |
 | `tmcp` | 1.20.0 |
-| `@tmcp/adapter-valibot` | 0.1.7 |
 | `@tmcp/transport-http` | 0.9.0 |
 | `@tmcp/transport-stdio` | 0.5.2 |
 | `tmexchange` | latest |
@@ -2648,7 +2604,6 @@
 | `top-user-agents` | 2.1.149 |
 | `topaz-node` | 0.0.10 |
 | `topbar` | 3.0.1 |
-| `@topcli/prompts` | 4.0.0 |
 | `@topcli/spinner` | 4.2.1 |
 | `@topcli/wcwidth` | 1.0.1 |
 | `@tophat/eslint-config` | 9.0.0 |
@@ -2864,7 +2819,6 @@
 | `@transformation/process` | 8.0.1 |
 | `@transformation/stream` | 8.0.1 |
 | `transformer-proxy` | 0.3.5 |
-| `transformers` | 3.1.0 |
 | `transient-error` | 1.0.0 |
 | `@transifex/api` | 8.0.3 |
 | `@transifex/cli` | latest |
@@ -2891,7 +2845,6 @@
 | `@transmute/jose-ld` | 0.7.0-unstable.82 |
 | `@transmute/jsonld` | 0.1.0 |
 | `@transmute/ld-key-pair` | 0.7.0-unstable.82 |
-| `@transmute/secp256k1-key-pair` | 0.7.0-unstable.82 |
 | `@transmute/security-context` | 0.7.0-unstable.82 |
 | `@transmute/web-crypto-key-pair` | 0.7.0-unstable.82 |
 | `@transmute/x25519-key-pair` | 0.7.0-unstable.82 |
@@ -3624,7 +3577,6 @@
 | `tshy` | 4.1.3 |
 | `tsickle` | 0.46.3 |
 | `tsify` | 5.0.4 |
-| `tsimp` | 2.0.12 |
 | `tsimportlib` | 0.0.5 |
 | `tsjs` | 5.0.1 |
 | `tsl-mastodon-api` | 0.5.2 |
@@ -3843,7 +3795,6 @@
 | `tty-aware-progress` | 1.0.4 |
 | `tty-browserify` | latest |
 | `tty-table` | latest |
-| `ttypescript` | 1.5.15 |
 | `ttys` | 0.0.3 |
 | `tua-body-scroll-lock` | 1.6.3 |
 | `tuf-js` | latest |
@@ -9263,7 +9214,6 @@
 | `typescript-json` | 7.6.4 |
 | `typescript-json-schema` | 0.67.4 |
 | `typescript-json-serializer` | 6.0.1 |
-| `typescript-language-server` | 6.0.0 |
 | `typescript-log` | 2.0.0 |
 | `typescript-logging` | latest |
 | `typescript-logging-category-style` | 2.2.0 |

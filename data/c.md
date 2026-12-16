@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（5659 个）
+# 字母 C 开头的兼容包（5633 个）
 
 > [← 返回首页](../README.md)
 
@@ -190,7 +190,6 @@
 | `camelspace` | 2.0.0 |
 | `camera-controls` | 3.1.2 |
 | `camera-unproject` | 1.0.1 |
-| `camoufox-js` | 0.13.0 |
 | `camunda-8-credentials-from-env` | 1.2.2 |
 | `camunda-bpmn-js-behaviors` | 1.18.0 |
 | `camunda-bpmn-moddle` | latest |
@@ -217,11 +216,9 @@
 | `can-define-lazy-value` | 1.1.1 |
 | `can-deparam` | 1.2.3 |
 | `can-dom-data-state` | 1.1.2 |
-| `can-dom-events` | 1.3.13 |
 | `can-dom-mutate` | 2.0.9 |
 | `can-event-dom-enter` | 2.2.1 |
 | `can-event-dom-radiochange` | 2.2.1 |
-| `can-event-queue` | 1.1.8 |
 | `can-fixture` | 3.1.7 |
 | `can-global` | 1.0.1 |
 | `can-globals` | 1.2.2 |
@@ -472,11 +469,9 @@
 | `@carforyou/header-footer` | 10.0.3 |
 | `cargo-cp-artifact` | 0.1.9 |
 | `cargo-lambda-cdk` | 0.0.36 |
-| `carlo` | 0.9.46 |
 | `@carlosjeurissen/stylelint-csstree-validator` | 3.3.1 |
 | `@carnesen/checks` | 0.0.5 |
 | `@carnesen/redux-add-action-listener-enhancer` | 0.0.1 |
-| `carpams` | 1.4.33 |
 | `carrier` | latest |
 | `carstream` | 2.3.0 |
 | `carta-md` | 4.11.5 |
@@ -1119,7 +1114,6 @@
 | `@changesets/types` | latest |
 | `@changesets/write` | 0.4.0 |
 | `@changey/react-leaflet-markercluster` | 4.0.0-rc1 |
-| `changie` | 1.26.0 |
 | `@channel.io/channel-web-sdk-loader` | 2.0.2 |
 | `char-buffer` | 2.0.0 |
 | `char-info` | 0.3.6 |
@@ -1202,7 +1196,6 @@
 | `chartjs-plugin-watermark` | 2.0.2 |
 | `chartjs-plugin-zoom` | 2.2.0 |
 | `chartjs-to-image` | 1.2.2 |
-| `chartkick` | 5.0.1 |
 | `chartmogul-node` | 3.13.0 |
 | `charts.css` | 1.2.0 |
 | `charwise` | 3.0.1 |
@@ -1310,7 +1303,6 @@
 | `child-process-async` | 1.0.1 |
 | `child-process-ext` | 3.0.2 |
 | `child-process-promise` | latest |
-| `child-shell` | 5.0.0 |
 | `childprocess` | 2.0.2 |
 | `china-area-data` | 5.0.1 |
 | `china-division` | 2.7.0 |
@@ -1349,7 +1341,6 @@
 | `chrome-har` | 1.3.1 |
 | `chrome-launcher` | latest |
 | `chrome-modheader` | 2.0.7 |
-| `chrome-net` | 3.3.4 |
 | `chrome-page-eval` | 1.4.0 |
 | `chrome-paths` | 1.0.1 |
 | `chrome-remote-debug-protocol` | 1.2.20180422 |
@@ -1874,7 +1865,6 @@
 | `cli-welcome` | latest |
 | `cli-width` | latest |
 | `click-outside-vue3` | 4.0.1 |
-| `click-to-react-component` | 1.1.3 |
 | `clickable-box` | 1.1.10 |
 | `clickhouse-migrations` | 1.3.2 |
 | `@clickhouse/click-ui` | 0.9.0 |
@@ -2144,8 +2134,6 @@
 | `cluster-key-slot` | latest |
 | `cluster-reload` | latest |
 | `cluster-requiem` | 2.0.2 |
-| `@clutch-sh/api` | 4.0.0-beta.20250414105557 |
-| `@clutch-sh/data-layout` | 4.0.0-beta.20250414105557 |
 | `@clutch-sh/experimentation` | 4.0.0-beta.20250414105557 |
 | `@clutch/helpers` | 1.28.0 |
 | `clz-buffer` | 1.0.0 |
@@ -2426,7 +2414,6 @@
 | `@codeshift/utils` | 0.2.5 |
 | `codespan-wasm` | 0.4.0 |
 | `@codewithdan/observable-store` | 3.0.0 |
-| `codex` | 0.140.0 |
 | `@codex-data/sdk` | 2.3.17 |
 | `codex-notifier` | 1.1.2 |
 | `codex-tooltip` | 1.0.6 |
@@ -2667,7 +2654,6 @@
 | `coercer` | 1.1.2 |
 | `coffee` | latest |
 | `coffee-jest` | 0.1.0 |
-| `coffee-lex` | 9.3.2 |
 | `coffee-loader` | 5.0.0 |
 | `coffee-react-transform` | 5.0.0 |
 | `coffee-register` | 2.2.0 |
@@ -2708,7 +2694,6 @@
 | `coingecko-api` | 1.0.10 |
 | `coingecko-api-v3` | 0.0.31 |
 | `@coingecko/coingecko-typescript` | latest |
-| `@coingecko/cryptoformat` | 0.8.3 |
 | `coininfo` | 5.2.1 |
 | `coinkey` | 3.0.0 |
 | `coinpayments` | 2.2.0 |
@@ -2918,7 +2903,6 @@
 | `@commercetools-frontend/browser-history` | 27.16.0 |
 | `@commercetools-frontend/constants` | 27.15.0 |
 | `@commercetools-frontend/eslint-config-mc-app` | 27.15.0 |
-| `@commercetools-frontend/i18n` | 27.16.0 |
 | `@commercetools-frontend/jest-stylelint-runner` | 27.18.0 |
 | `@commercetools-frontend/l10n` | 27.14.0 |
 | `@commercetools-frontend/mc-dev-authentication` | 27.17.0 |
@@ -3764,7 +3748,6 @@
 | `const-pinf-float64` | latest |
 | `constant-case` | latest |
 | `constantinople` | latest |
-| `constants` | 0.0.2 |
 | `constants-browserify` | latest |
 | `constate` | 4.0.0 |
 | `constitute` | 1.6.2 |
@@ -3965,14 +3948,11 @@
 | `contrast-color` | 1.0.1 |
 | `@contrast/architecture-components` | 1.49.0 |
 | `@contrast/common` | 1.45.0 |
-| `@contrast/config` | 1.66.0 |
 | `@contrast/contrast` | 3.2.7 |
-| `@contrast/core` | 1.71.0 |
 | `@contrast/deadzones` | 1.44.0 |
 | `@contrast/dep-hooks` | 1.39.0 |
 | `@contrast/find-package-json` | 1.2.0 |
 | `@contrast/instrumentation` | 1.51.0 |
-| `@contrast/logger` | 1.42.0 |
 | `@contrast/metrics` | 1.47.0 |
 | `@contrast/patcher` | 1.43.0 |
 | `@contrast/perf` | 1.4.2 |
@@ -4173,7 +4153,6 @@
 | `cordova-js` | 6.1.0 |
 | `cordova-lib` | latest |
 | `cordova-plugin-add-swift-support` | 2.0.2 |
-| `cordova-plugin-advanced-http` | 3.3.1 |
 | `cordova-plugin-androidx` | 3.0.0 |
 | `cordova-plugin-androidx-adapter` | 1.1.3 |
 | `cordova-plugin-apprate` | 1.8.0 |
@@ -4185,7 +4164,6 @@
 | `cordova-plugin-geolocation` | 5.0.0 |
 | `cordova-plugin-globalization` | 1.11.0 |
 | `cordova-plugin-network-information` | 3.1.0 |
-| `cordova-plugin-purchase` | 13.18.0 |
 | `cordova-plugin-screen-orientation` | 3.0.4 |
 | `cordova-plugin-splashscreen` | 6.0.2 |
 | `cordova-plugin-statusbar` | 4.0.0 |
@@ -4510,7 +4488,6 @@
 | `crc-universal` | 1.0.5 |
 | `crc32` | 0.2.2 |
 | `crc32-stream` | latest |
-| `create` | 0.5.5 |
 | `create-artifactory-access-config` | 1.3.0 |
 | `create-astro` | 5.2.2 |
 | `create-built-app` | 1.6.1 |
@@ -4784,7 +4761,6 @@
 | `@crystaldesign/diva-support` | 26.11.0 |
 | `@crystaldesign/diva-utils` | 26.7.7 |
 | `@crystaldesign/forms` | 26.11.0 |
-| `@crystaldesign/grid` | 26.13.0 |
 | `@crystaldesign/media-upload` | 26.7.8 |
 | `@crystaldesign/planner-2d-core` | 26.11.0 |
 | `@crystaldesign/product-gallery` | 26.12.3 |
@@ -5458,7 +5434,6 @@
 | `@cycle/isolate` | 5.2.0 |
 | `@cycle/run` | 5.7.0 |
 | `cycled` | 2.0.0 |
-| `cycletls` | 2.0.5 |
 | `cyclic-32` | 1.2.0 |
 | `cyclist` | latest |
 | `cyclonedx-bom` | 0.0.9 |
@@ -5480,7 +5455,6 @@
 | `@cypress-audit/shared` | 1.4.1 |
 | `cypress-axe` | 1.7.0 |
 | `cypress-cdp` | latest |
-| `cypress-circleci-reporter` | 0.5.0 |
 | `cypress-cloud` | latest |
 | `cypress-codegen` | 2.5.4 |
 | `cypress-commands` | 3.0.0 |

@@ -1,4 +1,4 @@
-# 字母 S 开头的兼容包（7179 个）
+# 字母 S 开头的兼容包（7120 个）
 
 > [← 返回首页](../README.md)
 
@@ -19,7 +19,6 @@
 | `@s-ui/helpers` | 1.39.0 |
 | `@s-ui/hoc` | 1.37.0 |
 | `@s-ui/i18n` | 1.36.0 |
-| `@s-ui/js` | 2.40.0 |
 | `@s-ui/lint` | 4.60.0 |
 | `@s-ui/logger` | 1.8.0 |
 | `@s-ui/mono` | 2.46.0 |
@@ -214,7 +213,6 @@
 | `safe-wrapper` | 4.2.0 |
 | `safe-write-file` | 1.1.2 |
 | `safecallback` | 1.0.1 |
-| `safecheck-client` | 4.0.2-74 |
 | `safefs` | 8.10.0 |
 | `safegen` | 0.8.8 |
 | `safely-try` | 1.2.0 |
@@ -274,7 +272,6 @@
 | `@saleor/macaw-ui` | 3.0.0 |
 | `@saleor/sdk` | 0.7.0 |
 | `sales-tax` | 2.23.0 |
-| `salesforce-alm` | 54.8.5 |
 | `salesforce-id-validator` | 1.0.0 |
 | `salesforce-jwt-bearer-token-flow` | 0.2.4 |
 | `salesforce-lightning-cli` | 3.0.0 |
@@ -348,7 +345,6 @@
 | `@salesforce/plugin-code-analyzer` | latest |
 | `@salesforce/plugin-command-reference` | latest |
 | `@salesforce/plugin-community` | 3.3.72 |
-| `@salesforce/plugin-custom-metadata` | 3.3.113 |
 | `@salesforce/plugin-data` | 4.0.110 |
 | `@salesforce/plugin-deploy-retrieve` | 3.24.58 |
 | `@salesforce/plugin-generator` | 2.0.17 |
@@ -409,8 +405,6 @@
 | `@salutejs/plasma-b2c` | latest |
 | `@salutejs/plasma-core` | 1.248.0 |
 | `@salutejs/plasma-giga` | 0.370.1 |
-| `@salutejs/plasma-hope` | 1.390.0 |
-| `@salutejs/plasma-icons` | 1.255.0 |
 | `@salutejs/plasma-new-hope` | 0.370.0 |
 | `@salutejs/plasma-sb-utils` | 0.249.0 |
 | `@salutejs/plasma-temple` | 1.201.0 |
@@ -1022,7 +1016,6 @@
 | `@scena/matrix` | 1.1.1 |
 | `@scena/react-guides` | latest |
 | `@scena/react-ruler` | latest |
-| `scenario-mock-server` | 1.2.0 |
 | `schedule` | 0.5.0 |
 | `@schedule-x/calendar` | 4.6.1 |
 | `@schedule-x/calendar-controls` | 4.8.0 |
@@ -1478,7 +1471,6 @@
 | `semaphore` | 1.1.0 |
 | `semaphore-async-await` | latest |
 | `semaphore-promise` | 1.4.4 |
-| `@sematext/gc-stats` | 1.5.9 |
 | `sembear` | 0.7.0 |
 | `@semcore/accordion` | 18.0.0 |
 | `@semcore/add-filter` | 18.0.1 |
@@ -1635,7 +1627,6 @@
 | `@sentry-internal/eslint-plugin-sdk` | 10.57.0 |
 | `@sentry-internal/feedback` | latest |
 | `@sentry-internal/global-search` | 1.3.0 |
-| `@sentry-internal/node-native-stacktrace` | 0.5.0 |
 | `@sentry-internal/replay` | latest |
 | `@sentry-internal/replay-canvas` | latest |
 | `@sentry-internal/rrdom` | latest |
@@ -1809,7 +1800,6 @@
 | `@server-sent-stream/parser` | 1.0.4 |
 | `@server-sent-stream/web` | 1.0.3 |
 | `server-text-width` | latest |
-| `server-timing` | 3.3.3 |
 | `server-with-kill` | 1.0.0 |
 | `serverless` | 4.38.1 |
 | `serverless-add-api-key` | 4.2.1 |
@@ -1845,7 +1835,6 @@
 | `serverless-disable-functions` | 1.0.0 |
 | `serverless-domain-manager` | 10.2.0 |
 | `serverless-dotenv-plugin` | 6.0.0 |
-| `serverless-dynamodb` | 0.2.58 |
 | `serverless-dynamodb-autoscaling` | 0.6.2 |
 | `serverless-esbuild` | latest |
 | `serverless-export-env` | 2.2.0 |
@@ -2115,7 +2104,6 @@
 | `sha1-file` | 3.0.0 |
 | `sha1-uint8array` | 0.12.2 |
 | `sha2` | 1.0.2 |
-| `sha256` | 0.2.0 |
 | `sha256-es` | 1.8.2 |
 | `sha256-file` | 1.0.0 |
 | `sha256-uint8array` | latest |
@@ -2132,7 +2120,6 @@
 | `shadcn-dropzone` | 0.2.1 |
 | `shadcn-prose` | 1.2.1 |
 | `shadcn-svelte` | 1.7.2 |
-| `shadcn-ui` | 0.9.5 |
 | `shadcn-vue` | latest |
 | `@shadcn/ui` | latest |
 | `shade-blend-color` | 1.0.0 |
@@ -2532,7 +2519,6 @@
 | `sift` | latest |
 | `sift-distance` | 4.0.0 |
 | `sift-r` | 1.5.1 |
-| `sifter` | 0.5.4 |
 | `siginfo` | latest |
 | `sigma` | 3.0.3 |
 | `@sigma/edge-curve` | 3.1.0 |
@@ -2623,7 +2609,6 @@
 | `simple-bind-x` | 1.0.3 |
 | `simple-body-validator` | 1.3.9 |
 | `simple-call-x` | 1.0.3 |
-| `simple-cbor` | 0.4.1 |
 | `simple-cli` | 5.0.5 |
 | `simple-code-editor` | 2.1.0 |
 | `simple-code-frame` | 1.3.0 |
@@ -3085,7 +3070,6 @@
 | `@slate-yjs/core` | 1.0.2 |
 | `@slate-yjs/react` | 1.1.0 |
 | `sleap` | 0.1.0 |
-| `sleep` | 6.3.0 |
 | `sleep-ms` | 2.0.1 |
 | `sleep-promise` | 9.1.0 |
 | `sleep-ts` | 0.1.1 |
@@ -3345,7 +3329,6 @@
 | `smtp-channel` | 0.2.4 |
 | `smtp-client` | 0.4.0 |
 | `smtp-connection` | 4.0.2 |
-| `smtp-server` | 3.19.2 |
 | `smtp-tester` | latest |
 | `smtpapi` | 1.4.7 |
 | `@smui-extra/accordion` | 9.0.6 |
@@ -3555,7 +3538,6 @@
 | `@socialgouv/matomo-postgres` | 2.4.4 |
 | `socicon` | latest |
 | `@sociogram-dev/protobuf` | 1.6.41 |
-| `sock-daemon` | 1.4.2 |
 | `sockaddr` | 1.0.1 |
 | `socket` | 1.18.2 |
 | `socket-location` | 1.0.0 |
@@ -3620,7 +3602,6 @@
 | `socks-proxy-agent` | latest |
 | `socks5-client` | latest |
 | `socks5-https-client` | latest |
-| `socksv5` | 0.0.6 |
 | `@socotra/modelcontextprotocol-sdk` | 1.21.0 |
 | `@socure-inc/device-risk-sdk` | 2.11.0 |
 | `@soda/friendly-errors-webpack-plugin` | 1.8.1 |
@@ -4287,7 +4268,6 @@
 | `@spotlightjs/sidecar` | latest |
 | `@spotlightjs/spotlight` | 4.11.8 |
 | `spots` | 0.5.0 |
-| `spown` | 0.1.2 |
 | `spraypaint` | 0.11.1 |
 | `spreadsheet-to-json` | 2.0.0 |
 | `sprightly` | 2.0.1 |
@@ -4342,7 +4322,6 @@
 | `@sprucelabs/spruce-heartwood-utils` | 38.17.9 |
 | `@sprucelabs/spruce-mmp-vc-plugin` | 12.0.21 |
 | `@sprucelabs/spruce-next-helpers` | 9.1.0 |
-| `@sprucelabs/spruce-node` | 9.1.0 |
 | `@sprucelabs/spruce-organization-utils` | 16.5.22 |
 | `@sprucelabs/spruce-permission-plugin` | 49.0.23 |
 | `@sprucelabs/spruce-permission-utils` | 22.0.23 |
@@ -4624,7 +4603,6 @@
 | `@stacksjs/clapp` | 0.2.10 |
 | `@stacksjs/clarity` | latest |
 | `@stacksjs/docs` | 0.70.82 |
-| `@stacksjs/dtsx` | 0.10.6 |
 | `@stacksjs/eslint-config` | 4.14.0-beta.3 |
 | `@stacksjs/eslint-plugin` | 0.2.4 |
 | `@stacksjs/events` | 0.75.318 |
@@ -4644,7 +4622,6 @@
 | `staged-components` | 1.1.3 |
 | `staged-git-files` | latest |
 | `stagehand` | 1.0.1 |
-| `@stagewise/toolbar-react` | 0.6.3 |
 | `@stainless-api/prism-cli` | 5.16.1 |
 | `@stainless-api/prism-core` | 5.13.1 |
 | `@stainless-api/prism-http` | 5.16.1 |
@@ -4838,43 +4815,26 @@
 | `stdin-discarder` | latest |
 | `stdio` | 2.1.3 |
 | `stdio-mock` | 1.2.0 |
-| `@stdlib/array-bool` | 0.1.2 |
 | `@stdlib/array-buffer` | 0.2.3 |
 | `@stdlib/array-dataview` | 0.2.3 |
 | `@stdlib/assert-has-has-instance-symbol-support` | 0.1.1 |
 | `@stdlib/assert-has-utf16-surrogate-pair-at` | 0.2.3 |
 | `@stdlib/assert-is-probability` | 0.2.3 |
-| `@stdlib/assert-is-string-array` | 0.2.3 |
 | `@stdlib/assert-napi-status-ok` | 0.2.3 |
 | `@stdlib/bench` | 0.5.1 |
-| `@stdlib/blas-ext-base-gsumpw` | 0.3.1 |
-| `@stdlib/boolean` | 0.4.1 |
-| `@stdlib/complex-float32-real` | 0.1.2 |
-| `@stdlib/complex-float64-imag` | 0.1.2 |
 | `@stdlib/constants-float16-max` | 0.2.3 |
 | `@stdlib/constants-float32-exponent-mask` | 0.2.3 |
-| `@stdlib/constants-float32-pinf` | 0.2.3 |
 | `@stdlib/constants-float32-sign-mask` | 0.2.3 |
 | `@stdlib/constants-float64-max-base10-exponent` | 0.2.3 |
 | `@stdlib/datasets` | 0.4.0 |
-| `@stdlib/dstructs` | 0.1.1 |
 | `@stdlib/error` | 0.4.1 |
-| `@stdlib/function` | 0.4.1 |
-| `@stdlib/lapack` | 0.2.1 |
-| `@stdlib/math-base-assert-is-nanf` | 0.2.3 |
 | `@stdlib/math-base-assert-is-positive-integer` | 0.3.2 |
 | `@stdlib/math-base-special-betaln` | 0.3.1 |
 | `@stdlib/math-base-special-copysign` | 0.2.3 |
 | `@stdlib/math-base-special-erf` | 0.2.6 |
-| `@stdlib/math-base-special-erfinv` | 0.3.1 |
 | `@stdlib/math-base-special-roundn` | 0.2.3 |
 | `@stdlib/ml` | 0.4.1 |
 | `@stdlib/namespace` | 0.4.1 |
-| `@stdlib/napi-argv` | 0.2.3 |
-| `@stdlib/napi-argv-int32` | 0.2.3 |
-| `@stdlib/napi-create-double` | 0.0.3 |
-| `@stdlib/napi-create-int32` | 0.0.3 |
-| `@stdlib/ndarray-base-bytes-per-element` | 0.3.1 |
 | `@stdlib/ndarray-base-ctor` | 0.3.1 |
 | `@stdlib/ndarray-base-minmax-view-buffer-index` | 0.2.3 |
 | `@stdlib/ndarray-base-strides2order` | 0.2.3 |
@@ -4882,10 +4842,7 @@
 | `@stdlib/nlp-sentencize` | 0.2.4 |
 | `@stdlib/number-float64-base-assert-is-same-value` | 0.2.2 |
 | `@stdlib/number-float64-base-ulp-difference` | 0.1.1 |
-| `@stdlib/object` | 0.4.1 |
-| `@stdlib/object-assign` | 0.2.3 |
 | `@stdlib/plot` | 0.4.1 |
-| `@stdlib/proxy` | 0.4.1 |
 | `@stdlib/random-base-bernoulli` | 0.2.2 |
 | `@stdlib/random-base-beta` | 0.2.2 |
 | `@stdlib/random-base-chi` | 0.2.2 |
@@ -4897,7 +4854,6 @@
 | `@stdlib/random-base-improved-ziggurat` | 0.2.2 |
 | `@stdlib/random-base-randn` | 0.2.2 |
 | `@stdlib/simulate` | 0.4.1 |
-| `@stdlib/slice` | 0.4.1 |
 | `@stdlib/stats-base-dists-chisquare-ctor` | 0.2.3 |
 | `@stdlib/stats-base-dists-chisquare-entropy` | 0.3.1 |
 | `@stdlib/stats-base-dists-chisquare-mean` | 0.3.1 |
@@ -4916,8 +4872,6 @@
 | `@stdlib/string-base-capitalize` | 0.3.1 |
 | `@stdlib/string-base-code-point-at` | 0.2.3 |
 | `@stdlib/symbol` | latest |
-| `@stdlib/utils-enumerable-properties` | 0.2.3 |
-| `@stdlib/wasm` | 0.2.1 |
 | `stdnum` | 1.12.3 |
 | `stdopt` | 13.0.0 |
 | `stdout-stderr` | 0.1.13 |
@@ -5400,7 +5354,6 @@
 | `@storybook/preset-html-webpack` | 8.6.14 |
 | `@storybook/preset-preact-webpack` | 8.6.14 |
 | `@storybook/preset-scss` | 1.0.3 |
-| `@storybook/preset-server-webpack` | 10.5.0 |
 | `@storybook/preset-typescript` | latest |
 | `@storybook/preset-vue-webpack` | 7.6.17 |
 | `@storybook/preset-vue3-webpack` | 8.6.14 |
@@ -5519,7 +5472,6 @@
 | `@strapi/logger` | 5.50.1 |
 | `@strapi/openapi` | 5.50.1 |
 | `@strapi/permissions` | 5.50.1 |
-| `@strapi/plugin-cloud` | 5.50.1 |
 | `@strapi/plugin-color-picker` | 5.51.1 |
 | `@strapi/plugin-content-manager` | 4.25.23 |
 | `@strapi/plugin-content-type-builder` | 4.25.23 |
@@ -5993,7 +5945,6 @@
 | `@styled-icons/fluentui-system-filled` | 10.47.0 |
 | `@styled-icons/fluentui-system-regular` | 10.47.0 |
 | `@styled-icons/foundation` | 10.46.0 |
-| `@styled-icons/heroicons-outline` | 10.47.0 |
 | `@styled-icons/heroicons-solid` | 10.47.0 |
 | `@styled-icons/icomoon` | 10.46.0 |
 | `@styled-icons/ionicons-outline` | 10.46.0 |
@@ -6667,7 +6618,6 @@
 | `@sveltejs/eslint-config` | 10.0.4 |
 | `@sveltejs/kit` | 2.69.1 |
 | `@sveltejs/load-config` | 0.2.3 |
-| `@sveltejs/mcp` | 0.1.31 |
 | `@sveltejs/package` | latest |
 | `@sveltejs/site-kit` | 5.2.2 |
 | `@sveltejs/svelte-scroller` | 2.0.7 |
@@ -6768,7 +6718,6 @@
 | `@svgdotjs/svg.select.js` | 4.0.3 |
 | `svgedit` | 7.4.2 |
 | `svgi` | 1.1.2 |
-| `svgicons2svgfont` | 15.0.1 |
 | `svglint` | 4.2.1 |
 | `svgmoji` | latest |
 | `@svgmoji/blob` | latest |
@@ -6889,7 +6838,6 @@
 | `swaggerhub-cli` | 0.12.1 |
 | `@swan-io/boxed` | 3.2.1 |
 | `@swan-io/chicane` | 3.0.0 |
-| `@swan-io/react-native-browser` | 1.1.0 |
 | `swap-case` | latest |
 | `@swapkit/helpers` | 6.8.0 |
 | `@swapkit/tokens` | 5.0.23 |
@@ -7023,7 +6971,6 @@
 | `@synatic/json-magic` | 2.0.4 |
 | `synaudio` | 0.4.0 |
 | `@synbydesign-eslint/eslint-plugin` | 1.0.1 |
-| `sync` | 0.2.7 |
 | `sync-channel` | 0.0.6 |
 | `sync-child-process` | latest |
 | `sync-content` | 2.0.4 |
@@ -7042,7 +6989,6 @@
 | `@syncedstore/yjs-reactive-bindings` | 0.6.0 |
 | `@syncfusion/ej2` | 31.2.18 |
 | `@syncfusion/ej2-angular-barcode-generator` | latest |
-| `@syncfusion/ej2-angular-base` | 34.1.29 |
 | `@syncfusion/ej2-angular-buttons` | 34.1.30 |
 | `@syncfusion/ej2-angular-calendars` | 34.1.29 |
 | `@syncfusion/ej2-angular-charts` | 34.1.29 |
@@ -7067,11 +7013,9 @@
 | `@syncfusion/ej2-angular-treegrid` | 34.2.8 |
 | `@syncfusion/ej2-angular-treemap` | 35.2.12 |
 | `@syncfusion/ej2-barcode-generator` | 34.1.29 |
-| `@syncfusion/ej2-base` | 34.1.30 |
 | `@syncfusion/ej2-calendars` | 34.1.29 |
 | `@syncfusion/ej2-charts` | latest |
 | `@syncfusion/ej2-cldr-data` | 35.1.37 |
-| `@syncfusion/ej2-compression` | 34.1.29 |
 | `@syncfusion/ej2-data` | 34.1.29 |
 | `@syncfusion/ej2-drawings` | latest |
 | `@syncfusion/ej2-dropdowns` | 34.1.30 |
@@ -7083,7 +7027,6 @@
 | `@syncfusion/ej2-icons` | 34.1.29 |
 | `@syncfusion/ej2-image-editor` | 34.1.29 |
 | `@syncfusion/ej2-inplace-editor` | 34.1.29 |
-| `@syncfusion/ej2-inputs` | 34.1.30 |
 | `@syncfusion/ej2-interactive-chat` | 35.1.37 |
 | `@syncfusion/ej2-layouts` | 34.1.29 |
 | `@syncfusion/ej2-locale` | 35.1.37 |
@@ -7123,7 +7066,6 @@
 | `@syncfusion/ej2-react-splitbuttons` | 35.1.37 |
 | `@syncfusion/ej2-react-spreadsheet` | 34.2.9 |
 | `@syncfusion/ej2-react-treegrid` | 35.1.37 |
-| `@syncfusion/ej2-ribbon` | 34.1.31 |
 | `@syncfusion/ej2-schedule` | latest |
 | `@syncfusion/ej2-splitbuttons` | 34.1.31 |
 | `@syncfusion/ej2-svg-base` | latest |
@@ -7158,7 +7100,6 @@
 | `sysend` | 1.17.5 |
 | `syslog-client` | 1.1.1 |
 | `@syslogic/graph-serializer` | 0.6.0 |
-| `system` | 2.0.1 |
 | `system-architecture` | 1.0.0 |
 | `system-ca` | latest |
 | `system-components` | 3.0.3 |

@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（957 个）
+# 字母 K 开头的兼容包（954 个）
 
 > [← 返回首页](../README.md)
 
@@ -238,7 +238,6 @@
 | `kebab-case` | latest |
 | `kebab-hash` | latest |
 | `kebabcase` | 1.0.1 |
-| `keccakjs` | 0.2.3 |
 | `keen-core` | 0.2.0 |
 | `keen-slider` | 6.8.6 |
 | `keen-tracking` | 5.0.1 |
@@ -447,7 +446,6 @@
 | `@khanacademy/wonder-blocks-form` | 7.6.15 |
 | `@khanacademy/wonder-blocks-grid` | 3.1.61 |
 | `@khanacademy/wonder-blocks-icon` | 6.0.2 |
-| `@khanacademy/wonder-blocks-icon-button` | 12.0.1 |
 | `@khanacademy/wonder-blocks-labeled-field` | 4.3.6 |
 | `@khanacademy/wonder-blocks-layout` | 3.1.62 |
 | `@khanacademy/wonder-blocks-link` | 10.4.1 |
@@ -917,7 +915,6 @@
 | `kw-react-tween-state` | 0.1.5 |
 | `@kwsites/exec-p` | 0.4.0 |
 | `@kwsites/file-exists` | latest |
-| `@kwsites/math-sum` | 2.5.0 |
 | `@kwsites/promise-deferred` | latest |
 | `ky` | latest |
 | `ky-universal` | 0.12.0 |
