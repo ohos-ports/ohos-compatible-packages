@@ -1,4 +1,4 @@
-# 字母 J 开头的兼容包（1793 个）
+# 字母 J 开头的兼容包（1789 个）
 
 > [← 返回首页](../README.md)
 
@@ -719,7 +719,6 @@
 | `jquery-touchswipe` | latest |
 | `jquery-typeahead` | 2.11.1 |
 | `jquery-ui-dist` | 1.13.3 |
-| `jquery-ui-multiselect-widget` | 3.0.1 |
 | `jquery-ui-sortable` | 1.0.0 |
 | `jquery-ui-themes` | 1.12.0 |
 | `jquery-validation-unobtrusive` | latest |
@@ -741,7 +740,6 @@
 | `jquery.qrcode` | 1.0.3 |
 | `jquery.rateit` | 1.1.6 |
 | `jquery.scrollto` | latest |
-| `jquery.terminal` | 2.48.1 |
 | `jquery.ui.widget` | 1.10.3 |
 | `jqvmap` | 1.5.1 |
 | `jqvmap-novulnerability` | 1.5.1 |
@@ -1381,7 +1379,6 @@
 | `@jspm/core` | latest |
 | `@jspm/generator` | 2.16.3 |
 | `@jspm/import-map` | 1.5.0 |
-| `jspreadsheet` | latest |
 | `jspreadsheet-ce` | latest |
 | `@jspreadsheet/formula` | latest |
 | `@jspreadsheet/formula-pro` | 7.1.1 |
@@ -1768,7 +1765,6 @@
 | `just-zip-it` | 3.2.0 |
 | `@justeattakeaway/pie-icons-vue` | 5.21.1 |
 | `@justeattakeaway/pie-icons-webc` | 1.32.2 |
-| `@justeattakeaway/pie-webc-core` | 22.1.1 |
 | `justified-layout` | 4.1.0 |
 | `@justinribeiro/lite-youtube` | 1.9.0 |
 | `@justmiracle/result` | 2.0.0 |

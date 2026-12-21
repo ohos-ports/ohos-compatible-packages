@@ -1,4 +1,4 @@
-# 字母 W 开头的兼容包（1740 个）
+# 字母 W 开头的兼容包（1737 个）
 
 > [← 返回首页](../README.md)
 
@@ -254,7 +254,6 @@
 | `@wbce-d9/update-check` | 10.0.5 |
 | `@wbce-d9/utils` | 10.0.6 |
 | `@wbe/interpol` | 0.32.2 |
-| `wbu-design-system` | 33.10.0-gus-rc.0 |
 | `wbuf` | latest |
 | `wc-datepicker` | 0.13.0 |
 | `wc-react` | 0.5.1 |
@@ -495,7 +494,6 @@
 | `@web3icons/common` | 0.11.51 |
 | `@web3icons/core` | 4.0.62 |
 | `@web3icons/react` | 4.1.24 |
-| `web3modal` | 1.9.12 |
 | `@web3modal/base` | 5.1.11 |
 | `@web3modal/common` | latest |
 | `@web3modal/core` | 5.1.11 |
@@ -578,7 +576,6 @@
 | `@webex/event-dictionary-ts` | 1.0.2299 |
 | `@webex/helper-html` | 3.12.0 |
 | `@webex/http-core` | 3.12.0 |
-| `@webex/internal-media-core` | 2.32.1 |
 | `@webex/internal-plugin-conversation` | 3.12.0 |
 | `@webex/internal-plugin-device` | 3.12.0 |
 | `@webex/internal-plugin-dss` | 3.13.1 |

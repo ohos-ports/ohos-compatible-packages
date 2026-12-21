@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（2611 个）
+# 字母 D 开头的兼容包（2606 个）
 
 > [← 返回首页](../README.md)
 
@@ -709,7 +709,6 @@
 | `decay` | 1.0.12 |
 | `decentraland-dapps` | 29.9.3 |
 | `decentraland-ecs` | 6.12.4 |
-| `decentraland-kernel` | 6.6.5 |
 | `decentraland-renderer` | 1.0.75030 |
 | `decentraland-ui` | 7.3.1 |
 | `decimal` | 0.0.2 |
@@ -856,7 +855,6 @@
 | `deepmerge-ts` | latest |
 | `deepsignal` | latest |
 | `@deeptrekker/react` | 0.12.2-rca-684-improve-environment-based-npm-deployment.0 |
-| `@deepvision/admin-ui-kit` | 0.9.19 |
 | `def-props` | 1.0.0 |
 | `default-compare` | latest |
 | `default-composer` | 0.6.0 |
@@ -975,7 +973,6 @@
 | `@department-of-veterans-affairs/react-jsonschema-form` | 1.2.8 |
 | `@department-of-veterans-affairs/va-forms-system-core` | 1.6.2 |
 | `@department-of-veterans-affairs/vagov-platform` | 0.0.1 |
-| `@department-of-veterans-affairs/web-components` | 24.20.0 |
 | `@depay/solana-web3.js` | 1.98.3 |
 | `@depay/web3-blockchains` | 9.8.13 |
 | `@depay/web3-client` | 11.1.10 |
@@ -1300,7 +1297,6 @@
 | `@dfds-ui/experiences` | 3.0.2 |
 | `@dfds-ui/file-upload` | 3.0.2 |
 | `@dfds-ui/fonts` | 3.0.0 |
-| `@dfds-ui/google-places` | 3.0.2 |
 | `@dfds-ui/grid` | 3.0.3 |
 | `@dfds-ui/hooks` | 3.0.2 |
 | `@dfds-ui/icons` | 3.0.2 |
@@ -2479,7 +2475,6 @@
 | `@dxos/protobuf-compiler` | 0.11.1 |
 | `@dxos/random` | 0.16.0 |
 | `@dxos/random-access-storage` | 0.10.0 |
-| `@dxos/react-appkit` | 0.3.10 |
 | `@dxos/react-async` | 0.6.10 |
 | `@dxos/react-error-boundary` | 0.14.0 |
 | `@dxos/react-hooks` | 0.14.0 |

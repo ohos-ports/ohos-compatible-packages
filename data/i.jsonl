@@ -937,7 +937,6 @@
 {"name": "@instructure/i18nliner-runtime", "version": "1.0.2"}
 {"name": "@instructure/instructure-theme", "version": "9.11.1"}
 {"name": "@instructure/instui-cli", "version": "8.56.4"}
-{"name": "@instructure/media-capture", "version": "12.0.0"}
 {"name": "@instructure/outcomes-ui", "version": "4.2.6"}
 {"name": "@instructure/pkg-utils", "version": "8.56.4"}
 {"name": "@instructure/postcss-themeable-styles", "version": "7.5.1"}

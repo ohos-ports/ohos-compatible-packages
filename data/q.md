@@ -1,4 +1,4 @@
-# 字母 Q 开头的兼容包（257 个）
+# 字母 Q 开头的兼容包（256 个）
 
 > [← 返回首页](../README.md)
 
@@ -53,7 +53,6 @@
 | `qm-legacy` | 1.2.0 |
 | `@qnighy/marshal` | 0.1.3 |
 | `qoa-format` | 1.0.1 |
-| `@qonto/login-button` | 0.5.1 |
 | `qovery-typescript-axios` | 1.1.1062 |
 | `qpp-style` | 9.57.1 |
 | `qqjs` | latest |

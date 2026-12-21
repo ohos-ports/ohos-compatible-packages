@@ -4,7 +4,7 @@
 
 ## 📊 统计摘要
 
-> 更新日期：2026-12-21 | 兼容包总数：**79,662**
+> 更新日期：2026-12-21 | 兼容包总数：**79,489**
 
 ## 🔍 在线查询
 
@@ -18,33 +18,33 @@
 
 | 字母 | 包数量 | 浏览表格 |
 |------|--------|---------|
-| 0-9 | 138 | [0-9](data/0-9.md) |
-| A | 5,529 | [A](data/a.md) |
-| B | 3,252 | [B](data/b.md) |
-| C | 5,590 | [C](data/c.md) |
-| D | 2,611 | [D](data/d.md) |
-| E | 3,983 | [E](data/e.md) |
-| F | 2,733 | [F](data/f.md) |
-| G | 3,014 | [G](data/g.md) |
-| H | 1,661 | [H](data/h.md) |
-| I | 2,120 | [I](data/i.md) |
-| J | 1,793 | [J](data/j.md) |
-| K | 948 | [K](data/k.md) |
-| L | 2,583 | [L](data/l.md) |
-| M | 3,937 | [M](data/m.md) |
-| N | 3,373 | [N](data/n.md) |
-| O | 1,749 | [O](data/o.md) |
-| P | 4,693 | [P](data/p.md) |
-| Q | 257 | [Q](data/q.md) |
-| R | 6,100 | [R](data/r.md) |
-| S | 7,050 | [S](data/s.md) |
-| T | 9,309 | [T](data/t.md) |
-| U | 1,666 | [U](data/u.md) |
-| V | 2,360 | [V](data/v.md) |
-| W | 1,740 | [W](data/w.md) |
+| 0-9 | 137 | [0-9](data/0-9.md) |
+| A | 5,520 | [A](data/a.md) |
+| B | 3,245 | [B](data/b.md) |
+| C | 5,569 | [C](data/c.md) |
+| D | 2,606 | [D](data/d.md) |
+| E | 3,976 | [E](data/e.md) |
+| F | 2,726 | [F](data/f.md) |
+| G | 2,998 | [G](data/g.md) |
+| H | 1,658 | [H](data/h.md) |
+| I | 2,119 | [I](data/i.md) |
+| J | 1,789 | [J](data/j.md) |
+| K | 947 | [K](data/k.md) |
+| L | 2,578 | [L](data/l.md) |
+| M | 3,924 | [M](data/m.md) |
+| N | 3,369 | [N](data/n.md) |
+| O | 1,744 | [O](data/o.md) |
+| P | 4,685 | [P](data/p.md) |
+| Q | 256 | [Q](data/q.md) |
+| R | 6,090 | [R](data/r.md) |
+| S | 7,026 | [S](data/s.md) |
+| T | 9,301 | [T](data/t.md) |
+| U | 1,662 | [U](data/u.md) |
+| V | 2,355 | [V](data/v.md) |
+| W | 1,737 | [W](data/w.md) |
 | X | 537 | [X](data/x.md) |
 | Y | 410 | [Y](data/y.md) |
-| Z | 526 | [Z](data/z.md) |
+| Z | 525 | [Z](data/z.md) |
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
 

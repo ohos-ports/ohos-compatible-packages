@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3252 个）
+# 字母 B 开头的兼容包（3245 个）
 
 > [← 返回首页](../README.md)
 
@@ -832,7 +832,6 @@
 | `@backstage-community/plugin-explore-react` | 0.14.0 |
 | `@backstage-community/plugin-jenkins-backend` | 0.33.0 |
 | `@backstage-community/plugin-jenkins-common` | 0.24.0 |
-| `@backstage-community/plugin-kafka` | 0.13.0 |
 | `@backstage-community/plugin-lighthouse-common` | 0.26.0 |
 | `@backstage-community/plugin-linguist-common` | 0.27.0 |
 | `@backstage-community/plugin-playlist-backend` | 0.27.0 |
@@ -1034,8 +1033,6 @@
 | `@backstage/plugin-search-backend-node` | 1.4.6 |
 | `@backstage/plugin-search-common` | 1.2.24 |
 | `@backstage/plugin-search-react` | 1.11.6 |
-| `@backstage/plugin-sentry` | 0.5.20 |
-| `@backstage/plugin-shortcuts` | 0.3.24 |
 | `@backstage/plugin-signals` | 0.0.33 |
 | `@backstage/plugin-signals-backend` | latest |
 | `@backstage/plugin-signals-node` | 0.2.2 |
@@ -1058,7 +1055,6 @@
 | `@backstage/plugin-user-settings` | 0.9.4 |
 | `@backstage/plugin-user-settings-backend` | 0.4.7 |
 | `@backstage/plugin-user-settings-common` | 0.1.0 |
-| `@backstage/plugin-vault` | 0.1.30 |
 | `@backstage/plugin-vault-backend` | 0.4.11 |
 | `@backstage/plugin-xcmetrics` | 0.2.53 |
 | `@backstage/release-manifests` | 0.0.13 |
@@ -1079,7 +1075,6 @@
 | `bad-words` | 4.0.0 |
 | `bad-words-next` | 3.2.0 |
 | `@badeball/cypress-cucumber-preprocessor` | latest |
-| `@badeball/cypress-parallel` | 2.0.0 |
 | `@badgateway/oauth2-client` | latest |
 | `badge-maker` | 6.0.0 |
 | `badge-up` | 3.0.0 |
@@ -2604,7 +2599,6 @@
 | `@braneframe/plugin-kanban` | 0.6.7 |
 | `@braneframe/plugin-layout` | 0.6.5 |
 | `@braneframe/plugin-markdown` | 0.6.7 |
-| `@braneframe/plugin-mermaid` | 0.6.7 |
 | `@braneframe/plugin-navtree` | 0.6.7 |
 | `@braneframe/plugin-observability` | 0.6.7 |
 | `@braneframe/plugin-pwa` | 0.6.7 |
@@ -2656,7 +2650,6 @@
 | `@brightcove/react-player-loader` | latest |
 | `brighterscript` | 0.73.8 |
 | `@brightlayer-ui/colors` | 3.3.0 |
-| `@brightlayer-ui/eslint-config` | 4.0.1 |
 | `@brightlayer-ui/icons-svg` | 1.19.0 |
 | `@brightlayer-ui/prettier-config` | 1.0.3 |
 | `@brightlayer-ui/react-native-auth-workflow` | 8.3.1 |

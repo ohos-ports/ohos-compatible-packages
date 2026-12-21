@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（4693 个）
+# 字母 P 开头的兼容包（4685 个）
 
 > [← 返回首页](../README.md)
 
@@ -1285,7 +1285,6 @@
 | `photoeditorsdk` | 5.20.0 |
 | `photon` | 4.1.1 |
 | `photon-colors` | 3.3.2 |
-| `@photonhealth/elements` | 0.24.1 |
 | `@photostructure/tz-lookup` | latest |
 | `photoswipe` | latest |
 | `php-array-parser` | 1.0.1 |
@@ -1356,9 +1355,7 @@
 | `@pie-element/extended-text-entry` | 16.1.2 |
 | `@pie-element/function-entry` | 3.9.9 |
 | `@pie-element/graphing-solution-set` | 7.0.11 |
-| `@pie-element/hotspot` | 12.1.1 |
 | `@pie-element/image-cloze-association` | 11.0.6 |
-| `@pie-element/inline-dropdown` | 10.2.5 |
 | `@pie-element/likert` | 5.0.10 |
 | `@pie-element/match` | 13.0.7 |
 | `@pie-element/math-inline` | 13.0.6 |
@@ -2389,7 +2386,6 @@
 | `@polymer/iron-menu-behavior` | 3.0.2 |
 | `@polymer/iron-meta` | 3.0.1 |
 | `@polymer/iron-overlay-behavior` | 3.0.3 |
-| `@polymer/iron-pages` | 3.0.1 |
 | `@polymer/iron-range-behavior` | 3.0.1 |
 | `@polymer/iron-resizable-behavior` | latest |
 | `@polymer/iron-scroll-target-behavior` | 3.0.1 |
@@ -2400,13 +2396,11 @@
 | `@polymer/paper-behaviors` | 3.0.1 |
 | `@polymer/paper-button` | 3.0.1 |
 | `@polymer/paper-card` | 3.0.1 |
-| `@polymer/paper-dialog-behavior` | 3.0.1 |
 | `@polymer/paper-dialog-scrollable` | 3.0.1 |
 | `@polymer/paper-dropdown-menu` | 3.2.0 |
 | `@polymer/paper-icon-button` | 3.0.2 |
 | `@polymer/paper-listbox` | 3.0.1 |
 | `@polymer/paper-menu-button` | 3.1.0 |
-| `@polymer/paper-radio-button` | 3.0.1 |
 | `@polymer/paper-ripple` | 3.0.2 |
 | `@polymer/paper-styles` | latest |
 | `@polymer/prism-element` | 3.0.1 |
@@ -3043,7 +3037,6 @@
 | `@pqina/pintura` | 8.100.4 |
 | `@pqina/react-pintura` | 9.0.4 |
 | `@practical-fp/union-types` | 1.5.1 |
-| `pragma-views2` | 2023.6.0-34 |
 | `@pragmatic-divops/cli` | 1.13.62 |
 | `@praha/byethrow` | 0.13.0 |
 | `@praha/drizzle-factory` | 1.6.0 |
@@ -3177,7 +3170,6 @@
 | `preserve` | latest |
 | `@preset-sdk/embedded` | 0.3.2 |
 | `press-any-key` | 1.1.0 |
-| `presscentric-next-ui` | 1.0.740 |
 | `prestakit` | latest |
 | `presto-client` | 1.2.0 |
 | `@prestodb/presto-js-client` | latest |

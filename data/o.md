@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（1749 个）
+# 字母 O 开头的兼容包（1744 个）
 
 > [← 返回首页](../README.md)
 
@@ -16,7 +16,6 @@
 | `@o3r/azure-tools` | 15.2.1 |
 | `@o3r/components` | 14.4.3 |
 | `@o3r/configuration` | 14.5.0 |
-| `@o3r/create` | 15.3.3 |
 | `@o3r/design` | 13.5.4 |
 | `@o3r/dev-tools` | 11.6.13 |
 | `@o3r/eslint-config-otter` | 12.4.14 |
@@ -1026,7 +1025,6 @@
 | `@openmrs/esm-expression-evaluator` | 11.0.0 |
 | `@openmrs/esm-extensions` | 11.0.0 |
 | `@openmrs/esm-feature-flags` | 11.0.0 |
-| `@openmrs/esm-form-entry-app` | 12.3.4 |
 | `@openmrs/esm-framework` | 11.0.0 |
 | `@openmrs/esm-generic-patient-widgets-app` | 13.0.1 |
 | `@openmrs/esm-globals` | 11.0.0 |
@@ -1348,7 +1346,6 @@
 | `@openzeppelin/wizard` | 0.10.17 |
 | `operate-api-client` | 1.2.4 |
 | `operation-retrier` | latest |
-| `@operato/board` | 10.29.48 |
 | `@operato/popup` | 10.29.121 |
 | `operator-compare` | 1.0.3 |
 | `operator-filter-registry` | 1.4.2 |
@@ -1434,7 +1431,6 @@
 | `@orama/stemmers` | 3.1.18 |
 | `@orama/switch` | 3.1.18 |
 | `@orama/tokenizers` | 3.1.18 |
-| `@orama/wc-components` | 0.8.1 |
 | `@oramacloud/client` | 2.1.4 |
 | `orange-orm` | 5.4.1 |
 | `orb-billing` | 6.0.2 |
@@ -1703,7 +1699,6 @@
 | `ovh` | 2.0.3 |
 | `ovh-api-services` | 17.0.0 |
 | `@ovh-ux/manager-common-translations` | 0.28.3 |
-| `@ovhcloud/ods-react` | 20.0.0 |
 | `@ovhcloud/ods-theme-blue-jeans` | 17.2.2 |
 | `@ovhcloud/pulumi-ovh` | latest |
 | `@ovhcloud/reket-core` | 0.2.1 |

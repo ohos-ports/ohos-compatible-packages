@@ -1,4 +1,4 @@
-# 字母 G 开头的兼容包（3014 个）
+# 字母 G 开头的兼容包（2998 个）
 
 > [← 返回首页](../README.md)
 
@@ -361,9 +361,7 @@
 | `@genesislcap/foundation-ui` | 15.85.1 |
 | `@genesislcap/foundation-user` | 15.77.0 |
 | `@genesislcap/foundation-utils` | 15.77.0 |
-| `@genesislcap/foundation-zero` | latest |
 | `@genesislcap/grid-pro` | 15.90.0 |
-| `@genesislcap/pbc-notify-ui` | 15.115.5 |
 | `@genesislcap/prettier-config` | 15.101.0 |
 | `@genesislcap/rapid-design-system` | 15.111.9 |
 | `@genesislcap/stylelint-config` | 15.100.0 |
@@ -1491,7 +1489,6 @@
 | `googlediff` | 0.1.0 |
 | `googlemaps` | 1.12.0 |
 | `@googlemaps/addressvalidation` | latest |
-| `@googlemaps/extended-component-library` | 0.7.0 |
 | `@googlemaps/google-maps-services-js` | latest |
 | `@googlemaps/jest-mocks` | 2.22.8 |
 | `@googlemaps/js-api-loader` | latest |
@@ -1717,7 +1714,6 @@
 | `@grapecity/wijmo.angular.chart.animation` | 5.20262.60 |
 | `@grapecity/wijmo.angular.chart.annotation` | 5.20262.60 |
 | `@grapecity/wijmo.angular.grid.grouppanel` | 5.20262.60 |
-| `@grapecity/wijmo.angular.olap` | 5.20262.60 |
 | `@grapecity/wijmo.angular2.all` | 5.20262.60 |
 | `@grapecity/wijmo.angular2.barcode.common` | 5.20262.60 |
 | `@grapecity/wijmo.angular2.barcode.composite` | 5.20262.60 |
@@ -1748,8 +1744,6 @@
 | `@grapecity/wijmo.angular2.olap` | 5.20262.60 |
 | `@grapecity/wijmo.angular2.viewer` | 5.20262.60 |
 | `@grapecity/wijmo.barcode` | 5.20262.60 |
-| `@grapecity/wijmo.barcode.common` | 5.20262.60 |
-| `@grapecity/wijmo.barcode.composite` | 5.20262.60 |
 | `@grapecity/wijmo.barcode.specialized` | 5.20262.60 |
 | `@grapecity/wijmo.chart` | 5.20261.52 |
 | `@grapecity/wijmo.chart.analytics` | 5.20261.52 |
@@ -1761,17 +1755,12 @@
 | `@grapecity/wijmo.chart.interaction` | 5.20262.60 |
 | `@grapecity/wijmo.chart.map` | 5.20262.60 |
 | `@grapecity/wijmo.chart.radar` | 5.20262.60 |
-| `@grapecity/wijmo.chart.render` | 5.20262.60 |
 | `@grapecity/wijmo.chart.webgl` | 5.20261.52 |
 | `@grapecity/wijmo.cultures` | 5.20262.60 |
-| `@grapecity/wijmo.gauge` | 5.20262.60 |
 | `@grapecity/wijmo.grid` | 5.20261.52 |
-| `@grapecity/wijmo.grid.cellmaker` | 5.20262.60 |
 | `@grapecity/wijmo.grid.detail` | 5.20262.60 |
 | `@grapecity/wijmo.grid.filter` | 5.20261.52 |
 | `@grapecity/wijmo.grid.immutable` | 5.20262.60 |
-| `@grapecity/wijmo.grid.multirow` | 5.20262.60 |
-| `@grapecity/wijmo.grid.search` | 5.20262.60 |
 | `@grapecity/wijmo.grid.sheet` | 5.20262.60 |
 | `@grapecity/wijmo.grid.transposed` | 5.20262.60 |
 | `@grapecity/wijmo.grid.transposedmultirow` | 5.20261.52 |
@@ -1790,14 +1779,12 @@
 | `@grapecity/wijmo.react.chart.finance` | 5.20262.60 |
 | `@grapecity/wijmo.react.chart.finance.analytics` | 5.20262.60 |
 | `@grapecity/wijmo.react.chart.hierarchical` | 5.20262.60 |
-| `@grapecity/wijmo.react.chart.radar` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.detail` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.grouppanel` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.immutable` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.multirow` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.transposed` | 5.20262.60 |
-| `@grapecity/wijmo.react.olap` | 5.20262.60 |
 | `@grapecity/wijmo.rest` | 5.20261.52 |
 | `@grapecity/wijmo.styles` | 5.20261.52 |
 | `@grapecity/wijmo.undo` | 5.20262.60 |
@@ -1806,9 +1793,7 @@
 | `@grapecity/wijmo.vue2.chart.finance.analytics` | 5.20262.60 |
 | `@grapecity/wijmo.vue2.chart.hierarchical` | 5.20262.60 |
 | `@grapecity/wijmo.vue2.chart.map` | 5.20262.60 |
-| `@grapecity/wijmo.vue2.grid` | 5.20262.60 |
 | `@grapecity/wijmo.vue2.grid.filter` | 5.20262.60 |
-| `@grapecity/wijmo.vue2.nav` | 5.20262.60 |
 | `@grapecity/wijmo.vue2.viewer` | 5.20262.60 |
 | `@grapecity/wijmo.xlsx` | 5.20262.60 |
 | `grapesjs` | 0.23.2 |
@@ -2444,7 +2429,6 @@
 | `grpc-caller` | 0.14.0 |
 | `grpc-create-error` | 2.0.0 |
 | `grpc-create-metadata` | 4.0.1 |
-| `grpc-docs` | 1.1.4 |
 | `grpc-error` | 1.1.0 |
 | `grpc-gcp` | 1.1.1 |
 | `grpc-health-check` | latest |

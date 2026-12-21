@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（2733 个）
+# 字母 F 开头的兼容包（2726 个）
 
 > [← 返回首页](../README.md)
 
@@ -36,7 +36,6 @@
 | `factom` | 1.4.3 |
 | `factor-bundle` | 2.5.0 |
 | `@factorial-finance/sdk` | 0.0.288 |
-| `@factorialco/f0-react` | 18.14.1 |
 | `factories` | 0.0.8 |
 | `@factoringplus/pl-components-pack-v3` | 1.13.16 |
 | `factory-bot-ts` | 0.1.5 |
@@ -801,7 +800,6 @@
 | `filepond-polyfill` | 1.0.5 |
 | `filereader` | 0.10.3 |
 | `FileReader` | 0.10.2 |
-| `@filerobot/explorer` | 3.114.5 |
 | `@filerobot/provider-views` | 3.114.5 |
 | `@filerobot/store-default` | 2.4.13 |
 | `files` | 3.0.5 |
@@ -982,13 +980,11 @@
 | `@finos/fdc3-schema` | 2.2.3 |
 | `@finos/fdc3-standard` | 2.2.3 |
 | `@finos/legend-graph` | 32.8.1 |
-| `@finos/legend-query-builder` | 4.19.33 |
 | `@finos/perspective` | 3.8.0 |
 | `@finsit/eslint-plugin-cypress` | 3.1.1 |
 | `fiori-fundamentals` | 1.7.10 |
 | `firacode` | 6.2.0 |
 | `firebase-admin` | 14.2.0 |
-| `firebase-auth` | 0.1.2 |
 | `firebase-auth-cloudflare-workers` | 2.0.6 |
 | `firebase-auto-ids` | 1.1.0 |
 | `firebase-dynamic-links` | 1.2.0 |
@@ -1318,7 +1314,6 @@
 | `flowgen` | latest |
 | `@flowgram.ai/document` | 1.0.16 |
 | `@flowgram.ai/form` | 1.0.16 |
-| `@flowgram.ai/free-hover-plugin` | 1.0.16 |
 | `@flowgram.ai/free-stack-plugin` | 1.0.16 |
 | `@flowgram.ai/i18n` | 1.0.16 |
 | `@flowgram.ai/i18n-plugin` | 1.0.16 |
@@ -2000,7 +1995,6 @@
 | `@form-create/component-elm-select` | 3.3.0 |
 | `@form-create/component-subform` | 3.3.0 |
 | `@form-create/core` | 3.3.5 |
-| `@form-create/designer` | 3.6.0 |
 | `@form-create/element-ui` | 3.3.5 |
 | `form-data` | latest |
 | `form-data-encoder` | 4.1.0 |
@@ -2556,7 +2550,6 @@
 | `ft-poller` | 11.0.3 |
 | `ftdomdelegate` | 5.0.0 |
 | `@ftlab/chinese-generator` | 0.1.6 |
-| `@fto-consult/expo-ui` | 9.10.3 |
 | `ftp` | latest |
 | `ftp-deploy` | 2.4.7 |
 | `ftp-response-parser` | latest |

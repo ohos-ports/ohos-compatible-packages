@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（1661 个）
+# 字母 H 开头的兼容包（1658 个）
 
 > [← 返回首页](../README.md)
 
@@ -644,7 +644,6 @@
 | `@heroku-cli/plugin-ps` | 8.1.7 |
 | `@heroku-cli/plugin-ps-exec` | 2.7.0 |
 | `@heroku-cli/plugin-redis-v5` | 8.11.1 |
-| `@heroku-cli/plugin-run` | 8.1.4 |
 | `@heroku-cli/plugin-run-v5` | 8.11.5 |
 | `@heroku-cli/plugin-spaces` | 8.11.1 |
 | `@heroku-cli/schema` | 2.0.1 |
@@ -1043,7 +1042,6 @@
 | `@holiday-jp/holiday_jp` | 2.5.1 |
 | `holidayapi` | latest |
 | `@holidayextras/brand-distribution-affiliates` | 1.3612.0 |
-| `@hollar/hollar-global-navbar` | 3.1.3 |
 | `holy-loader` | 2.3.14 |
 | `holygrailcss` | 4.0.1 |
 | `home-assistant-js-websocket` | 9.7.1 |
@@ -1227,7 +1225,6 @@
 | `hsluv` | 1.0.2 |
 | `hsts` | latest |
 | `hsv2rgb` | 1.1.0 |
-| `@ht-sdks/events-sdk-js-browser` | 1.7.0 |
 | `@ht-sdks/events-sdk-js-core` | 1.1.1 |
 | `@ht-sdks/events-sdk-js-node` | 2.0.0 |
 | `htm` | 3.1.1 |

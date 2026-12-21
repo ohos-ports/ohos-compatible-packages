@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（948 个）
+# 字母 K 开头的兼容包（947 个）
 
 > [← 返回首页](../README.md)
 
@@ -808,7 +808,6 @@
 | `@krakenjs/cross-domain-utils` | 3.1.0 |
 | `@krakenjs/post-robot` | 11.0.1 |
 | `@krakenjs/zalgo-promise` | 2.0.1 |
-| `@krakenjs/zoid` | 10.6.1 |
 | `@krakentech/eslint-config` | 1.2.1 |
 | `kramed` | 0.5.6 |
 | `kras` | 1.0.1 |

@@ -1,4 +1,4 @@
-# 字母 V 开头的兼容包（2360 个）
+# 字母 V 开头的兼容包（2355 个）
 
 > [← 返回首页](../README.md)
 
@@ -417,7 +417,6 @@
 | `@vendure/cli` | 3.8.2 |
 | `@vendure/common` | 3.7.3 |
 | `@vendure/core` | 3.7.3 |
-| `@vendure/email-plugin` | 3.8.2 |
 | `@vendure/harden-plugin` | 3.8.3 |
 | `@vendure/job-queue-plugin` | 3.8.2 |
 | `@vendure/ngx-translate-extract` | latest |
@@ -629,7 +628,6 @@
 | `@vibrant/quantizer-mmcq` | 4.0.4 |
 | `@vibrant/types` | 4.0.4 |
 | `@vibrant/worker` | 4.0.4 |
-| `@vicoders/reactive-form` | 1.0.134 |
 | `@vicons/antd` | 0.13.0 |
 | `@vicons/carbon` | 0.13.0 |
 | `@vicons/fa` | 0.13.0 |
@@ -721,7 +719,6 @@
 | `@villedemontreal/auth-oidc` | 1.1.6 |
 | `villus` | 3.5.2 |
 | `vim-os-js-browser` | 2.0.20 |
-| `@vime/core` | 5.4.2 |
 | `@vimeo/player` | 2.30.4 |
 | `vin-generator` | 1.0.1 |
 | `vin-validator` | 1.0.0 |
@@ -1556,7 +1553,6 @@
 | `vue-cookie-accept-decline` | 6.1.0 |
 | `vue-cookie-law` | latest |
 | `vue-cookie-next` | 1.3.0 |
-| `vue-cool-lightbox` | 2.7.5 |
 | `vue-count-to` | 1.0.13 |
 | `vue-country-flag` | 2.3.2 |
 | `vue-country-flag-next` | latest |
@@ -2172,7 +2168,6 @@
 | `vue3-tour` | 1.0.3 |
 | `vue3-treeselect` | 0.1.10 |
 | `vue3-treeview` | 0.4.2 |
-| `vue3-ts-jsoneditor` | 3.4.1 |
 | `vue3-uuid` | 1.0.0 |
 | `vue3-virtual-scroll-list` | 0.2.1 |
 | `vue3-virtual-scroller` | 0.2.3 |

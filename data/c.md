@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（5590 个）
+# 字母 C 开头的兼容包（5569 个）
 
 > [← 返回首页](../README.md)
 
@@ -332,7 +332,6 @@
 | `@capacitor-community/background-geolocation` | 1.3.1 |
 | `@capacitor-community/barcode-scanner` | 4.0.1 |
 | `@capacitor-community/camera-preview` | 8.0.2 |
-| `@capacitor-community/electron` | 5.0.1 |
 | `@capacitor-community/file-opener` | 8.0.1 |
 | `@capacitor-community/generic-oauth2` | 7.1.0 |
 | `@capacitor-community/http` | 1.4.1 |
@@ -421,7 +420,6 @@
 | `@carbon/ibmdotcom-services` | 2.52.3 |
 | `@carbon/ibmdotcom-styles` | latest |
 | `@carbon/ibmdotcom-utilities` | latest |
-| `@carbon/ibmdotcom-web-components` | 2.65.0 |
 | `@carbon/icon-helpers` | 10.77.0 |
 | `@carbon/icons` | 11.84.0 |
 | `@carbon/icons-react` | 11.83.0 |
@@ -1944,7 +1942,6 @@
 | `closevector-stream-browserify` | 0.1.0-alpha.1 |
 | `closewords` | 3.1.1 |
 | `closure` | 1.0.3 |
-| `closure-builder` | 2.3.8 |
 | `closure-compiler` | 0.2.12 |
 | `closure-webpack-plugin` | 2.6.1 |
 | `cloud-config-client` | 1.6.2 |
@@ -2150,7 +2147,6 @@
 | `cnchar-data` | 1.1.0 |
 | `cnio-danogo` | 1.1.37-test |
 | `cnpj` | 5.1.1 |
-| `cnpm` | 9.4.0 |
 | `@cnpmjs/muk-prop` | 1.1.1 |
 | `cntl` | 1.0.0 |
 | `co` | latest |
@@ -2411,7 +2407,6 @@
 | `@codingame/monaco-vscode-08fd81c0-7fd8-5f7c-9776-f918dd532714-common` | 23.3.0 |
 | `@codingame/monaco-vscode-09f99a3e-bf90-51d4-ab34-acea412359d2-common` | 23.3.0 |
 | `@codingame/monaco-vscode-0af61f78-dfc5-57ba-8d32-66268c8de38d-common` | latest |
-| `@codingame/monaco-vscode-0b011daf-0f15-57de-bd5b-8953592c556c-common` | 23.3.0 |
 | `@codingame/monaco-vscode-0b087f42-a5a3-5eb9-9bfd-1eebc1bba163-common` | 19.1.4 |
 | `@codingame/monaco-vscode-0c06bfba-d24d-5c4d-90cd-b40cefb7f811-common` | 23.3.0 |
 | `@codingame/monaco-vscode-0cc5da60-f921-59b9-bd8c-a018e93c0a6f-common` | 23.3.0 |
@@ -2427,7 +2422,6 @@
 | `@codingame/monaco-vscode-1cb11a73-359e-5a2f-9e95-6989cc9858ee-common` | 18.4.0 |
 | `@codingame/monaco-vscode-1cc4ea0a-c5b6-54ed-bb60-078a99119b55-common` | 19.1.4 |
 | `@codingame/monaco-vscode-1f37b5fb-f500-54d2-b98a-d12d100cafca-common` | 23.3.0 |
-| `@codingame/monaco-vscode-210e86a9-a91b-5273-b05d-390c776dde1f-common` | 19.1.4 |
 | `@codingame/monaco-vscode-219d9a5f-b446-507b-a188-1178a0867c75-common` | 13.1.7 |
 | `@codingame/monaco-vscode-23aade48-f094-5c08-9555-97fc9cca96c9-common` | 23.3.0 |
 | `@codingame/monaco-vscode-23b6fb38-5e58-5886-b34b-27abc4f5df02-common` | 21.6.0 |
@@ -2435,18 +2429,15 @@
 | `@codingame/monaco-vscode-256d5b78-0649-50e9-8354-2807f95f68f4-common` | 23.3.0 |
 | `@codingame/monaco-vscode-262ed59d-4f76-57cd-9e9f-1877f26ae049-common` | latest |
 | `@codingame/monaco-vscode-271a23cd-c7d7-5761-ae35-a923a42987b8-common` | 19.1.4 |
-| `@codingame/monaco-vscode-2726569c-a06b-5f25-b851-14311bef12fa-common` | 19.1.4 |
 | `@codingame/monaco-vscode-2a22c7b4-b906-5914-8cd1-3ed912fb738f-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2a94c04a-b85b-5669-b06b-89c1bfa11cb9-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2c64d2c2-fdf7-5675-a2fe-f6f65fbdedbf-common` | 23.3.0 |
 | `@codingame/monaco-vscode-2e67e044-0db9-5fa6-8bd1-3737a7d586d4-common` | 16.1.1 |
-| `@codingame/monaco-vscode-3109a756-1f83-5d09-945b-9f0fcad928f0-common` | 23.3.0 |
 | `@codingame/monaco-vscode-33833ac7-3af3-5e9d-8fb9-11838d852c59-common` | 23.3.0 |
 | `@codingame/monaco-vscode-33de3d75-8b1a-53f0-9e27-0c71c327e1a1-common` | 19.1.4 |
 | `@codingame/monaco-vscode-34a0ffd3-b9f5-5699-b43b-38af5732f38a-common` | latest |
 | `@codingame/monaco-vscode-3607c442-ae7a-594b-b840-038378c24fef-common` | 16.0.6 |
 | `@codingame/monaco-vscode-37e80bf5-92f5-5e4c-8b6d-98e0bb89dbef-common` | 13.1.7 |
-| `@codingame/monaco-vscode-3b5a5cd1-d4ff-500a-b609-57e0cd4afa0a-common` | 23.3.0 |
 | `@codingame/monaco-vscode-3cf6a388-482f-5484-a806-0525ad9ad8af-common` | 18.4.0 |
 | `@codingame/monaco-vscode-40cada32-7e9c-528a-81fc-766e4da54147-common` | 23.3.0 |
 | `@codingame/monaco-vscode-411e0589-fa79-504b-b32c-80a88847b23a-common` | 16.1.1 |
@@ -2457,7 +2448,6 @@
 | `@codingame/monaco-vscode-464d4abe-0937-5367-af84-1b9279e14ea3-common` | 14.0.6 |
 | `@codingame/monaco-vscode-47923ab1-c4c8-58b5-89ac-fa1b998eb5dd-common` | 13.1.7 |
 | `@codingame/monaco-vscode-4893679b-56e5-52c5-a8fb-c366cce9660f-common` | 16.1.1 |
-| `@codingame/monaco-vscode-494be54c-bd37-5b3c-af70-02f086e28768-common` | 23.3.0 |
 | `@codingame/monaco-vscode-4a316137-39d1-5d77-8b53-112db3547c1e-common` | 23.3.0 |
 | `@codingame/monaco-vscode-4a36e358-d94d-55e0-86ee-3bcd543d9d3f-common` | 13.1.7 |
 | `@codingame/monaco-vscode-4a3ac544-9a61-534c-88df-756262793ef7-common` | 23.3.0 |
@@ -2487,7 +2477,6 @@
 | `@codingame/monaco-vscode-72a1b7d3-3f58-5545-9b7e-f579bd003081-common` | latest |
 | `@codingame/monaco-vscode-7443a901-21f6-577a-9674-42893b997ee0-common` | 17.2.1 |
 | `@codingame/monaco-vscode-7869cfe8-f42c-5721-9f2b-7d04a6a41f16-common` | 23.3.0 |
-| `@codingame/monaco-vscode-7aa7b0aa-41af-57b3-860a-86d2f987a6c8-common` | 23.3.0 |
 | `@codingame/monaco-vscode-7bbc9e7d-eeae-55fc-8bf9-dc2f66e0dc73-common` | 19.1.4 |
 | `@codingame/monaco-vscode-82e231ca-6ed7-5920-b2b8-1874ccc0be07-common` | 13.1.7 |
 | `@codingame/monaco-vscode-85886bdb-61c5-52f1-8eb7-d1d32f6f8cbd-common` | 23.3.0 |
@@ -2514,7 +2503,6 @@
 | `@codingame/monaco-vscode-a022e9a8-b522-5ea2-97c7-f3dda2b0b597-common` | 23.3.0 |
 | `@codingame/monaco-vscode-a175bd1a-4858-5944-9ae5-fb73305dcb13-common` | 22.1.9 |
 | `@codingame/monaco-vscode-a17e9d37-b6c1-5556-8402-5db73960fae3-common` | latest |
-| `@codingame/monaco-vscode-a17f5129-e16c-5dac-857e-dcd91bfeffa2-common` | 14.0.6 |
 | `@codingame/monaco-vscode-a2719803-af40-5ae9-a29f-8a2231c33056-common` | 17.2.1 |
 | `@codingame/monaco-vscode-a3eaa464-944c-5b8f-8886-213068ba4897-common` | 23.3.0 |
 | `@codingame/monaco-vscode-a4683c2b-a0d2-5112-96ba-eedc605346d2-common` | 18.4.0 |
@@ -2526,7 +2514,6 @@
 | `@codingame/monaco-vscode-abed5a84-8a82-5f84-9412-88a736235bae-common` | 23.3.0 |
 | `@codingame/monaco-vscode-ac93482b-2178-52df-a200-ba0d1a4963fb-common` | latest |
 | `@codingame/monaco-vscode-acd79e2c-c7e3-5594-873a-427e3006b3d8-common` | 21.6.0 |
-| `@codingame/monaco-vscode-b1110435-a331-5549-ab1e-aa3d763c3a1f-common` | 16.0.6 |
 | `@codingame/monaco-vscode-b1e8558d-1726-5299-bc75-e43ee6d1a124-common` | 23.3.0 |
 | `@codingame/monaco-vscode-b4efa70b-52b9-5670-ab5c-f10b10b6834e-common` | 17.2.1 |
 | `@codingame/monaco-vscode-b6d52a6d-8c8e-51f5-bcd2-1722295e31d9-common` | 23.3.0 |
@@ -2555,7 +2542,6 @@
 | `@codingame/monaco-vscode-configuration-service-override` | latest |
 | `@codingame/monaco-vscode-css-default-extension` | 36.0.0 |
 | `@codingame/monaco-vscode-d0569cfb-4706-5ad6-b0b0-5115ad8685db-common` | latest |
-| `@codingame/monaco-vscode-d26a96d3-122c-5a3d-a04d-deb5ff0f19c0-common` | 23.3.0 |
 | `@codingame/monaco-vscode-d481a59e-259c-524e-bee1-76483d75d3a1-common` | 23.3.0 |
 | `@codingame/monaco-vscode-d609a7d3-bf87-551a-884f-550a8b327ec5-common` | 23.3.0 |
 | `@codingame/monaco-vscode-d6e33d82-c101-549d-a885-0807ab3e0cfb-common` | 13.1.7 |
@@ -2575,10 +2561,8 @@
 | `@codingame/monaco-vscode-eba0b9b3-174c-5dae-9867-a37810ca1808-common` | latest |
 | `@codingame/monaco-vscode-ebba7d85-8a22-5735-adf4-8299cd976dce-common` | latest |
 | `@codingame/monaco-vscode-eda30bac-0984-5b42-9362-c68996b85232-common` | latest |
-| `@codingame/monaco-vscode-ef156ae1-7926-5925-b78f-228b206ed123-common` | 23.3.0 |
 | `@codingame/monaco-vscode-extension-api` | latest |
 | `@codingame/monaco-vscode-f1bbc6d3-6129-583c-a2ba-c80b832993d2-common` | 23.3.0 |
-| `@codingame/monaco-vscode-f24b7f0a-ceeb-5877-9148-81eb98a4f5d7-common` | 18.4.0 |
 | `@codingame/monaco-vscode-f24e325c-2ce0-5bba-8236-bfc4f53180ab-common` | latest |
 | `@codingame/monaco-vscode-f405f7ba-995b-5117-bc17-5bc7f77d92e9-common` | 19.1.4 |
 | `@codingame/monaco-vscode-f48982c4-9e82-55e2-b800-20e6d1e6096f-common` | 18.4.0 |
@@ -2811,7 +2795,6 @@
 | `@comet/site-nextjs` | 9.5.0 |
 | `@comet/site-react` | 9.5.0 |
 | `@cometchat/chat-uikit-react` | 7.2.4 |
-| `@cometchat/uikit-elements` | 4.3.30 |
 | `@cometchat/uikit-resources` | 4.3.25 |
 | `@cometchat/uikit-shared` | 4.3.31 |
 | `cometd` | 9.0.1 |
@@ -3133,7 +3116,6 @@
 | `complexion-js` | 0.2.2 |
 | `complexity-report` | 2.0.0-alpha |
 | `@compodium/examples` | 0.1.0-beta.14 |
-| `compodoc` | 0.0.41 |
 | `@compodoc/compodoc` | latest |
 | `@compodoc/live-server` | latest |
 | `@compodoc/ngd-core` | latest |
@@ -3918,7 +3900,6 @@
 | `contrast-color` | 1.0.1 |
 | `@contrast/architecture-components` | 1.49.0 |
 | `@contrast/common` | 1.45.0 |
-| `@contrast/contrast` | 3.2.7 |
 | `@contrast/deadzones` | 1.44.0 |
 | `@contrast/dep-hooks` | 1.39.0 |
 | `@contrast/find-package-json` | 1.2.0 |
@@ -4719,7 +4700,6 @@
 | `@crystaldesign/basket-handler` | 26.13.2 |
 | `@crystaldesign/basket-model` | 26.7.7 |
 | `@crystaldesign/content-box` | 26.11.0 |
-| `@crystaldesign/diva-backoffice` | 26.12.2 |
 | `@crystaldesign/diva-core` | 26.7.7 |
 | `@crystaldesign/diva-support` | 26.11.0 |
 | `@crystaldesign/diva-utils` | 26.7.7 |
@@ -5488,7 +5468,6 @@
 | `cypress-postgresql` | 1.0.8 |
 | `cypress-qase-reporter` | 3.6.4 |
 | `cypress-react-selector` | latest |
-| `cypress-redirect-browser-log` | 2.0.0 |
 | `cypress-repeat` | 2.3.10 |
 | `cypress-rspack-dev-server` | latest |
 | `cypress-select-tests` | 1.7.1 |

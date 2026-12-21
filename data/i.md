@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2120 个）
+# 字母 I 开头的兼容包（2119 个）
 
 > [← 返回首页](../README.md)
 
@@ -943,7 +943,6 @@
 | `@instructure/i18nliner-runtime` | 1.0.2 |
 | `@instructure/instructure-theme` | 9.11.1 |
 | `@instructure/instui-cli` | 8.56.4 |
-| `@instructure/media-capture` | 12.0.0 |
 | `@instructure/outcomes-ui` | 4.2.6 |
 | `@instructure/pkg-utils` | 8.56.4 |
 | `@instructure/postcss-themeable-styles` | 7.5.1 |

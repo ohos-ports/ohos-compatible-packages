@@ -1,4 +1,4 @@
-# 字母 S 开头的兼容包（7050 个）
+# 字母 S 开头的兼容包（7026 个）
 
 > [← 返回首页](../README.md)
 
@@ -257,7 +257,6 @@
 | `@sailshq/lodash` | 3.10.7 |
 | `@sailshq/nedb` | 1.8.4 |
 | `@sailshq/qs` | 4.0.2 |
-| `@sailshq/request` | 2.88.6 |
 | `@sailshq/router` | 1.3.11 |
 | `@sailshq/socket.io-redis` | 6.1.2 |
 | `sailthru-client` | 5.0.5 |
@@ -390,7 +389,6 @@
 | `@salesforce/types` | 1.8.0 |
 | `@salesforce/wire-service-jest-util` | 4.1.6 |
 | `salesforcedx-templates` | 49.8.0 |
-| `@salla.sa/twilight-components` | 3.0.85 |
 | `@salla.sa/twilight-tailwind-theme` | 2.14.612 |
 | `salmon-adapter-sdk` | 1.1.1 |
 | `@salt-ds/core` | 1.77.0 |
@@ -997,8 +995,6 @@
 | `scandirectory` | latest |
 | `scandit-datacapture-frameworks-barcode` | 8.5.3 |
 | `scandit-datacapture-frameworks-core` | 8.5.4 |
-| `scandit-sdk` | 5.15.0 |
-| `scandit-web-datacapture-core` | 6.28.11 |
 | `@scandit/web-datacapture-core` | 8.7.4 |
 | `scanoss` | 0.40.2 |
 | `@scayle/h3-session` | 0.7.2 |
@@ -2371,7 +2367,6 @@
 | `@shopify/shopify-app-remix` | 4.2.1 |
 | `@shopify/shopify-app-session-storage` | latest |
 | `@shopify/shopify-app-session-storage-memory` | 6.0.1 |
-| `@shopify/shopify-app-session-storage-mongodb` | 9.0.0 |
 | `@shopify/shopify-app-session-storage-postgresql` | 9.0.1 |
 | `@shopify/shopify-app-session-storage-prisma` | latest |
 | `@shopify/shopify-app-session-storage-redis` | 8.0.3 |
@@ -2497,7 +2492,6 @@
 | `@siemens/eslint-config-angular` | 5.1.0 |
 | `@siemens/ix-aggrid` | 5.1.0 |
 | `@siemens/ix-echarts` | 5.0.0 |
-| `@siemens/ix-react` | 6.0.0 |
 | `@siemens/ngx-datatable` | 26.2.1 |
 | `@siemens/prettier-config` | 5.2.1 |
 | `@siemens/stylelint-config-scss` | 5.1.0 |
@@ -2799,7 +2793,6 @@
 | `@sisense/sdk-pivot-client` | 2.16.1 |
 | `@sisense/sdk-query-client` | 2.38.0 |
 | `@sisense/sdk-rest-client` | 2.41.0 |
-| `@sisense/sdk-shared-ui` | 2.40.0 |
 | `@sisense/sdk-tracking` | 2.39.0 |
 | `@sisense/sdk-ui` | 2.39.0 |
 | `@sista/ai-assistant-react` | 3.7.18 |
@@ -3166,7 +3159,6 @@
 | `@smallstack/common-components` | latest |
 | `@smallstack/content-stage-shared` | 1.133.0-rc.0 |
 | `@smallstack/core-server` | 1.90.0-rc.3 |
-| `@smallstack/external-api` | 1.132.0 |
 | `@smallstack/form-components` | latest |
 | `@smallstack/form-shared` | 1.133.0-rc.0 |
 | `@smallstack/i18n-components` | 1.133.0-rc.0 |
@@ -3432,7 +3424,6 @@
 | `@snowplow/browser-tracker-core` | latest |
 | `@snowplow/node-tracker` | latest |
 | `@snowplow/react-native-tracker` | 4.10.0 |
-| `@snowplow/snowtype` | 0.21.0 |
 | `@snowplow/snowtype-core` | 0.21.0 |
 | `@snowplow/tracker-core` | latest |
 | `@snowplow/webview-tracker` | 0.3.1 |
@@ -3504,7 +3495,6 @@
 | `social-commerce` | 1.2.8 |
 | `social-links` | 1.16.0 |
 | `social-logos` | 3.4.3 |
-| `@social-mail/social-mail-client` | 1.11.163 |
 | `@social-mail/social-mail-web-server` | 1.16.235 |
 | `@socialgouv/codes-naf` | 1.1.1 |
 | `@socialgouv/eslint-config-recommended` | 1.131.0 |
@@ -4038,17 +4028,13 @@
 | `@spectrum-icons/workflow` | latest |
 | `@spectrum-web-components/action-button` | 1.12.2 |
 | `@spectrum-web-components/action-group` | 1.12.5 |
-| `@spectrum-web-components/asset` | 1.12.6 |
 | `@spectrum-web-components/avatar` | 1.12.6 |
 | `@spectrum-web-components/button-group` | 1.12.5 |
-| `@spectrum-web-components/checkbox` | 1.12.5 |
 | `@spectrum-web-components/clear-button` | 1.12.2 |
 | `@spectrum-web-components/close-button` | 1.12.2 |
 | `@spectrum-web-components/coachmark` | 1.12.6 |
-| `@spectrum-web-components/dialog` | 1.12.6 |
 | `@spectrum-web-components/divider` | 1.12.6 |
 | `@spectrum-web-components/field-group` | 1.12.6 |
-| `@spectrum-web-components/field-label` | 1.12.5 |
 | `@spectrum-web-components/help-text` | 1.12.6 |
 | `@spectrum-web-components/icon` | 1.12.2 |
 | `@spectrum-web-components/icons-ui` | 1.12.2 |
@@ -4056,19 +4042,16 @@
 | `@spectrum-web-components/iconset` | 1.12.2 |
 | `@spectrum-web-components/infield-button` | 1.12.6 |
 | `@spectrum-web-components/link` | 1.12.6 |
-| `@spectrum-web-components/menu` | 1.12.5 |
 | `@spectrum-web-components/meter` | 1.12.6 |
 | `@spectrum-web-components/modal` | 1.12.5 |
 | `@spectrum-web-components/opacity-checkerboard` | 1.12.6 |
 | `@spectrum-web-components/overlay` | 1.12.2 |
 | `@spectrum-web-components/popover` | 1.12.5 |
-| `@spectrum-web-components/progress-bar` | 1.12.6 |
 | `@spectrum-web-components/progress-circle` | 1.12.2 |
 | `@spectrum-web-components/reactive-controllers` | 1.12.2 |
 | `@spectrum-web-components/styles` | 1.12.2 |
 | `@spectrum-web-components/textfield` | 1.12.5 |
 | `@spectrum-web-components/theme` | 1.12.2 |
-| `@spectrum-web-components/tooltip` | 1.12.5 |
 | `@spectrum-web-components/tray` | 1.12.5 |
 | `@spectrum-web-components/underlay` | 1.12.5 |
 | `speech-rule-engine` | latest |
@@ -4803,7 +4786,6 @@
 | `@stdlib/number-float64-base-ulp-difference` | 0.1.1 |
 | `@stdlib/plot` | 0.4.1 |
 | `@stdlib/random-base-beta` | 0.2.2 |
-| `@stdlib/random-base-chisquare` | 0.2.2 |
 | `@stdlib/random-base-gumbel` | 0.2.2 |
 | `@stdlib/random-base-improved-ziggurat` | 0.2.2 |
 | `@stdlib/simulate` | 0.4.1 |
@@ -5022,7 +5004,6 @@
 | `stjs` | 0.0.5 |
 | `stmux` | latest |
 | `stockfish` | 17.1.0 |
-| `@stoddabr/react-tableau-embed-live` | 0.3.34 |
 | `stoker` | 2.0.1 |
 | `stomp-broker-js` | 1.3.0 |
 | `@stomp/ng2-stompjs` | 8.0.0 |
@@ -6926,12 +6907,9 @@
 | `@syncfusion/ej2-angular-buttons` | 34.1.30 |
 | `@syncfusion/ej2-angular-calendars` | 34.1.29 |
 | `@syncfusion/ej2-angular-charts` | 34.1.29 |
-| `@syncfusion/ej2-angular-diagrams` | 34.2.9 |
 | `@syncfusion/ej2-angular-dropdowns` | latest |
 | `@syncfusion/ej2-angular-filemanager` | 35.1.41 |
-| `@syncfusion/ej2-angular-gantt` | 35.1.41 |
 | `@syncfusion/ej2-angular-grids` | latest |
-| `@syncfusion/ej2-angular-image-editor` | 35.2.12 |
 | `@syncfusion/ej2-angular-inputs` | latest |
 | `@syncfusion/ej2-angular-layouts` | 34.1.29 |
 | `@syncfusion/ej2-angular-lists` | 34.1.30 |
@@ -6964,12 +6942,10 @@
 | `@syncfusion/ej2-maps` | 34.1.29 |
 | `@syncfusion/ej2-markdown-converter` | 34.2.8 |
 | `@syncfusion/ej2-material-theme` | 34.2.9 |
-| `@syncfusion/ej2-multicolumn-combobox` | 35.1.37 |
 | `@syncfusion/ej2-navigations` | 34.1.31 |
 | `@syncfusion/ej2-notifications` | 34.1.29 |
 | `@syncfusion/ej2-office-chart` | latest |
 | `@syncfusion/ej2-pdf` | latest |
-| `@syncfusion/ej2-pdf-data-extract` | 35.2.17 |
 | `@syncfusion/ej2-pdf-export` | 34.1.31 |
 | `@syncfusion/ej2-pivotview` | 34.1.31 |
 | `@syncfusion/ej2-popups` | 34.1.29 |

@@ -1,4 +1,4 @@
-# 字母 L 开头的兼容包（2583 个）
+# 字母 L 开头的兼容包（2578 个）
 
 > [← 返回首页](../README.md)
 
@@ -238,7 +238,6 @@
 | `@launchdarkly/observability` | 1.1.16 |
 | `@launchdarkly/openfeature-node-server` | latest |
 | `@launchdarkly/power-analysis` | 1.0.12 |
-| `@launchdarkly/session-replay` | 1.1.23 |
 | `@launchdarkly/vercel-server-sdk` | 1.3.50 |
 | `@launchpad-ui/box` | 0.4.9 |
 | `@launchpad-ui/button` | 0.15.22 |
@@ -328,7 +327,6 @@
 | `@layerzerolabs/oapp-evm` | 0.4.1 |
 | `@layerzerolabs/oft-evm` | 4.0.1 |
 | `@layerzerolabs/oft-v2-solana-sdk` | 3.0.168 |
-| `@layerzerolabs/solidity-examples` | 1.1.0 |
 | `@layerzerolabs/tron-utilities` | 3.0.168 |
 | `@laynezh/vite-plugin-lib-assets` | latest |
 | `layout` | 2.2.0 |
@@ -1019,7 +1017,6 @@
 | `license-webpack-plugin` | latest |
 | `licensecheck` | 1.3.0 |
 | `licensee` | 12.0.1 |
-| `@licenserocks/kit` | 3.7.5 |
 | `licenses` | 0.0.20 |
 | `licia` | 1.48.1 |
 | `lie` | latest |
@@ -1294,7 +1291,6 @@
 | `@lion/core` | 0.24.0 |
 | `@lion/fieldset` | 0.22.1 |
 | `@lion/localize` | 0.26.0 |
-| `@lion/ui` | 0.27.0 |
 | `@lionweb/core` | 0.10.2 |
 | `@lionweb/utilities` | 0.10.2 |
 | `liqe` | 3.8.7 |
@@ -2031,7 +2027,6 @@
 | `@lodestar/utils` | 1.50.1 |
 | `@lodev09/react-native-exify` | 1.0.3 |
 | `@lodev09/react-native-true-sheet` | 3.11.9 |
-| `@lodgify/ui` | 1.298.0 |
 | `log` | 6.3.2 |
 | `log-buffer` | 0.0.3 |
 | `log-chopper` | 1.0.2 |

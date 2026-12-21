@@ -1,4 +1,4 @@
-# 字母 A 开头的兼容包（5529 个）
+# 字母 A 开头的兼容包（5520 个）
 
 > [← 返回首页](../README.md)
 
@@ -98,7 +98,6 @@
 | `@abp/ng.setting-management` | 10.7.0 |
 | `@abp/ng.tenant-management` | 11.0.1 |
 | `@abp/ng.theme.basic` | 11.0.1 |
-| `@abp/ng.theme.shared` | 10.7.0 |
 | `@abp/qrcode` | 10.7.0 |
 | `@abp/select2` | 10.7.0 |
 | `@abp/signalr` | 11.0.1 |
@@ -1102,7 +1101,6 @@
 | `@alfalab/core-components-pass-code-v1` | 3.0.12 |
 | `@alfalab/core-components-password-input` | 7.0.16 |
 | `@alfalab/core-components-pattern-lock` | 4.0.12 |
-| `@alfalab/core-components-pattern-lock-v1` | 3.0.10 |
 | `@alfalab/core-components-phone-input` | 9.0.15 |
 | `@alfalab/core-components-picker-button` | 13.1.4 |
 | `@alfalab/core-components-plate` | 9.0.10 |
@@ -2222,7 +2220,6 @@
 | `@antv/l7-layers` | latest |
 | `@antv/l7-map` | 2.29.1 |
 | `@antv/l7-maps` | latest |
-| `@antv/l7-react` | 2.4.3 |
 | `@antv/l7-renderer` | latest |
 | `@antv/l7-scene` | latest |
 | `@antv/l7-source` | latest |
@@ -2426,7 +2423,6 @@
 | `@apogeelabs/eslint-config` | 2.1.1 |
 | `@apolitical/component-library` | 10.6.0 |
 | `@apolitical/contracts` | 6.7.0 |
-| `@apolitical/eslint-config` | 2.1.3 |
 | `@apolitical/health` | 1.0.7 |
 | `@apolitical/logger` | 3.0.2 |
 | `apollo` | 2.34.0 |
@@ -3743,7 +3739,6 @@
 | `@atomico/use-render` | 1.1.1 |
 | `@atomico/use-responsive-state` | 1.0.1 |
 | `@atomico/use-value-history` | 1.0.1 |
-| `@atomintl/aui` | 3.1.34 |
 | `@atomist/antlr` | 1.0.2 |
 | `@atomist/automation-client` | 1.8.3-1.8-fixes.20230418232200 |
 | `@atomist/lifecycle-automation` | 1.2.12 |
@@ -3912,7 +3907,6 @@
 | `@aurelia/testing` | 2.0.0-rc.2 |
 | `@aurelia/validation` | 2.0.0-rc.2 |
 | `@aurelia/webpack-loader` | 2.0.0-rc.2 |
-| `@aurodesignsystem/auro-button` | 13.0.2 |
 | `@aurodesignsystem/auro-icon` | 9.2.1 |
 | `@aurodesignsystem/auro-library` | 5.13.1 |
 | `@aurodesignsystem/auro-loader` | 6.3.0 |
@@ -4184,7 +4178,6 @@
 | `awesome-only-resolves-last-promise` | 1.0.3 |
 | `awesome-phonenumber` | latest |
 | `awesome-typescript-loader` | 5.2.1 |
-| `@awesome.me/webawesome` | 3.15.0 |
 | `awesomplete` | latest |
 | `awilix` | 13.0.5 |
 | `awilix-express` | 11.0.1 |
@@ -4196,7 +4189,6 @@
 | `aws-amplify-angular` | 6.0.60 |
 | `aws-amplify-react` | 5.1.43 |
 | `aws-amplify-react-native` | 7.0.8 |
-| `aws-amplify-vue` | 2.1.9 |
 | `@aws-amplify/adapter-nextjs` | 1.7.3 |
 | `@aws-amplify/ai-constructs` | 1.6.2 |
 | `@aws-amplify/amplify-app` | latest |
@@ -4544,7 +4536,6 @@
 | `aws-kinesis-agg` | 4.2.8 |
 | `aws-kinesis-writable` | 4.3.0 |
 | `aws-kms-ethers-signer` | 0.1.3 |
-| `aws-kms-signer` | 0.5.3 |
 | `aws-lambda` | 1.0.7 |
 | `aws-lambda-fastify` | 2.2.0 |
 | `aws-lambda-graphql` | 1.0.0-alpha.24 |

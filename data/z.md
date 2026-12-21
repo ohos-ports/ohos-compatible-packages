@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（526 个）
+# 字母 Z 开头的兼容包（525 个）
 
 > [← 返回首页](../README.md)
 
@@ -434,7 +434,6 @@
 | `@zoom/videosdk` | latest |
 | `zoominfo-api-auth-client` | 1.0.1 |
 | `zooming` | 2.1.1 |
-| `@zoomus/websdk` | 2.18.3 |
 | `@zootools/email-spell-checker` | 1.12.0 |
 | `@zopauk/react-components` | 5.71.10 |
 | `zopflipng-bin` | 7.1.0 |
