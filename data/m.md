@@ -1,4 +1,4 @@
-# 字母 M 开头的兼容包（3955 个）
+# 字母 M 开头的兼容包（3937 个）
 
 > [← 返回首页](../README.md)
 
@@ -6,7 +6,6 @@
 |------|------|
 | `m` | 1.10.0 |
 | `m-o` | 2.2.0 |
-| `m-react-splitters` | 1.2.0 |
 | `@m2d/core` | 1.9.0 |
 | `@m2d/emoji` | 0.1.3 |
 | `@m2d/html` | 1.1.12 |
@@ -137,7 +136,6 @@
 | `@maildev/core` | 3.0.0-rc.2 |
 | `@maildev/mcp` | 3.0.0-rc.2 |
 | `@maildev/smtp` | 3.0.0 |
-| `mailer` | 0.6.7 |
 | `@mailerlite/mailerlite-nodejs` | 1.6.0 |
 | `mailersend` | latest |
 | `mailgen` | 2.0.36 |
@@ -229,7 +227,6 @@
 | `@malagu/oauth2-jose` | 2.60.3 |
 | `@malagu/oss` | 2.60.3 |
 | `@malagu/pwa` | 2.60.3 |
-| `@malagu/react` | 2.60.3 |
 | `@malagu/rpc` | 2.60.3 |
 | `@malagu/s3` | 2.60.3 |
 | `@malagu/scf-plugin` | 2.60.3 |
@@ -456,7 +453,6 @@
 | `@marijn/find-cluster-break` | latest |
 | `@marijn/testtool` | 0.1.3 |
 | `@marimo-team/codemirror-languageserver` | 2.0.2 |
-| `@marimo-team/islands` | 0.25.2 |
 | `mario` | 1.8.0 |
 | `@marionebl/is` | 0.5.1-0 |
 | `@marionebl/sander` | 0.6.1 |
@@ -861,9 +857,7 @@
 | `@material/mwc-notched-outline` | 0.27.0 |
 | `@material/mwc-radio` | 0.27.0 |
 | `@material/mwc-snackbar` | 0.27.0 |
-| `@material/mwc-switch` | 0.27.0 |
 | `@material/mwc-tab-scroller` | 0.27.0 |
-| `@material/mwc-textarea` | 0.27.0 |
 | `@material/mwc-top-app-bar` | 0.27.0 |
 | `@material/mwc-top-app-bar-fixed` | 0.27.0 |
 | `@material/notched-outline` | 14.0.0 |
@@ -966,7 +960,6 @@
 | `matroska-schema` | 2.1.0 |
 | `matsuri-ui` | 19.0.1 |
 | `@matteo.collina/tspl` | 0.2.0 |
-| `@matteoh2o1999/github-actions-jest-reporter` | 4.1.0 |
 | `matter-js` | 0.20.0 |
 | `@matter/general` | 0.18.0 |
 | `@matter/main` | 0.17.9 |
@@ -1648,7 +1641,6 @@
 | `meta-png` | latest |
 | `meta-project` | 2.5.0 |
 | `meta-types` | 2.0.0 |
-| `metaapi.cloud-sdk` | 29.3.4 |
 | `@metabase/embedding-sdk-react` | 0.63.1 |
 | `metadata-scraper` | 0.2.61 |
 | `metafetch` | 7.0.1 |
@@ -2010,7 +2002,6 @@
 | `metro-transform-worker` | latest |
 | `@metronome/sdk` | 3.9.0 |
 | `meyda` | 5.6.3 |
-| `@meza/adr-tools` | 2.0.4 |
 | `mf-parser` | 3.9.4 |
 | `mf-timekeeper` | 1.0.17 |
 | `mfm-js` | 0.28.0 |
@@ -2229,7 +2220,6 @@
 | `@microsoft/ocsdk` | 0.6.0-main.7b9626a |
 | `@microsoft/office-js` | latest |
 | `@microsoft/office-js-helpers` | 1.0.2 |
-| `@microsoft/office-ui-fabric-react-bundle` | 1.15.2 |
 | `@microsoft/omnichannel-chat-sdk` | 2.0.1 |
 | `@microsoft/omnichannel-ic3core` | 0.1.6-main.80cd6e2 |
 | `@microsoft/package-deps-hash` | 3.0.1 |
@@ -2613,7 +2603,6 @@
 | `@mitre/jsonix` | 3.0.11 |
 | `mitt` | latest |
 | `mittly` | 3.0.1 |
-| `@mittwald/flow-react-components` | 1.9.0 |
 | `@mittwald/react-tunnel` | 1.8.0 |
 | `miwi` | 0.2.87 |
 | `mix-css-color` | 0.2.0 |
@@ -2796,7 +2785,6 @@
 | `@mobily/ts-belt` | 3.13.1 |
 | `@mobiscroll/cli` | 2.0.1 |
 | `mobius1-selectr` | 2.4.13 |
-| `mobula-utils` | 1.1.26 |
 | `mobx` | latest |
 | `mobx-angular` | 4.8.0 |
 | `mobx-angularjs` | 1.6.1 |
@@ -3026,7 +3014,6 @@
 | `@modern-js/dependence-generator` | 3.7.70 |
 | `@modern-js/doc-generator` | 3.1.37 |
 | `@modern-js/doc-plugin-auto-sidebar` | 2.58.1 |
-| `@modern-js/doc-plugin-preview` | 2.32.1 |
 | `@modern-js/doc-tools-doc` | 2.32.1 |
 | `@modern-js/electron-generator` | 2.4.12 |
 | `@modern-js/electron-independence-generator` | 2.4.12 |
@@ -3057,7 +3044,6 @@
 | `@modern-js/plugin-bff` | 3.7.0 |
 | `@modern-js/plugin-changeset` | 2.70.4 |
 | `@modern-js/plugin-data-loader` | 3.6.0 |
-| `@modern-js/plugin-devtools` | 2.70.4 |
 | `@modern-js/plugin-egg` | 2.13.4 |
 | `@modern-js/plugin-express` | 2.70.4 |
 | `@modern-js/plugin-garfish` | latest |
@@ -3460,7 +3446,6 @@
 | `@moonpay/moonpay-react` | 1.10.6 |
 | `@moonpay/react-native-moonpay-sdk` | 1.1.8 |
 | `moonprism-markdown` | 2.6.10 |
-| `@moonr/utils` | 0.7.8 |
 | `@moonrepo/report` | 2.0.1 |
 | `@moonrepo/types` | 2.6.8 |
 | `moore` | 1.0.0 |
@@ -3549,7 +3534,6 @@
 | `mount-point` | 3.0.0 |
 | `@mountainpass/cool-bits-for-projen` | 0.2.8 |
 | `mountebank` | latest |
-| `mountebank-dev` | 2.4.0-beta.6682 |
 | `mountebank-formatters` | latest |
 | `@mountnotion/types` | 2.0.16 |
 | `mouse-change` | latest |
@@ -3656,7 +3640,6 @@
 | `msgpack5rpc` | 1.1.0 |
 | `msgpackr` | latest |
 | `@msimerson/stun` | 3.2.1 |
-| `@mskelton/eslint-config` | 9.3.1 |
 | `msrcrypto` | 1.5.8 |
 | `mst-middlewares` | 6.1.0 |
 | `@mstssk/cleandir` | 3.0.0 |
@@ -3891,7 +3874,6 @@
 | `@mux/mux-uploader-react` | 1.5.0 |
 | `@mux/mux-video-react` | latest |
 | `@mux/playback-core` | 0.35.0 |
-| `@mux/videojs-kit` | 0.12.3 |
 | `muxrpc` | 8.0.0 |
 | `mv` | latest |
 | `mvdan-sh` | 0.10.1 |

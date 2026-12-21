@@ -1,4 +1,4 @@
-# 字母 L 开头的兼容包（2591 个）
+# 字母 L 开头的兼容包（2583 个）
 
 > [← 返回首页](../README.md)
 
@@ -205,7 +205,6 @@
 | `@latticexyz/block-logs-stream` | 2.2.23 |
 | `@latticexyz/common` | 2.2.23 |
 | `@latticexyz/dev-tools` | 2.2.23 |
-| `@latticexyz/explorer` | 2.2.23 |
 | `@latticexyz/gas-report` | 2.2.23 |
 | `@latticexyz/noise` | 1.43.0 |
 | `@latticexyz/protocol-parser` | 2.2.23 |
@@ -634,7 +633,6 @@
 | `leo-profanity` | 1.9.0 |
 | `@leonardo-ai/sdk` | 4.21.3 |
 | `@leonsk32/japanese-numeral-utils` | 1.0.1 |
-| `leoric` | 2.16.0 |
 | `leprechaun` | 1.0.0 |
 | `lerc` | 4.1.1 |
 | `lerna-alias` | 3.0.2 |
@@ -1035,7 +1033,6 @@
 | `liferay-frontend-common-css` | 1.0.4 |
 | `liferay-frontend-theme-unstyled` | 6.0.99 |
 | `liferay-npm-build-tools-common` | 2.32.2 |
-| `liferay-npm-bundler` | 2.32.2 |
 | `liferay-npm-bundler-plugin-exclude-imports` | 2.32.2 |
 | `liferay-npm-bundler-plugin-inject-imports-dependencies` | 2.32.2 |
 | `liferay-npm-bundler-plugin-inject-peer-dependencies` | 2.32.2 |
@@ -1126,7 +1123,6 @@
 | `@lightspeed/cirrus-ls-logo` | 1.0.1 |
 | `@lightspeed/cirrus-wordmark` | 1.0.4 |
 | `@lightspeed/config-prettier` | 2.1.0 |
-| `@lightspeed/design-system-react` | 46.1.0 |
 | `@lightspeed/design-system-tokens` | 46.1.0 |
 | `@lightspeed/eslint-config` | 7.0.5 |
 | `@lightspeed/flame` | 2.1.0 |
@@ -1265,7 +1261,6 @@
 | `linkifyjs` | latest |
 | `linkinator` | 8.0.2 |
 | `linklocal` | 2.8.2 |
-| `linkmore-design` | 3.1.1 |
 | `linkstate` | 2.0.1 |
 | `linkup-sdk` | 3.7.2 |
 | `@linode/design-language-system` | 5.3.2 |
@@ -1352,7 +1347,6 @@
 | `@lit-labs/context` | 0.5.1 |
 | `@lit-labs/motion` | 1.1.0 |
 | `@lit-labs/observers` | latest |
-| `@lit-labs/preact-signals` | 1.0.3 |
 | `@lit-labs/react` | 2.1.3 |
 | `@lit-labs/scoped-registry-mixin` | 1.0.4 |
 | `@lit-labs/ssr` | 4.1.0 |
@@ -2083,7 +2077,6 @@
 | `logical-not` | 1.0.9 |
 | `logicdn` | 1.0.773 |
 | `@logicflow/core` | 2.2.5 |
-| `@logicflow/extension` | 2.3.1 |
 | `@logicroom/validator` | 2.3.0 |
 | `logidrom` | 1.3.0 |
 | `@logion/node-api` | latest |
@@ -2266,7 +2259,6 @@
 | `loopbench` | 2.0.0 |
 | `looper` | 4.0.0 |
 | `loophole` | 1.1.0 |
-| `@loopring-web/loopring-sdk` | 3.9.22 |
 | `loops` | latest |
 | `loose-envify` | latest |
 | `loose-ts-check` | 2.0.0 |

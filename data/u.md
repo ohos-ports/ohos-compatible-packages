@@ -1,4 +1,4 @@
-# 字母 U 开头的兼容包（1671 个）
+# 字母 U 开头的兼容包（1666 个）
 
 > [← 返回首页](../README.md)
 
@@ -114,7 +114,6 @@
 | `@udecode/plate-ui-code-block` | 21.5.1 |
 | `@udecode/plate-ui-combobox` | 21.5.1 |
 | `@udecode/plate-ui-comments` | 21.5.1 |
-| `@udecode/plate-ui-cursor` | 21.5.1 |
 | `@udecode/plate-ui-dnd` | 21.5.1 |
 | `@udecode/plate-ui-emoji` | 21.5.1 |
 | `@udecode/plate-ui-find-replace` | 21.5.1 |
@@ -435,7 +434,6 @@
 | `@umijs/plugin-umi-request-compat` | 1.0.0 |
 | `@umijs/plugins` | latest |
 | `@umijs/preset-ant-design-pro` | 1.3.3 |
-| `@umijs/preset-built-in` | 3.5.43 |
 | `@umijs/preset-dumi` | 1.1.54 |
 | `@umijs/preset-react` | 2.1.7 |
 | `@umijs/preset-umi` | 4.6.77 |
@@ -652,7 +650,6 @@
 | `@uniformdev/canvas-next-rsc` | 20.89.1 |
 | `@uniformdev/canvas-next-rsc-shared` | 20.89.1 |
 | `@uniformdev/canvas-react` | 20.84.0 |
-| `@uniformdev/cli` | 20.83.0 |
 | `@uniformdev/context` | 20.72.2 |
 | `@uniformdev/context-gtag` | 20.89.1 |
 | `@uniformdev/context-next` | 20.89.0 |
@@ -1184,7 +1181,6 @@
 | `@upstash/vector` | latest |
 | `@upswot/uilib` | 5.10.9 |
 | `@uptrace/core` | 2.4.0 |
-| `@upword_ai/uikit` | 0.0.416-beta.74 |
 | `@uqee/black-scholes` | 1.0.7 |
 | `uqr` | 0.1.3 |
 | `urdf-loader` | 0.13.1 |
@@ -1472,7 +1468,6 @@
 | `@usebruno/schema` | 0.27.0 |
 | `@usebruno/vm2` | latest |
 | `@usecannon/router` | 4.1.3 |
-| `@usecapsule/core-sdk` | 2.20.1 |
 | `@usecapsule/user-management-client` | 1.42.1 |
 | `@usecsv/react` | 1.0.0 |
 | `useful-types` | 0.4.0 |

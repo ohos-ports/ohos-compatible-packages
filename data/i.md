@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2128 个）
+# 字母 I 开头的兼容包（2120 个）
 
 > [← 返回首页](../README.md)
 
@@ -385,7 +385,6 @@
 | `ima-babel6-polyfill` | 0.12.0 |
 | `imaadpcm` | 5.0.0 |
 | `image-blob-reduce` | 5.0.1 |
-| `image-compare-viewer` | 1.6.2 |
 | `image-conversion` | 2.1.1 |
 | `image-data-uri` | latest |
 | `image-decode` | 1.2.2 |
@@ -644,7 +643,6 @@
 | `infinite-tree` | 1.18.0 |
 | `infinite-viewer` | 0.29.1 |
 | `infinity-agent` | latest |
-| `infinity-forge` | 15.1.0 |
 | `infinity-x` | 2.2.1 |
 | `@infinityxyz/lib` | 1.351.0 |
 | `infisical-node` | latest |
@@ -725,7 +723,6 @@
 | `ink-text-input` | latest |
 | `ink-use-stdout-dimensions` | 1.0.5 |
 | `@inkeep/agents-core` | 0.80.7 |
-| `@inkeep/agents-manage-api` | latest |
 | `@inkeep/agents-manage-ui` | 0.80.7 |
 | `@inkeep/agents-run-api` | 0.41.2 |
 | `@inkeep/agents-sdk` | 0.80.7 |
@@ -789,7 +786,6 @@
 | `@inngest/ai` | 0.1.7 |
 | `@inngest/eslint-plugin` | 0.0.7 |
 | `@inngest/middleware-encryption` | 2.0.0 |
-| `@inngest/middleware-validation` | 0.0.5 |
 | `@inngest/realtime` | latest |
 | `@inngest/test` | latest |
 | `@inngest/workflow-kit` | 0.1.3 |
@@ -798,7 +794,6 @@
 | `@innovorder/serverless-resize-bucket-images` | latest |
 | `inobounce` | 0.2.1 |
 | `inorder-tree-layout` | 1.0.0 |
-| `@inovex.de/elements` | 9.3.1 |
 | `@inovua/reactdatagrid-community` | 5.10.2 |
 | `@inovua/reactdatagrid-enterprise` | 5.10.2 |
 | `@inox-tools/astro-when` | 3.0.0 |
@@ -869,7 +864,6 @@
 | `@inrupt/solid-client-authn-node` | latest |
 | `@inrupt/solid-client-errors` | 0.0.4 |
 | `insane` | latest |
-| `inscribe-node` | 3.0.3 |
 | `insert-after` | 0.1.4 |
 | `insert-css` | 2.0.0 |
 | `insert-line` | 1.1.0 |
@@ -1093,7 +1087,6 @@
 | `@interchainjs/cosmos` | 1.22.0 |
 | `@interchainjs/cosmos-types` | 1.21.0 |
 | `@interchainjs/crypto` | 1.22.1 |
-| `@interchainjs/encoding` | 1.20.0 |
 | `@interchainjs/pubkey` | 1.21.0 |
 | `@interchainjs/types` | 1.21.0 |
 | `@interchainjs/utils` | 1.22.0 |
@@ -2124,7 +2117,6 @@
 | `iwanthue` | 2.1.1 |
 | `iwer` | 2.3.0 |
 | `@iwer/devui` | 2.3.0 |
-| `@iwer/sem` | 2.6.0 |
 | `@iwsio/json-csv-core` | 1.2.5 |
 | `@iwsio/json-csv-node` | 6.2.4 |
 | `ix` | 7.0.0 |

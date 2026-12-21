@@ -1,4 +1,4 @@
-# 字母 Z 开头的兼容包（529 个）
+# 字母 Z 开头的兼容包（526 个）
 
 > [← 返回首页](../README.md)
 
@@ -127,7 +127,6 @@
 | `@zarrita/core` | 0.0.3 |
 | `@zarrita/indexing` | 0.0.3 |
 | `@zarrita/storage` | 0.2.0 |
-| `zat-design-pro-component` | 3.3.2-beta.2 |
 | `zaw` | 0.0.5 |
 | `@zazuko/docker-script-trigger` | 0.0.4 |
 | `@zazuko/env` | 3.0.2 |
@@ -177,7 +176,6 @@
 | `zencoder` | 2.0.1 |
 | `@zendesk/laika` | 1.5.3 |
 | `@zendesk/zcli-apps` | 2.1.0 |
-| `@zendesk/zcli-core` | 2.0.0 |
 | `@zendeskgarden/container-accordion` | latest |
 | `@zendeskgarden/container-breadcrumb` | latest |
 | `@zendeskgarden/container-buttongroup` | 1.0.6 |
@@ -418,7 +416,6 @@
 | `@zondax/ledger-filecoin` | 3.0.9 |
 | `@zondax/ledger-icp` | 3.2.8 |
 | `@zondax/ledger-js` | latest |
-| `@zondax/ledger-live-icp` | 1.4.2 |
 | `@zondax/ledger-mina-js` | 1.0.0 |
 | `@zondax/ledger-stacks` | 1.2.0 |
 | `@zondax/ledger-substrate` | 2.3.5 |

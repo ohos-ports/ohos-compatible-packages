@@ -1,4 +1,4 @@
-# 字母 G 开头的兼容包（3031 个）
+# 字母 G 开头的兼容包（3014 个）
 
 > [← 返回首页](../README.md)
 
@@ -322,9 +322,7 @@
 | `generative-ai` | 0.1.4 |
 | `generative-bayesian-network` | 2.1.83 |
 | `generator-baukasten` | 4.3.7 |
-| `generator-begcode` | 8.9.0-beta.3 |
 | `generator-code` | 1.12.0 |
-| `generator-fastboot` | 7.0.1-SNAPSHOT7 |
 | `generator-function` | 2.0.1 |
 | `generator-hyperledger-composer` | 0.20.9 |
 | `generator-jhipster` | latest |
@@ -353,7 +351,6 @@
 | `@genesislcap/cep-foundation-plugin` | 15.6.1 |
 | `@genesislcap/design-system-configurator` | 15.90.1 |
 | `@genesislcap/foundation-auth` | 15.99.2 |
-| `@genesislcap/foundation-comms` | 15.77.0 |
 | `@genesislcap/foundation-criteria` | 15.35.0 |
 | `@genesislcap/foundation-errors` | 14.489.0 |
 | `@genesislcap/foundation-events` | 14.489.0 |
@@ -641,7 +638,6 @@
 | `@getbrevo/brevo` | latest |
 | `getconfig` | 4.5.0 |
 | `getenv` | latest |
-| `gethue` | 6.0.2 |
 | `@gethue/sql-formatter` | 4.0.3 |
 | `@getify/eslint-plugin-proper-arrows` | 11.0.3 |
 | `@getify/eslint-plugin-proper-ternary` | 3.1.1 |
@@ -1339,7 +1335,6 @@
 | `@google-cloud/cloudbuild` | 5.6.0 |
 | `@google-cloud/cloudquotas` | 3.2.0 |
 | `@google-cloud/common` | latest |
-| `@google-cloud/common-grpc` | 1.0.10 |
 | `@google-cloud/compute` | latest |
 | `@google-cloud/connect-firestore` | 3.0.0 |
 | `@google-cloud/containeranalysis` | 6.8.0 |
@@ -1640,7 +1635,6 @@
 | `graceful-fs` | latest |
 | `graceful-fs-extra` | 2.0.0 |
 | `graceful-git` | 5.0.0 |
-| `graceful-goodbye` | 1.3.3 |
 | `graceful-ncp` | 3.0.0 |
 | `graceful-process` | latest |
 | `graceful-readlink` | latest |
@@ -1769,7 +1763,6 @@
 | `@grapecity/wijmo.chart.radar` | 5.20262.60 |
 | `@grapecity/wijmo.chart.render` | 5.20262.60 |
 | `@grapecity/wijmo.chart.webgl` | 5.20261.52 |
-| `@grapecity/wijmo.cloud` | 5.20261.52 |
 | `@grapecity/wijmo.cultures` | 5.20262.60 |
 | `@grapecity/wijmo.gauge` | 5.20262.60 |
 | `@grapecity/wijmo.grid` | 5.20261.52 |
@@ -1778,12 +1771,10 @@
 | `@grapecity/wijmo.grid.filter` | 5.20261.52 |
 | `@grapecity/wijmo.grid.immutable` | 5.20262.60 |
 | `@grapecity/wijmo.grid.multirow` | 5.20262.60 |
-| `@grapecity/wijmo.grid.pdf` | 5.20261.52 |
 | `@grapecity/wijmo.grid.search` | 5.20262.60 |
 | `@grapecity/wijmo.grid.sheet` | 5.20262.60 |
 | `@grapecity/wijmo.grid.transposed` | 5.20262.60 |
 | `@grapecity/wijmo.grid.transposedmultirow` | 5.20261.52 |
-| `@grapecity/wijmo.grid.xlsx` | 5.20262.60 |
 | `@grapecity/wijmo.input` | 5.20261.52 |
 | `@grapecity/wijmo.interop.grid` | 5.20262.60 |
 | `@grapecity/wijmo.knockout.olap` | 5.20262.60 |
@@ -1805,7 +1796,6 @@
 | `@grapecity/wijmo.react.grid.grouppanel` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.immutable` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.multirow` | 5.20262.60 |
-| `@grapecity/wijmo.react.grid.sheet` | 5.20262.60 |
 | `@grapecity/wijmo.react.grid.transposed` | 5.20262.60 |
 | `@grapecity/wijmo.react.olap` | 5.20262.60 |
 | `@grapecity/wijmo.rest` | 5.20261.52 |
@@ -2484,7 +2474,6 @@
 | `grunt-bless` | 1.0.2 |
 | `grunt-bower-install` | 1.6.0 |
 | `grunt-bower-task` | 0.6.2 |
-| `grunt-bowercopy` | 1.2.5 |
 | `grunt-browser-sync` | 2.2.0 |
 | `grunt-browserify` | latest |
 | `grunt-bump` | 0.8.0 |
@@ -2588,7 +2577,6 @@
 | `grunt-merge-json` | 0.9.8 |
 | `grunt-minjson` | 0.4.0 |
 | `grunt-mkdir` | latest |
-| `grunt-mocha` | 1.2.0 |
 | `grunt-mocha-istanbul` | 5.0.2 |
 | `grunt-mocha-test` | latest |
 | `grunt-modernizr` | 5.0.3 |
@@ -2697,7 +2685,6 @@
 | `guess-json-indent` | latest |
 | `guess-parser` | 0.4.22 |
 | `guess-terminal` | 1.0.0 |
-| `guess-webpack` | 0.4.22 |
 | `guestbell-forms` | 3.0.143 |
 | `@gui-one/shared` | 0.19.4 |
 | `guid` | 0.0.12 |
@@ -2720,13 +2707,11 @@
 | `gulp-awspublish-router` | 0.2.0 |
 | `gulp-babel` | 8.1.0 |
 | `gulp-babel-minify` | 0.5.2 |
-| `gulp-base64` | 0.1.3 |
 | `gulp-batch` | 1.0.5 |
 | `gulp-beautify` | 3.0.0 |
 | `gulp-better-rollup` | 4.0.1 |
 | `gulp-bless` | 4.0.1 |
 | `gulp-bom` | 5.0.0 |
-| `gulp-bower` | 0.0.15 |
 | `gulp-brotli` | 3.0.0 |
 | `gulp-browserify` | 0.5.1 |
 | `gulp-buffer` | 0.0.2 |
@@ -2904,7 +2889,6 @@
 | `gulp-postcss` | 10.0.0 |
 | `gulp-preprocess` | 6.0.0 |
 | `gulp-prettier` | latest |
-| `gulp-prettify` | 0.5.0 |
 | `gulp-progeny` | 0.4.1 |
 | `gulp-prompt` | 1.2.0 |
 | `gulp-protractor` | 4.1.1 |
@@ -2915,7 +2899,6 @@
 | `gulp-regex-replace` | 0.2.3 |
 | `gulp-remember` | 1.0.1 |
 | `gulp-remote-retry-src` | 0.8.0 |
-| `gulp-remote-src` | 0.4.4 |
 | `gulp-remove-code` | 3.0.4 |
 | `gulp-remove-sourcemaps` | 1.0.5 |
 | `gulp-rename` | 2.1.0 |

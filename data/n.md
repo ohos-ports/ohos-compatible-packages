@@ -1,4 +1,4 @@
-# 字母 N 开头的兼容包（3392 个）
+# 字母 N 开头的兼容包（3373 个）
 
 > [← 返回首页](../README.md)
 
@@ -73,7 +73,6 @@
 | `n8n-nodes-wuzapi` | 1.6.0 |
 | `n8n-nodes-youtube-transcription` | 1.0.1 |
 | `n8n-nodes-youtube-transcription-kasha` | 1.0.1 |
-| `n8n-nodes-zalo-hub` | 0.0.78 |
 | `n8n-nodes-zapi` | 0.1.0 |
 | `n8n-workflow` | latest |
 | `@n8n/agents` | 0.24.6 |
@@ -719,7 +718,6 @@
 | `netlify-cms-backend-proxy` | 1.2.3 |
 | `netlify-cms-backend-test` | 2.11.3 |
 | `netlify-cms-lib-auth` | 2.4.2 |
-| `netlify-cms-lib-util` | 2.15.1 |
 | `netlify-cms-lib-widgets` | 1.8.1 |
 | `netlify-cms-proxy-server` | 1.3.24 |
 | `netlify-cms-widget-boolean` | 2.4.1 |
@@ -790,7 +788,6 @@
 | `@netlify/opentelemetry-utils` | 3.0.0 |
 | `@netlify/otel` | latest |
 | `@netlify/plugin-csp-nonce` | 1.6.3 |
-| `@netlify/plugin-edge-handlers` | 3.0.8 |
 | `@netlify/plugin-emails` | 2.0.1 |
 | `@netlify/plugin-gatsby` | 3.8.4 |
 | `@netlify/plugin-lighthouse` | latest |
@@ -817,7 +814,6 @@
 | `netmask` | latest |
 | `netrc` | 0.1.4 |
 | `netrc-parser` | 3.1.6 |
-| `nets` | 3.2.0 |
 | `netstorage` | 3.1.2 |
 | `netstorageapi` | 1.1.5 |
 | `netsuite-rest` | 1.1.0 |
@@ -867,7 +863,6 @@
 | `newman-reporter-testrail` | 1.0.52 |
 | `newman-reporter-text` | 0.0.31 |
 | `newman-reporter-xunit` | 2.4.4 |
-| `newman-run` | 1.4.0 |
 | `@newmo/eslint-plugin-graphql-fake` | 1.0.1 |
 | `@newmo/graphql-codegen-fake-server-client` | 1.0.1 |
 | `@newmo/graphql-fake-core` | 1.0.1 |
@@ -915,7 +910,6 @@
 | `nexe` | 5.0.0-beta.4 |
 | `nexmo` | 2.9.1 |
 | `nexmo-client` | 9.6.4 |
-| `nexorm` | 2.0.5 |
 | `next-absolute-url` | 1.2.2 |
 | `next-api-decorators` | 2.0.2 |
 | `next-api-middleware` | 3.0.0 |
@@ -1713,7 +1707,6 @@
 | `@nightwatch/html-reporter-template` | 0.3.0 |
 | `@nightwatch/mobile-helper` | 2.0.0 |
 | `@nightwatch/nightwatch-inspector` | latest |
-| `@nightwatch/vrt` | 3.5.2 |
 | `@niieani/scaffold-config-constants` | 1.0.3 |
 | `@nikkei/http-helper` | 4.2.1 |
 | `@nikolovlazar/chakra-ui-prose` | 1.2.1 |
@@ -1763,7 +1756,6 @@
 | `@nivo/geo` | 0.99.0 |
 | `@nivo/grid` | 0.99.0 |
 | `@nivo/heatmap` | 0.99.0 |
-| `@nivo/icicle` | 0.99.0 |
 | `@nivo/legends` | 0.99.0 |
 | `@nivo/line` | latest |
 | `@nivo/pie` | latest |
@@ -2044,7 +2036,6 @@
 | `node-gettext` | latest |
 | `node-git-hooks` | latest |
 | `node-glob` | 1.2.0 |
-| `node-gmail-api` | 1.0.1 |
 | `node-graceful` | 3.1.0 |
 | `node-graceful-shutdown` | 1.1.6 |
 | `node-graphviz` | 0.1.1 |
@@ -2133,8 +2124,6 @@
 | `node-minify` | 3.6.0 |
 | `@node-minify/clean-css` | 11.1.0 |
 | `@node-minify/core` | 10.5.0 |
-| `@node-minify/google-closure-compiler` | 11.1.0 |
-| `@node-minify/html-minifier` | 11.1.0 |
 | `@node-minify/terser` | 10.5.0 |
 | `@node-minify/uglify-es` | 10.5.0 |
 | `@node-minify/uglify-js` | 11.1.0 |
@@ -2259,7 +2248,6 @@
 | `node-qpdf2` | 6.0.0 |
 | `node-quickbooks` | latest |
 | `node-quill-converter` | 0.3.3 |
-| `node-qunit` | 2.0.2 |
 | `node-radius-client` | 1.0.0 |
 | `node-radius-utils` | 1.2.0 |
 | `node-random-name` | 1.0.1 |
@@ -2282,7 +2270,6 @@
 | `node-red-contrib-elasticsearch-jupalcf` | 1.1.24 |
 | `node-red-contrib-env` | 1.0.2 |
 | `node-red-contrib-home-assistant-websocket` | 0.83.0 |
-| `node-red-contrib-homekit-abc` | 0.0.26 |
 | `node-red-contrib-https` | 2.0.0 |
 | `node-red-contrib-image-tools` | 2.1.1 |
 | `node-red-contrib-industrial-machine-forecast` | 1.0.2 |
@@ -2486,7 +2473,6 @@
 | `nodebb-theme-lavender` | 8.1.2 |
 | `nodebb-theme-persona` | 15.3.10 |
 | `nodebb-theme-vanilla` | 12.1.20 |
-| `nodeclient-spectre` | 1.0.5 |
 | `nodecredstash` | 3.1.1 |
 | `@nodefactory/filsnap-types` | 1.0.0 |
 | `nodegit-promise` | 4.0.0 |
@@ -2698,7 +2684,6 @@
 | `nopt-usage` | 0.1.0 |
 | `nopter` | 0.3.0 |
 | `noptify` | latest |
-| `@nordhealth/components` | 5.7.0 |
 | `@nordhealth/css` | 5.4.0 |
 | `@nordhealth/icons` | 3.22.1 |
 | `@nordicsemiconductor/asset-tracker-cloud-code-style` | 13.1.16 |
@@ -2915,7 +2900,6 @@
 | `npm-registry-fetch` | latest |
 | `npm-registry-mock` | latest |
 | `npm-registry-utilities` | 1.0.0 |
-| `npm-remote-ls` | 1.3.2 |
 | `npm-run-all` | latest |
 | `npm-run-all2` | 9.0.2 |
 | `npm-run-parallel` | latest |
@@ -2989,9 +2973,7 @@
 | `@nrwl/node` | 19.8.4 |
 | `@nrwl/nx` | 7.8.7 |
 | `@nrwl/nx-cloud` | 19.1.3 |
-| `@nrwl/remix` | 19.8.4 |
 | `@nrwl/rspack` | 19.8.0 |
-| `@nrwl/schematics` | 8.12.11 |
 | `@nrwl/storybook` | 19.8.4 |
 | `@nrwl/web` | 19.8.4 |
 | `ns-require` | 1.1.4 |
@@ -3374,7 +3356,6 @@
 | `@nxext/common` | 23.0.0 |
 | `@nxext/ionic-angular` | 23.0.0 |
 | `@nxg-org/mineflayer-util-plugin` | 1.9.4 |
-| `@nxkit/style-dictionary` | 6.0.0 |
 | `@nxlv/python` | latest |
 | `nxt-json-view` | 22.0.0 |
 | `nxt-sortablejs` | 22.0.0 |

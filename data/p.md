@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（4724 个）
+# 字母 P 开头的兼容包（4693 个）
 
 > [← 返回首页](../README.md)
 
@@ -770,8 +770,6 @@
 | `@patrtorg/voluptatibus-repellat` | 3.8.97 |
 | `patrun` | 7.3.0 |
 | `pattern-key-compare` | 2.0.0 |
-| `@pattern-lab/cli` | 6.1.0 |
-| `@pattern-lab/core` | 6.1.0 |
 | `@pattern-lab/engine-handlebars` | 6.1.0 |
 | `@pattern-lab/engine-mustache` | 6.1.0 |
 | `patternfly` | 3.59.5 |
@@ -834,7 +832,6 @@
 | `@payloadcms/live-preview-vue` | 3.94.2 |
 | `@payloadcms/next` | 3.86.0 |
 | `@payloadcms/payload-cloud` | 3.86.0 |
-| `@payloadcms/plugin-cloud` | 3.0.2 |
 | `@payloadcms/plugin-cloud-storage` | 3.86.0 |
 | `@payloadcms/plugin-ecommerce` | 3.94.2 |
 | `@payloadcms/plugin-form-builder` | 3.85.2 |
@@ -1048,7 +1045,6 @@
 | `@percy/cli-build` | 1.32.4 |
 | `@percy/cli-command` | latest |
 | `@percy/cli-config` | latest |
-| `@percy/cli-doctor` | 1.32.10 |
 | `@percy/cli-exec` | 1.32.4 |
 | `@percy/cli-snapshot` | latest |
 | `@percy/cli-upload` | latest |
@@ -1223,8 +1219,6 @@
 | `phaser3-rex-plugins` | 1.80.17 |
 | `phasic` | 1.0.2 |
 | `phaxio-official` | 1.2.2 |
-| `phc-argon2` | 1.1.4 |
-| `phc-bcrypt` | 2.0.0 |
 | `@phc/argon2` | 1.0.9 |
 | `@phc/format` | latest |
 | `phenix-edge-auth` | 1.2.7 |
@@ -1367,7 +1361,6 @@
 | `@pie-element/inline-dropdown` | 10.2.5 |
 | `@pie-element/likert` | 5.0.10 |
 | `@pie-element/match` | 13.0.7 |
-| `@pie-element/match-list` | 8.1.0 |
 | `@pie-element/math-inline` | 13.0.6 |
 | `@pie-element/matrix` | 5.0.10 |
 | `@pie-element/multi-trait-rubric` | 9.0.11 |
@@ -1430,7 +1423,6 @@
 | `@pinia-plugin-persistedstate/nuxt` | 1.2.1 |
 | `pinia-shared-state` | 2.0.1 |
 | `@pinia/colada` | 1.3.1 |
-| `@pinia/colada-devtools` | 2.1.0 |
 | `@pinia/colada-nuxt` | 1.2.0 |
 | `@pinia/nuxt` | latest |
 | `@pinia/plugin-debounce` | 2.0.0 |
@@ -1840,14 +1832,12 @@
 | `playht` | 0.21.0 |
 | `@playkit-js/playkit-js-ui` | 0.83.27 |
 | `@playkit-js/webpack-common` | 1.0.6 |
-| `playright` | 0.0.22 |
 | `playroom` | 1.3.0 |
 | `playwright-bdd` | 9.2.0 |
 | `playwright-ctrf-json-reporter` | 0.0.29 |
 | `playwright-extra-plugin-stealth` | 0.0.1 |
 | `playwright-i18next-fixture` | 1.0.0 |
 | `playwright-json-summary-reporter` | latest |
-| `playwright-mail-reporter` | 0.0.10 |
 | `playwright-merge-html-reports` | latest |
 | `playwright-merge-summary-json-reports` | 1.0.4 |
 | `playwright-network-cache` | 0.3.2 |
@@ -2252,7 +2242,6 @@
 | `@polka/send-type` | 0.5.2 |
 | `@polka/url` | latest |
 | `polkadot-api` | 3.1.0 |
-| `@polkadot-api/cli` | 0.22.5 |
 | `@polkadot-api/client` | 0.1.0 |
 | `@polkadot-api/codegen` | 0.23.1 |
 | `@polkadot-api/ink-contracts` | 0.7.2 |
@@ -2380,7 +2369,6 @@
 | `polymer-project-config` | 4.0.3 |
 | `polymer-webpack-loader` | 3.1.0 |
 | `@polymer/app-layout` | 3.1.0 |
-| `@polymer/app-localize-behavior` | 3.0.1 |
 | `@polymer/esm-amd-loader` | 1.0.4 |
 | `@polymer/font-roboto` | latest |
 | `@polymer/iron-a11y-announcer` | latest |
@@ -2392,12 +2380,10 @@
 | `@polymer/iron-collapse` | 3.0.1 |
 | `@polymer/iron-fit-behavior` | latest |
 | `@polymer/iron-flex-layout` | latest |
-| `@polymer/iron-form` | 3.0.1 |
 | `@polymer/iron-form-element-behavior` | 3.0.1 |
 | `@polymer/iron-icon` | latest |
 | `@polymer/iron-icons` | 3.0.1 |
 | `@polymer/iron-iconset-svg` | latest |
-| `@polymer/iron-image` | 3.0.2 |
 | `@polymer/iron-input` | 3.0.1 |
 | `@polymer/iron-list` | 3.1.0 |
 | `@polymer/iron-menu-behavior` | 3.0.2 |
@@ -2409,7 +2395,6 @@
 | `@polymer/iron-scroll-target-behavior` | 3.0.1 |
 | `@polymer/iron-selector` | 3.0.1 |
 | `@polymer/iron-validatable-behavior` | 3.0.1 |
-| `@polymer/iron-validator-behavior` | 3.0.1 |
 | `@polymer/marked-element` | 3.0.1 |
 | `@polymer/neon-animation` | 3.0.1 |
 | `@polymer/paper-behaviors` | 3.0.1 |
@@ -2423,12 +2408,7 @@
 | `@polymer/paper-menu-button` | 3.1.0 |
 | `@polymer/paper-radio-button` | 3.0.1 |
 | `@polymer/paper-ripple` | 3.0.2 |
-| `@polymer/paper-slider` | 3.0.1 |
 | `@polymer/paper-styles` | latest |
-| `@polymer/paper-tabs` | 3.1.0 |
-| `@polymer/paper-toast` | 3.0.1 |
-| `@polymer/paper-toggle-button` | 3.0.1 |
-| `@polymer/paper-tooltip` | 3.0.1 |
 | `@polymer/prism-element` | 3.0.1 |
 | `@polymer/sinonjs` | 1.17.1 |
 | `@polymer/test-fixture` | 4.0.2 |
@@ -2446,7 +2426,6 @@
 | `poolee` | 1.0.1 |
 | `poolifier` | latest |
 | `@pooltogether/contract-list-schema` | latest |
-| `@poool/eslint-config` | 6.3.3 |
 | `@poool/eslint-config-react` | 6.3.2 |
 | `@poool/react-access` | 5.0.0 |
 | `@poool/react-engage` | 3.0.0 |
@@ -2581,7 +2560,6 @@
 | `postcss-bidirection` | 2.7.2 |
 | `postcss-browser-comments` | latest |
 | `postcss-browser-reporter` | 0.7.0 |
-| `postcss-cachebuster` | 0.1.6 |
 | `postcss-calc` | latest |
 | `postcss-calc-ast-parser` | 0.1.4 |
 | `postcss-clamp` | latest |
@@ -3014,7 +2992,6 @@
 | `pouchdb-replication` | 9.0.0 |
 | `pouchdb-replicator` | 4.2.0 |
 | `pouchdb-req-http-query` | 4.2.0 |
-| `pouchdb-rewrite` | 4.2.0 |
 | `pouchdb-route` | 4.2.0 |
 | `pouchdb-security` | 4.2.0 |
 | `pouchdb-selector-core` | latest |
@@ -3047,7 +3024,6 @@
 | `powerbi-report-authoring` | 3.0.0 |
 | `powerbi-router` | 0.1.5 |
 | `powerbi-visuals-api` | 5.11.1 |
-| `powerbi-visuals-utils-dataviewutils` | 7.0.0 |
 | `powerbi-visuals-utils-formattingmodel` | 7.1.0 |
 | `powerbi-visuals-webpack-plugin` | 5.0.4 |
 | `powerhooks` | 2.0.1 |
@@ -3073,7 +3049,6 @@
 | `@praha/drizzle-factory` | 1.6.0 |
 | `@praha/eslint-config-common` | 4.0.3 |
 | `@praha/eslint-config-definer` | 2.0.2 |
-| `@praha/eslint-config-javascript` | 3.0.11 |
 | `@praha/eslint-config-next` | 4.0.14 |
 | `@praha/eslint-config-react` | 4.0.12 |
 | `prando` | 6.0.1 |
@@ -3345,7 +3320,6 @@
 | `@prezly/slate-lists` | 0.118.0 |
 | `@prgm/sveltekit-progress-bar` | 3.0.2 |
 | `prh` | latest |
-| `pri` | 4.4.0 |
 | `prime` | 0.5.0 |
 | `primeclt` | 0.1.5 |
 | `primeflex` | 4.0.0 |
@@ -3473,7 +3447,6 @@
 | `@prisma/adapter-planetscale` | 7.8.0 |
 | `@prisma/cli-dev` | 0.17.0 |
 | `@prisma/cli-init` | latest |
-| `@prisma/cli-studio` | 0.0.0 |
 | `@prisma/client-common` | 7.10.0 |
 | `@prisma/client-engine-runtime` | 7.10.0 |
 | `@prisma/client-generator-js` | 7.10.1 |
@@ -3605,8 +3578,6 @@
 | `@process-engine/consumer_api_client` | 6.4.2 |
 | `@process-engine/consumer_api_contracts` | 10.0.0 |
 | `@process-engine/consumer_api_core` | 6.5.0 |
-| `@process-engine/consumer_api_http` | 5.5.1 |
-| `@process-engine/flow_node_instance.repository.sequelize` | 10.2.0 |
 | `@process-engine/logging_api_contracts` | 2.0.2 |
 | `@process-engine/management_api_contracts` | 13.2.0 |
 | `@process-engine/management_api_http` | 5.2.1 |
@@ -3960,7 +3931,6 @@
 | `@promptbook/node` | 0.114.0-50 |
 | `@promptbook/openai` | 0.114.0-50 |
 | `@promptbook/remote-client` | 0.114.0-50 |
-| `@promptbook/remote-server` | 0.114.0-50 |
 | `@promptbook/types` | 0.114.0-50 |
 | `@promptbook/utils` | 0.113.0-11 |
 | `promptfoo` | latest |
@@ -4270,7 +4240,6 @@
 | `pull-core` | 1.1.0 |
 | `pull-cursor` | 3.0.0 |
 | `pull-defer` | 0.2.3 |
-| `pull-fetch-iso` | 0.0.2 |
 | `pull-file` | 1.1.0 |
 | `pull-from-promise` | 0.0.1 |
 | `pull-goodbye` | 0.0.3 |

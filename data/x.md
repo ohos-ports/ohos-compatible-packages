@@ -1,4 +1,4 @@
-# 字母 X 开头的兼容包（539 个）
+# 字母 X 开头的兼容包（537 个）
 
 > [← 返回首页](../README.md)
 
@@ -358,7 +358,6 @@
 | `xrpl-secret-numbers` | 0.3.5 |
 | `@xrplf/isomorphic` | 1.0.2 |
 | `@xrplf/secret-numbers` | 3.0.0 |
-| `xrs` | 1.2.2 |
 | `@xsai-ext/shared-providers` | 0.4.0-beta.12 |
 | `@xsai/embed` | 1.0.0-beta.10 |
 | `@xsai/generate-speech` | 0.5.1 |
@@ -542,4 +541,3 @@
 | `@xysfe/actui` | 1.12.46 |
 | `xyz` | 5.0.0 |
 | `xz-decompress` | 0.2.3 |
-| `@xzdarcy/react-timeline-editor` | 1.0.0 |

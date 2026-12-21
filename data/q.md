@@ -1,4 +1,4 @@
-# 字母 Q 开头的兼容包（259 个）
+# 字母 Q 开头的兼容包（257 个）
 
 > [← 返回首页](../README.md)
 
@@ -119,7 +119,6 @@
 | `@quasar/extras` | 2.0.2 |
 | `@quasar/fastclick` | 1.1.5 |
 | `@quasar/quasar-app-extension-apollo` | 2.2.4 |
-| `@quasar/quasar-app-extension-dotenv` | 1.1.0 |
 | `@quasar/quasar-app-extension-qcalendar` | 5.3.1 |
 | `@quasar/quasar-app-extension-qmarkdown` | 4.2.1 |
 | `@quasar/quasar-app-extension-testing` | 2.2.0 |
@@ -226,7 +225,6 @@
 | `quip-cli` | 0.1.3 |
 | `@quip/dts-bundle-generator` | 6.2.5 |
 | `quiptext` | 0.1.3 |
-| `quirrel` | 1.14.1 |
 | `@quirrel/owl` | 0.15.0 |
 | `@quixo3/prisma-session-store` | 3.1.21 |
 | `quiz-presets` | 22.17.0 |

@@ -1,4 +1,4 @@
-# 字母 H 开头的兼容包（1664 个）
+# 字母 H 开头的兼容包（1661 个）
 
 > [← 返回首页](../README.md)
 
@@ -464,7 +464,6 @@
 | `@hattip/headers` | 0.0.49 |
 | `@hattip/polyfills` | 0.0.49 |
 | `@hattip/walk` | 0.0.49 |
-| `haunted` | 6.1.0 |
 | `haute` | 4.0.0 |
 | `haversine` | latest |
 | `haversine-distance` | latest |
@@ -779,7 +778,6 @@
 | `hexer` | 1.5.0 |
 | `hexip` | 1.0.1 |
 | `hexo` | 8.1.2 |
-| `hexo-abbrlink` | 2.2.1 |
 | `hexo-bunyan` | 2.0.0 |
 | `hexo-cli` | 4.3.2 |
 | `hexo-deployer-git` | 4.0.0 |
@@ -1071,7 +1069,6 @@
 | `homebridge-syntex` | 5.4.1 |
 | `homebridge-syntex-webhooks` | 2.3.8 |
 | `homebridge-xbox-tv` | 4.1.21 |
-| `@homebridge/camera-utils` | 3.0.0 |
 | `@homebridge/ciao` | 1.3.10 |
 | `@homebridge/dbus-native` | 0.7.7 |
 | `@homebridge/hap-client` | 5.5.0 |

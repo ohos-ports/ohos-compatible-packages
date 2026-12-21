@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（954 个）
+# 字母 K 开头的兼容包（948 个）
 
 > [← 返回首页](../README.md)
 
@@ -32,7 +32,6 @@
 | `kafka-node` | 5.0.0 |
 | `kafkajs` | latest |
 | `kafkajs-snappy` | 1.1.0 |
-| `kafkajs-snappy-typescript` | 1.0.3 |
 | `@kafkajs/confluent-schema-registry` | latest |
 | `kagekiri` | 2.0.0 |
 | `kaiser` | latest |
@@ -277,7 +276,6 @@
 | `@kepler.gl/deckgl-layers` | 3.3.0-alpha.32 |
 | `@kepler.gl/reducers` | 3.3.0-alpha.37 |
 | `@kepler.gl/types` | 3.3.0-alpha.30 |
-| `@kepler.gl/utils` | 3.3.0-alpha.32 |
 | `@keplr-wallet/analytics` | 0.13.41 |
 | `@keplr-wallet/background` | 0.13.41 |
 | `@keplr-wallet/chain-validator` | 0.13.41 |
@@ -403,7 +401,6 @@
 | `@keyv/bigmap` | 1.3.1 |
 | `@keyv/compress-brotli` | 6.1.0 |
 | `@keyv/memcache` | 2.0.2 |
-| `@keyv/mongo` | 6.1.0 |
 | `@keyv/postgres` | 2.2.3 |
 | `@keyv/redis` | 5.1.6 |
 | `@keyv/serialize` | latest |
@@ -547,7 +544,6 @@
 | `klona` | latest |
 | `@kmkf-fe-packages/kmkf-work-order-service-component` | 2.13.3 |
 | `@knaadh/nestjs-drizzle-pg` | 1.2.0 |
-| `@knapsack-cloud/msk-design-system` | 6.150.2 |
 | `@knapsack-labs/figma-api` | 1.14.0 |
 | `@knapsack-pro/core` | latest |
 | `@knapsack-pro/cypress` | 10.0.0 |
@@ -882,7 +878,6 @@
 | `@kubernetes/client-node` | 1.4.0 |
 | `kubo-rpc-client` | latest |
 | `@kucrut/vite-for-wp` | 0.12.0 |
-| `kudu-api` | 1.4.1 |
 | `kue` | 0.11.6 |
 | `@kui-shell/plugin-apache-composer` | 5.2.35 |
 | `@kui-shell/plugin-carbon-themes` | 13.1.4 |
@@ -948,7 +943,6 @@
 | `kysely-generic-sqlite` | 2.0.1 |
 | `kysely-migration-cli` | 0.4.2 |
 | `kysely-neon` | 3.0.0 |
-| `kysely-pglite` | latest |
 | `kysely-pglite-dialect` | 1.4.0 |
 | `kysely-planetscale` | 1.7.1 |
 | `kysely-plugin-serialize` | 0.8.2 |

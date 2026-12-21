@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3278 个）
+# 字母 B 开头的兼容包（3252 个）
 
 > [← 返回首页](../README.md)
 
@@ -10,7 +10,6 @@
 | `b2a` | 1.1.2 |
 | `b36` | 1.0.0 |
 | `b3b` | 0.0.1 |
-| `@b3dotfun/b3-api` | 0.0.103 |
 | `b4a` | latest |
 | `b64` | latest |
 | `b64-lite` | 1.4.0 |
@@ -819,7 +818,6 @@
 | `@backstage-community/plugin-announcements-backend` | 0.30.0 |
 | `@backstage-community/plugin-announcements-common` | 0.25.0 |
 | `@backstage-community/plugin-announcements-node` | 0.23.0 |
-| `@backstage-community/plugin-announcements-react` | 0.30.0 |
 | `@backstage-community/plugin-azure-devops` | 0.37.0 |
 | `@backstage-community/plugin-azure-devops-backend` | 0.33.1 |
 | `@backstage-community/plugin-azure-devops-common` | 0.27.0 |
@@ -828,8 +826,6 @@
 | `@backstage-community/plugin-cost-insights-common` | 0.17.0 |
 | `@backstage-community/plugin-entity-feedback-backend` | 0.26.0 |
 | `@backstage-community/plugin-entity-feedback-common` | 0.22.0 |
-| `@backstage-community/plugin-entity-validation` | 0.25.0 |
-| `@backstage-community/plugin-explore` | 1.0.1 |
 | `@backstage-community/plugin-explore-backend` | 0.16.0 |
 | `@backstage-community/plugin-explore-common` | 0.13.0 |
 | `@backstage-community/plugin-explore-node` | 0.15.0 |
@@ -846,7 +842,6 @@
 | `@backstage-community/plugin-rbac-node` | 2.1.1 |
 | `@backstage-community/plugin-search-backend-module-announcements` | 0.23.0 |
 | `@backstage-community/plugin-search-backend-module-explore` | 0.13.0 |
-| `@backstage-community/plugin-sentry` | 1.24.0 |
 | `@backstage-community/plugin-shortcuts` | 0.25.1 |
 | `@backstage-community/plugin-sonarqube` | 1.3.0 |
 | `@backstage-community/plugin-sonarqube-backend` | 1.1.1 |
@@ -967,8 +962,6 @@
 | `@backstage/plugin-catalog-unprocessed-entities` | 0.2.33 |
 | `@backstage/plugin-catalog-unprocessed-entities-common` | 0.0.16 |
 | `@backstage/plugin-circleci` | 0.3.35 |
-| `@backstage/plugin-cloudbuild` | 0.5.2 |
-| `@backstage/plugin-code-coverage` | 0.2.28 |
 | `@backstage/plugin-cost-insights` | 0.12.24 |
 | `@backstage/plugin-devtools-backend` | 0.5.19 |
 | `@backstage/plugin-devtools-common` | 0.1.25 |
@@ -1007,7 +1000,6 @@
 | `@backstage/plugin-permission-common` | 0.9.9 |
 | `@backstage/plugin-permission-node` | 0.11.1 |
 | `@backstage/plugin-permission-react` | latest |
-| `@backstage/plugin-playlist` | 0.2.9 |
 | `@backstage/plugin-playlist-backend` | 0.3.22 |
 | `@backstage/plugin-proxy-backend` | 0.6.15 |
 | `@backstage/plugin-proxy-node` | 0.1.17 |
@@ -1050,13 +1042,11 @@
 | `@backstage/plugin-signals-react` | 0.0.23 |
 | `@backstage/plugin-sonarqube-backend` | 0.2.20 |
 | `@backstage/plugin-sonarqube-react` | 0.1.16 |
-| `@backstage/plugin-stack-overflow` | 0.1.30 |
 | `@backstage/plugin-stack-overflow-backend` | 0.2.22 |
 | `@backstage/plugin-tech-insights` | 0.3.27 |
 | `@backstage/plugin-tech-insights-backend` | 0.5.32 |
 | `@backstage/plugin-tech-insights-backend-module-jsonfc` | 0.1.50 |
 | `@backstage/plugin-tech-insights-node` | 0.6.1 |
-| `@backstage/plugin-tech-radar` | 0.7.4 |
 | `@backstage/plugin-techdocs` | latest |
 | `@backstage/plugin-techdocs-addons-test-utils` | 2.1.0 |
 | `@backstage/plugin-techdocs-backend` | 2.2.2 |
@@ -1385,7 +1375,6 @@
 | `@baszalmstra/rattler` | 0.2.1 |
 | `batch` | latest |
 | `batch-cluster` | 18.0.0 |
-| `batch-importer-novacloud` | 0.2.94 |
 | `batch-mobile` | 1.2.4 |
 | `batch-processor` | 1.0.0 |
 | `batch-stream` | latest |
@@ -1504,7 +1493,6 @@
 | `bee-tooltip` | 2.2.3 |
 | `bee-transition` | 0.2.5 |
 | `beedle` | 0.8.1 |
-| `beefy` | 2.1.8 |
 | `@beehiiv/sdk` | 0.1.9 |
 | `@beeman/repokit` | 0.0.0-canary-20250717040047 |
 | `@beemo/cli` | 2.0.6 |
@@ -1759,7 +1747,6 @@
 | `bignumber` | 1.1.0 |
 | `bignumber.js` | latest |
 | `@bigtest/agent` | 0.20.1 |
-| `@bigtest/bundler` | 0.16.1 |
 | `@bigtest/effection` | 0.9.0 |
 | `@bigtest/effection-express` | 0.13.0 |
 | `@bigtest/globals` | 0.9.1 |
@@ -1790,10 +1777,8 @@
 | `bin-version-check-cli` | 4.0.0 |
 | `binance` | 3.6.11 |
 | `binance-api-node` | 0.13.10 |
-| `@binance-chain/javascript-sdk` | 4.2.2 |
 | `@binance/common` | 2.5.8 |
 | `@binance/connector` | 3.6.1 |
-| `@binance/w3w-ethereum-provider` | 1.1.13 |
 | `@binance/w3w-http-client` | 1.1.4 |
 | `@binance/w3w-qrcode-modal` | 1.1.7 |
 | `@binance/w3w-socket-transport` | 1.1.4 |
@@ -1888,7 +1873,6 @@
 | `bitbucket` | 2.12.0 |
 | `bitbucket-url-to-object` | 0.3.0 |
 | `bitcoin-address-validation` | 3.0.0 |
-| `bitcoin-core` | 5.0.0 |
 | `@bitcoin-js/tiny-secp256k1-asmjs` | 2.2.4 |
 | `bitcoin-ops` | 1.4.1 |
 | `bitcoincom-link` | 0.4.0 |
@@ -2050,7 +2034,6 @@
 | `@bitgo/sdk-coin-ethw` | 20.6.15 |
 | `@bitgo/sdk-coin-hash` | 3.10.19 |
 | `@bitgo/sdk-coin-hbar` | 3.4.3 |
-| `@bitgo/sdk-coin-icp` | 1.26.10 |
 | `@bitgo/sdk-coin-islm` | 2.8.12 |
 | `@bitgo/sdk-coin-lnbtc` | latest |
 | `@bitgo/sdk-coin-ltc` | 3.8.69 |
@@ -2074,7 +2057,6 @@
 | `@bitgo/sdk-coin-tao` | 1.18.18 |
 | `@bitgo/sdk-coin-tia` | 3.8.19 |
 | `@bitgo/sdk-coin-ton` | 4.5.0 |
-| `@bitgo/sdk-coin-trx` | 4.2.13 |
 | `@bitgo/sdk-coin-wemix` | 1.7.69 |
 | `@bitgo/sdk-coin-xdc` | 2.0.19 |
 | `@bitgo/sdk-coin-xlm` | 4.7.0 |
@@ -2099,7 +2081,6 @@
 | `@bitnoi.se/react-scheduler` | 0.3.1 |
 | `@bitpatty/imgproxy-url-builder` | 2.2.2 |
 | `@bitrise/bitkit` | 13.365.0 |
-| `@bitrise/react2angular` | 5.0.0 |
 | `bits-to-bytes` | 1.3.0 |
 | `bits-ui` | 1.8.0 |
 | `bitset` | 5.3.0 |
@@ -2228,7 +2209,6 @@
 | `blockstore-core` | latest |
 | `blockstore-datastore-adapter` | 5.0.0 |
 | `blockstore-fs` | 4.0.1 |
-| `blockstore-level` | 4.0.1 |
 | `@blocksuite/icons` | 2.2.17 |
 | `@blocksuite/store` | 0.22.4 |
 | `@blocto/sdk` | 0.10.4 |
@@ -2323,7 +2303,6 @@
 | `bodybuilder` | 2.5.1 |
 | `@bogeychan/elysia-logger` | 0.1.10 |
 | `bogon` | 1.3.0 |
-| `@bokeh/bokehjs` | 3.10.1 |
 | `@bokeh/numbro` | 1.6.2 |
 | `@bokeh/slickgrid` | 2.4.4103 |
 | `@bokuweb/zstd-wasm` | 0.0.27 |
@@ -2472,7 +2451,6 @@
 | `@bothub-chat/ui` | 2.80.32 |
 | `botid` | latest |
 | `botium-core` | 1.15.19 |
-| `botkit-studio-sdk` | 1.0.9 |
 | `@botpress/client` | 2.5.0 |
 | `@botpress/messaging-base` | 1.2.0 |
 | `@botpress/messaging-client` | 1.2.2 |
@@ -2591,7 +2569,6 @@
 | `@brainhubeu/react-carousel` | 2.0.4 |
 | `brainly-style-guide` | 229.0.0 |
 | `@brainly/html-sketchapp` | 4.5.0 |
-| `@brainly/onesky-utils` | 1.4.2 |
 | `braintree` | 3.38.0 |
 | `braintree-web` | latest |
 | `@braintree/asset-loader` | 2.0.4 |
@@ -3072,7 +3049,6 @@
 | `build-ecs` | 6.6.5 |
 | `build-md` | 0.4.6 |
 | `build-number-generator` | 3.1.0 |
-| `@build-tracker/api-client` | 1.0.0 |
 | `@build-tracker/cli` | 1.0.0 |
 | `build-url` | 6.0.1 |
 | `build-url-ts` | latest |
@@ -3149,7 +3125,6 @@
 | `bulma-timeline` | 3.0.5 |
 | `bulma-tooltip` | 3.0.2 |
 | `bulmaswatch` | 0.8.1 |
-| `bumbag-native` | 2.7.21 |
 | `@bumbag/emotion-cache` | 11.4.0-1 |
 | `@bumbag/emotion-css` | 11.1.3-3 |
 | `@bumbag/emotion-react` | 11.4.0-0 |
@@ -3236,7 +3211,6 @@
 | `but-unzip` | 0.1.10 |
 | `butler-sdk` | 0.0.2 |
 | `buttercms` | 3.0.3 |
-| `buttercup` | 7.7.1 |
 | `@buttercup/fetch` | latest |
 | `butterfly-dag` | 5.1.0-beta.38 |
 | `butternut` | 0.4.6 |

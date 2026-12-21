@@ -1,4 +1,4 @@
-# 字母 J 开头的兼容包（1796 个）
+# 字母 J 开头的兼容包（1793 个）
 
 > [← 返回首页](../README.md)
 
@@ -987,7 +987,6 @@
 | `jsforce2` | 1.11.1 |
 | `jsftp-mkdirp` | 5.0.0 |
 | `jsgrid` | 1.5.3 |
-| `@jshaftoe/core` | 0.415.0 |
 | `jshashes` | latest |
 | `jshint` | 2.13.6 |
 | `jshint-loader` | 0.8.4 |
@@ -1280,7 +1279,6 @@
 | `jsonh` | 0.0.6 |
 | `@jsonhero/json-infer-types` | 1.2.11 |
 | `@jsonhero/path` | latest |
-| `@jsonhero/schema-infer` | 0.1.5 |
 | `jsonic` | latest |
 | `jsonify` | latest |
 | `jsonist` | latest |
@@ -1558,7 +1556,6 @@
 | `juicebox-sdk` | 0.3.7 |
 | `juicy-chat-bot` | 0.9.0 |
 | `@juicyllama/core` | 0.20.6 |
-| `@juicyllama/dev` | 0.2.2 |
 | `@juicyllama/nestjs-redoc` | 2.3.13 |
 | `@jujulego/quick-tag` | 1.1.0 |
 | `@jujulego/utils` | 3.0.4 |

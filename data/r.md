@@ -1,11 +1,10 @@
-# 字母 R 开头的兼容包（6131 个）
+# 字母 R 开头的兼容包（6100 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 |
 |------|------|
 | `r` | 0.0.5 |
-| `r-domain` | 0.2.134 |
 | `r-json` | 1.3.1 |
 | `r-package-json` | latest |
 | `r18gs` | 3.0.1 |
@@ -1229,14 +1228,12 @@
 | `react-force-graph-3d` | 1.29.1 |
 | `@react-forked/dnd` | 15.0.0 |
 | `react-form` | 4.0.1 |
-| `react-form-builder2` | 0.20.3 |
 | `react-form-data` | 0.2.4 |
 | `react-form-elements` | 4.14.1 |
 | `react-form-stepper` | 2.0.3 |
 | `react-form-validator-core` | 2.0.2 |
 | `react-form-wizard-component` | 2.0.0 |
 | `react-formal` | 2.7.1 |
-| `react-formio` | 4.3.0 |
 | `react-fps` | 1.0.6 |
 | `react-fps-stats` | 0.3.2 |
 | `react-frame-component` | 5.3.2 |
@@ -1726,7 +1723,6 @@
 | `react-native-animatable` | 1.4.0 |
 | `react-native-animated-dots-carousel` | 2.0.1 |
 | `react-native-animated-numbers` | 0.6.3 |
-| `react-native-animated-pagination-dot` | 0.4.0 |
 | `react-native-animated-pagination-dots` | 0.1.73 |
 | `react-native-animated-spinkit` | 1.5.2 |
 | `@react-native-anywhere/polyfill-base64` | 0.0.1-alpha.0 |
@@ -1921,8 +1917,6 @@
 | `react-native-image-progress` | 1.2.0 |
 | `react-native-image-viewing` | 0.2.2 |
 | `react-native-indicators` | 0.17.0 |
-| `react-native-infinite-scroll-view` | 0.4.5 |
-| `react-native-input-select` | 2.1.13 |
 | `react-native-international-phone-number` | 0.12.3 |
 | `react-native-intersection-observer` | 0.3.1 |
 | `react-native-intlayer` | 9.7.0 |
@@ -2045,7 +2039,6 @@
 | `react-native-safe-modules` | latest |
 | `react-native-sass-transformer` | 3.0.0 |
 | `react-native-scalable-image` | 1.1.0 |
-| `react-native-schemes-manager` | 2.0.0 |
 | `react-native-screenguard` | 2.0.2 |
 | `react-native-scroll-into-view` | 2.0.2 |
 | `react-native-section-alphabet-list` | 3.0.0 |
@@ -2654,7 +2647,6 @@
 | `react-social-login-buttons` | 4.1.1 |
 | `react-social-media-embed` | 2.5.18 |
 | `react-socks` | 2.2.0 |
-| `react-sortable` | 2.0.0 |
 | `react-sortable-hoc` | 2.0.0 |
 | `react-sortable-mixin` | latest |
 | `react-sortable-tree` | 2.8.0 |
@@ -2673,7 +2665,6 @@
 | `@react-spectrum/breadcrumbs` | 3.10.1 |
 | `@react-spectrum/button` | latest |
 | `@react-spectrum/buttongroup` | latest |
-| `@react-spectrum/card` | 3.0.0-alpha.55 |
 | `@react-spectrum/checkbox` | latest |
 | `@react-spectrum/color` | 3.2.1 |
 | `@react-spectrum/contextualhelp` | 3.7.1 |
@@ -2880,7 +2871,6 @@
 | `react-table-v6` | 6.8.6 |
 | `react-tabs` | 6.1.1 |
 | `react-tabs-redux` | 4.0.0 |
-| `react-tabulator` | 0.21.0 |
 | `react-tag-input` | latest |
 | `react-tag-input-component` | latest |
 | `react-tagcloud` | 2.3.3 |
@@ -3200,7 +3190,6 @@
 | `reactify` | 1.1.1 |
 | `reaction-hooks` | 1.0.39 |
 | `@reactions/component` | 2.0.2 |
-| `@reactive-dot/core` | 0.72.0 |
 | `@reactive-vscode/reactivity` | 1.0.2 |
 | `@reactivedata/react` | 0.2.2 |
 | `@reactivedata/reactive` | 0.2.2 |
@@ -3449,7 +3438,6 @@
 | `redactyl.js` | 1.6.0 |
 | `redaxios` | latest |
 | `redbean-node` | 0.4.0 |
-| `redbird` | 1.0.2 |
 | `redbox-react` | 1.6.0 |
 | `redefine` | 0.2.1 |
 | `redefine-custom-elements` | 0.1.3 |
@@ -3690,7 +3678,6 @@
 | `redux-query-interface-superagent` | 3.6.1-rc.2 |
 | `redux-query-react` | 3.6.1 |
 | `redux-react-hook` | 4.0.3 |
-| `redux-react-session` | 2.6.1 |
 | `redux-recycle` | 1.4.0 |
 | `redux-remember` | 6.0.2 |
 | `redux-requests-factory` | 2.4.2 |
@@ -3830,7 +3817,6 @@
 | `@refinedev/simple-rest` | latest |
 | `@refinedev/supabase` | 6.0.2 |
 | `refiner-js` | 1.3.2 |
-| `refit` | 3.0.0 |
 | `@reflag/browser-sdk` | 2.1.0 |
 | `@reflag/node-sdk` | 2.0.1 |
 | `@reflag/react-sdk` | 2.1.0 |
@@ -4070,8 +4056,6 @@
 | `reload` | 3.4.3 |
 | `@reltio/mdm-sdk` | 1.4.2081 |
 | `@reltio/react-lib` | 1.4.1589 |
-| `@reltio/relations-table` | 1.4.1673 |
-| `@reltio/relationship-search` | 1.4.1936 |
 | `@relume_io/relume-tailwind` | 1.3.0 |
 | `@relume_io/relume-ui` | 1.3.1 |
 | `remap-istanbul` | latest |
@@ -4538,7 +4522,6 @@
 | `render-gif` | 2.0.4 |
 | `render-help` | 2.0.0 |
 | `render-if` | 0.1.1 |
-| `@renderforest/rf-ui-library` | 1.1.476 |
 | `renderkid` | latest |
 | `rendition` | 35.2.0 |
 | `rendu` | 0.1.1 |
@@ -4579,7 +4562,6 @@
 | `@reown/appkit-core` | 1.8.22 |
 | `@reown/appkit-experimental` | 2.0.0 |
 | `@reown/appkit-polyfills` | 1.8.22 |
-| `@reown/appkit-scaffold-react-native` | 1.3.2 |
 | `@reown/appkit-scaffold-utils-react-native` | 1.3.2 |
 | `@reown/appkit-siwe` | 1.8.22 |
 | `@reown/appkit-siwe-react-native` | 1.3.2 |
@@ -4867,7 +4849,6 @@
 | `resource-hints-webpack-plugin` | 0.0.2 |
 | `resource-loader` | 4.0.0-rc4 |
 | `resp-modifier` | 6.0.2 |
-| `respawn` | 2.6.0 |
 | `respec` | 37.4.0 |
 | `respjs` | 4.2.0 |
 | `response-iterator` | 1.0.11 |
@@ -4891,7 +4872,6 @@
 | `@rest-hooks/normalizr` | 11.1.0 |
 | `@rest-hooks/rest` | 7.4.4 |
 | `@rest-hooks/use-enhanced-reducer` | 1.2.9 |
-| `rest.node` | 0.4.1 |
 | `restana` | 7.0.0 |
 | `restangular` | 1.6.1 |
 | `@restart/context` | 2.1.4 |
@@ -5103,7 +5083,6 @@
 | `@rightcapital/eslint-config-base` | 36.3.0 |
 | `@rightcapital/eslint-config-javascript` | 36.3.0 |
 | `@rightcapital/eslint-config-typescript` | 36.3.0 |
-| `@rightcapital/eslint-config-typescript-react` | 36.3.0 |
 | `@rightcapital/eslint-plugin` | 69.0.0 |
 | `@rightcapital/prettier-config` | 9.0.0 |
 | `@rightcapital/tsconfig` | 1.2.22 |
@@ -5144,7 +5123,6 @@
 | `@rio-cloud/cdk-v2-constructs` | 9.0.1 |
 | `@riophae/vue-treeselect` | latest |
 | `riot` | 10.1.6 |
-| `riot-cli` | 5.1.2 |
 | `riot-compiler` | 3.6.0 |
 | `riot-observable` | 3.0.0 |
 | `riot-route` | 3.1.4 |
@@ -5212,7 +5190,6 @@
 | `@rmp135/sql-ts` | 2.2.0 |
 | `rmrk-tools` | 2.1.13 |
 | `@rmwc/avatar` | 14.3.5 |
-| `@rmwc/card` | 14.3.5 |
 | `@rmwc/checkbox` | 14.3.5 |
 | `@rmwc/chip` | 14.3.5 |
 | `@rmwc/circular-progress` | 14.3.5 |
@@ -5331,7 +5308,6 @@
 | `@roadiehq/backstage-plugin-github-pull-requests` | 3.7.1 |
 | `@roadiehq/catalog-backend-module-okta` | 1.5.0 |
 | `@roadiehq/github-auth-utils-react` | 1.3.0 |
-| `@roadiehq/plugin-scaffolder-frontend-module-http-request-field` | 2.4.1 |
 | `@roadiehq/roadie-backstage-entity-validator` | 2.8.3 |
 | `@roadiehq/scaffolder-backend-module-http-request` | 5.8.0 |
 | `@roadiehq/scaffolder-backend-module-utils` | 4.1.2 |
@@ -5393,7 +5369,6 @@
 | `@rock-js/config` | 0.15.4 |
 | `@rock-js/platform-android` | 0.15.4 |
 | `@rock-js/platform-ios` | 0.15.4 |
-| `@rock-js/plugin-metro` | 0.15.4 |
 | `@rock-js/provider-github` | 0.15.4 |
 | `@rock-js/tools` | 0.15.4 |
 | `rock-req` | 5.4.0 |
@@ -5704,7 +5679,6 @@
 | `@roots/bud-solid` | 6.24.0 |
 | `@roots/bud-stylelint` | 6.24.0 |
 | `@roots/bud-support` | 6.24.0 |
-| `@roots/bud-swc` | 6.24.0 |
 | `@roots/bud-tailwindcss` | 6.24.0 |
 | `@roots/bud-tailwindcss-theme-json` | 6.24.0 |
 | `@roots/bud-terser` | 6.14.1 |
@@ -5722,12 +5696,10 @@
 | `@roots/sage` | 6.24.0 |
 | `@roots/wordpress-dependencies-webpack-plugin` | 6.24.0 |
 | `@roots/wordpress-externals-webpack-plugin` | 6.24.0 |
-| `@roots/wordpress-hmr` | 6.24.0 |
 | `@roots/wordpress-theme-json-webpack-plugin` | 6.24.0 |
 | `@roots/wordpress-transforms` | 6.24.0 |
 | `rope-sequence` | latest |
 | `ros-typescript-generator` | 1.10.0 |
-| `ros.grant.common` | 2.1.106 |
 | `rosaenlg-n2words` | 3.4.0 |
 | `@rosen-bridge/json-bigint` | 1.1.0 |
 | `rosetta` | latest |
@@ -5869,7 +5841,6 @@
 | `@rslib/core` | latest |
 | `rslog` | 2.1.3 |
 | `rsmq` | latest |
-| `rsmq-worker` | 0.5.2 |
 | `rsocket-composite-metadata` | 1.0.0-alpha.3 |
 | `rsocket-core` | latest |
 | `rsocket-flowable` | latest |
@@ -5940,7 +5911,6 @@
 | `@rtsao/csstype` | latest |
 | `@rtsao/plugin-proposal-class-properties` | latest |
 | `rubberduck` | 1.1.1 |
-| `@rubensworks/eslint-config` | 3.2.0 |
 | `@rubensworks/saxes` | 6.0.1 |
 | `rubic-sdk` | 5.57.4 |
 | `rubico` | 2.24.0 |
@@ -6002,7 +5972,6 @@
 | `runtime-required` | 1.1.0 |
 | `runtypes` | 7.0.4 |
 | `runtypes-filter` | 0.6.0 |
-| `@runware/sdk-js` | 1.3.3 |
 | `@runwayml/sdk` | 4.24.0 |
 | `ruply` | 1.0.1 |
 | `rupt` | 2.33.0 |

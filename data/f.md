@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（2753 个）
+# 字母 F 开头的兼容包（2733 个）
 
 > [← 返回首页](../README.md)
 
@@ -801,11 +801,9 @@
 | `filepond-polyfill` | 1.0.5 |
 | `filereader` | 0.10.3 |
 | `FileReader` | 0.10.2 |
-| `@filerobot/companion-client` | 3.114.5 |
 | `@filerobot/explorer` | 3.114.5 |
 | `@filerobot/provider-views` | 3.114.5 |
 | `@filerobot/store-default` | 2.4.13 |
-| `@filerobot/url` | 3.114.5 |
 | `files` | 3.0.5 |
 | `files-exist` | 1.1.0 |
 | `files-from-path` | 1.1.4 |
@@ -1003,7 +1001,6 @@
 | `firebase-mock` | 2.3.2 |
 | `firebase-queue` | 1.6.1 |
 | `firebase-scrypt` | 2.2.0 |
-| `firebase-service` | 5.0.7 |
 | `firebase-token-generator` | 2.0.0 |
 | `firebase-tools` | 15.29.0 |
 | `firebase-tools-with-isolate` | 15.34.1 |
@@ -1066,7 +1063,6 @@
 | `@fireblocks/ts-sdk` | 23.0.0 |
 | `@firebolt-js/sdk` | 1.7.0 |
 | `firebolt-sdk` | 1.14.5 |
-| `@firecms/cli` | 3.5.3 |
 | `@firecms/ui` | 3.5.1 |
 | `firecrawl` | 4.51.0 |
 | `firecrawl-fastmcp` | 1.0.5 |
@@ -1320,26 +1316,17 @@
 | `@flowfuse/node-red-dashboard` | 1.34.0 |
 | `@flowfuse/nr-launcher` | 3.3.2 |
 | `flowgen` | latest |
-| `@flowgram.ai/background-plugin` | 1.0.16 |
 | `@flowgram.ai/document` | 1.0.16 |
 | `@flowgram.ai/form` | 1.0.16 |
-| `@flowgram.ai/form-core` | 1.0.16 |
 | `@flowgram.ai/free-hover-plugin` | 1.0.16 |
 | `@flowgram.ai/free-stack-plugin` | 1.0.16 |
-| `@flowgram.ai/history` | 1.0.16 |
 | `@flowgram.ai/i18n` | 1.0.16 |
 | `@flowgram.ai/i18n-plugin` | 1.0.16 |
-| `@flowgram.ai/node` | 1.0.16 |
 | `@flowgram.ai/node-core-plugin` | 1.0.16 |
-| `@flowgram.ai/node-variable-plugin` | 1.0.16 |
-| `@flowgram.ai/playground-react` | 1.0.16 |
 | `@flowgram.ai/reactive` | 1.0.16 |
 | `@flowgram.ai/select-box-plugin` | 1.0.16 |
-| `@flowgram.ai/shortcuts-plugin` | 1.0.16 |
-| `@flowgram.ai/utils` | 1.0.16 |
 | `@flowgram.ai/variable-core` | 1.0.16 |
 | `@flowgram.ai/variable-layout` | 1.0.16 |
-| `@flowgram.ai/variable-plugin` | 1.0.16 |
 | `flowise-embed-react` | 3.1.6 |
 | `flowise-react-json-view` | 1.21.7 |
 | `@flowiseai/nodevm` | 3.9.25 |
@@ -1634,7 +1621,6 @@
 | `@flystorage/local-fs` | 1.2.0 |
 | `@flystorage/stream-mime-type` | 1.1.0 |
 | `fmerge` | latest |
-| `@fmfe/genesis-lint` | 2.7.21 |
 | `fmin` | 0.0.4 |
 | `fmix` | 1.0.0 |
 | `fmrs` | 3.0.0 |
@@ -2009,12 +1995,9 @@
 | `form-atoms` | 3.3.3 |
 | `form-auto-content` | 3.2.1 |
 | `form-backend-validation` | 2.4.0 |
-| `@form-create/component-elm-checkbox` | 3.3.0 |
 | `@form-create/component-elm-frame` | 3.3.6 |
 | `@form-create/component-elm-group` | 3.3.6 |
-| `@form-create/component-elm-radio` | 3.3.0 |
 | `@form-create/component-elm-select` | 3.3.0 |
-| `@form-create/component-elm-tree` | 3.3.6 |
 | `@form-create/component-subform` | 3.3.0 |
 | `@form-create/core` | 3.3.5 |
 | `@form-create/designer` | 3.6.0 |
@@ -2474,7 +2457,6 @@
 | `@frontside/backstage-plugin-graphql-backend-module-catalog` | 0.3.4 |
 | `@frontside/backstage-plugin-graphql-backend-node` | 0.1.7 |
 | `@frontside/hydraphql` | 0.1.3 |
-| `@frontstackdev/cli` | 0.0.0-canary-20260115213102 |
 | `@frosted-ui/colors` | 0.0.1-canary.164 |
 | `@froxz/vite-plugin-s3` | 2.1.4 |
 | `frr-web` | 4.3.6 |
@@ -2653,7 +2635,6 @@
 | `fullscreen-polyfill` | 1.0.4 |
 | `@fullscript/fullscript-js` | 3.2.0 |
 | `fullstore` | 4.0.3 |
-| `fullstory` | 1.0.10 |
 | `@fullstory/babel-plugin-react-native` | latest |
 | `@fullstory/snippet` | latest |
 | `@fuma-translate/react` | 1.0.2 |
@@ -2714,7 +2695,6 @@
 | `fury-adapter-swagger` | 0.29.0 |
 | `@furyjs/fury` | 0.0.18 |
 | `fuse` | 0.12.1 |
-| `fuse-box` | 4.0.0 |
 | `fuse.js` | 7.5.0 |
 | `fusing` | latest |
 | `fusion-plugin-apollo` | 3.8.7 |

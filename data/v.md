@@ -1,10 +1,9 @@
-# 字母 V 开头的兼容包（2370 个）
+# 字母 V 开头的兼容包（2360 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 |
 |------|------|
-| `v` | 0.3.0 |
 | `v-click-outside` | 3.2.0 |
 | `v-click-outside-x` | 4.1.3 |
 | `v-clipboard` | 2.2.3 |
@@ -427,7 +426,6 @@
 | `@vendure/ui-devkit` | 3.8.2 |
 | `venn.js` | latest |
 | `@venusprotocol/solidity-utilities` | 2.1.1 |
-| `@venusprotocol/venus-protocol` | 10.4.2 |
 | `@ver0/deep-equal` | latest |
 | `@veramo/core` | 7.0.0 |
 | `@veramo/core-types` | 7.0.2 |
@@ -915,7 +913,6 @@
 | `vite-plugin-es-toolkit` | 1.1.0 |
 | `vite-plugin-eslint` | 1.8.1 |
 | `vite-plugin-eslint2` | latest |
-| `vite-plugin-eslint4b` | 0.9.0 |
 | `vite-plugin-esmodule` | 1.5.0 |
 | `vite-plugin-external` | 8.0.3 |
 | `vite-plugin-externalize-dependencies` | 1.0.1 |
@@ -980,10 +977,8 @@
 | `vite-plugin-optimizer` | 1.4.3 |
 | `vite-plugin-package-config` | 0.1.1 |
 | `vite-plugin-pages` | 0.33.3 |
-| `vite-plugin-pages-sitemap` | 1.7.1 |
 | `vite-plugin-plain-text` | 1.4.2 |
 | `vite-plugin-preload` | latest |
-| `vite-plugin-prerender` | 1.0.8 |
 | `vite-plugin-pretty-module-classnames` | 1.4.1 |
 | `vite-plugin-prismjs` | 0.0.11 |
 | `vite-plugin-progress` | 0.0.7 |
@@ -1193,7 +1188,6 @@
 | `vm-browserify` | latest |
 | `vm2` | latest |
 | `vmap` | 3.2.0 |
-| `@vmg-anysphere/napi-rs-cli` | 3.2.0-modules.3 |
 | `vnopts` | 2.0.5 |
 | `vnu-jar` | latest |
 | `voc` | 1.2.0 |
@@ -1284,7 +1278,6 @@
 | `@voltagent/a2a-server` | 2.0.3 |
 | `@voltagent/core` | 2.11.0 |
 | `@voltagent/internal` | 1.0.3 |
-| `@voltagent/logger` | 2.0.2 |
 | `@voltagent/mcp-server` | 2.2.0 |
 | `@voltagent/server-core` | 2.1.20 |
 | `@voltagent/server-hono` | 2.0.14 |
@@ -1425,7 +1418,6 @@
 | `@vtex/diagnostics-semconv` | 5.5.3 |
 | `@vtex/insane` | 2.8.0 |
 | `@vtex/node-error-report` | 0.0.3 |
-| `@vtex/order-manager` | 0.5.3 |
 | `@vtex/prettier-config` | 1.0.0 |
 | `@vtex/styleguide` | 5.6.5 |
 | `@vtex/test-tools` | 3.4.3 |
@@ -2225,7 +2217,6 @@
 | `vuepress-plugin-container` | latest |
 | `vuepress-plugin-dehydrate` | 1.1.5 |
 | `vuepress-plugin-redirect` | 2.0.0-rc.19 |
-| `vuepress-plugin-sass-palette` | 2.0.0-rc.38 |
 | `vuepress-plugin-sitemap2` | 2.0.0-rc.16 |
 | `vuepress-plugin-smooth-scroll` | latest |
 | `vuepress-plugin-typedoc` | 0.13.0 |
@@ -2270,7 +2261,6 @@
 | `@vuepress/plugin-reading-time` | 2.0.0-rc.142 |
 | `@vuepress/plugin-redirect` | 2.0.0-rc.8 |
 | `@vuepress/plugin-register-components` | latest |
-| `@vuepress/plugin-sass-palette` | 2.0.0-rc.27 |
 | `@vuepress/plugin-search` | latest |
 | `@vuepress/plugin-seo` | 2.0.0-rc.3 |
 | `@vuepress/plugin-shiki` | 2.0.0-rc.0 |

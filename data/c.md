@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（5633 个）
+# 字母 C 开头的兼容包（5590 个）
 
 > [← 返回首页](../README.md)
 
@@ -211,7 +211,6 @@
 | `can-compute` | 4.1.1 |
 | `can-construct` | 3.5.7 |
 | `can-construct-super` | 3.2.1 |
-| `can-control` | 5.0.1 |
 | `can-define` | 2.8.1 |
 | `can-define-lazy-value` | 1.1.1 |
 | `can-deparam` | 1.2.3 |
@@ -229,7 +228,6 @@
 | `can-log` | 1.0.2 |
 | `can-make-rest` | 0.1.4 |
 | `can-map-backup` | 4.0.0 |
-| `can-map-define` | 4.4.0 |
 | `can-namespace` | 1.0.0 |
 | `can-ndjson-stream` | 1.0.2 |
 | `can-npm-publish` | 1.3.6 |
@@ -281,7 +279,6 @@
 | `canonical-json` | 0.4.0 |
 | `canonical-path` | latest |
 | `@canonical/cookie-policy` | 3.10.0 |
-| `@canonical/jujulib` | 9.1.0 |
 | `@canonical/macaroon-bakery` | 1.3.2 |
 | `@canonical/react-components` | 4.8.1 |
 | `@canonical/typescript-config-base` | 0.12.0 |
@@ -294,7 +291,6 @@
 | `@canton-network/core-types` | 2.6.0 |
 | `@canton-network/core-wallet-auth` | 2.6.0 |
 | `@cantoo/pdf-lib` | 2.7.3 |
-| `@canva/app-ui-kit` | 5.16.2 |
 | `@canva/dependency-tree` | 3.3.3 |
 | `@canva/design` | 2.13.1 |
 | `@canva/error` | 2.2.2 |
@@ -405,7 +401,6 @@
 | `capture-exit` | latest |
 | `capture-stack-trace` | latest |
 | `carbites` | 2.0.0 |
-| `carbon-addons-iot-react` | 5.18.2 |
 | `carbon-components` | latest |
 | `carbon-components-react` | 8.67.0 |
 | `carbon-icons` | 7.0.7 |
@@ -773,7 +768,6 @@
 | `@ceramicnetwork/anchor-utils` | 5.4.0 |
 | `@ceramicnetwork/blockchain-utils-linking` | 5.6.0 |
 | `@ceramicnetwork/blockchain-utils-validation` | 6.4.0 |
-| `@ceramicnetwork/cli` | 6.11.0 |
 | `@ceramicnetwork/codecs` | 5.4.0 |
 | `@ceramicnetwork/common` | 6.4.0 |
 | `@ceramicnetwork/http-client` | 6.4.0 |
@@ -817,7 +811,6 @@
 | `@cfaester/enzyme-adapter-react-18` | 0.8.0 |
 | `cfb` | 1.2.2 |
 | `@cfcs/react` | 0.1.1 |
-| `@cfcs/vue3` | 0.1.0 |
 | `cfenv` | latest |
 | `cfn` | 1.8.1 |
 | `cfn-include` | 1.5.0 |
@@ -840,7 +833,6 @@
 | `@ch-ui/colors` | 1.2.1 |
 | `@ch-ui/tailwind-tokens` | 2.8.1 |
 | `@ch-ui/tokens` | 3.0.1 |
-| `chacha` | 2.1.0 |
 | `chacha20-universal` | 1.0.4 |
 | `chai` | latest |
 | `chai-a11y-axe` | 1.5.0 |
@@ -1251,7 +1243,6 @@
 | `@checkdigit/prettier-config` | 9.0.1 |
 | `checkit` | 0.7.0 |
 | `checkly` | latest |
-| `@checkly/cli` | 0.4.14 |
 | `checkout-sdk-node` | 3.5.0 |
 | `checkpoint-store` | latest |
 | `checkpoint-stream` | 0.1.2 |
@@ -1629,11 +1620,8 @@
 | `@classmethod/athena-query` | 1.4.0 |
 | `classname-variants` | 1.7.1 |
 | `classnames` | latest |
-| `@classtinginc/design-system` | 11.12.1 |
 | `classy-forms` | 3.2.16 |
 | `classybrew` | 0.0.3 |
-| `claude-autopm` | 4.0.0 |
-| `claude-code-templates` | 1.33.1 |
 | `@claude-flow/security` | 3.0.5 |
 | `claudia-api-builder` | 4.1.2 |
 | `clay-css` | 2.24.3 |
@@ -1727,7 +1715,6 @@
 | `@cleartrip/ct-design-base-dragger` | 5.32.0 |
 | `@cleartrip/ct-design-box` | 5.27.0 |
 | `@cleartrip/ct-design-button` | 3.32.0 |
-| `@cleartrip/ct-design-calendar-desktop` | 2.32.0 |
 | `@cleartrip/ct-design-card` | 5.32.0 |
 | `@cleartrip/ct-design-common-constants` | 3.32.0 |
 | `@cleartrip/ct-design-common-utils` | 5.28.0 |
@@ -1765,7 +1752,6 @@
 | `@cleartrip/ct-design-spacer` | 5.32.0 |
 | `@cleartrip/ct-design-style-cache` | 3.20.0 |
 | `@cleartrip/ct-design-styles` | 3.32.0 |
-| `@cleartrip/ct-design-supercoin` | 2.32.0 |
 | `@cleartrip/ct-design-switch-button` | 3.32.0 |
 | `@cleartrip/ct-design-tabs` | 3.32.0 |
 | `@cleartrip/ct-design-text-editor-renderer` | 3.32.0 |
@@ -1811,7 +1797,6 @@
 | `@clerk/react-router` | 3.5.11 |
 | `@clerk/remix` | 4.13.43 |
 | `@clerk/tanstack-react-start` | 1.7.1 |
-| `@clerk/tanstack-start` | 0.11.5 |
 | `@clerk/testing` | latest |
 | `@clerk/themes` | 2.4.57 |
 | `@clerk/types` | 4.101.20 |
@@ -1978,7 +1963,6 @@
 | `@cloudbase/manager-node` | 5.10.9 |
 | `@cloudbase/node-sdk` | 3.18.3 |
 | `@cloudbase/signature-nodejs` | 2.2.2 |
-| `@cloudbase/toolbox` | 0.9.4 |
 | `@cloudbase/types` | 3.9.4 |
 | `@cloudbase/utilities` | 3.9.0 |
 | `@cloudbase/wx-cloud-client-sdk` | 1.8.11 |
@@ -2134,7 +2118,6 @@
 | `cluster-key-slot` | latest |
 | `cluster-reload` | latest |
 | `cluster-requiem` | 2.0.2 |
-| `@clutch-sh/experimentation` | 4.0.0-beta.20250414105557 |
 | `@clutch/helpers` | 1.28.0 |
 | `clz-buffer` | 1.0.0 |
 | `cm-pgn` | 5.0.1 |
@@ -2165,7 +2148,6 @@
 | `cname-webpack-plugin` | 3.0.0 |
 | `cnbuilder` | 3.1.0 |
 | `cnchar-data` | 1.1.0 |
-| `cnhis-design-vue` | 3.4.0-release.7 |
 | `cnio-danogo` | 1.1.37-test |
 | `cnpj` | 5.1.1 |
 | `cnpm` | 9.4.0 |
@@ -2305,7 +2287,6 @@
 | `codedent` | 0.1.3 |
 | `@codedependant/semantic-release-docker` | 7.0.0 |
 | `codeflask` | 1.4.1 |
-| `@codefresh-io/docker-reference` | 0.1.0 |
 | `codegen-typescript-graphql-module-declarations-plugin` | latest |
 | `codegen.macro` | 4.1.0 |
 | `@codegenie/serverless-express` | latest |
@@ -2438,7 +2419,6 @@
 | `@codingame/monaco-vscode-0f5ced28-abde-558b-8652-db8e7d4d64aa-common` | 17.2.1 |
 | `@codingame/monaco-vscode-1021b67c-93e5-5c78-a270-cbdb2574d980-common` | 23.3.0 |
 | `@codingame/monaco-vscode-10418ae3-ee63-5700-a757-89cbe6564ee4-common` | 17.2.1 |
-| `@codingame/monaco-vscode-12c5f9eb-72d3-57ca-babd-5bef7aa9de3b-common` | 16.1.1 |
 | `@codingame/monaco-vscode-15626ec7-b165-51e1-8caf-7bcc2ae9b95a-common` | latest |
 | `@codingame/monaco-vscode-158b9837-fc78-5d9c-86f5-9134e4358643-common` | 23.3.0 |
 | `@codingame/monaco-vscode-16b9b017-9377-5198-9904-c344b3b2ad14-common` | 23.3.0 |
@@ -2504,7 +2484,6 @@
 | `@codingame/monaco-vscode-6db1b967-5327-5c5c-8c17-bd92774c0fb2-common` | latest |
 | `@codingame/monaco-vscode-6f931a91-88ea-5232-897f-a17ec3929ba5-common` | 23.3.0 |
 | `@codingame/monaco-vscode-6f9bc782-77e0-5716-93bd-b05210c768c5-common` | 23.3.0 |
-| `@codingame/monaco-vscode-71c8dbff-4c98-552f-aef0-e72b00fdcfc0-common` | 21.6.0 |
 | `@codingame/monaco-vscode-72a1b7d3-3f58-5545-9b7e-f579bd003081-common` | latest |
 | `@codingame/monaco-vscode-7443a901-21f6-577a-9674-42893b997ee0-common` | 17.2.1 |
 | `@codingame/monaco-vscode-7869cfe8-f42c-5721-9f2b-7d04a6a41f16-common` | 23.3.0 |
@@ -2603,7 +2582,6 @@
 | `@codingame/monaco-vscode-f24e325c-2ce0-5bba-8236-bfc4f53180ab-common` | latest |
 | `@codingame/monaco-vscode-f405f7ba-995b-5117-bc17-5bc7f77d92e9-common` | 19.1.4 |
 | `@codingame/monaco-vscode-f48982c4-9e82-55e2-b800-20e6d1e6096f-common` | 18.4.0 |
-| `@codingame/monaco-vscode-f5d4b045-44e8-55a8-b683-308656a412fa-common` | 18.4.0 |
 | `@codingame/monaco-vscode-fab30422-b487-5f4e-8d30-8b4d266e3fcd-common` | 18.4.0 |
 | `@codingame/monaco-vscode-fc42f049-7883-579d-bb0b-2aa1010a19a8-common` | 20.5.0 |
 | `@codingame/monaco-vscode-fc985c90-0334-5b62-88bc-73e2efa0b80b-common` | 16.0.6 |
@@ -2632,12 +2610,9 @@
 | `@codingame/monaco-vscode-log-service-override` | latest |
 | `@codingame/monaco-vscode-markdown-basics-default-extension` | 36.0.0 |
 | `@codingame/monaco-vscode-model-service-override` | latest |
-| `@codingame/monaco-vscode-monarch-service-override` | 37.1.0 |
-| `@codingame/monaco-vscode-output-service-override` | 41.0.0 |
 | `@codingame/monaco-vscode-preferences-service-override` | 35.0.1 |
 | `@codingame/monaco-vscode-python-default-extension` | 38.1.3 |
 | `@codingame/monaco-vscode-rollup-vsix-plugin` | 40.1.1 |
-| `@codingame/monaco-vscode-storage-service-override` | 40.1.0 |
 | `@codingame/monaco-vscode-textmate-service-override` | latest |
 | `@codingame/monaco-vscode-theme-defaults-default-extension` | latest |
 | `@codingame/monaco-vscode-theme-service-override` | latest |
@@ -2647,7 +2622,6 @@
 | `@codingame/monaco-vscode-view-common-service-override` | 35.0.1 |
 | `@codingame/monaco-vscode-view-status-bar-service-override` | 38.0.4 |
 | `@codingame/monaco-vscode-views-service-override` | 36.0.0 |
-| `@codingame/monaco-vscode-workbench-service-override` | 41.0.0 |
 | `codsen-format-diagnostic-value` | 1.1.1 |
 | `codsen-utils` | 1.7.3 |
 | `@codspeed/benchmark.js-plugin` | 5.7.1 |
@@ -2799,7 +2773,6 @@
 | `@colyseus/greeting-banner` | 4.0.2 |
 | `@colyseus/httpie` | 2.0.1 |
 | `@colyseus/loadtest` | 0.18.4 |
-| `@colyseus/monitor` | 0.18.7 |
 | `@colyseus/msgpackr` | 1.11.3 |
 | `@colyseus/playground` | 0.18.6 |
 | `@colyseus/redis-driver` | 0.18.5 |
@@ -2891,7 +2864,6 @@
 | `@commercetools-backend/express` | 27.15.0 |
 | `@commercetools-backend/loggers` | 27.16.0 |
 | `@commercetools-community-kit/i18n` | 0.3.0 |
-| `@commercetools-docs/gatsby-theme-api-docs` | 24.11.0 |
 | `@commercetools-docs/gatsby-theme-code-examples` | 24.11.0 |
 | `@commercetools-frontend/actions-global` | 27.16.0 |
 | `@commercetools-frontend/application-components` | 27.15.0 |
@@ -3107,7 +3079,6 @@
 | `commondir` | latest |
 | `commoner` | 0.10.8 |
 | `commonjs` | 0.0.1 |
-| `commonjs-everywhere` | 0.9.7 |
 | `commonjs-extension-resolution-loader` | 0.1.0 |
 | `commonjs-require-definition` | 0.6.3 |
 | `commonjs-standalone` | 0.2.0 |
@@ -3913,7 +3884,6 @@
 | `@contentstack/cli-cm-bulk-publish` | 1.13.0 |
 | `@contentstack/cli-cm-export` | 2.0.2 |
 | `@contentstack/cli-cm-export-to-csv` | 2.0.2 |
-| `@contentstack/cli-cm-import-setup` | 2.0.2 |
 | `@contentstack/cli-cm-migrate-rte` | 2.0.2 |
 | `@contentstack/cli-cm-seed` | 2.0.2 |
 | `@contentstack/cli-command` | 2.0.2 |
@@ -3959,7 +3929,6 @@
 | `@contrast/reporter` | 1.71.0 |
 | `@contrast/route-coverage` | 1.64.0 |
 | `@contrast/scopes` | 1.40.0 |
-| `@contrast/telemetry` | 1.47.0 |
 | `controla` | 0.2.1 |
 | `@controlplane/cli` | 3.18.0 |
 | `conventional-changelog` | latest |
@@ -4295,7 +4264,6 @@
 | `countable` | 3.0.1 |
 | `countdown` | 2.6.0 |
 | `counteraction` | 1.3.2 |
-| `counterfact` | 4.2.0 |
 | `countly-sdk-web` | 26.8.1 |
 | `countries-and-timezones` | 3.9.0 |
 | `countries-code` | 1.1.1 |
@@ -4359,7 +4327,6 @@
 | `@coveo/relay-event-types` | 20.4.0 |
 | `@coveo/semantic-monorepo-tools` | 2.7.1 |
 | `@coveo/shopify` | 1.9.46 |
-| `@coveord/hosted-search-pages` | 3.0.2 |
 | `@coveord/plasma-react-icons` | latest |
 | `@coveord/plasma-tokens` | 60.0.0 |
 | `coverage-badges-cli` | 2.2.0 |
@@ -4405,7 +4372,6 @@
 | `cozy-doctypes` | 1.99.4 |
 | `cozy-flags` | 4.9.2 |
 | `cozy-logger` | 1.18.1 |
-| `cozy-scripts` | 8.4.0 |
 | `cozy-stack-client` | 61.0.0 |
 | `cozy-ui` | 143.0.0 |
 | `cp` | 0.2.0 |
@@ -4490,7 +4456,6 @@
 | `crc32-stream` | latest |
 | `create-artifactory-access-config` | 1.3.0 |
 | `create-astro` | 5.2.2 |
-| `create-built-app` | 1.6.1 |
 | `create-check` | 0.6.40 |
 | `create-clone-class` | 0.2.1 |
 | `create-color` | 2.0.6 |
@@ -4603,7 +4568,6 @@
 | `@creditkarma/thrift-server-core` | 1.0.4 |
 | `@creditkarma/thrift-typescript` | 3.7.6 |
 | `@credo-ts/action-menu` | 0.7.5 |
-| `@credo-ts/cheqd` | 0.7.5 |
 | `@credo-ts/core` | 0.7.2 |
 | `@credo-ts/didcomm` | 0.7.5 |
 | `@credo-ts/drpc` | 0.7.5 |
@@ -4639,7 +4603,6 @@
 | `croact-moveable` | 0.9.0 |
 | `crockford-base32` | 2.1.0 |
 | `crocks` | 0.12.4 |
-| `@crocsx/scss-to-json` | 3.0.0 |
 | `@croct/sdk` | 0.23.0 |
 | `cron` | 4.4.0 |
 | `cron-builder` | 0.3.0 |
@@ -5167,7 +5130,6 @@
 | `csvtojson` | 2.0.14 |
 | `csvwriter` | 1.3.0 |
 | `csx` | latest |
-| `ct-build-process` | 5.4.14 |
 | `ct-mapapps-browser-sync` | 0.0.48 |
 | `@cto.af/textdecoder` | latest |
 | `@cto.af/wtf8` | 1.0.0 |
@@ -5219,7 +5181,6 @@
 | `@ctx-core/nav` | 24.0.143 |
 | `@ctx-core/nav-ui-svelte` | 1.3.269 |
 | `@ctx-core/object` | 32.4.33 |
-| `@ctx-core/pagination` | 13.2.354 |
 | `@ctx-core/papaparse` | 9.2.229 |
 | `@ctx-core/polarity` | 15.2.212 |
 | `@ctx-core/ribbon` | 10.2.28 |
@@ -5241,7 +5202,6 @@
 | `@cubejs-backend/bigquery-driver` | 1.8.37 |
 | `@cubejs-backend/cloud` | latest |
 | `@cubejs-backend/cubesql` | latest |
-| `@cubejs-backend/druid-driver` | 1.8.42 |
 | `@cubejs-backend/hive-driver` | 1.8.41 |
 | `@cubejs-backend/ksql-driver` | 1.8.42 |
 | `@cubejs-backend/node-java-maven` | 0.1.3 |
@@ -5325,7 +5285,6 @@
 | `currency-cloud` | 9.1.0 |
 | `currency-codes` | latest |
 | `currency-codes-ts` | 3.0.0 |
-| `currency-converter-lt` | 2.0.1 |
 | `currency-flags` | 4.0.7 |
 | `currency-format` | 1.0.13 |
 | `currency-formatter` | latest |
@@ -5512,7 +5471,6 @@
 | `cypress-match-screenshot` | 1.1.0 |
 | `cypress-mochawesome-reporter` | latest |
 | `cypress-multi-reporters` | 2.0.5 |
-| `cypress-ntlm-auth` | 4.2.5 |
 | `cypress-on-fix` | 1.1.0 |
 | `cypress-otp` | 1.0.3 |
 | `cypress-parallel` | 0.15.0 |
@@ -5551,7 +5509,6 @@
 | `cypress-testrail-accumulative-reporter` | 1.1.4 |
 | `cypress-testrail-reporter` | 1.3.4 |
 | `cypress-testrail-simple` | 3.3.63 |
-| `cypress-testrail-simple-integrated-tags` | 1.1.5 |
 | `cypress-timestamps` | 1.5.0 |
 | `cypress-timings` | 1.0.0 |
 | `cypress-v10-preserve-cookie` | latest |
