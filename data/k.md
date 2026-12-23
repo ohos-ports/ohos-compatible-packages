@@ -1,4 +1,4 @@
-# 字母 K 开头的兼容包（947 个）
+# 字母 K 开头的兼容包（945 个）
 
 > [← 返回首页](../README.md)
 
@@ -261,7 +261,6 @@
 | `kefir-cast` | 3.3.0 |
 | `kefir-test-utils` | 2.0.0 |
 | `@keg-hub/args-parse` | 10.0.1 |
-| `@keg-hub/cli-utils` | 0.9.0 |
 | `@keg-hub/jsutils` | 10.0.0 |
 | `@kejistan/enum` | latest |
 | `@ken-all/kenall` | 2.6.0 |
@@ -885,7 +884,6 @@
 | `@kukejs/business-web` | 0.6.1 |
 | `kuler` | latest |
 | `@kunukn/react-collapse` | 3.0.15 |
-| `@kununu/eslint-config` | 7.7.2 |
 | `@kununu/phraseapp-cli` | 7.1.0 |
 | `@kupibilet/ui` | 24.7.2 |
 | `@kurbar/storybook-addon-docs-stencil` | 8.0.0 |

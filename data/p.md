@@ -1,4 +1,4 @@
-# 字母 P 开头的兼容包（4685 个）
+# 字母 P 开头的兼容包（4682 个）
 
 > [← 返回首页](../README.md)
 
@@ -1410,7 +1410,6 @@
 | `pinejs-client-fetch` | 2.1.23 |
 | `ping-monitor` | 0.9.0 |
 | `@pinging/dagrejs` | 1.0.1 |
-| `@pingux/astro` | 2.247.1 |
 | `pinia` | latest |
 | `pinia-logger` | 1.3.14 |
 | `pinia-orm` | 2.0.0 |
@@ -1518,7 +1517,6 @@
 | `@pisell/date-picker` | 1.0.146 |
 | `@pisell/icon` | 0.0.11 |
 | `@pisell/private-materials` | 1.1.2348 |
-| `@pisell/utils` | 3.0.7 |
 | `pitch-fq` | 1.0.0 |
 | `@pitcher/canvas-ui` | 2026.6.4-143741 |
 | `pitchfinder` | 2.3.4 |
@@ -2396,7 +2394,6 @@
 | `@polymer/paper-behaviors` | 3.0.1 |
 | `@polymer/paper-button` | 3.0.1 |
 | `@polymer/paper-card` | 3.0.1 |
-| `@polymer/paper-dialog-scrollable` | 3.0.1 |
 | `@polymer/paper-dropdown-menu` | 3.2.0 |
 | `@polymer/paper-icon-button` | 3.0.2 |
 | `@polymer/paper-listbox` | 3.0.1 |

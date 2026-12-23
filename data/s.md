@@ -1,4 +1,4 @@
-# 字母 S 开头的兼容包（7026 个）
+# 字母 S 开头的兼容包（7020 个）
 
 > [← 返回首页](../README.md)
 
@@ -1702,7 +1702,6 @@
 | `sequelize-transforms` | 2.0.0 |
 | `sequelize-transparent-cache-ioredis` | 3.0.0 |
 | `sequelize-typescript` | latest |
-| `sequelize-typescript-generator` | 13.3.0 |
 | `@sequelize/core` | 7.0.0-alpha.48 |
 | `@sequelize/postgres` | 7.0.0-alpha.48 |
 | `@sequelize/utils` | 7.0.0-alpha.48 |
@@ -2058,7 +2057,6 @@
 | `@settlemint/sdk-cli` | 2.6.12 |
 | `@settlemint/sdk-minio` | 2.6.12 |
 | `@settlemint/sdk-next` | 2.6.12 |
-| `@settlemint/sdk-thegraph` | 2.6.12 |
 | `setup-cpp` | 1.8.1 |
 | `setup-polly-jest` | latest |
 | `setvalue` | 2.1.0 |
@@ -4747,7 +4745,6 @@
 | `@statsig/react-native-bindings` | 3.33.3 |
 | `@statsig/react-native-core` | latest |
 | `@statsig/siggy` | 0.0.4 |
-| `@statsig/statsig-ai-node` | 0.0.1-beta.9 |
 | `@statsig/web-analytics` | latest |
 | `status-code-enum` | latest |
 | `@status/codes` | 1.9.0 |
@@ -4780,7 +4777,6 @@
 | `@stdlib/math-base-special-roundn` | 0.2.3 |
 | `@stdlib/ml` | 0.4.1 |
 | `@stdlib/namespace` | 0.4.1 |
-| `@stdlib/ndarray-base-ctor` | 0.3.1 |
 | `@stdlib/net` | 0.4.1 |
 | `@stdlib/number-float64-base-assert-is-same-value` | 0.2.2 |
 | `@stdlib/number-float64-base-ulp-difference` | 0.1.1 |
@@ -5346,7 +5342,6 @@
 | `strapi-advanced-uuid` | 2.1.1 |
 | `@strapi-community/strapi-provider-upload-google-cloud-storage` | 5.0.5 |
 | `strapi-connector-bookshelf` | 3.6.11 |
-| `strapi-connector-mongoose` | 3.6.11 |
 | `strapi-database` | 3.6.11 |
 | `strapi-generate` | 3.6.11 |
 | `strapi-generate-api` | 3.6.11 |
@@ -6957,7 +6952,6 @@
 | `@syncfusion/ej2-react-documenteditor` | 34.1.31 |
 | `@syncfusion/ej2-react-dropdowns` | 34.1.30 |
 | `@syncfusion/ej2-react-filemanager` | 34.1.31 |
-| `@syncfusion/ej2-react-gantt` | 35.1.41 |
 | `@syncfusion/ej2-react-grids` | 34.1.31 |
 | `@syncfusion/ej2-react-inputs` | 34.1.30 |
 | `@syncfusion/ej2-react-kanban` | 35.1.37 |

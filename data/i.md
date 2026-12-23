@@ -1,4 +1,4 @@
-# 字母 I 开头的兼容包（2119 个）
+# 字母 I 开头的兼容包（2117 个）
 
 > [← 返回首页](../README.md)
 
@@ -96,7 +96,6 @@
 | `ibm-cos-sdk` | 1.15.1 |
 | `ibm-openapi-validator` | latest |
 | `ibm-vpc` | 0.33.0 |
-| `ibm-watson` | 12.2.0 |
 | `@ibm/plex` | 6.4.1 |
 | `@ibm/plex-mono` | 2.5.0 |
 | `@ibm/plex-sans` | 1.1.0 |
@@ -955,7 +954,6 @@
 | `@instructure/quiz-rce` | 22.18.0 |
 | `@instructure/quiz-results-feedback` | 22.18.0 |
 | `@instructure/quiz-scientific-notation` | 22.18.0 |
-| `@instructure/quiz-taking` | 22.18.0 |
 | `@instructure/quiz-translations` | 22.18.0 |
 | `@instructure/redux-service-middleware` | 1.0.0 |
 | `@instructure/shared-types` | latest |

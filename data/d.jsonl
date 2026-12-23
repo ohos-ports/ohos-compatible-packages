@@ -2272,7 +2272,6 @@
 {"name": "@drodil/backstage-plugin-qeta-common", "version": "4.1.0"}
 {"name": "@drodil/backstage-plugin-qeta-node", "version": "4.1.8"}
 {"name": "@drodil/backstage-plugin-search-backend-module-qeta", "version": "4.1.8"}
-{"name": "@drodil/backstage-plugin-toolbox", "version": "2.2.1"}
 {"name": "@drodil/backstage-plugin-toolbox-react", "version": "2.1.1"}
 {"name": "@droidsolutions-oss/amqp-ts", "version": "3.0.4"}
 {"name": "@droidsolutions-oss/semantic-release-update-file", "version": "2.0.2"}

@@ -1,4 +1,4 @@
-# 字母 R 开头的兼容包（6090 个）
+# 字母 R 开头的兼容包（6088 个）
 
 > [← 返回首页](../README.md)
 
@@ -4840,7 +4840,6 @@
 | `resource-hints-webpack-plugin` | 0.0.2 |
 | `resource-loader` | 4.0.0-rc4 |
 | `resp-modifier` | 6.0.2 |
-| `respec` | 37.4.0 |
 | `respjs` | 4.2.0 |
 | `response-iterator` | 1.0.11 |
 | `response-objects` | 4.1.0 |
@@ -5971,7 +5970,6 @@
 | `rush-archive-project-plugin` | 1.2.2 |
 | `rush-audit-cache-plugin` | 0.3.2 |
 | `rush-init-project-plugin` | 0.11.1 |
-| `rush-lint-staged-plugin` | 0.2.2 |
 | `rush-sort-package-json` | 0.1.1 |
 | `rush-upgrade-self-plugin` | latest |
 | `rusha` | latest |

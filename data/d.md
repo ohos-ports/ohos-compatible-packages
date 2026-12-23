@@ -1,4 +1,4 @@
-# 字母 D 开头的兼容包（2606 个）
+# 字母 D 开头的兼容包（2605 个）
 
 > [← 返回首页](../README.md)
 
@@ -2278,7 +2278,6 @@
 | `@drodil/backstage-plugin-qeta-common` | 4.1.0 |
 | `@drodil/backstage-plugin-qeta-node` | 4.1.8 |
 | `@drodil/backstage-plugin-search-backend-module-qeta` | 4.1.8 |
-| `@drodil/backstage-plugin-toolbox` | 2.2.1 |
 | `@drodil/backstage-plugin-toolbox-react` | 2.1.1 |
 | `@droidsolutions-oss/amqp-ts` | 3.0.4 |
 | `@droidsolutions-oss/semantic-release-update-file` | 2.0.2 |

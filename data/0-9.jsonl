@@ -7,7 +7,6 @@
 {"name": "@0x/assert", "version": "3.0.36"}
 {"name": "@0x/contract-addresses", "version": "8.13.0"}
 {"name": "@0x/contract-wrappers", "version": "13.23.8"}
-{"name": "@0x/dev-utils", "version": "5.0.3"}
 {"name": "@0x/json-schemas", "version": "6.4.6"}
 {"name": "@0x/sol-coverage", "version": "4.0.49"}
 {"name": "@0x/sol-resolver", "version": "3.1.13"}

@@ -1,4 +1,4 @@
-# 字母 N 开头的兼容包（3369 个）
+# 字母 N 开头的兼容包（3366 个）
 
 > [← 返回首页](../README.md)
 
@@ -57,7 +57,6 @@
 | `n8n-nodes-pdforge` | 2.3.3 |
 | `n8n-nodes-pipefy` | 0.1.3 |
 | `n8n-nodes-powerbi` | 2.3.13 |
-| `n8n-nodes-puppeteer` | 1.5.0 |
 | `n8n-nodes-qdrant` | 0.2.1 |
 | `n8n-nodes-qrcode` | 0.1.0 |
 | `n8n-nodes-quepasa` | 0.1.85 |
@@ -2628,7 +2627,6 @@
 | `@nomicfoundation/hardhat-network-helpers` | 3.0.11 |
 | `@nomicfoundation/hardhat-node-test-reporter` | 3.1.1 |
 | `@nomicfoundation/hardhat-node-test-runner` | 3.1.2 |
-| `@nomicfoundation/hardhat-typechain` | 3.1.3 |
 | `@nomicfoundation/hardhat-utils` | latest |
 | `@nomicfoundation/hardhat-verify` | 3.0.21 |
 | `@nomicfoundation/hardhat-viem-assertions` | 3.1.5 |
@@ -3333,7 +3331,6 @@
 | `nx-mcp` | 0.25.0 |
 | `@nx-plus/docusaurus` | 15.0.0-rc.0 |
 | `nx-python` | 1.0.2 |
-| `nx-remotecache-gcs` | 3.5.0 |
 | `@nx-tools/nx-prisma` | 7.3.0 |
 | `@nx/azure-cache` | 5.0.7 |
 | `@nx/conformance` | 5.0.8 |

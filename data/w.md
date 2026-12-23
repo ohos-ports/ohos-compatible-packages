@@ -1,4 +1,4 @@
-# 字母 W 开头的兼容包（1737 个）
+# 字母 W 开头的兼容包（1735 个）
 
 > [← 返回首页](../README.md)
 
@@ -356,7 +356,6 @@
 | `weathericons` | 2.1.0 |
 | `weaverjs` | 1.2.0 |
 | `weaviate-client` | 3.14.0 |
-| `@web-alchemy/fonttools` | 1.4.0 |
 | `web-animation-club` | 1.0.0 |
 | `web-app-manifest-validator` | 1.1.0 |
 | `web-atoms-core` | 1.1.117 |
@@ -764,7 +763,6 @@
 | `webpack-split-by-path` | 2.0.0 |
 | `webpack-spritesmith` | 1.1.0 |
 | `webpack-stats-plugin` | 1.1.3 |
-| `webpack-stats-viewer-plugin` | 1.1.1 |
 | `webpack-stream` | 7.0.0 |
 | `webpack-strip-block` | 0.3.0 |
 | `webpack-subresource-integrity` | latest |

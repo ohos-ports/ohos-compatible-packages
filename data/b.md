@@ -1,4 +1,4 @@
-# 字母 B 开头的兼容包（3245 个）
+# 字母 B 开头的兼容包（3241 个）
 
 > [← 返回首页](../README.md)
 
@@ -960,7 +960,6 @@
 | `@backstage/plugin-catalog-react` | latest |
 | `@backstage/plugin-catalog-unprocessed-entities` | 0.2.33 |
 | `@backstage/plugin-catalog-unprocessed-entities-common` | 0.0.16 |
-| `@backstage/plugin-circleci` | 0.3.35 |
 | `@backstage/plugin-cost-insights` | 0.12.24 |
 | `@backstage/plugin-devtools-backend` | 0.5.19 |
 | `@backstage/plugin-devtools-common` | 0.1.25 |
@@ -1332,7 +1331,6 @@
 | `basic-auth-connect` | 1.1.0 |
 | `basic-auth-parser` | 0.0.2-1 |
 | `basic-auth-token` | 0.4.2 |
-| `basic-authentication` | 1.10.0 |
 | `basic-devtools` | 0.1.6 |
 | `basic-ftp` | 6.0.1 |
 | `basic-katakana` | 1.0.1 |
@@ -2029,7 +2027,6 @@
 | `@bitgo/sdk-coin-ethw` | 20.6.15 |
 | `@bitgo/sdk-coin-hash` | 3.10.19 |
 | `@bitgo/sdk-coin-hbar` | 3.4.3 |
-| `@bitgo/sdk-coin-islm` | 2.8.12 |
 | `@bitgo/sdk-coin-lnbtc` | latest |
 | `@bitgo/sdk-coin-ltc` | 3.8.69 |
 | `@bitgo/sdk-coin-mantra` | 1.5.69 |
@@ -2896,7 +2893,6 @@
 | `btoa-lite` | latest |
 | `bubble-stream-error` | 1.0.0 |
 | `bubblesets-js` | 3.0.1 |
-| `@bubblewrap/cli` | 1.27.0 |
 | `@bubblewrap/validator` | 1.28.1 |
 | `buble` | 0.20.0 |
 | `buble-jsx-only` | 0.21.0 |

@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（1744 个）
+# 字母 O 开头的兼容包（1743 个）
 
 > [← 返回首页](../README.md)
 
@@ -942,7 +942,6 @@
 | `@opendocsg/pdf2md` | latest |
 | `@openedx/brand-openedx` | 2.0.5 |
 | `@openedx/frontend-plugin-framework` | 1.8.0 |
-| `@openedx/paragon` | 23.23.1 |
 | `openevals` | 0.2.0 |
 | `@openfeature/angular-sdk` | 1.3.2 |
 | `@openfeature/config-cat-core` | 0.2.2 |

@@ -1428,7 +1428,6 @@
 {"name": "@endo/compartment-mapper", "version": "2.3.0"}
 {"name": "@endo/env-options", "version": "1.1.11"}
 {"name": "@endo/errors", "version": "latest"}
-{"name": "@endo/eslint-config", "version": "0.5.3"}
 {"name": "@endo/evasive-transform", "version": "2.3.1"}
 {"name": "@endo/eventual-send", "version": "latest"}
 {"name": "@endo/exo", "version": "latest"}

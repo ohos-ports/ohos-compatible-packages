@@ -1,4 +1,4 @@
-# 字母 F 开头的兼容包（2726 个）
+# 字母 F 开头的兼容包（2724 个）
 
 > [← 返回首页](../README.md)
 
@@ -1314,7 +1314,6 @@
 | `flowgen` | latest |
 | `@flowgram.ai/document` | 1.0.16 |
 | `@flowgram.ai/form` | 1.0.16 |
-| `@flowgram.ai/free-stack-plugin` | 1.0.16 |
 | `@flowgram.ai/i18n` | 1.0.16 |
 | `@flowgram.ai/i18n-plugin` | 1.0.16 |
 | `@flowgram.ai/node-core-plugin` | 1.0.16 |
@@ -2282,7 +2281,6 @@
 | `@foxglove/eslint-plugin` | 2.1.2 |
 | `@foxglove/just-fetch` | 1.3.1 |
 | `@foxglove/message-definition` | 0.5.0 |
-| `@foxglove/node-fetch` | 3.1.0 |
 | `@foxglove/omgidl-parser` | 1.2.2 |
 | `@foxglove/ros2idl-parser` | 0.3.6 |
 | `@foxglove/rosmsg` | 5.0.5 |

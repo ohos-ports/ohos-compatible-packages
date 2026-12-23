@@ -1,4 +1,4 @@
-# 字母 C 开头的兼容包（5569 个）
+# 字母 C 开头的兼容包（5566 个）
 
 > [← 返回首页](../README.md)
 
@@ -552,7 +552,6 @@
 | `@catppuccin/palette` | 1.8.0 |
 | `caught` | 0.1.3 |
 | `cauliflower-filter` | latest |
-| `@causal/compiler` | 0.48.14 |
 | `cb` | 0.1.1 |
 | `cb2promise` | 1.1.1 |
 | `cbify` | 1.0.0 |
@@ -2783,7 +2782,6 @@
 | `@comet/admin-babel-preset` | 9.5.0 |
 | `@comet/admin-color-picker` | 9.5.0 |
 | `@comet/admin-date-time` | 9.5.0 |
-| `@comet/admin-generator` | 9.5.0 |
 | `@comet/admin-icons` | 9.1.1 |
 | `@comet/admin-react-select` | 7.25.3 |
 | `@comet/admin-rte` | 9.2.2 |
@@ -5358,7 +5356,6 @@
 | `cy-verify-downloads` | 0.3.0 |
 | `cy-view` | 1.0.11 |
 | `cy2` | 4.0.9 |
-| `@cyanheads/git-mcp-server` | 2.15.3 |
 | `@cybernetex/kbn-es-query` | 1.0.2 |
 | `@cybernetex/kbn-i18n` | 1.0.0 |
 | `cybersource-rest-client` | 0.0.82 |

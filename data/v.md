@@ -1,4 +1,4 @@
-# 字母 V 开头的兼容包（2355 个）
+# 字母 V 开头的兼容包（2354 个）
 
 > [← 返回首页](../README.md)
 
@@ -335,7 +335,6 @@
 | `@vechain/sdk-errors` | 2.0.7 |
 | `@vechain/sdk-logging` | 2.0.7 |
 | `@vechain/sdk-network` | 2.0.7 |
-| `@vechain/vebetterdao-contracts` | 10.0.0 |
 | `vecks` | 3.9.2 |
 | `vecti` | 3.2.1 |
 | `@vector-im/compound-web` | 10.5.0 |

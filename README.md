@@ -4,7 +4,7 @@
 
 ## 📊 统计摘要
 
-> 更新日期：2026-12-21 | 兼容包总数：**79,489**
+> 更新日期：2026-12-23 | 兼容包总数：**79,443**
 
 ## 🔍 在线查询
 
@@ -18,30 +18,30 @@
 
 | 字母 | 包数量 | 浏览表格 |
 |------|--------|---------|
-| 0-9 | 137 | [0-9](data/0-9.md) |
-| A | 5,520 | [A](data/a.md) |
-| B | 3,245 | [B](data/b.md) |
-| C | 5,569 | [C](data/c.md) |
-| D | 2,606 | [D](data/d.md) |
-| E | 3,976 | [E](data/e.md) |
-| F | 2,726 | [F](data/f.md) |
+| 0-9 | 136 | [0-9](data/0-9.md) |
+| A | 5,515 | [A](data/a.md) |
+| B | 3,241 | [B](data/b.md) |
+| C | 5,566 | [C](data/c.md) |
+| D | 2,605 | [D](data/d.md) |
+| E | 3,975 | [E](data/e.md) |
+| F | 2,724 | [F](data/f.md) |
 | G | 2,998 | [G](data/g.md) |
 | H | 1,658 | [H](data/h.md) |
-| I | 2,119 | [I](data/i.md) |
+| I | 2,117 | [I](data/i.md) |
 | J | 1,789 | [J](data/j.md) |
-| K | 947 | [K](data/k.md) |
+| K | 945 | [K](data/k.md) |
 | L | 2,578 | [L](data/l.md) |
-| M | 3,924 | [M](data/m.md) |
-| N | 3,369 | [N](data/n.md) |
-| O | 1,744 | [O](data/o.md) |
-| P | 4,685 | [P](data/p.md) |
+| M | 3,923 | [M](data/m.md) |
+| N | 3,366 | [N](data/n.md) |
+| O | 1,743 | [O](data/o.md) |
+| P | 4,682 | [P](data/p.md) |
 | Q | 256 | [Q](data/q.md) |
-| R | 6,090 | [R](data/r.md) |
-| S | 7,026 | [S](data/s.md) |
-| T | 9,301 | [T](data/t.md) |
+| R | 6,088 | [R](data/r.md) |
+| S | 7,020 | [S](data/s.md) |
+| T | 9,295 | [T](data/t.md) |
 | U | 1,662 | [U](data/u.md) |
-| V | 2,355 | [V](data/v.md) |
-| W | 1,737 | [W](data/w.md) |
+| V | 2,354 | [V](data/v.md) |
+| W | 1,735 | [W](data/w.md) |
 | X | 537 | [X](data/x.md) |
 | Y | 410 | [Y](data/y.md) |
 | Z | 525 | [Z](data/z.md) |

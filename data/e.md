@@ -1,4 +1,4 @@
-# 字母 E 开头的兼容包（3976 个）
+# 字母 E 开头的兼容包（3975 个）
 
 > [← 返回首页](../README.md)
 
@@ -1434,7 +1434,6 @@
 | `@endo/compartment-mapper` | 2.3.0 |
 | `@endo/env-options` | 1.1.11 |
 | `@endo/errors` | latest |
-| `@endo/eslint-config` | 0.5.3 |
 | `@endo/evasive-transform` | 2.3.1 |
 | `@endo/eventual-send` | latest |
 | `@endo/exo` | latest |
